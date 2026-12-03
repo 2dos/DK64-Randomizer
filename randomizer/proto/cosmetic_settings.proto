@@ -1,0 +1,149 @@
+syntax = "proto3";
+
+package randomizer.proto;
+
+message CosmeticSettings {
+    enum DPadDisplays {
+        DPAD_DISPLAYS_OFF = 0;
+        DPAD_DISPLAYS_ON = 1;
+        DPAD_DISPLAYS_MINIMAL = 2;
+    }
+
+    enum RandomModels {
+        RANDOM_MODELS_UNSPECIFIED = 0;
+        RANDOM_MODELS_OFF = 1;
+        RANDOM_MODELS_RANDOM = 2;
+        RANDOM_MODELS_EXTREME = 3;
+    }
+
+    enum BigHeadMode {
+        BIG_HEAD_MODE_OFF = 0;
+        BIG_HEAD_MODE_BIG = 1;
+        BIG_HEAD_MODE_SMALL = 2;
+        BIG_HEAD_MODE_RANDOM = 3;
+    }
+
+    enum CharacterColors {
+        CHARACTER_COLORS_UNSPECIFIED = 0;
+        CHARACTER_COLORS_VANILLA = 1;
+        CHARACTER_COLORS_RANDOMIZED = 2;
+        CHARACTER_COLORS_CUSTOM = 3;
+    }
+
+    enum ColorOptions {
+        COLOR_OPTIONS_UNSPECIFIED = 0;
+        COLOR_OPTIONS_ENEMIES = 1;
+        COLOR_OPTIONS_BOSSES = 2;
+        COLOR_OPTIONS_FIRE = 3;
+        COLOR_OPTIONS_FRIENDLY_NPCS = 4;
+        COLOR_OPTIONS_ENVIRONMENT = 5;
+        COLOR_OPTIONS_PLAYABLE_CHARACTERS = 6;
+        COLOR_OPTIONS_ITEMS = 7;
+        COLOR_OPTIONS_PARTICLES = 8;
+        COLOR_OPTIONS_MISC_OBJECTS = 9;
+        COLOR_OPTIONS_BARRELS_AND_BOULDERS = 10;
+    }
+
+    enum ColorblindMode {
+        COLORBLIND_MODE_OFF = 0;
+        COLORBLIND_MODE_PROT = 1;
+        COLORBLIND_MODE_DEUT = 2;
+        COLORBLIND_MODE_TRIT = 3;
+    }
+
+    enum SoundType {
+        SOUND_TYPE_STEREO = 0;
+        SOUND_TYPE_MONO = 1;
+        SOUND_TYPE_SURROUND = 2;
+    }
+
+    enum ExcludedSongs {
+        EXCLUDED_SONGS_UNSPECIFIED = 0;
+        EXCLUDED_SONGS_WRINKLY = 1;
+        EXCLUDED_SONGS_TRANSFORMATION = 2;
+        EXCLUDED_SONGS_PAUSE_MUSIC = 3;
+        EXCLUDED_SONGS_SUB_AREAS = 4;
+    }
+
+    enum MusicFilters {
+        MUSIC_FILTERS_UNSPECIFIED = 0;
+        MUSIC_FILTERS_LENGTH = 1;
+        MUSIC_FILTERS_LOCATION = 2;
+    }
+
+    // Miscellaneous
+    DPadDisplays dpad_display = 1;
+    RandomModels random_models = 2;
+    BigHeadMode big_head_mode = 3;
+    CharacterColors gb_colors = 4;
+    uint32 gb_custom_color = 5;
+    bool misc_cosmetics = 6;
+    bool dark_mode_textboxes = 7;
+    bool pause_hint_coloring = 8;
+    bool disco_donkey = 9;
+    bool disco_chunky = 10;
+    bool smoother_camera = 11;
+    bool song_speed_near_win = 12;
+    bool disable_flavor_text = 13;
+    bool rainbow_ammo = 14;
+    bool color_coded_powerups = 15;
+    repeated ColorOptions random_colors_selected = 16;
+
+    // Accessibility
+    bool remove_water_oscillation = 17;
+    bool head_balloons = 18;
+    bool troff_brighten = 19;
+    bool better_dirt_patch_cosmetic = 20;
+    bool crosshair_outline = 21;
+    bool fps_display = 22;
+    ColorblindMode colorblind_mode = 23;
+
+    // Colors
+    bool random_kong_colors = 24;
+    CharacterColors dk_fur_colors = 25;
+    uint32 dk_fur_custom_color = 26;
+    CharacterColors dk_tie_colors = 27;
+    uint32 dk_tie_custom_color = 28;
+    CharacterColors diddy_clothes_colors = 29;
+    uint32 diddy_clothes_custom_color = 30;
+    CharacterColors lanky_clothes_colors = 31;
+    uint32 lanky_clothes_custom_color = 32;
+    CharacterColors lanky_fur_colors = 33;
+    uint32 lanky_fur_custom_color = 34;
+    CharacterColors tiny_clothes_colors = 35;
+    uint32 tiny_clothes_custom_color = 36;
+    CharacterColors tiny_hair_colors = 37;
+    uint32 tiny_hair_custom_color = 38;
+    CharacterColors chunky_main_colors = 39;
+    uint32 chunky_main_custom_color = 40;
+    CharacterColors chunky_other_colors = 41;
+    uint32 chunky_other_custom_color = 42;
+    CharacterColors rambi_skin_colors = 43;
+    uint32 rambi_skin_custom_color = 44;
+    CharacterColors enguarde_skin_colors = 45;
+    uint32 enguarde_skin_custom_color = 46;
+
+    // Default Game Settings
+    bool camera_is_not_inverted = 47;
+    bool camera_is_follow = 48;
+    bool anamorphic_widescreen = 49;
+    SoundType sound_type = 50;
+    int32 music_volume = 51;
+    int32 sfx_volume = 52;
+
+    // Music
+    bool random_music = 53;
+    bool music_bgm_randomized = 54;
+    bool music_majoritems_randomized = 55;
+    bool music_minoritems_randomized = 56;
+    bool music_events_randomized = 57;
+    bool music_vanilla_locations = 58;
+    bool music_disable_reverb = 59;
+    bool isles_cool_musical = 60;
+    bool pool_tracks = 61;
+    repeated ExcludedSongs excluded_songs_selected = 62;
+    repeated MusicFilters music_filtering_selected = 63;
+    bool fill_with_custom_music = 64;
+    bool show_song_name = 65;
+    int32 custom_music_proportion = 66;
+}

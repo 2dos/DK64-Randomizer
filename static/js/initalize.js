@@ -146,6 +146,30 @@ function encrypt_settings_string_enum(settings) {
   return parse_convert_settings_response(request)["settings_string"];
 }
 
+function decrypt_cosmetics_string_enum(cosmetics_string) {
+  // Decode a cosmetics string into form values through /convert_settings.
+  var request = $.ajax({
+    type: "POST",
+    url: base_url + "/convert_settings" + "?branch=" + branch,
+    data: JSON.stringify({ settings: cosmetics_string, cosmetics: true }),
+    contentType: "application/json",
+    async: false,
+  });
+  return parse_convert_settings_response(request);
+}
+
+function encrypt_cosmetics_string_enum(settings) {
+  // Encode the cosmetic and music form values as a cosmetics string through /convert_settings.
+  var request = $.ajax({
+    type: "POST",
+    url: base_url + "/convert_settings" + "?branch=" + branch,
+    data: JSON.stringify({ settings: JSON.stringify(settings), cosmetics: true }),
+    contentType: "application/json",
+    async: false,
+  });
+  return parse_convert_settings_response(request)["settings_string"];
+}
+
 async function try_to_load_from_args() {
   /** Get the args from the URL and then load the seed from the server if it exists. */
 
