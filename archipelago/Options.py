@@ -1900,56 +1900,31 @@ class DisableTagTrapWeight(BaseTrapWeight):
     display_name = "Disable Tag Trap Weight"
 
 
-class BaseFillerWeight(Choice):
-    """Base Class for Filler Weights."""
+class FillerItemsSelected(OptionList):
+    """Determines which items are used as filler.
 
-    option_none = 0
-    option_low = 1
-    option_medium = 2
-    option_high = 4
-    default = 0
+    Valid Keys:
+    "junkitem": Junk items
+    "banana": Golden Bananas
+    "crown": Battle Crowns
+    "fairy": Banana Fairies
+    "medal": Banana Medals
+    "pearl": Pearls
+    "rainbowcoin": Rainbow Coins
+    """
 
+    display_name = "Filler Items"
 
-class JunkFillerWeight(BaseFillerWeight):
-    """Likelihood of receiving junk items as filler."""
-
-    display_name = "Junk Filler Weight"
-
-
-class BananaFillerWeight(BaseFillerWeight):
-    """Likelihood of receiving golden bananas as filler."""
-
-    display_name = "Banana Filler Weight"
-
-
-class CrownFillerWeight(BaseFillerWeight):
-    """Likelihood of receiving battle crowns as filler."""
-
-    display_name = "Crown Filler Weight"
-
-
-class FairyFillerWeight(BaseFillerWeight):
-    """Likelihood of receiving banana fairies as filler."""
-
-    display_name = "Fairy Filler Weight"
-
-
-class MedalFillerWeight(BaseFillerWeight):
-    """Likelihood of receiving banana medals as filler."""
-
-    display_name = "Medal Filler Weight"
-
-
-class PearlFillerWeight(BaseFillerWeight):
-    """Likelihood of receiving pearls as filler."""
-
-    display_name = "Pearl Filler Weight"
-
-
-class RainbowCoinFillerWeight(BaseFillerWeight):
-    """Likelihood of receiving rainbow coins as filler."""
-
-    display_name = "Rainbow Coin Filler Weight"
+    valid_keys = {
+        "junkitem",
+        "banana",
+        "crown",
+        "fairy",
+        "medal",
+        "pearl",
+        "rainbowcoin",
+    }
+    default = ["junkitem"]
 
 
 class AlternateMinecartMayhem(Toggle):
@@ -2422,13 +2397,7 @@ class DK64Options(PerGameCommonOptions):
     animal_trap_weight: AnimalTrapWeight
     rockfall_trap_weight: RockfallTrapWeight
     disabletag_trap_weight: DisableTagTrapWeight
-    junk_filler_weight: JunkFillerWeight
-    banana_filler_weight: BananaFillerWeight
-    crown_filler_weight: CrownFillerWeight
-    fairy_filler_weight: FairyFillerWeight
-    medal_filler_weight: MedalFillerWeight
-    pearl_filler_weight: PearlFillerWeight
-    rainbowcoin_filler_weight: RainbowCoinFillerWeight
+    filler_items_selected: FillerItemsSelected
     alternate_minecart_mayhem: AlternateMinecartMayhem
     custom_arcade_minigames: CustomArcadeMinigames
     dk_arcade_minigame_pool: DKArcadeMinigamePool
@@ -2591,15 +2560,9 @@ dk64_option_groups: List[OptionGroup] = [
         ],
     ),
     OptionGroup(
-        "Filler Weights",
+        "Filler Items",
         [
-            JunkFillerWeight,
-            BananaFillerWeight,
-            CrownFillerWeight,
-            FairyFillerWeight,
-            MedalFillerWeight,
-            PearlFillerWeight,
-            RainbowCoinFillerWeight,
+            FillerItemsSelected,
         ],
     ),
     OptionGroup(

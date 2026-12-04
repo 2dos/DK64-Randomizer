@@ -361,7 +361,7 @@ def IsDDMSSelected(multiselector_setting: List[Union["MiscChangesSelected", Any]
 
 def IsColorOptionSelected(settings, color_option: ColorOptions) -> bool:
     """Determine whether an option within the random colors multiselector is enabled."""
-    return color_option.name in settings.random_colors_selected
+    return color_option in settings.random_colors_selected
 
 
 class SpawnerChange:
@@ -852,7 +852,7 @@ def sumChecks(spoiler, ownedItems, locations: list) -> int:
 
 def getHolidaySetting(settings):
     """Get the holiday setting."""
-    is_offseason = True
+    is_offseason = False
     if is_offseason:
         return settings.holiday_setting_offseason
     return settings.holiday_setting

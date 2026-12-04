@@ -1,6 +1,32 @@
 {% from 'macros.html' import list_selector, toggle_input %}
 {% from 'dropdown_multiselector.html' import dropdown_multiselector %}
 <div class="container" style="margin-top: 20px;">
+    <div class="flex-container" style="justify-content: center;">
+        <div class="form-group item-select" style="min-width:300px;">
+            <label for="cosmetics_string" class="select-title">
+                Cosmetics String
+            </label>
+            <span class="row settings-string-container">
+                <input id="cosmetics_string"
+                    placeholder="Click Export to fill"/>
+                <img id="cosmetics_string_copy"
+                    class="copy-icon"
+                    data-toggle="tooltip"
+                    title="Click to copy the cosmetics string to your clipboard."
+                    src="./static/img/copy-to-clipboard.svg">
+            </span>
+        </div>
+        <div>
+            <input id="import_cosmetics"
+                class="btn btn-secondary settings_button"
+                type="button"
+                value="Import"/>
+            <input id="export_cosmetics"
+                class="btn btn-secondary settings_button"
+                type="button"
+                value="Export"/>
+        </div>
+    </div>
     <div id="override_div"
          class="form-check form-switch item-switch center-flex"
          hidden>
@@ -120,18 +146,18 @@
                     {{ toggle_input("color_coded_powerups", "Color Coded Pads & Barrels", "Move and instrument pads, and transform barrels will be color coded to match the kong.") }}
                     <div class="spacer"></div>
                     <div class="form-check form-switch item-switch holiday" data-toggle="tooltip"
-                        title="Happy Holidays from the DK64 Randomizer dev team. Limited time option." hidden>
+                        title="Happy Holidays from the DK64 Randomizer dev team. Limited time option.">
                         <input
                             class="form-check-input"
                             type="checkbox"
                             role="switch"
-                            name="holiday_setting_offseason"
-                            id="holiday_setting_offseason"
+                            name="holiday_setting"
+                            id="holiday_setting"
                             display_name="Holiday Mode"
-                            value="False" />
-                        <label class="form-check-label" for="holiday_setting_offseason">Holiday Mode</label>
+                            value="True" />
+                        <label class="form-check-label" for="holiday_setting">Holiday Mode</label>
                     </div>
-                    <div class="spacer holiday" hidden></div>
+                    <div class="spacer holiday"></div>
                     {# 
                     HANDLING HOLIDAY MODE:
                     Supported Holiday Mode (Is currently a holiday season)
@@ -322,6 +348,11 @@
                 $(".gbColorPicker").attr("style", "background-color" + object["gb_custom_color"] + ";")
             }
         }
+    });
+    $("#cosmetics_string_copy").on('click', function (event) {
+        var input = $("#cosmetics_string");
+        input.select();
+        navigator.clipboard.writeText(input.val());
     });
     $(function() {
         var pattern = ['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'];

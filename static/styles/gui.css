@@ -80,7 +80,9 @@ input[type="number"]::-webkit-inner-spin-button{background-color:#252525;color:#
   height: 35px;
 }
 
-#settings_string {
+#settings_string,
+#cosmetics_string,
+#cosmetics_string_music {
   background-color: var(--bs-body-bg);
   color: var(--bs-body-color);
   border-color: var(--bs-body-color);
