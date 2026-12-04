@@ -158,7 +158,7 @@ def setup_items(world: "DK64World") -> typing.List[DK64Item]:
                 if name in world.options.start_inventory:
                     num_moves -= world.options.start_inventory[name]
                 if name in starting_moves:
-                    for _ in range(starting_moves.count(name)):
+                    for _ in range(min(starting_moves.count(name), num_moves)):
                         world.multiworld.push_precollected(copy.copy(ap_item))
                         num_moves -= 1
                 for _ in range(num_moves):
