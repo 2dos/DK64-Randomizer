@@ -381,22 +381,11 @@ def setup_items(world: "DK64World") -> typing.List[DK64Item]:
     trap_count = 0 if (len(trap_weights) == 0) else math.ceil(filler_item_count * (world.options.trap_fill_percentage.value / 100.0))
     filler_item_count -= trap_count
 
-    # Build filler weights based on options
-    filler_weights = []
-    filler_weights += [DK64RItems.JunkMelon] * world.options.junk_filler_weight.value
-    filler_weights += [DK64RItems.FillerBanana] * world.options.banana_filler_weight.value
-    filler_weights += [DK64RItems.FillerCrown] * world.options.crown_filler_weight.value
-    filler_weights += [DK64RItems.FillerFairy] * world.options.fairy_filler_weight.value
-    filler_weights += [DK64RItems.FillerMedal] * world.options.medal_filler_weight.value
-    filler_weights += [DK64RItems.FillerPearl] * world.options.pearl_filler_weight.value
-    filler_weights += [DK64RItems.FillerRainbowCoin] * world.options.rainbowcoin_filler_weight.value
+    # FillerItems caps how many of each filler item it returns, so junk fills any slots left over
+    filler_items = DK64RItemPoolUtility.FillerItems(settings)[:filler_item_count]
+    filler_items += [DK64RItems.JunkMelon] * (filler_item_count - len(filler_items))
 
-    # If no filler weights are set, default to junk
-    if not filler_weights:
-        filler_weights = [DK64RItems.JunkMelon]
-
-    for _ in range(filler_item_count):
-        junk_enum = world.random.choice(filler_weights)
+    for junk_enum in filler_items:
         junk_item = DK64RItem.ItemList[junk_enum]
         item_table.append(DK64Item(junk_item.name, ItemClassification.filler, full_item_table[junk_item.name].code, world.player))
 

@@ -44,6 +44,7 @@ from randomizer.Enums.Settings import (
     HardBossesSelected,
     HardModeSelected,
     HelmDoorItem,
+    ItemRandoFiller,
     ItemRandoListSelected,
     KongModels,
     LevelRandomization,
@@ -528,6 +529,14 @@ ENEMY_NAMES = {
 }
 
 
+# Filler Items
+
+
+def filler_items_selected(website: WebsiteSettings) -> List[str]:
+    """Return the website's filler items."""
+    return [filler for filler in website.names("filler_items_selected", ItemRandoFiller) if filler != "icetraps"]
+
+
 # Quality of Life
 
 
@@ -671,14 +680,8 @@ SETTINGS: Dict[str, Optional[Rule]] = {
     "progressive_hint_item": "progressive_hint_item",
     "progressive_hint_count": "progressive_hint_count",
     "progressive_hint_pace": "progressive_hint_algorithm",
-    # Filler Weights
-    "junk_filler_weight": AP_ONLY,
-    "banana_filler_weight": AP_ONLY,
-    "crown_filler_weight": AP_ONLY,
-    "fairy_filler_weight": AP_ONLY,
-    "medal_filler_weight": AP_ONLY,
-    "pearl_filler_weight": AP_ONLY,
-    "rainbowcoin_filler_weight": AP_ONLY,
+    # Filler Items
+    "filler_items_selected": filler_items_selected,
     # Trap Weights
     "trap_fill_percentage": "ice_trap_count",
     "bubble_trap_weight": trap_weight("trap_weight_bubble"),
