@@ -377,7 +377,7 @@ LogicRegions = {
         LocationLogic(Locations.KremKap_ForestMillRearEnemy_Enemy, lambda l: l.camera),
         LocationLogic(Locations.HoldableKegMillRear, lambda l: l.barrels and l.ischunky),
         LocationLogic(Locations.BreakableForestMillRearTriangle, lambda l: l.punch and l.ischunky),
-        LocationLogic(Locations.BreakableForestMillRearMini, lambda l: l.punch and l.ischunky),
+        # LocationLogic(Locations.BreakableForestMillRearMini, lambda l: l.punch and l.ischunky), Missable if player leaves and reenters Back Mill
     ], [
         Event(Events.GrinderActivated, lambda l: l.punch and l.triangle and l.ischunky),
         Event(Events.MillBoxBroken, lambda l: l.punch and l.ischunky),
