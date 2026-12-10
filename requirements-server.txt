@@ -1,4 +1,4 @@
-opentelemetry-exporter-otlp-proto-http
+opentelemetry-exporter-otlp-proto-http==1.45.1
 opentelemetry-instrumentation-flask
 opentelemetry-instrumentation-rq
 opentelemetry-instrumentation-requests
