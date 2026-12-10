@@ -1274,8 +1274,13 @@ void spawnItemOverlay(requirement_item type, int level, int kong, int actor_type
 }
 
 void spawnItemOverlayFromShop(int actor_type, int model) {
-	shop_paad *paad = CurrentActorPointer_0->paad2;
-	spawnItemOverlay(paad->item_type, paad->item_level, paad->kong, actor_type, model, NULL, NULL);
+	actorData *shop_owner = getSpawnerTiedActor(1, 0);
+	if (shop_owner) {
+		shop_paad *paad = shop_owner->paad2;
+		spawnItemOverlay(paad->item_type, paad->item_level, paad->kong, actor_type, model, NULL, NULL);
+	} else {
+		spawnItemOverlay(REQITEM_NONE, 0, 0, actor_type, model, NULL, NULL);
+	}
 	if (CurrentMap == MAP_CRANKY) {
 		move_overlay_paad * ovl_paad = LastSpawnedActor->paad;
 		ovl_paad->timer = 300;

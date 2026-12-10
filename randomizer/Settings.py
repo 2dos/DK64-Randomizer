@@ -1823,6 +1823,10 @@ class Settings:
                                     self.climbing_status = ClimbingStatus.normal
                                 else:
                                     self.climbing_status = ClimbingStatus.shuffled
+                                if Items.Cannons in guaranteed_starting_moves:
+                                    self.cannon_status = CannonStatus.normal
+                                else:
+                                    self.cannon_status = CannonStatus.shuffled
                                 if self.climbing_status != ClimbingStatus.normal:
                                     item_types.append(Types.Climbing)
                                 if self.cannon_status != CannonStatus.normal:

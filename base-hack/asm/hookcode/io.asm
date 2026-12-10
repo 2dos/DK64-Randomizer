@@ -88,7 +88,7 @@ getLobbyExit:
     lui $a1, hi(replacement_lobby_exits_array)
     sll $t7, $t6, 1
     addu $a1, $a1, $t7
-    lhu $a1, lo(replacement_lobby_exits_array) ($a1)
+    lh $a1, lo(replacement_lobby_exits_array) ($a1)
     addu $a0, $a0, $t7
     jal 0x805FF378
     lhu $a0, lo(replacement_lobbies_array) ($a0)

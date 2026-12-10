@@ -25,14 +25,6 @@ def getFilteredExit(settings, mapId, exit):
     return exit
 
 
-def getOneByteExit(back):
-    """Convert 'getExitId' output to something acceptable to write to a 1-byte value."""
-    value = GetExitId(back)
-    if value < 0:
-        return value + 0x100
-    return value
-
-
 def getEntranceDict(spoiler, transition: Transitions, vanilla_map: Maps, vanilla_exit: int) -> dict:
     """Create the LZR Entrance dict for a locally stored entrance."""
     if transition in spoiler.shuffled_exit_data:
@@ -291,13 +283,13 @@ def randomize_entrances(spoiler, ROM_COPY: LocalROM):
             else:
                 shuffledBack = spoiler.shuffled_exit_data[transition]
                 map_id = GetMapId(spoiler.settings, shuffledBack.regionId)
-                exit_id = getFilteredExit(spoiler.settings, map_id, getOneByteExit(shuffledBack))
+                exit_id = getFilteredExit(spoiler.settings, map_id, GetExitId(shuffledBack))
             indexes = [index]
             if index == 7:
                 indexes.append(8)
             for idx in indexes:
                 writeValue(ROM_COPY, sym_maps + (idx * 2), Overlay.Custom, map_id, offset_dict)
-                writeValue(ROM_COPY, sym_exits + (idx * 2), Overlay.Custom, exit_id, offset_dict)
+                writeValue(ROM_COPY, sym_exits + (idx * 2), Overlay.Custom, exit_id, offset_dict, 2, True)
         # /* 0x088 */ unsigned short enter_levels[7]; // Same as "aztec_beetle_enter" but for the loading zone dictated by the name
         for world_index, transition in enumerate(enter_transitions):
             shuffledBack = spoiler.shuffled_exit_data[transition]

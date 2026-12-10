@@ -44,6 +44,7 @@ from randomizer.Enums.Settings import (
     HardBossesSelected,
     HardModeSelected,
     HelmDoorItem,
+    ItemRandoFiller,
     ItemRandoListSelected,
     KongModels,
     LevelRandomization,
@@ -84,11 +85,6 @@ def names(key: str, enum: Type[Enum], rename: Optional[Dict[str, str]] = None) -
         return [rename.get(name, name) for name in website.names(key, enum)]
 
     return rule
-
-
-def in_item_pool(item: str) -> Rule:
-    """Check whether the website's shuffled item pool has this ItemRandoListSelected entry."""
-    return lambda website: item in website.shuffled_items()
 
 
 def trap_weight(key: str) -> Rule:
@@ -533,6 +529,14 @@ ENEMY_NAMES = {
 }
 
 
+# Filler Items
+
+
+def filler_items_selected(website: WebsiteSettings) -> List[str]:
+    """Return the website's filler items."""
+    return [filler for filler in website.names("filler_items_selected", ItemRandoFiller) if filler != "icetraps"]
+
+
 # Quality of Life
 
 
@@ -620,7 +624,6 @@ SETTINGS: Dict[str, Optional[Rule]] = {
     "starting_move_pool_5_count": "starting_moves_list_count_5",
     "helm_key_lock": "key_8_helm",
     "item_pool": item_pool,
-    "half_medals_in_pool": in_item_pool("halfmedal"),
     "half_medal_percentage": "half_medal_percentage",
     "maximum_snide": "most_snide_rewards",
     # Shops
@@ -677,14 +680,8 @@ SETTINGS: Dict[str, Optional[Rule]] = {
     "progressive_hint_item": "progressive_hint_item",
     "progressive_hint_count": "progressive_hint_count",
     "progressive_hint_pace": "progressive_hint_algorithm",
-    # Filler Weights
-    "junk_filler_weight": AP_ONLY,
-    "banana_filler_weight": AP_ONLY,
-    "crown_filler_weight": AP_ONLY,
-    "fairy_filler_weight": AP_ONLY,
-    "medal_filler_weight": AP_ONLY,
-    "pearl_filler_weight": AP_ONLY,
-    "rainbowcoin_filler_weight": AP_ONLY,
+    # Filler Items
+    "filler_items_selected": filler_items_selected,
     # Trap Weights
     "trap_fill_percentage": "ice_trap_count",
     "bubble_trap_weight": trap_weight("trap_weight_bubble"),
@@ -819,6 +816,7 @@ class APOption:
     range_start: Optional[int] = None
     range_end: Optional[int] = None
     attributes: Dict[str, Any] = field(default_factory=dict)
+    group: str = "Game Options"
 
     def choice_name(self, number: int) -> Optional[str]:
         """Return the name of the choice with this number."""
@@ -827,7 +825,7 @@ class APOption:
 
 @lru_cache(maxsize=None)
 def read_ap_options() -> Dict[str, APOption]:
-    """Read the DK64Options fields from archipelago/Options.py, in order."""
+    """Read the DK64Options fields from archipelago/Options.py, in dk64_option_groups order."""
     try:
         with open(OPTIONS_FILE, "r") as file:
             tree = ast.parse(file.read())
@@ -839,10 +837,19 @@ def read_ap_options() -> Dict[str, APOption]:
         logging.error("ArchipelagoMapper: DK64Options not found in %s", OPTIONS_FILE)
         return {}
     options = {}
+    field_names = {}
     for line in classes["DK64Options"].body:
         # Each field looks like `goal: Goal`.
         if isinstance(line, ast.AnnAssign) and isinstance(line.target, ast.Name) and isinstance(line.annotation, ast.Name):
             options[line.target.id] = read_option_class(line.annotation.id, classes)
+            field_names[line.annotation.id] = line.target.id
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and node.func.id == "OptionGroup" and len(node.args) >= 2 and isinstance(node.args[1], ast.List):
+            for item in node.args[1].elts:
+                if isinstance(item, ast.Name) and item.id in field_names:
+                    name = field_names[item.id]
+                    options[name] = options.pop(name)
+                    options[name].group = literal(node.args[0])
     missing = [name for name in options if name not in SETTINGS]
     unknown = [name for name in SETTINGS if name not in options]
     if missing:
@@ -930,8 +937,7 @@ def export_to_yaml(settings_dict: Dict[str, Any], player_name: str = "Player", g
         return "# Error: Could not parse Archipelago options from Options.py"
 
     website = WebsiteSettings(settings_dict)
-    chosen: Dict[str, Any] = {}
-    defaults: Dict[str, Any] = {}
+    groups: Dict[str, Dict[str, Any]] = {}
     for name, option in ap_options.items():
         rule = SETTINGS.get(name)
         if rule is None:
@@ -941,24 +947,18 @@ def export_to_yaml(settings_dict: Dict[str, Any], player_name: str = "Player", g
         else:
             value = rule(website)
 
-        if value is not None:
-            chosen[name] = yaml_value(value)
-            continue
-        value = ap_default(option)
+        if value is None:
+            value = ap_default(option)
         if value is not None:  # no readable default (e.g. death_link) means leave the option out
-            defaults[name] = yaml_value(value)
+            groups.setdefault(option.group, {})[name] = yaml_value(value)
 
-    data = {"name": player_name, "game": "Donkey Kong 64", "requires": {"version": game_version}, "Donkey Kong 64": chosen}
-    text = yaml.dump(data, default_flow_style=False, sort_keys=False, allow_unicode=True, width=120)
+    data = {"name": player_name, "game": "Donkey Kong 64", "requires": {"version": game_version}}
+    text = yaml.dump(data, default_flow_style=False, sort_keys=False, allow_unicode=True, width=120) + "Donkey Kong 64:\n"
+    for group, values in groups.items():
+        lines = yaml.dump(values, default_flow_style=False, sort_keys=False, allow_unicode=True, width=120).splitlines()
+        text += f"  # {group}\n" + "".join(f"  {line}\n" for line in lines)
     if website.notes:
         text = text.rstrip("\n") + "\n  # Website settings Archipelago doesn't have:\n" + "".join(f"  # - {note}\n" for note in website.notes)
-    if defaults:
-        text = text.rstrip("\n") + "\n  # Default settings (not found in form data):\n"
-        for name, value in sorted(defaults.items()):
-            if isinstance(value, list):
-                text += f"  {name}:\n" + "".join(f"  - {item}\n" for item in value)
-            else:
-                text += f"  {name}: {value}\n"
     common = yaml.dump(common_options(website), default_flow_style=False, sort_keys=False, allow_unicode=True, width=120)
     text = text.rstrip("\n") + "\n  # Archipelago options for every game:\n" + "".join(f"  {line}\n" for line in common.splitlines())
     return "# Donkey Kong 64 Randomizer\n# Generated from https://dk64randomizer.com \n\n" + text
