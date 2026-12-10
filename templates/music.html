@@ -1,32 +1,6 @@
 {% from 'macros.html' import list_selector, toggle_input %}
 {% from 'dropdown_multiselector.html' import dropdown_multiselector %}
 <div class="container" style="margin-top: 20px;">
-    <div class="flex-container" style="justify-content: center;">
-        <div class="form-group item-select" style="min-width:300px;">
-            <label for="cosmetics_string_music" class="select-title">
-                Cosmetics String
-            </label>
-            <span class="row settings-string-container">
-                <input id="cosmetics_string_music"
-                    placeholder="Click Export to fill"/>
-                <img id="cosmetics_string_music_copy"
-                    class="copy-icon"
-                    data-toggle="tooltip"
-                    title="Click to copy the cosmetics string to your clipboard."
-                    src="./static/img/copy-to-clipboard.svg">
-            </span>
-        </div>
-        <div>
-            <input id="import_cosmetics_music"
-                class="btn btn-secondary settings_button"
-                type="button"
-                value="Import"/>
-            <input id="export_cosmetics_music"
-                class="btn btn-secondary settings_button"
-                type="button"
-                value="Export"/>
-        </div>
-    </div>
     <div class="row">
         <div class="col border panel">
             <h2 class="title">MUSIC RANDO
@@ -270,18 +244,6 @@
     </div>
 </div>
 <script>
-    $("#cosmetics_string_music_copy").on('click', function (event) {
-        var input = $("#cosmetics_string_music");
-        input.select();
-        navigator.clipboard.writeText(input.val());
-    });
-    // Synchronize the cosmetics string boxes between the Cosmetics and Music tabs
-    $("#cosmetics_string").on('input', function() {
-        $("#cosmetics_string_music").val(this.value);
-    });
-    $("#cosmetics_string_music").on('input', function() {
-        $("#cosmetics_string").val(this.value);
-    });
     $(function() {
         var pattern = ['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'];
         var current = 0;

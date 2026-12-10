@@ -15,7 +15,6 @@ from randomizer.Enums.Settings import FreeTradeSetting, HardBossesSelected, Hard
 from randomizer.Enums.Types import BarrierItems
 
 from randomizer.proto_gen import (
-    cosmetic_settings_pb2,
     endgame_settings_pb2,
     fill_result_pb2,
     item_settings_pb2,
@@ -66,8 +65,6 @@ def _to_int(val: Any, default: int = 0) -> int:
 #  To add a setting:
 #  1. Find which section is the most fitting for said setting
 #    - Normally it is based on what tab the setting is at on the site
-#    - Cosmetics and Music tab settings go in the Cosmetic settings section,
-#      which feeds the cosmetics string rather than the settings string
 #
 #  2. If the setting needs a mapping (eg. Switchsanity) Make sure to add the
 #     mapping in the appropriate section
@@ -1044,140 +1041,6 @@ def _populate_plandomizer_settings(settings: "Settings", proto: plandomizer_sett
 def _apply_plandomizer_settings(proto: plandomizer_settings_pb2.PlandomizerSettings, settings: "Settings") -> None:
     """Apply PlandomizerSettings proto to Settings object (not yet implemented)."""
     pass
-
-
-# Cosmetic settings
-COSMETIC_BOOL_FIELDS: Tuple[str, ...] = (
-    "misc_cosmetics",
-    "dark_mode_textboxes",
-    "pause_hint_coloring",
-    "disco_donkey",
-    "disco_chunky",
-    "smoother_camera",
-    "song_speed_near_win",
-    "disable_flavor_text",
-    "rainbow_ammo",
-    "color_coded_powerups",
-    "remove_water_oscillation",
-    "head_balloons",
-    "troff_brighten",
-    "better_dirt_patch_cosmetic",
-    "crosshair_outline",
-    "fps_display",
-    "random_kong_colors",
-    "camera_is_not_inverted",
-    "camera_is_follow",
-    "anamorphic_widescreen",
-    "random_music",
-    "music_bgm_randomized",
-    "music_majoritems_randomized",
-    "music_minoritems_randomized",
-    "music_events_randomized",
-    "music_vanilla_locations",
-    "music_disable_reverb",
-    "isles_cool_musical",
-    "pool_tracks",
-    "fill_with_custom_music",
-    "show_song_name",
-)
-
-# Prefixes of the {zone}_colors / {zone}_custom_color settings
-COLOR_ZONES: Tuple[str, ...] = (
-    "gb",
-    "dk_fur",
-    "dk_tie",
-    "diddy_clothes",
-    "lanky_clothes",
-    "lanky_fur",
-    "tiny_clothes",
-    "tiny_hair",
-    "chunky_main",
-    "chunky_other",
-    "rambi_skin",
-    "enguarde_skin",
-)
-
-
-def populate_cosmetic_settings(settings: "Settings", proto: cosmetic_settings_pb2.CosmeticSettings) -> None:
-    """Populate CosmeticSettings proto from Settings object."""
-    for field in COSMETIC_BOOL_FIELDS:
-        setattr(proto, field, bool(getattr(settings, field)))
-
-    proto.dpad_display = settings.dpad_display
-    proto.random_models = settings.random_models
-    proto.big_head_mode = settings.big_head_mode
-    proto.colorblind_mode = settings.colorblind_mode
-    proto.sound_type = settings.sound_type
-    proto.music_volume = _to_int(settings.music_volume, 100)
-    proto.sfx_volume = _to_int(settings.sfx_volume, 100)
-    proto.custom_music_proportion = _to_int(settings.custom_music_proportion, 100)
-
-    for zone in COLOR_ZONES:
-        setattr(proto, f"{zone}_colors", getattr(settings, f"{zone}_colors"))
-        setattr(proto, f"{zone}_custom_color", int(getattr(settings, f"{zone}_custom_color")[1:], 16))
-
-    if settings.random_colors_selected:
-        proto.random_colors_selected.extend(_enum_values(settings.random_colors_selected))
-    if settings.excluded_songs_selected:
-        proto.excluded_songs_selected.extend(_enum_values(settings.excluded_songs_selected))
-    if settings.music_filtering_selected:
-        proto.music_filtering_selected.extend(_enum_values(settings.music_filtering_selected))
-
-
-def apply_cosmetic_settings(proto: cosmetic_settings_pb2.CosmeticSettings, settings: "Settings") -> None:
-    """Apply CosmeticSettings proto to Settings object."""
-    for field in COSMETIC_BOOL_FIELDS:
-        setattr(settings, field, bool(getattr(proto, field)))
-
-    settings.dpad_display = proto.dpad_display
-    settings.random_models = proto.random_models
-    settings.big_head_mode = proto.big_head_mode
-    settings.colorblind_mode = proto.colorblind_mode
-    settings.sound_type = proto.sound_type
-    settings.music_volume = proto.music_volume
-    settings.sfx_volume = proto.sfx_volume
-    settings.custom_music_proportion = proto.custom_music_proportion
-
-    for zone in COLOR_ZONES:
-        setattr(settings, f"{zone}_colors", getattr(proto, f"{zone}_colors"))
-        color = getattr(proto, f"{zone}_custom_color")
-        setattr(settings, f"{zone}_custom_color", f"#{color:06x}")
-
-    settings.random_colors_selected = list(proto.random_colors_selected)
-    settings.excluded_songs_selected = list(proto.excluded_songs_selected)
-    settings.music_filtering_selected = list(proto.music_filtering_selected)
-
-
-def serialize_cosmetics_to_base64(settings: "Settings") -> str:
-    """Serialize the cosmetic settings of a Settings object to a zlib compressed, URL safe base64 cosmetics string."""
-    proto = cosmetic_settings_pb2.CosmeticSettings()
-    populate_cosmetic_settings(settings, proto)
-    compressed = zlib.compress(proto.SerializeToString(), 9)
-    return base64.urlsafe_b64encode(compressed).decode("utf-8").rstrip("=")
-
-
-def deserialize_cosmetics_from_base64(cosmetics_string: str) -> cosmetic_settings_pb2.CosmeticSettings:
-    """Deserialize a cosmetics string to a CosmeticSettings message."""
-    if not isinstance(cosmetics_string, str) or not cosmetics_string.strip():
-        raise ValueError("The cosmetics string is empty.")
-    # A settings string also parses as a CosmeticSettings message, so it has to be caught here
-    if is_proto_settings_string(cosmetics_string):
-        raise ValueError("This is a settings string, not a cosmetics string.")
-    text = "".join(cosmetics_string.split())
-    try:
-        compressed = base64.b64decode(text + "=" * (-len(text) % 4), altchars=b"-_", validate=True)
-        proto = cosmetic_settings_pb2.CosmeticSettings()
-        proto.ParseFromString(decompress_settings(compressed))
-    except Exception:
-        raise ValueError("This is not a valid cosmetics string.")
-    return proto
-
-
-def cosmetics_string_to_form_data(cosmetics_string: str) -> dict:
-    """Decode a cosmetics string into form data keyed by the web form's field names."""
-    container = SimpleNamespace()
-    apply_cosmetic_settings(deserialize_cosmetics_from_base64(cosmetics_string), container)
-    return vars(container)
 
 
 # =============================================================================

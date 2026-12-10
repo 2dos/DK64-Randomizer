@@ -293,9 +293,6 @@ paths:
                 settings:
                   type: string
                   description: "Settings string or JSON dictionary to be converted. It will automatically convert as needed."
-                cosmetics:
-                  type: boolean
-                  description: "If true, convert to and from a cosmetics string (the Cosmetics and Music tab settings) instead of a settings string."
       responses:
         '200':
           description: Settings converted successfully.

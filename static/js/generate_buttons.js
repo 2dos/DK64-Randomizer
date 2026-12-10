@@ -533,15 +533,6 @@ async function import_settings_string_internal(settingsString) {
 
     document.getElementById("presets").selectedIndex = 0;
 
-    apply_settings_to_form(settings);
-}
-
-function apply_settings_to_form(settings) {
-    /**
-     * Apply decoded settings to the form.
-     *
-     * @param {object} settings - Decoded settings, keyed by field name.
-     */
     for (let key in settings) {
         try {
             if (typeof settings[key] === "boolean") {
@@ -825,52 +816,6 @@ async function import_settings_string(event) {
 }
 
 document.getElementById("import_settings").addEventListener("click", import_settings_string);
-
-// Event binding for exporting cosmetic and music settings to a string
-document.getElementById("export_cosmetics").addEventListener("click", export_cosmetics_string);
-document.getElementById("export_cosmetics_music").addEventListener("click", export_cosmetics_string);
-
-function export_cosmetics_string(event) {
-    /**
-     * Click event for exporting cosmetic and music settings to a string.
-     *
-     * @param {object} event - Javascript event object.
-     */
-    let setting_data = JSON.parse(serialize_settings());
-    try {
-        let cosmetics_string = encrypt_cosmetics_string_enum(setting_data);
-        document.getElementById("cosmetics_string").value = cosmetics_string;
-        document.getElementById("cosmetics_string_music").value = cosmetics_string;
-        generateToast("Exported cosmetics string to the cosmetics string input field.");
-    } catch (error) {
-        generateToast("Could not export the cosmetics string: " + error.message, true);
-    }
-}
-
-function import_cosmetics_string(event) {
-    // Click event for importing cosmetic and music settings from a string.
-    document.getElementById("cosmetics_string").value = document.getElementById("cosmetics_string").value.trim();
-    const cosmeticsString = document.getElementById("cosmetics_string").value;
-    if (cosmeticsString === "") {
-        generateToast("Paste a cosmetics string to import.", true);
-        return;
-    }
-    try {
-        const settings = decrypt_cosmetics_string_enum(cosmeticsString);
-        // Music toggles that the import flips need their change handlers run, so their song selections follow them
-        const flippedMusicToggles = ["bgm", "majoritems", "minoritems", "events"]
-            .map(option => document.getElementById(`music_${option}_randomized`))
-            .filter(toggle => toggle.checked !== settings[toggle.name]);
-        apply_settings_to_form(settings);
-        flippedMusicToggles.forEach(toggle => toggle.dispatchEvent(new Event("change")));
-        generateToast("Imported cosmetics string. All cosmetic and music settings except song selections have been overwritten.");
-    } catch (error) {
-        generateToast("Could not import the cosmetics string: " + error.message, true);
-    }
-}
-
-document.getElementById("import_cosmetics").addEventListener("click", import_cosmetics_string);
-document.getElementById("import_cosmetics_music").addEventListener("click", import_cosmetics_string);
 
 async function export_archipelago_yaml(event) {
     /**

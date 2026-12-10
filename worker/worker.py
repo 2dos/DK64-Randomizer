@@ -23,7 +23,7 @@ from opentelemetry._logs import set_logger_provider
 from opentelemetry.sdk._logs import LoggerProvider, LoggingHandler
 from opentelemetry.sdk.trace.export import BatchSpanProcessor
 from randomizer.Settings import Settings
-from randomizer.ProtoSerializer import serialize_settings_to_base64, serialize_cosmetics_to_base64, settings_string_to_form_data, cosmetics_string_to_form_data
+from randomizer.ProtoSerializer import serialize_settings_to_base64, deserialize_settings_from_base64, proto_to_settings, settings_string_to_form_data, settings_to_proto
 
 from version import version
 import logging
@@ -88,7 +88,7 @@ if __name__ == "__main__" and os.environ.get("BRANCH", "LOCAL") != "LOCAL":
 
 @api.route("/convert_settings", methods=["POST"])
 def convert_settings():
-    """Convert settings between form JSON and settings strings, or cosmetics strings if "cosmetics" is true."""
+    """Convert settings between form JSON and settings strings."""
     data = request.get_json(silent=True)
     if not isinstance(data, dict) or not isinstance(data.get("settings"), str):
         return jsonify({"error": "Expected a JSON body with a 'settings' string."}), 400
@@ -98,11 +98,8 @@ def convert_settings():
         settings_json = None
     try:
         if isinstance(settings_json, dict):
-            settings = Settings.unresolved_from_form(settings_json)
-            proto_string = serialize_cosmetics_to_base64(settings) if data.get("cosmetics") else serialize_settings_to_base64(settings)
+            proto_string = serialize_settings_to_base64(Settings.unresolved_from_form(settings_json))
             return jsonify({"settings_string": proto_string})
-        if data.get("cosmetics"):
-            return jsonify(cosmetics_string_to_form_data(data["settings"]))
         return jsonify(settings_string_to_form_data(data["settings"]))
     except (ValueError, TypeError, AttributeError, KeyError) as e:
         logging.info(f"convert_settings rejected input: {e}")

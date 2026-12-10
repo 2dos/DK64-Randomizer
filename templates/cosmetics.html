@@ -1,32 +1,6 @@
 {% from 'macros.html' import list_selector, toggle_input %}
 {% from 'dropdown_multiselector.html' import dropdown_multiselector %}
 <div class="container" style="margin-top: 20px;">
-    <div class="flex-container" style="justify-content: center;">
-        <div class="form-group item-select" style="min-width:300px;">
-            <label for="cosmetics_string" class="select-title">
-                Cosmetics String
-            </label>
-            <span class="row settings-string-container">
-                <input id="cosmetics_string"
-                    placeholder="Click Export to fill"/>
-                <img id="cosmetics_string_copy"
-                    class="copy-icon"
-                    data-toggle="tooltip"
-                    title="Click to copy the cosmetics string to your clipboard."
-                    src="./static/img/copy-to-clipboard.svg">
-            </span>
-        </div>
-        <div>
-            <input id="import_cosmetics"
-                class="btn btn-secondary settings_button"
-                type="button"
-                value="Import"/>
-            <input id="export_cosmetics"
-                class="btn btn-secondary settings_button"
-                type="button"
-                value="Export"/>
-        </div>
-    </div>
     <div id="override_div"
          class="form-check form-switch item-switch center-flex"
          hidden>
@@ -348,11 +322,6 @@
                 $(".gbColorPicker").attr("style", "background-color" + object["gb_custom_color"] + ";")
             }
         }
-    });
-    $("#cosmetics_string_copy").on('click', function (event) {
-        var input = $("#cosmetics_string");
-        input.select();
-        navigator.clipboard.writeText(input.val());
     });
     $(function() {
         var pattern = ['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'];
