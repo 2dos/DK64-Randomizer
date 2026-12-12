@@ -731,6 +731,42 @@ def writeMiscCosmeticChanges(settings, ROM_COPY: ROM):
         race_coin_shift = getRandomHueShift()
         for x in range(8):
             hueShiftImageContainer(7, 0x1F0 + x, 48, 42, TextureFormat.RGBA5551, race_coin_shift, ROM_COPY)
+
+        # [SNAP] CHANGES, NOT IN THE CORRECT SPOTS FOR NOW
+
+        # Homing Ammo box [SNAP]
+        homing_shift = getRandomHueShift()
+        for x in range(32):
+            hueShiftImageContainer(7, 0x0B0 + x, 32, 64, TextureFormat.RGBA5551, homing_shift, ROM_COPY)
+        # Electricity on top of Cranky [SNAP]
+        cranky_electric_shift = getRandomHueShift()
+        for x in range(10):
+            hueShiftImageContainer(7, 0x160 + x, 32, 32, TextureFormat.RGBA32, cranky_electric_shift, ROM_COPY)
+        for x in range(5):
+            hueShiftImageContainer(7, 0x15B + x, 32, 32, TextureFormat.RGBA32, cranky_electric_shift, ROM_COPY)
+        hueShiftImageContainer(7, 0x16A, 32, 32, TextureFormat.RGBA32, cranky_electric_shift, ROM_COPY)
+        # Acid goop + things affected [SNAP]
+        acid_goop_shift = getRandomHueShift()
+        hueShiftImageContainer(7, 0x3D2, 32, 32, TextureFormat.RGBA5551, acid_goop_shift, ROM_COPY) # acid goop
+        for x in range(16):
+            hueShiftImageContainer(25, 0x16A3 + x, 48, 42, TextureFormat.RGBA5551, acid_goop_shift, ROM_COPY) # acid bubbles
+        # Barrel spawner pad [SNAP]
+        barrel_spawner_shift = getRandomHueShift()
+        for x in range(8):
+            hueShiftImageContainer(7, 0x271 + x, 64, 16, TextureFormat.RGBA5551, barrel_spawner_shift, ROM_COPY) # cb pads in T&S, works !
+        for x in range(8):
+            hueShiftImageContainer(25, 0x12A9 + x, 64, 16, TextureFormat.RGBA5551, barrel_spawner_shift, ROM_COPY) # gzip error too
+
+        # errors
+        # Mad Jack blue pillars [SNAP] # might be the other format no idea, there might be more to this, KEEPS ERRORING
+        # madjack_blue_shift = getRandomHueShift()
+        # hueShiftImageContainer(25, 0xDFE, 32, 32, TextureFormat.RGBA32, madjack_blue_shift, ROM_COPY) # gzip error
+        # Candy sign [SNAP]
+        # candy_sign_shift = getRandomHueShift()
+        # hueShiftImageContainer(25, 0xC78, 20, 24, TextureFormat.RGBA5551, candy_sign_shift, ROM_COPY) # gzip error again
+        # hueShiftImageContainer(25, 0xC79, 8, 72, TextureFormat.RGBA5551, candy_sign_shift, ROM_COPY)
+
+
         # Melon HUD
         data = {
             TableNames.TexturesUncompressed: [[0x13C, 0x147]],
