@@ -1573,6 +1573,10 @@ colorblind_changes = [
     [0x565, 0x565],  # Aztec Sand
     [0x575, 0x575],  # Aztec Sand
     # [0xC39, 0xC39],  # Dartboard Coin
+    [0xDFE, 0xDFE, 32, 32],  # Mad Jack blue pillar
+    [0xC78, 0xC78, 20, 24],  # Candy sign part?
+    [0xC79, 0xC79, 8, 72],  # Candy sign part?
+    [0x12A9, 0x12B0, 64, 16],  # Barrel spawner pad rims
 ]
 
 caves_textures = [
