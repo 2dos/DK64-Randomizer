@@ -1894,8 +1894,22 @@ class LogicVarHolder:
 
     def WinConditionSegmentMet(self, condition, count):
         """Check if a certain element of a win condition has been met."""
-        if condition == WinConditionComplex.beat_krool:
-            return Events.KRoolDefeated in self.Events
+        win_con_event_table = {
+            WinConditionComplex.beat_krool: Events.KRoolDefeated,
+            WinConditionComplex.kill_the_rabbit: Events.KilledRabbit,
+            WinConditionComplex.kill_the_rabbit_no_elmer: Events.KilledRabbit,
+            WinConditionComplex.spider_boss: Events.SpiderBossCheck,
+            WinConditionComplex.mech_fish: Events.MechFishCheck,
+            WinConditionComplex.arcade: Events.ArcadeR2Check,
+            WinConditionComplex.jetpac: Events.JetpacCheck,
+            WinConditionComplex.bad_hit_detection_man: Events.BHDMCheck,
+            WinConditionComplex.rareware_gb_check: Events.RarewareGBCheck,
+            WinConditionComplex.giant_kosha: Events.GiantKoshaDefeated,
+            WinConditionComplex.beanstalk: Events.BeanstalkGrown,
+            WinConditionComplex.shut_down_blast_o_matic: Events.HelmFinished,
+        }
+        if condition in win_con_event_table:
+            return win_con_event_table[condition] in self.Events
         elif condition == WinConditionComplex.krem_kapture:
             photos = 0
             subjects = 0
@@ -1956,24 +1970,6 @@ class LogicVarHolder:
         elif condition == WinConditionComplex.krools_challenge:
             # Krool's Challenge: collect all Keys, Blueprints, Bosses, and Bonus Barrels, then beat K. Rool (win_condition_spawns_ship is always on for it)
             return self.ItemCheck(BarrierItems.Key, 8) and self.ItemCheck(BarrierItems.Blueprint, 40) and self.bosses_beaten >= 7 and self.bonuses_beaten >= 43
-        elif condition == WinConditionComplex.kill_the_rabbit:
-            result = Events.KilledRabbit in self.Events
-            return result
-        elif condition == WinConditionComplex.mech_fish:
-            result = Events.MechFishCheck in self.Events
-            return result
-        elif condition == WinConditionComplex.arcade:
-            result = Events.ArcadeR2Check in self.Events
-            return result
-        elif condition == WinConditionComplex.jetpac:
-            result = Events.JetpacCheck in self.Events
-            return result
-        elif condition == WinConditionComplex.bad_hit_detection_man:
-            result = Events.BHDMCheck in self.Events
-            return result
-        elif condition == WinConditionComplex.rareware_gb_check:
-            result = Events.RarewareGBCheck in self.Events
-            return result
         elif condition == WinConditionComplex.blast_courses:
             result = self.blasts_beaten >= count
             return result

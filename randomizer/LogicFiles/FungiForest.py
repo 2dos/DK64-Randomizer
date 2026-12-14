@@ -390,7 +390,9 @@ LogicRegions = {
 
     Regions.SpiderRoom: Region("Spider Room", HintRegion.Mills, Levels.FungiForest, False, Regions.MillChunkyTinyArea, [
         LocationLogic(Locations.ForestTinySpiderBoss, lambda l: l.HasGun(Kongs.tiny) or (l.settings.free_trade_items and l.HasGun(Kongs.any))),
-    ], [], [
+    ], [
+        Event(Events.SpiderBossCheck, lambda l: l.HasGun(Kongs.tiny) or (l.settings.free_trade_items and l.HasGun(Kongs.any))),
+    ], [
         TransitionFront(Regions.MillChunkyTinyArea, lambda _: True, Transitions.ForestSpiderToTinyMill),
     ]),
 
@@ -485,6 +487,7 @@ LogicRegions = {
         LocationLogic(Locations.KremKap_ForestMainEnemy_AppleGauntlet3, lambda l: l.camera),
     ], [
         Event(Events.ForestW2bTagged, lambda _: True),
+        Event(Events.BeanstalkGrown, lambda l: l.Beans >= 1),
     ], [
         TransitionFront(Regions.FungiForestStart, lambda l: Events.WormGatesOpened in l.Events),
         TransitionFront(Regions.FunkyForest, lambda l: l.funkyAccess),

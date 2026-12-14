@@ -706,9 +706,14 @@ def showWinConditionInternal(ROM_COPY: LocalROM, win_condition: WinConditionComp
         WinConditionComplex.get_key8: "base-hack/assets/displays/key8.png",
         WinConditionComplex.req_bean: "base-hack/assets/arcade_jetpac/arcade/bean.png",
         WinConditionComplex.kill_the_rabbit: "base-hack/assets/displays/kill_the_rabbit.png",
+        WinConditionComplex.kill_the_rabbit_no_elmer: "base-hack/assets/displays/kill_the_rabbit.png",
         WinConditionComplex.mech_fish: "base-hack/assets/displays/mechfish.png",
         WinConditionComplex.bad_hit_detection_man: "base-hack/assets/displays/toy_monster.png",
         WinConditionComplex.jetpac: "base-hack/assets/displays/diamond.png",
+        WinConditionComplex.spider_boss: "base-hack/assets/displays/spider_boss.png",
+        WinConditionComplex.giant_kosha: "base-hack/assets/displays/giant_kosha.png",
+        WinConditionComplex.beanstalk: "base-hack/assets/displays/beanstalk.png",
+        WinConditionComplex.shut_down_blast_o_matic: "base-hack/assets/displays/blast_o_matic.png",
     }
 
     if win_condition in static_file_assets:
@@ -775,6 +780,7 @@ def showWinConditionInternal(ROM_COPY: LocalROM, win_condition: WinConditionComp
             WinConditionComplex.req_rainbowcoin: WinConData(25, 0x174B, TextureFormat.RGBA5551, 48, 42, True, 16),
             WinConditionComplex.req_bosses: WinConData(25, 0xC9D, TextureFormat.RGBA5551, 48, 42, True, 7),
             WinConditionComplex.req_bonuses: WinConData(14, 0x2B, TextureFormat.RGBA32, 32, 32, False, 43),
+            WinConditionComplex.req_cb: WinConData(25, 0x1769, TextureFormat.RGBA5551, 44, 44, True, 4000),
             WinConditionComplex.tasks: WinConData(7, 0x227, TextureFormat.RGBA5551, 48, 42, True, 8),
         }
 

@@ -2152,7 +2152,7 @@ def patchAssembly(ROM_COPY: LocalROM, spoiler):
                 ROM_COPY.seek(0x1FFF800 + (index * 6))
                 ROM_COPY.writeMultipleBytes(int(duration * scale_down), 2)
                 ROM_COPY.writeMultipleBytes(int(cooldown * scale_down), 2)
-    if settings.HasWinRequirement(WinConditionComplex.kill_the_rabbit):
+    if settings.HasWinRequirement(WinConditionComplex.kill_the_rabbit) or settings.HasWinRequirement(WinConditionComplex.kill_the_rabbit_no_elmer):
         writeFunction(ROM_COPY, 0x806B2320, Overlay.Static, "winRabbitSeed", offset_dict)
         writeValue(ROM_COPY, 0x806B231A, Overlay.Static, 40, offset_dict)  # Change song that plays to success (for the laughs)
         # Make sure the rabbit always is there, even if the check is done

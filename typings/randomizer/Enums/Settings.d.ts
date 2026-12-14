@@ -699,6 +699,15 @@ export enum WinConditionComplex {
     blast_courses = 27,
     tasks = 28,
     inactive = 29,
+    kill_the_rabbit_no_elmer = 30,
+    spider_boss = 31,
+    req_cb = 32,
+    giant_kosha = 33,
+    beanstalk = 34,
+    shut_down_blast_o_matic = 35,
+    jamboree_easy = 36,
+    jamboree_medium = 37,
+    jamboree_hard = 38,
 }
 
 export enum WrinklyHints {
