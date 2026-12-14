@@ -22,7 +22,7 @@ class Goal(Choice):
     Options:
     - acquire_keys_3_and_8: Acquire both Keys 3 and Key 8 to win.
     - acquire_key_8: Win by obtaining Key 8, which is normally found at the end of Hideout Helm.
-    - kremling_kapture: Take a picture of every enemy to win.
+    - kremling_kapture: Take pictures of a certain number of enemy types with the Fairy Camera to win. See goal_quantity option for more info.
     - dk_rap: Obtain all items mentioned in the DK Rap to win.
     - golden_bananas: Find a certain number of Golden Bananas to win. See goal_quantity option for more info.
     - blueprints: Find a certain number of Blueprints to win. See goal_quantity option for more info.
@@ -39,6 +39,13 @@ class Goal(Choice):
     - treasure_hurry: Run down the timer by collecting treasure! You win when the timer reaches 0. If you beat Helm, the wincon automatically changes to beating K. Rool.
     - krools_challenge: K. Rool's ship does not spawn until you collect All keys, Defeat All bosses, Play all Bonus Barrels, and collect All Blueprints.
     - kill_the_rabbit: Kill the rabbit in Chunky's igloo in Caves. Turn it to Ash. Simple as that.
+    - mechanical_fish: Shoot the Mechanical Fish's heart in Gloomy Galleon to win.
+    - dk_arcade: Beat the second round of DK Arcade in Frantic Factory to win.
+    - jetpac: Beat Jetpac in Cranky's Lab to win.
+    - toy_monster: Defeat the Toy Monster in Frantic Factory to win.
+    - rareware_gb: Return the Banana Fairies and collect the Banana Fairy Queen's reward to win.
+    - blast_courses: Complete a certain number of Baboon Blast courses to win. See goal_quantity option for more info.
+    - tasks: Complete every task listed in the goal_tasks option to win. See goal_tasks option for more info.
     """
 
     display_name = "Goal"
@@ -61,7 +68,41 @@ class Goal(Choice):
     option_treasure_hurry = 16
     option_krools_challenge = 17
     option_kill_the_rabbit = 18
+    option_mechanical_fish = 19
+    option_dk_arcade = 20
+    option_jetpac = 21
+    option_toy_monster = 22
+    option_rareware_gb = 23
+    option_blast_courses = 24
+    option_tasks = 25
     default = 7
+
+
+def quantity_value_errors(key: str, value: typing.Any, minimum: int, maximum: int) -> List[str]:
+    """Return the problems with one amount: a number, "random", or a range in the form "x-y"."""
+    errors = []
+    if isinstance(value, numbers.Integral):
+        value = int(value)
+        if value > maximum:
+            errors.append(f"{key}: {value} is higher than maximum allowed value {maximum}")
+        elif value < minimum:
+            errors.append(f"{key}: {value} is lower than minimum allowed value {minimum}")
+    elif value != "random":
+        split = value.split("-")
+        if len(split) != 2:
+            errors.append(f'{key}: {value} is not an integer or range, nor is it "random".')
+        else:
+            for bound in split:
+                try:
+                    bound = int(bound)
+                except (ValueError, TypeError):
+                    errors.append(f'{key}: {value} is not an integer or range, nor is it "random".')
+                    continue
+                if bound > maximum:
+                    errors.append(f"{key}: Upper edge of range {bound} is higher than maximum allowed value {maximum}")
+                elif bound < minimum:
+                    errors.append(f"{key}: Lower edge of range {bound} is lower than minimum allowed value {minimum}")
+    return errors
 
 
 class GoalQuantity(OptionDict):
@@ -69,6 +110,7 @@ class GoalQuantity(OptionDict):
 
     You can set multiple values to account for any win conditions above, but it will only use the one that matches the win condition.
     (i.e. if you set your win condition to "blueprints", the "keys" field will be ignored) This is useful in case you randomize your win condition.
+    The "tasks" goal sets its amounts in the goal_tasks option instead.
 
     Valid Keys:
     - "golden_bananas"
@@ -82,6 +124,8 @@ class GoalQuantity(OptionDict):
     - "pearls"
     - "bosses"
     - "bonuses"
+    - "kremling_kapture": enemy types to photograph. Amounts above what your seed can photograph (Kasplats excluded) are lowered to that number, so 44 means all of them.
+    - "blast_courses"
 
     Valid Values:
     - a number from 1 to the maximum value for the key type
@@ -102,6 +146,8 @@ class GoalQuantity(OptionDict):
         "pearls": 5,
         "bosses": 7,
         "bonuses": 53,
+        "kremling_kapture": 44,
+        "blast_courses": 7,
     }
 
     def verify(self, world: type[World], player_name: str, plando_options: PlandoOptions) -> None:
@@ -113,36 +159,95 @@ class GoalQuantity(OptionDict):
                 raise OptionError(f"{key} is not a valid key for goal_quantity.")
 
         accumulated_errors = []
-
         for key, value in self.value.items():
-            max = self.max_values_dict[key]
-            if isinstance(value, numbers.Integral):
-                value = int(value)
-                if value > max:
-                    accumulated_errors.append(f"{key}: {value} is higher than maximum allowed value {max}")
-                elif value < self.min:
-                    accumulated_errors.append(f"{key}: {value} is lower than minimum allowed value {self.min}")
-            else:
-                if value == "random":
-                    continue
-                split = value.split("-")
-                if len(split) != 2:
-                    accumulated_errors.append(f'{key}: {value} is not an integer or range, nor is it "random".')
-                else:
-                    for bound in split:
-                        try:
-                            bound = int(bound)
-                        except (ValueError, TypeError):
-                            accumulated_errors.append(f'{key}: {value} is not an integer or range, nor is it "random".')
-                            continue
-                        if bound > max:
-                            accumulated_errors.append(f"{key}: Upper edge of range {bound} is higher than maximum allowed value {max}")
-                        elif bound < self.min:
-                            accumulated_errors.append(f"{key}: Lower edge of range {bound} is lower than minimum allowed value {self.min}")
+            accumulated_errors.extend(quantity_value_errors(key, value, self.min, self.max_values_dict[key]))
         if accumulated_errors:
             raise OptionError("Found errors with option goal_quantity:\n" + "\n".join(accumulated_errors))
 
-    default = {"golden_bananas": 100, "blueprints": 20, "company_coins": 2, "keys": 8, "medals": 15, "crowns": 5, "fairies": 15, "rainbow_coins": 10, "pearls": 3, "bosses": 7, "bonuses": 15}
+    default = {
+        "golden_bananas": 100,
+        "blueprints": 20,
+        "company_coins": 2,
+        "keys": 8,
+        "medals": 15,
+        "crowns": 5,
+        "fairies": 15,
+        "rainbow_coins": 10,
+        "pearls": 3,
+        "bosses": 7,
+        "bonuses": 15,
+        "kremling_kapture": 44,
+        "blast_courses": 7,
+    }
+
+
+class GoalTasks(OptionDict):
+    """Determines the tasks you need to complete to goal when your goal is "tasks". Every listed task must be completed.
+
+    This option is ignored for every other goal. List up to 8 tasks, each one at most once.
+
+    Tasks that need an amount (maximum in parenthesis):
+    - "keys" (8), "golden_bananas" (201), "blueprints" (40), "company_coins" (2), "medals" (40), "crowns" (10)
+    - "fairies" (20), "rainbow_coins" (16), "pearls" (5), "bosses" (7), "bonuses" (53), "blast_courses" (7)
+    - "kremling_kapture" (44): enemy types to photograph. Amounts above what your seed can photograph (Kasplats excluded) are lowered to that number.
+
+    Tasks without an amount (use 1):
+    - "acquire_key_8", "dk_rap", "kill_the_rabbit", "bean", "mechanical_fish", "dk_arcade", "jetpac", "toy_monster", "rareware_gb"
+
+    The tasks work like the goals with the same name, see the goal option for what each one means.
+    Having bonuses as a task disables auto_complete_bonus_barrels.
+
+    Valid Values:
+    - a number from 1 to the maximum value for the task
+    - "random", which will pick a random valid value for you
+    - a range in the form "x-y", which will pick a random valid value between x and y
+    """
+
+    display_name = "Goal Tasks"
+    min = 1
+    max_tasks = 8
+    max_values_dict: dict[str, int] = {
+        "keys": 8,
+        "acquire_key_8": 1,
+        "kremling_kapture": 44,
+        "dk_rap": 1,
+        "kill_the_rabbit": 1,
+        "golden_bananas": 201,
+        "blueprints": 40,
+        "company_coins": 2,
+        "medals": 40,
+        "crowns": 10,
+        "fairies": 20,
+        "rainbow_coins": 16,
+        "bean": 1,
+        "pearls": 5,
+        "bosses": 7,
+        "bonuses": 53,
+        "mechanical_fish": 1,
+        "dk_arcade": 1,
+        "jetpac": 1,
+        "toy_monster": 1,
+        "rareware_gb": 1,
+        "blast_courses": 7,
+    }
+
+    def verify(self, world: type[World], player_name: str, plando_options: PlandoOptions) -> None:
+        """Verify Goal Tasks."""
+        super(GoalTasks, self).verify(world, player_name, plando_options)
+
+        for key in self.value.keys():
+            if key not in self.max_values_dict.keys():
+                raise OptionError(f"{key} is not a valid key for goal_tasks.")
+        if len(self.value) > self.max_tasks:
+            raise OptionError(f"goal_tasks can list at most {self.max_tasks} tasks.")
+
+        accumulated_errors = []
+        for key, value in self.value.items():
+            accumulated_errors.extend(quantity_value_errors(key, value, self.min, self.max_values_dict[key]))
+        if accumulated_errors:
+            raise OptionError("Found errors with option goal_tasks:\n" + "\n".join(accumulated_errors))
+
+    default = {"keys": 8, "golden_bananas": 100}
 
 
 class OpenLobbies(Toggle):
@@ -599,7 +704,7 @@ class RequireBeatingKrool(DefaultOnToggle):
     """Require defeating K. Rool in addition to the win condition requirements.
 
     K. Rool's ship will not spawn until you meet your win condition requirements, and you must defeat K. Rool to win.
-    Automatically enabled for Krool's Challenge. Automatically disabled for Kill the Rabbit.
+    Automatically enabled for Krool's Challenge and Treasure Hurry.
     """
 
     display_name = "Require Beating K. Rool"
@@ -648,10 +753,8 @@ class SwitchsanityOptions(OptionDict):
             "aztec_llama_front",
             "aztec_llama_side",
             "aztec_llama_back",
-            "aztec_sand_tunnel",
             "aztec_to_connector_tunnel",
             "aztec_free_lanky",
-            "factory_free_kong",
             "galleon_to_lighthouse_side",
             "galleon_to_shipwreck_side",
             "galleon_to_cannon_game",
@@ -677,12 +780,14 @@ class SwitchsanityOptions(OptionDict):
             "caves_lobby_lava",
         ]
     )
-    valid_keys = KONG_SWITCHES | PORT_SWITCHES | GONE_SWITCHES | GONGS_AND_WALLS
+    FACE_SWITCHES = frozenset(["aztec_sand_tunnel"])
+    valid_keys = KONG_SWITCHES | PORT_SWITCHES | GONE_SWITCHES | GONGS_AND_WALLS | FACE_SWITCHES
 
     KONG_VALUES = frozenset(["off", "donkey", "diddy", "lanky", "tiny", "chunky", "random", "any"])
     PORT_VALUES = frozenset(["off", "donkey", "lanky", "tiny", "random"])
     GONE_VALUES = frozenset(["off", "bongos", "guitar", "trombone", "sax", "triangle", "lever", "gong", "gone_pad", "random"])
     GONGS_AND_WALLS_VALUES = frozenset(["off", "diddy", "chunky", "random"])
+    FACE_VALUES = frozenset(["off", "donkey", "diddy", "lanky", "tiny", "chunky", "random"])
 
     default = {
         "isles_to_kroc_top": "off",
@@ -705,7 +810,6 @@ class SwitchsanityOptions(OptionDict):
         "aztec_free_tiny": "off",
         "aztec_gong_tower": "off",
         "aztec_lobby_gong": "off",
-        "factory_free_kong": "off",
         "factory_dark_grate": "off",
         "factory_bonus_grate": "off",
         "factory_monster_grate": "off",
@@ -737,6 +841,9 @@ class SwitchsanityOptions(OptionDict):
             elif key in self.GONGS_AND_WALLS:
                 if value not in self.GONGS_AND_WALLS_VALUES:
                     raise OptionError(f"Invalid value '{value}' for switch '{key}'. " f"Must be one of: {', '.join(sorted(self.GONGS_AND_WALLS_VALUES))}")
+            elif key in self.FACE_SWITCHES:
+                if value not in self.FACE_VALUES:
+                    raise OptionError(f"Invalid value '{value}' for switch '{key}'. " f"Must be one of: {', '.join(sorted(self.FACE_VALUES))}")
             else:
                 if value not in self.KONG_VALUES:
                     raise OptionError(f"Invalid value '{value}' for switch '{key}'. " f"Must be one of: {', '.join(sorted(self.KONG_VALUES))}")
@@ -887,7 +994,7 @@ class RemoveBarriers(OptionList):
 
     Valid Keys:
     "japes_coconut_gates"
-    "japes_shellhive_gates"
+    "japes_shellhive_gate"
     "aztec_tunnel_door"
     "aztec_5dtemple_switches"
     "aztec_llama_switches"
@@ -911,7 +1018,7 @@ class RemoveBarriers(OptionList):
 
     valid_keys = {
         "japes_coconut_gates",
-        "japes_shellhive_gates",
+        "japes_shellhive_gate",
         "aztec_tunnel_door",
         "aztec_5dtemple_switches",
         "aztec_llama_switches",
@@ -1252,6 +1359,66 @@ class MicroHints(Choice):
     option_some = 1
     option_all = 2
     default = 2
+
+
+class ProgressiveHintItem(Choice):
+    """Unlock the Wrinkly hints on the pause menu by collecting an item, instead of by visiting Wrinkly doors.
+
+    Hints unlock in batches as you collect more of the item, and the last hint needs progressive_hint_count of it.
+    Hints about a location are sent to the Archipelago server as they unlock, like visiting a Wrinkly door does.
+    Does nothing when hint_style is off. With "hints" in item_pool, the hint items are left out and the Wrinkly doors hold other items.
+
+    - off: No progressive hints.
+    - golden_bananas: Golden Bananas unlock hints.
+    - blueprints: Blueprints unlock hints.
+    - keys: Boss Keys unlock hints.
+    - medals: Banana Medals unlock hints.
+    - crowns: Battle Crowns unlock hints.
+    - fairies: Banana Fairies unlock hints.
+    - rainbow_coins: Rainbow Coins unlock hints.
+    - pearls: Pearls unlock hints.
+    - colored_bananas: Colored Bananas unlock hints.
+    """
+
+    display_name = "Progressive Hint Item"
+    option_off = 0
+    option_golden_bananas = 1
+    option_blueprints = 2
+    option_keys = 3
+    option_medals = 4
+    option_crowns = 5
+    option_fairies = 6
+    option_rainbow_coins = 7
+    option_pearls = 9
+    option_colored_bananas = 10
+    default = 0
+
+
+class ProgressiveHintCount(Range):
+    """Determines how many of the progressive_hint_item the last progressive hint needs. Earlier hints need fewer.
+
+    Capped at the item's total: 201 Golden Bananas, 40 Blueprints, 8 Keys, 40 Medals, 10 Crowns, 20 Fairies, 16 Rainbow Coins, 5 Pearls or 3500 Colored Bananas.
+    """
+
+    display_name = "Progressive Hint Count"
+    range_start = 1
+    range_end = 3500
+    default = 60
+
+
+class ProgressiveHintPace(Choice):
+    """How quickly progressive hints unlock as you collect their item. The last hint always needs progressive_hint_count.
+
+    - slow: Hints unlock more slowly.
+    - medium: The default pace.
+    - fast: Hints unlock more quickly.
+    """
+
+    display_name = "Progressive Hint Pace"
+    option_slow = 0
+    option_medium = 1
+    option_fast = 2
+    default = 1
 
 
 class HalfMedalPercentage(Range):
@@ -1733,56 +1900,31 @@ class DisableTagTrapWeight(BaseTrapWeight):
     display_name = "Disable Tag Trap Weight"
 
 
-class BaseFillerWeight(Choice):
-    """Base Class for Filler Weights."""
+class FillerItemsSelected(OptionList):
+    """Determines which items are used as filler.
 
-    option_none = 0
-    option_low = 1
-    option_medium = 2
-    option_high = 4
-    default = 0
+    Valid Keys:
+    "junkitem": Junk items
+    "banana": Golden Bananas
+    "crown": Battle Crowns
+    "fairy": Banana Fairies
+    "medal": Banana Medals
+    "pearl": Pearls
+    "rainbowcoin": Rainbow Coins
+    """
 
+    display_name = "Filler Items"
 
-class JunkFillerWeight(BaseFillerWeight):
-    """Likelihood of receiving junk items as filler."""
-
-    display_name = "Junk Filler Weight"
-
-
-class BananaFillerWeight(BaseFillerWeight):
-    """Likelihood of receiving golden bananas as filler."""
-
-    display_name = "Banana Filler Weight"
-
-
-class CrownFillerWeight(BaseFillerWeight):
-    """Likelihood of receiving battle crowns as filler."""
-
-    display_name = "Crown Filler Weight"
-
-
-class FairyFillerWeight(BaseFillerWeight):
-    """Likelihood of receiving banana fairies as filler."""
-
-    display_name = "Fairy Filler Weight"
-
-
-class MedalFillerWeight(BaseFillerWeight):
-    """Likelihood of receiving banana medals as filler."""
-
-    display_name = "Medal Filler Weight"
-
-
-class PearlFillerWeight(BaseFillerWeight):
-    """Likelihood of receiving pearls as filler."""
-
-    display_name = "Pearl Filler Weight"
-
-
-class RainbowCoinFillerWeight(BaseFillerWeight):
-    """Likelihood of receiving rainbow coins as filler."""
-
-    display_name = "Rainbow Coin Filler Weight"
+    valid_keys = {
+        "junkitem",
+        "banana",
+        "crown",
+        "fairy",
+        "medal",
+        "pearl",
+        "rainbowcoin",
+    }
+    default = ["junkitem"]
 
 
 class AlternateMinecartMayhem(Toggle):
@@ -1958,8 +2100,10 @@ class EnemiesSelected(OptionList):
 class LoadingZoneRando(TextChoice):
     """Randomize the connections between loading zones (Loading Zone Randomizer).
 
+    Decoupled: Loading zones don't lead back the way you came, and one-way loading zones like the Japes and Fungi minecarts are shuffled too.
+
     If you set this option's value to a string (ie. "LZR": 50 instead of "yes": 50), it will be used as a custom seed.
-    Every player who uses the same custom seed will have the same loading zone connections.
+    Every player who uses the same custom seed will have the same loading zone connections. Custom seeds are always coupled.
 
     WARNING: LZR is not for the faint of heart. Don't turn this on UNLESS you know what you're doing.
     """
@@ -1971,6 +2115,7 @@ class LoadingZoneRando(TextChoice):
     alias_true = 1
     alias_on = 1
     option_yes = 1
+    option_decoupled = 2
     default = 0
 
 
@@ -2070,6 +2215,95 @@ class DKPortalLocationRando(Choice):
     default = 0
 
 
+class CrossMapBananaports(Choice):
+    """Randomize where bananaports take you. A bananaport can take you to a different level.
+
+    bananaport_levels picks which levels' bananaports are shuffled.
+
+    - off: Bananaports take you to their vanilla partner.
+    - coupled: Going back through a bananaport takes you back to where you came from.
+    - decoupled: Going back through a bananaport can take you somewhere else.
+
+    Logic assumes you can use any bananaport in a region you can reach.
+    """
+
+    display_name = "Cross-Map Bananaports"
+    option_off = 0
+    option_coupled = 2
+    option_decoupled = 3
+    default = 0
+
+
+class RandomBananaportLocations(Choice):
+    """Shuffle the locations of bananaports within each level.
+
+    bananaport_levels picks which levels' bananaports are shuffled.
+
+    - off: Bananaports are in their vanilla locations.
+    - vanilla_only: Bananaports are shuffled among the vanilla bananaport locations.
+    - half_vanilla: One bananaport in each pair is vanilla, the other is in a random location.
+    - on: Both bananaports in each pair are in random locations, with a couple of exceptions for technical reasons.
+    """
+
+    display_name = "Random Bananaport Locations"
+    option_off = 1
+    option_vanilla_only = 2
+    option_half_vanilla = 3
+    option_on = 4
+    default = 1
+
+
+class BananaportLevels(OptionList):
+    """Determines which levels' bananaports cross_map_bananaports and random_bananaport_locations shuffle.
+
+    Leave empty to shuffle the bananaports in every level. Bananaports in levels that aren't picked stay vanilla.
+
+    Valid Keys:
+    "Isles"
+    "JungleJapes"
+    "AngryAztec"
+    "AztecLlamaTemple"
+    "FranticFactory"
+    "GloomyGalleon"
+    "FungiForest"
+    "CrystalCaves"
+    "CreepyCastle"
+    "CastleCrypt"
+    """
+
+    display_name = "Bananaport Levels"
+    valid_keys = {
+        "Isles",
+        "JungleJapes",
+        "AngryAztec",
+        "AztecLlamaTemple",
+        "FranticFactory",
+        "GloomyGalleon",
+        "FungiForest",
+        "CrystalCaves",
+        "CreepyCastle",
+        "CastleCrypt",
+    }
+    default = []
+
+
+class ActivateBananaports(Choice):
+    """Determines which bananaports start activated.
+
+    - off: No bananaports start activated.
+    - isles: The bananaports in DK Isles start activated.
+    - isles_inc_helm_lobby: The bananaports in DK Isles and Hideout Helm Lobby start activated.
+    - all: Every bananaport starts activated.
+    """
+
+    display_name = "Activate Bananaports"
+    option_off = 0
+    option_all = 1
+    option_isles = 2
+    option_isles_inc_helm_lobby = 3
+    default = 2
+
+
 @dataclass
 class DK64Options(PerGameCommonOptions):
     """Options for DK64R."""
@@ -2138,6 +2372,9 @@ class DK64Options(PerGameCommonOptions):
     flip_trap_weight: FlipTrapWeight
     receive_notifications: ReceiveNotifications
     hint_style: HintStyle
+    progressive_hint_item: ProgressiveHintItem
+    progressive_hint_count: ProgressiveHintCount
+    progressive_hint_pace: ProgressiveHintPace
     shuffled_bonus_barrels: ShuffledBonusBarrels
     hard_minigames: HardMinigames
     auto_complete_bonus_barrels: AutoCompleteBonusBarrels
@@ -2149,6 +2386,7 @@ class DK64Options(PerGameCommonOptions):
     harder_bosses: HardBosses
     puzzle_rando: PuzzleRando
     goal_quantity: GoalQuantity
+    goal_tasks: GoalTasks
     select_starting_kong: SelectStartingKong
     ice_floor_weight: IceFloorWeight
     paper_weight: PaperTrapWeight
@@ -2159,13 +2397,7 @@ class DK64Options(PerGameCommonOptions):
     animal_trap_weight: AnimalTrapWeight
     rockfall_trap_weight: RockfallTrapWeight
     disabletag_trap_weight: DisableTagTrapWeight
-    junk_filler_weight: JunkFillerWeight
-    banana_filler_weight: BananaFillerWeight
-    crown_filler_weight: CrownFillerWeight
-    fairy_filler_weight: FairyFillerWeight
-    medal_filler_weight: MedalFillerWeight
-    pearl_filler_weight: PearlFillerWeight
-    rainbowcoin_filler_weight: RainbowCoinFillerWeight
+    filler_items_selected: FillerItemsSelected
     alternate_minecart_mayhem: AlternateMinecartMayhem
     custom_arcade_minigames: CustomArcadeMinigames
     dk_arcade_minigame_pool: DKArcadeMinigamePool
@@ -2182,6 +2414,10 @@ class DK64Options(PerGameCommonOptions):
     free_trade_cbs: FreeTradeCBs
     random_starting_region: RandomStartingLocation
     dk_portal_location_rando: DKPortalLocationRando
+    cross_map_bananaports: CrossMapBananaports
+    random_bananaport_locations: RandomBananaportLocations
+    bananaport_levels: BananaportLevels
+    activate_bananaports: ActivateBananaports
 
 
 dk64_option_groups: List[OptionGroup] = [
@@ -2191,6 +2427,7 @@ dk64_option_groups: List[OptionGroup] = [
             Goal,
             RequireBeatingKrool,
             GoalQuantity,
+            GoalTasks,
             NumberOfStartingKeys,
             HelmPhaseCount,
             HelmDoor1Item,
@@ -2259,6 +2496,10 @@ dk64_option_groups: List[OptionGroup] = [
             GalleonWaterLevel,
             RandomStartingLocation,
             DKPortalLocationRando,
+            CrossMapBananaports,
+            RandomBananaportLocations,
+            BananaportLevels,
+            ActivateBananaports,
         ],
     ),
     OptionGroup(
@@ -2313,18 +2554,15 @@ dk64_option_groups: List[OptionGroup] = [
             HintStyle,
             ShopkeeperHints,
             MicroHints,
+            ProgressiveHintItem,
+            ProgressiveHintCount,
+            ProgressiveHintPace,
         ],
     ),
     OptionGroup(
-        "Filler Weights",
+        "Filler Items",
         [
-            JunkFillerWeight,
-            BananaFillerWeight,
-            CrownFillerWeight,
-            FairyFillerWeight,
-            MedalFillerWeight,
-            PearlFillerWeight,
-            RainbowCoinFillerWeight,
+            FillerItemsSelected,
         ],
     ),
     OptionGroup(

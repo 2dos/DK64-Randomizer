@@ -194,7 +194,7 @@ LogicRegions = {
 
     Regions.MuseumBehindGlass: Region("Museum Behind Glass", HintRegion.CastleRooms, Levels.CreepyCastle, False, None, [
         LocationLogic(Locations.CastleBananaFairyBallroom, lambda l: l.camera),
-        LocationLogic(Locations.Balloon092, lambda l: l.istiny and l.feather),
+        LocationLogic(Locations.Balloon092, lambda l: l.istiny and l.feather and l.monkeyport),
     ], [], [
         TransitionFront(Regions.Ballroom, lambda l: l.monkeyport and l.istiny, Transitions.CastleMuseumToBallroom),
         TransitionFront(Regions.CastleTinyRace, lambda l: (l.mini and l.istiny) or l.CanPhase(), Transitions.CastleMuseumToCarRace),

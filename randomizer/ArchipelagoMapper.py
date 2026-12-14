@@ -32,6 +32,7 @@ import yaml
 from randomizer.Enums.Items import Items
 from randomizer.Enums.Maps import Maps
 from randomizer.Enums.Settings import (
+    BananaportRando,
     BLockerSetting,
     CustomMinigamesSelected,
     DKPortalRando,
@@ -86,20 +87,13 @@ def names(key: str, enum: Type[Enum], rename: Optional[Dict[str, str]] = None) -
     return rule
 
 
-def in_item_pool(item: str) -> Rule:
-    """Check whether the website's shuffled item pool has this ItemRandoListSelected entry."""
-    return lambda website: item in website.shuffled_items()
-
-
 def trap_weight(key: str) -> Rule:
     """Turn a website trap weight (0, 1, 2, 3 or more) into none, low, medium or high.
 
-    Every trap weight is "none" when ice traps aren't in the website's filler items.
+    Whether there are traps at all comes from trap_fill_percentage.
     """
 
     def rule(website: WebsiteSettings) -> Optional[str]:
-        if "icetraps" not in website.names("filler_items_selected", ItemRandoFiller):
-            return "none"
         weight = website.number(key)
         if weight is None:
             return None
@@ -151,20 +145,27 @@ GOAL_NAMES = {
     "req_pearl": "pearls",
     "req_bosses": "bosses",
     "req_bonuses": "bonuses",
+    "mech_fish": "mechanical_fish",
+    "arcade": "dk_arcade",
+    "bad_hit_detection_man": "toy_monster",
+    "rareware_gb_check": "rareware_gb",
 }
 
-GOAL_QUANTITY_DEFAULTS = {
-    "golden_bananas": 100,
-    "blueprints": 20,
-    "company_coins": 2,
-    "keys": 8,
-    "medals": 15,
-    "crowns": 5,
-    "fairies": 15,
-    "rainbow_coins": 10,
-    "pearls": 3,
-    "bosses": 7,
-    "bonuses": 15,
+# Website win conditions whose count goes into goal_quantity
+GOAL_QUANTITY_KEYS = {
+    "req_gb": "golden_bananas",
+    "req_bp": "blueprints",
+    "req_companycoins": "company_coins",
+    "req_key": "keys",
+    "req_medal": "medals",
+    "req_crown": "crowns",
+    "req_fairy": "fairies",
+    "req_rainbowcoin": "rainbow_coins",
+    "req_pearl": "pearls",
+    "req_bosses": "bosses",
+    "req_bonuses": "bonuses",
+    "krem_kapture": "kremling_kapture",
+    "blast_courses": "blast_courses",
 }
 
 HELM_DOOR_ITEMS = {
@@ -186,17 +187,51 @@ def goal(website: WebsiteSettings) -> Optional[str]:
     if website.flag("helm_hurry"):
         return "treasure_hurry"
     win_condition = website.name("win_condition_item", WinConditionComplex)
-    return GOAL_NAMES.get(win_condition, win_condition)
+    ap_goal = GOAL_NAMES.get(win_condition, win_condition)
+    if ap_goal not in ap_choices("goal"):
+        logging.warning("ArchipelagoMapper: win condition %s has no Archipelago goal, using the AP default", win_condition)
+        if win_condition is not None:
+            tip = " To randomize the goal, give goal weights in this YAML." if win_condition.endswith("_random") else ""
+            website.notes.append(f"Win condition {win_condition} has no Archipelago goal, so the AP default goal is used.{tip}")
+        return None
+    if ap_goal == "tasks" and goal_tasks(website) is None:
+        logging.warning("ArchipelagoMapper: the website's tasks have nothing AP can use, using the AP default goal")
+        website.notes.append("None of the website's tasks have an Archipelago goal, so the AP default goal is used.")
+        return None
+    return ap_goal
 
 
-def goal_quantity(website: WebsiteSettings) -> Dict[str, int]:
+def goal_quantity(website: WebsiteSettings) -> Optional[Dict[str, Any]]:
     """Return the amount every quantity goal needs. Only the picked goal's amount comes from the website."""
-    quantities = dict(GOAL_QUANTITY_DEFAULTS)
-    win_condition = website.name("win_condition_item", WinConditionComplex) or ""
+    quantities = dict(ap_attribute("goal_quantity", "default") or {})
+    maximums = ap_attribute("goal_quantity", "max_values_dict") or {}
+    win_condition = website.name("win_condition_item", WinConditionComplex)
+    key = GOAL_QUANTITY_KEYS.get(win_condition)
     amount = website.number("win_condition_count")
-    if win_condition.startswith("req_") and win_condition in GOAL_NAMES and amount:
-        quantities[GOAL_NAMES[win_condition]] = amount
-    return quantities
+    if key in maximums and amount:
+        quantities[key] = max(1, min(amount, maximums[key]))
+    return quantities or None
+
+
+def goal_tasks(website: WebsiteSettings) -> Optional[Dict[str, int]]:
+    """Return the website's tasks when its win condition is tasks. A task picked twice keeps the larger amount."""
+    if website.flag("helm_hurry") or website.name("win_condition_item", WinConditionComplex) != "tasks":
+        return None
+    maximums = ap_attribute("goal_tasks", "max_values_dict") or {}
+    tasks: Dict[str, int] = {}
+    for task_index in range(1, 9):
+        condition = website.name(f"task_{task_index}_condition", WinConditionComplex)
+        task = GOAL_NAMES.get(condition, condition)
+        if task not in maximums:
+            # No task in this slot, or one AP doesn't have
+            continue
+        amount = website.number(f"task_{task_index}_count", 1)
+        if amount < 1 and (condition in GOAL_QUANTITY_KEYS or condition == "req_bean"):
+            # A task that needs 0 of something is always complete
+            continue
+        amount = max(1, min(amount, maximums[task]))
+        tasks[task] = max(tasks.get(task, 0), amount)
+    return tasks or None
 
 
 def helm_door_item_count(website: WebsiteSettings) -> Dict[str, int]:
@@ -253,23 +288,41 @@ def level_troff(website: WebsiteSettings) -> Dict[str, int]:
 # item pool entry
 ITEM_POOL_CATEGORIES = {
     "crown": "crowns",
+    "arenas": "crowns",
     "blueprint": "blueprints",
+    "kasplat": "blueprints",
     "medal": "medals",
+    "medal_checks": "medals",
+    "medal_checks_helm": "medals",
     "nintendocoin": "company_coins",
+    "arcade": "company_coins",
     "rarewarecoin": "company_coins",
+    "jetpac": "company_coins",
     "fairy": "fairies",
+    "fairy_checks": "fairies",
     "rainbowcoin": "rainbow_coins",
+    "dirt_patches": "rainbow_coins",
     "bean": "bean",
+    "anthillreward": "bean",
     "pearl": "pearls",
+    "clams": "pearls",
     "crateitem": "crates",
+    "dummyitem_crateitem": "crates",
     "hint": "hints",
+    "wrinkly": "hints",
     "shopowners": "shopkeepers",
+    "halfmedal": "half_medals",
     "dummyitem_halfmedal": "half_medals",
     "blueprintbanana": "snide_turnins",
+    "sniderewards": "snide_turnins",
     "fungitime": "time_of_day",
+    "boulderitem": "boulders",
     "dummyitem_boulderitem": "boulders",
+    "balloon": "balloons",
     "dummyitem_balloon": "balloons",
+    "breakable": "breakables",
     "dummyitem_breakable": "breakables",
+    "enemies": "dropsanity",
     "dummyitem_enemies": "dropsanity",
 }
 
@@ -278,6 +331,7 @@ def item_pool(website: WebsiteSettings) -> List[str]:
     """Return the AP item pool categories found in the website's shuffled pools.
 
     Moves, Golden Bananas, shops, Kongs and keys are always in the AP pool, so they have no category.
+    AP can't split items from checks, so with decoupled pools a category counts if either side is shuffled.
     """
     return sorted({ITEM_POOL_CATEGORIES[item] for item in website.shuffled_items() if item in ITEM_POOL_CATEGORIES})
 
@@ -317,7 +371,6 @@ SWITCHES = [
     "aztec_free_tiny",
     "aztec_gong_tower",
     "aztec_lobby_gong",
-    "factory_free_kong",
     "factory_dark_grate",
     "factory_bonus_grate",
     "factory_monster_grate",
@@ -345,8 +398,8 @@ def switchsanity(website: WebsiteSettings) -> Dict[str, str]:
 
 
 def loading_zone_rando(website: WebsiteSettings) -> str:
-    """Return yes when the website shuffles loading zones (coupled), otherwise no."""
-    return "yes" if website.name("level_randomization", LevelRandomization) == "loadingzone" else "no"
+    """Return yes or decoupled when the website shuffles loading zones, otherwise no."""
+    return {"loadingzone": "yes", "loadingzonesdecoupled": "decoupled"}.get(website.name("level_randomization", LevelRandomization), "no")
 
 
 def galleon_water_level(website: WebsiteSettings) -> str:
@@ -370,6 +423,11 @@ def dk_portal_location_rando(website: WebsiteSettings) -> str:
     mode = website.name("dk_portal_location_rando_v2", DKPortalRando)
     mode = DK_PORTAL_MODES.get(mode, mode)
     return mode if mode in ap_choices("dk_portal_location_rando") else "off"
+
+
+def cross_map_bananaports(website: WebsiteSettings) -> str:
+    """Return coupled or decoupled when the website shuffles bananaports across maps, otherwise off."""
+    return {"crossmap_coupled": "coupled", "crossmap_decoupled": "decoupled"}.get(website.name("bananaport_rando", BananaportRando), "off")
 
 
 # Logic
@@ -471,6 +529,14 @@ ENEMY_NAMES = {
 }
 
 
+# Filler Items
+
+
+def filler_items_selected(website: WebsiteSettings) -> List[str]:
+    """Return the website's filler items."""
+    return [filler for filler in website.names("filler_items_selected", ItemRandoFiller) if filler != "icetraps"]
+
+
 # Quality of Life
 
 
@@ -479,6 +545,38 @@ def enable_cutscenes(website: WebsiteSettings) -> Optional[bool]:
     if website.get("more_cutscene_skips") is None:
         return None
     return website.name("more_cutscene_skips", ExtraCutsceneSkips) != "auto"
+
+
+# Archipelago options for every game
+
+# Starting keys go into the AP common yaml option. Key 8 is not included here since Don't start with Key 8 is globally enabled in AP
+KEY_ITEMS = {
+    "JungleJapesKey": "Key 1",
+    "AngryAztecKey": "Key 2",
+    "FranticFactoryKey": "Key 3",
+    "GloomyGalleonKey": "Key 4",
+    "FungiForestKey": "Key 5",
+    "CrystalCavesKey": "Key 6",
+    "CreepyCastleKey": "Key 7",
+}
+
+
+def common_options(website: WebsiteSettings) -> Dict[str, Any]:
+    """Return the options every Archipelago game has."""
+    keys = website.names("starting_keys_list_selected", Items) if website.flag("select_keys") else []
+    return {
+        "progression_balancing": "normal",
+        "accessibility": "full",
+        "local_items": [],
+        "non_local_items": [],
+        "start_inventory": {KEY_ITEMS[key]: 1 for key in keys if key in KEY_ITEMS},
+        "start_hints": [],
+        "start_location_hints": [],
+        "exclude_locations": [],
+        "priority_locations": [],
+        "item_links": [],
+        "plando_items": [],
+    }
 
 
 # ---------------------------------------------------------------------------
@@ -492,6 +590,7 @@ SETTINGS: Dict[str, Optional[Rule]] = {
     "goal": goal,
     "require_beating_krool": "win_condition_spawns_ship",
     "goal_quantity": goal_quantity,
+    "goal_tasks": goal_tasks,
     "pregiven_keys": "krool_key_count",
     "helm_phase_count": "helm_phase_count",
     "crown_door_item": "crown_door_item",
@@ -525,7 +624,6 @@ SETTINGS: Dict[str, Optional[Rule]] = {
     "starting_move_pool_5_count": "starting_moves_list_count_5",
     "helm_key_lock": "key_8_helm",
     "item_pool": item_pool,
-    "half_medals_in_pool": in_item_pool("halfmedal"),
     "half_medal_percentage": "half_medal_percentage",
     "maximum_snide": "most_snide_rewards",
     # Shops
@@ -541,6 +639,10 @@ SETTINGS: Dict[str, Optional[Rule]] = {
     "galleon_water_level": galleon_water_level,
     "random_starting_region": random_starting_region,
     "dk_portal_location_rando": dk_portal_location_rando,
+    "cross_map_bananaports": cross_map_bananaports,
+    "random_bananaport_locations": "bananaport_placement_rando",
+    "bananaport_levels": names("warp_level_list_selected", Maps),
+    "activate_bananaports": "activate_all_bananaports",
     # Logic
     "logic_type": logic_type,
     "tricks_selected": names("tricks_selected", TricksSelected),
@@ -575,14 +677,11 @@ SETTINGS: Dict[str, Optional[Rule]] = {
     "hint_style": AP_ONLY,
     "shopkeeper_hints": AP_ONLY,
     "microhints": AP_ONLY,
-    # Filler Weights
-    "junk_filler_weight": AP_ONLY,
-    "banana_filler_weight": AP_ONLY,
-    "crown_filler_weight": AP_ONLY,
-    "fairy_filler_weight": AP_ONLY,
-    "medal_filler_weight": AP_ONLY,
-    "pearl_filler_weight": AP_ONLY,
-    "rainbowcoin_filler_weight": AP_ONLY,
+    "progressive_hint_item": "progressive_hint_item",
+    "progressive_hint_count": "progressive_hint_count",
+    "progressive_hint_pace": "progressive_hint_algorithm",
+    # Filler Items
+    "filler_items_selected": filler_items_selected,
     # Trap Weights
     "trap_fill_percentage": "ice_trap_count",
     "bubble_trap_weight": trap_weight("trap_weight_bubble"),
@@ -621,6 +720,8 @@ class WebsiteSettings:
     def __init__(self, settings: Dict[str, Any]) -> None:
         """Wrap the website's settings dict."""
         self.settings = settings
+        # Website settings Archipelago can't express, written into the YAML as comments
+        self.notes: List[str] = []
 
     def get(self, key: str) -> Any:
         """Return the raw value, or None if the website didn't send it."""
@@ -651,9 +752,18 @@ class WebsiteSettings:
         return [name for name in (enum_name(value, enum) for value in values) if name is not None]
 
     def shuffled_items(self) -> List[str]:
-        """Return the ItemRandoListSelected names in every shuffled item and check pool."""
-        # Pools 1-4 hold items and 6-9 hold checks. Pools 0 and 5 are the "not shuffled" lists.
-        return [item for pool in (1, 2, 3, 4, 6, 7, 8, 9) for item in self.names(f"item_rando_list_{pool}", ItemRandoListSelected)]
+        """Return the ItemRandoListSelected names in the shuffled pools the website uses.
+
+        Pools 1-4 hold items and 6-9 hold checks. Pools 0 and 5 are the "not shuffled" lists.
+        Coupled, the website hides the check pools and pairs each check with its item, so only pools 1-4 count.
+        Decoupled, it hides the dummy items instead, so those are left out.
+        """
+        decoupled = self.flag("decouple_item_rando")
+        pools = (1, 2, 3, 4, 6, 7, 8, 9) if decoupled else (1, 2, 3, 4)
+        items = [item for pool in pools for item in self.names(f"item_rando_list_{pool}", ItemRandoListSelected)]
+        if decoupled:
+            items = [item for item in items if not item.startswith("dummyitem_")]
+        return items
 
 
 def enum_name(value: Any, enum: Type[Enum]) -> Optional[str]:
@@ -705,6 +815,8 @@ class APOption:
     choices: Dict[str, int] = field(default_factory=dict)
     range_start: Optional[int] = None
     range_end: Optional[int] = None
+    attributes: Dict[str, Any] = field(default_factory=dict)
+    group: str = "Game Options"
 
     def choice_name(self, number: int) -> Optional[str]:
         """Return the name of the choice with this number."""
@@ -713,7 +825,7 @@ class APOption:
 
 @lru_cache(maxsize=None)
 def read_ap_options() -> Dict[str, APOption]:
-    """Read the DK64Options fields from archipelago/Options.py, in order."""
+    """Read the DK64Options fields from archipelago/Options.py, in dk64_option_groups order."""
     try:
         with open(OPTIONS_FILE, "r") as file:
             tree = ast.parse(file.read())
@@ -725,10 +837,19 @@ def read_ap_options() -> Dict[str, APOption]:
         logging.error("ArchipelagoMapper: DK64Options not found in %s", OPTIONS_FILE)
         return {}
     options = {}
+    field_names = {}
     for line in classes["DK64Options"].body:
         # Each field looks like `goal: Goal`.
         if isinstance(line, ast.AnnAssign) and isinstance(line.target, ast.Name) and isinstance(line.annotation, ast.Name):
             options[line.target.id] = read_option_class(line.annotation.id, classes)
+            field_names[line.annotation.id] = line.target.id
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and node.func.id == "OptionGroup" and len(node.args) >= 2 and isinstance(node.args[1], ast.List):
+            for item in node.args[1].elts:
+                if isinstance(item, ast.Name) and item.id in field_names:
+                    name = field_names[item.id]
+                    options[name] = options.pop(name)
+                    options[name].group = literal(node.args[0])
     missing = [name for name in options if name not in SETTINGS]
     unknown = [name for name in SETTINGS if name not in options]
     if missing:
@@ -765,6 +886,7 @@ def read_option_class(class_name: str, classes: Dict[str, ast.ClassDef]) -> APOp
                 if value is not None:
                     attributes[line.target.id] = value
 
+    option.attributes = attributes
     option.default = attributes.get("default")
     if option.default is None and option.kind in ("toggle", "default_on_toggle"):
         option.default = option.kind == "default_on_toggle"
@@ -802,6 +924,12 @@ def ap_choices(option_name: str) -> Dict[str, int]:
     return option.choices if option else {}
 
 
+def ap_attribute(option_name: str, attribute: str) -> Any:
+    """Return a constant set on an AP option's class, like goal_quantity's max_values_dict, or None."""
+    option = read_ap_options().get(option_name)
+    return option.attributes.get(attribute) if option else None
+
+
 def export_to_yaml(settings_dict: Dict[str, Any], player_name: str = "Player", game_version: str = "0.6.7") -> str:
     """Build the Archipelago player YAML."""
     ap_options = read_ap_options()
@@ -809,8 +937,7 @@ def export_to_yaml(settings_dict: Dict[str, Any], player_name: str = "Player", g
         return "# Error: Could not parse Archipelago options from Options.py"
 
     website = WebsiteSettings(settings_dict)
-    chosen: Dict[str, Any] = {}
-    defaults: Dict[str, Any] = {}
+    groups: Dict[str, Dict[str, Any]] = {}
     for name, option in ap_options.items():
         rule = SETTINGS.get(name)
         if rule is None:
@@ -820,22 +947,20 @@ def export_to_yaml(settings_dict: Dict[str, Any], player_name: str = "Player", g
         else:
             value = rule(website)
 
-        if value is not None:
-            chosen[name] = yaml_value(value)
-            continue
-        value = ap_default(option)
+        if value is None:
+            value = ap_default(option)
         if value is not None:  # no readable default (e.g. death_link) means leave the option out
-            defaults[name] = yaml_value(value)
+            groups.setdefault(option.group, {})[name] = yaml_value(value)
 
-    data = {"name": player_name, "game": "Donkey Kong 64", "requires": {"version": game_version}, "Donkey Kong 64": chosen}
-    text = yaml.dump(data, default_flow_style=False, sort_keys=False, allow_unicode=True, width=120)
-    if defaults:
-        text = text.rstrip("\n") + "\n  # Default settings (not found in form data):\n"
-        for name, value in sorted(defaults.items()):
-            if isinstance(value, list):
-                text += f"  {name}:\n" + "".join(f"  - {item}\n" for item in value)
-            else:
-                text += f"  {name}: {value}\n"
+    data = {"name": player_name, "game": "Donkey Kong 64", "requires": {"version": game_version}}
+    text = yaml.dump(data, default_flow_style=False, sort_keys=False, allow_unicode=True, width=120) + "Donkey Kong 64:\n"
+    for group, values in groups.items():
+        lines = yaml.dump(values, default_flow_style=False, sort_keys=False, allow_unicode=True, width=120).splitlines()
+        text += f"  # {group}\n" + "".join(f"  {line}\n" for line in lines)
+    if website.notes:
+        text = text.rstrip("\n") + "\n  # Website settings Archipelago doesn't have:\n" + "".join(f"  # - {note}\n" for note in website.notes)
+    common = yaml.dump(common_options(website), default_flow_style=False, sort_keys=False, allow_unicode=True, width=120)
+    text = text.rstrip("\n") + "\n  # Archipelago options for every game:\n" + "".join(f"  {line}\n" for line in common.splitlines())
     return "# Donkey Kong 64 Randomizer\n# Generated from https://dk64randomizer.com \n\n" + text
 
 

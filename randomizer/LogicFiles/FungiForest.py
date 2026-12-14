@@ -57,7 +57,7 @@ LogicRegions = {
         Event(Events.ForestW3aTagged, lambda _: True),
         Event(Events.ForestW4aTagged, lambda _: True),
     ], [
-        TransitionFront(Regions.ForestMinecarts, lambda l: l.Slam and l.ischunky),
+        TransitionFront(Regions.ForestMinecarts, lambda l: l.Slam and l.ischunky, Transitions.ForestMainToCarts),
         TransitionFront(Regions.GiantMushroomArea, lambda _: True),
         TransitionFront(Regions.MillArea, lambda _: True),
         TransitionFront(Regions.WormArea, lambda l: Events.WormGatesOpened in l.Events or l.CanPhase() or l.CanPhaseswim()),
@@ -344,7 +344,6 @@ LogicRegions = {
         LocationLogic(Locations.KremKap_ForestMainEnemy_NearDarkAttic, lambda l: l.camera),
         LocationLogic(Locations.KremKap_ForestMainEnemy_NearWellExit, lambda l: l.camera),
         LocationLogic(Locations.KremKap_ForestMainEnemy_NearBlueTunnel, lambda l: l.camera),
-        LocationLogic(Locations.Balloon059, lambda l: l.diddy and l.peanut and l.TimeAccess(Regions.MillArea, Time.Day)),
         LocationLogic(Locations.Balloon061, lambda l: l.donkey and l.coconut),
     ], [
         Event(Events.ForestW1bTagged, lambda _: True),
@@ -363,7 +362,11 @@ LogicRegions = {
         TransitionFront(Regions.ForestMillTopOfNightCage, lambda l: l.isdiddy or l.istiny or l.ischunky),
     ]),
 
-    Regions.SnideArea: Region("Snide Area", HintRegion.Mills, Levels.FungiForest, False, None, [], [], [
+    Regions.SnideArea: Region("Snide Area", HintRegion.Mills, Levels.FungiForest, False, None, [
+        LocationLogic(Locations.Balloon059, lambda l: l.isdiddy and l.peanut),
+    ], [
+
+    ], [
         TransitionFront(Regions.MillArea, lambda _: True, time=Time.Day),
         TransitionFront(Regions.Snide, lambda l: l.snideAccess),
         TransitionFront(Regions.ForestBossLobby, lambda l: not l.settings.tns_location_rando),
@@ -374,7 +377,7 @@ LogicRegions = {
         LocationLogic(Locations.KremKap_ForestMillRearEnemy_Enemy, lambda l: l.camera),
         LocationLogic(Locations.HoldableKegMillRear, lambda l: l.barrels and l.ischunky),
         LocationLogic(Locations.BreakableForestMillRearTriangle, lambda l: l.punch and l.ischunky),
-        LocationLogic(Locations.BreakableForestMillRearMini, lambda l: l.punch and l.ischunky),
+        # LocationLogic(Locations.BreakableForestMillRearMini, lambda l: l.punch and l.ischunky), Missable if player leaves and reenters Back Mill
     ], [
         Event(Events.GrinderActivated, lambda l: l.punch and l.triangle and l.ischunky),
         Event(Events.MillBoxBroken, lambda l: l.punch and l.ischunky),

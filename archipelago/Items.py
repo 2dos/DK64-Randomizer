@@ -8,11 +8,11 @@ from worlds.AutoWorld import World
 from types import SimpleNamespace
 from typing import TYPE_CHECKING
 
-from archipelago.Options import Goal, ShopPrices, HelmDoor1Item, HelmDoor2Item
+from archipelago.Options import ShopPrices, HelmDoor1Item, HelmDoor2Item
 from randomizer.Enums.Levels import Levels
 from randomizer.Lists import Item as DK64RItem
 from randomizer.Enums.Items import Items as DK64RItems
-from randomizer.Enums.Settings import WinConditionComplex
+from randomizer.Enums.Settings import ProgressiveHintItem, WinConditionComplex
 from randomizer.Enums.Types import Types as DK64RTypes, BarrierItems
 import randomizer.ItemPool as DK64RItemPoolUtility
 import copy
@@ -113,6 +113,8 @@ def setup_items(world: "DK64World") -> typing.List[DK64Item]:
     item_table = []
     starting_moves = random_starting_moves(world)
 
+    settings = world.spoiler.settings
+
     # Determine helm door requirements upfront
     helm_door_required_types = set()
     if world.options.crown_door_item.value >= 2:  # Any requirement (random or specific)
@@ -136,7 +138,7 @@ def setup_items(world: "DK64World") -> typing.List[DK64Item]:
                     num_bananas = 201
                 else:
                     num_bananas = 161
-                if world.options.goal != Goal.option_golden_bananas and BarrierItems.GoldenBanana not in helm_door_required_types:
+                if not settings.HasWinRequirement(WinConditionComplex.req_gb) and BarrierItems.GoldenBanana not in helm_door_required_types:
                     ap_item.classification = ItemClassification.progression_deprioritized
                 for _ in range(num_bananas):
                     item_table.append(copy.copy(ap_item))
@@ -156,7 +158,7 @@ def setup_items(world: "DK64World") -> typing.List[DK64Item]:
                 if name in world.options.start_inventory:
                     num_moves -= world.options.start_inventory[name]
                 if name in starting_moves:
-                    for _ in range(starting_moves.count(name)):
+                    for _ in range(min(starting_moves.count(name), num_moves)):
                         world.multiworld.push_precollected(copy.copy(ap_item))
                         num_moves -= 1
                 for _ in range(num_moves):
@@ -169,7 +171,7 @@ def setup_items(world: "DK64World") -> typing.List[DK64Item]:
                     if BarrierItems.Blueprint in helm_door_required_types:
                         # Helm door requires blueprints
                         ap_item.classification = ItemClassification.progression_skip_balancing
-                    elif world.options.goal in {Goal.option_blueprints, Goal.option_krools_challenge}:
+                    elif settings.HasWinRequirement(WinConditionComplex.req_bp) or settings.HasWinRequirement(WinConditionComplex.krools_challenge):
                         ap_item.classification = ItemClassification.progression
                     else:
                         ap_item.classification = ItemClassification.progression_deprioritized
@@ -180,10 +182,10 @@ def setup_items(world: "DK64World") -> typing.List[DK64Item]:
                 if "fairies" not in world.options.item_pool:
                     continue
                 num_fairies = 20
-                if BarrierItems.Fairy in helm_door_required_types or world.options.goal == Goal.option_fairies:
+                if BarrierItems.Fairy in helm_door_required_types or settings.HasWinRequirement(WinConditionComplex.req_fairy):
                     # Helm door requires fairies
                     ap_item.classification = ItemClassification.progression_skip_balancing
-                elif not world.options.goal == Goal.option_fairies:
+                elif not settings.HasWinRequirement(WinConditionComplex.req_fairy):
                     ap_item.classification = ItemClassification.progression_deprioritized
                 for _ in range(num_fairies):
                     item_table.append(copy.copy(ap_item))
@@ -209,9 +211,13 @@ def setup_items(world: "DK64World") -> typing.List[DK64Item]:
                 if "crowns" not in world.options.item_pool:
                     continue
                 num_crowns = 10
-                if world.options.goal not in {Goal.option_crowns, Goal.option_treasure_hurry} and BarrierItems.Crown not in helm_door_required_types and not world.options.enable_chaos_blockers:
+                if (
+                    not (settings.HasWinRequirement(WinConditionComplex.req_crown) or settings.helm_hurry)
+                    and BarrierItems.Crown not in helm_door_required_types
+                    and not world.options.enable_chaos_blockers
+                ):
                     ap_item.classification = ItemClassification.filler
-                elif (world.options.goal in {Goal.option_crowns, Goal.option_treasure_hurry} or BarrierItems.Crown in helm_door_required_types) and not world.options.enable_chaos_blockers:
+                elif (settings.HasWinRequirement(WinConditionComplex.req_crown) or settings.helm_hurry or BarrierItems.Crown in helm_door_required_types) and not world.options.enable_chaos_blockers:
                     ap_item.classification = ItemClassification.progression_skip_balancing
                 for _ in range(num_crowns):
                     item_table.append(copy.copy(ap_item))
@@ -228,14 +234,14 @@ def setup_items(world: "DK64World") -> typing.List[DK64Item]:
                 if BarrierItems.Medal in helm_door_required_types:
                     # Helm door requires medals
                     ap_item.classification = ItemClassification.progression_skip_balancing
-                elif not world.options.goal == Goal.option_medals:
+                elif not settings.HasWinRequirement(WinConditionComplex.req_medal):
                     ap_item.classification = ItemClassification.progression_deprioritized
                 for _ in range(num_medals):
                     item_table.append(copy.copy(ap_item))
             case DK64RTypes.Bean:
                 if "bean" not in world.options.item_pool:
                     continue
-                if BarrierItems.Bean in helm_door_required_types or world.options.goal == Goal.option_bean:
+                if BarrierItems.Bean in helm_door_required_types or settings.HasWinRequirement(WinConditionComplex.req_bean):
                     # Helm door or win condition requires bean
                     ap_item.classification = ItemClassification.progression_skip_balancing
                 item_table.append(copy.copy(ap_item))
@@ -243,10 +249,10 @@ def setup_items(world: "DK64World") -> typing.List[DK64Item]:
                 if "pearls" not in world.options.item_pool:
                     continue
                 num_pearls = 5
-                if BarrierItems.Pearl in helm_door_required_types or world.options.goal == Goal.option_pearls:
+                if BarrierItems.Pearl in helm_door_required_types or settings.HasWinRequirement(WinConditionComplex.req_pearl):
                     # Helm door requires pearls
                     ap_item.classification = ItemClassification.progression_skip_balancing
-                elif not world.options.goal == Goal.option_pearls:
+                elif not settings.HasWinRequirement(WinConditionComplex.req_pearl):
                     ap_item.classification = ItemClassification.progression_deprioritized
                 for _ in range(num_pearls):
                     item_table.append(copy.copy(ap_item))
@@ -254,7 +260,7 @@ def setup_items(world: "DK64World") -> typing.List[DK64Item]:
                 if "rainbow_coins" not in world.options.item_pool:
                     continue
                 num_coins = 16
-                if BarrierItems.RainbowCoin in helm_door_required_types or world.options.goal == Goal.option_rainbow_coins:
+                if BarrierItems.RainbowCoin in helm_door_required_types or settings.HasWinRequirement(WinConditionComplex.req_rainbowcoin):
                     ap_item.classification = ItemClassification.progression_skip_balancing
                 elif world.options.shop_prices != ShopPrices.option_free:
                     ap_item.classification = ItemClassification.progression_deprioritized
@@ -279,7 +285,8 @@ def setup_items(world: "DK64World") -> typing.List[DK64Item]:
                 else:
                     item_table.append(copy.copy(ap_item))
             case DK64RTypes.Hint:
-                if "hints" not in world.options.item_pool:
+                # Progressive hints have no hint items, so the Wrinkly doors hold other items
+                if "hints" not in world.options.item_pool or settings.progressive_hint_item != ProgressiveHintItem.off:
                     continue
                 else:
                     ap_item.classification = ItemClassification.useful
@@ -287,10 +294,15 @@ def setup_items(world: "DK64World") -> typing.List[DK64Item]:
             case DK64RTypes.NintendoCoin | DK64RTypes.RarewareCoin:
                 if "company_coins" not in world.options.item_pool:
                     continue
-                if not (world.options.goal in {Goal.option_company_coins, Goal.option_treasure_hurry} or BarrierItems.CompanyCoin in helm_door_required_types or world.options.enable_chaos_blockers):
+                if not (
+                    settings.HasWinRequirement(WinConditionComplex.req_companycoins)
+                    or settings.helm_hurry
+                    or BarrierItems.CompanyCoin in helm_door_required_types
+                    or world.options.enable_chaos_blockers
+                ):
                     ap_item.classification = ItemClassification.filler
                 elif (
-                    world.options.goal in {Goal.option_company_coins, Goal.option_treasure_hurry} or BarrierItems.CompanyCoin in helm_door_required_types
+                    settings.HasWinRequirement(WinConditionComplex.req_companycoins) or settings.helm_hurry or BarrierItems.CompanyCoin in helm_door_required_types
                 ) and not world.options.enable_chaos_blockers:
                     ap_item.classification = ItemClassification.progression_skip_balancing
                 item_table.append(copy.copy(ap_item))
@@ -369,22 +381,11 @@ def setup_items(world: "DK64World") -> typing.List[DK64Item]:
     trap_count = 0 if (len(trap_weights) == 0) else math.ceil(filler_item_count * (world.options.trap_fill_percentage.value / 100.0))
     filler_item_count -= trap_count
 
-    # Build filler weights based on options
-    filler_weights = []
-    filler_weights += [DK64RItems.JunkMelon] * world.options.junk_filler_weight.value
-    filler_weights += [DK64RItems.FillerBanana] * world.options.banana_filler_weight.value
-    filler_weights += [DK64RItems.FillerCrown] * world.options.crown_filler_weight.value
-    filler_weights += [DK64RItems.FillerFairy] * world.options.fairy_filler_weight.value
-    filler_weights += [DK64RItems.FillerMedal] * world.options.medal_filler_weight.value
-    filler_weights += [DK64RItems.FillerPearl] * world.options.pearl_filler_weight.value
-    filler_weights += [DK64RItems.FillerRainbowCoin] * world.options.rainbowcoin_filler_weight.value
+    # FillerItems caps how many of each filler item it returns, so junk fills any slots left over
+    filler_items = DK64RItemPoolUtility.FillerItems(settings)[:filler_item_count]
+    filler_items += [DK64RItems.JunkMelon] * (filler_item_count - len(filler_items))
 
-    # If no filler weights are set, default to junk
-    if not filler_weights:
-        filler_weights = [DK64RItems.JunkMelon]
-
-    for _ in range(filler_item_count):
-        junk_enum = world.random.choice(filler_weights)
+    for junk_enum in filler_items:
         junk_item = DK64RItem.ItemList[junk_enum]
         item_table.append(DK64Item(junk_item.name, ItemClassification.filler, full_item_table[junk_item.name].code, world.player))
 

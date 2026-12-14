@@ -880,7 +880,7 @@ LocationListOriginal = {
     Locations.BreakableForestThornvine: Location(Levels.FungiForest, "Forest Box (Thornvine Barn)", Items.Breakable, Types.Breakable, Kongs.any, [MapIDCombo(Maps.ForestThornvineBarn, -1, 0x439)]),
     Locations.BreakableForestMillFront: Location(Levels.FungiForest, "Forest Box (Mill Front)", Items.Breakable, Types.Breakable, Kongs.any, [MapIDCombo(Maps.ForestMillFront, -1, 0x43A)]),
     Locations.BreakableForestMillRearTriangle: Location(Levels.FungiForest, "Forest Box (Mill Rear: Triangle)", Items.Breakable, Types.Breakable, Kongs.any, [MapIDCombo(Maps.ForestMillBack, -1, 0x43B)]),
-    Locations.BreakableForestMillRearMini: Location(Levels.FungiForest, "Forest Box (Mill Rear: Mini)", Items.Breakable, Types.Breakable, Kongs.any, [MapIDCombo(Maps.ForestMillBack, -1, 0x43C)]),
+    # Locations.BreakableForestMillRearMini: Location(Levels.FungiForest, "Forest Box (Mill Rear: Mini)", Items.Breakable, Types.Breakable, Kongs.any, [MapIDCombo(Maps.ForestMillBack, -1, 0x43C)]),
     Locations.BreakableCastleShed: Location(Levels.CreepyCastle, "Castle Box (Shed)", Items.Breakable, Types.Breakable, Kongs.any, [MapIDCombo(Maps.CastleShed, -1, 0x43D)]),
 
     # Balloons
