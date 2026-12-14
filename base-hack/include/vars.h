@@ -63,7 +63,8 @@
 #define FLAG_COLLECTABLE_BEAN 0x300
 #define FLAG_PKMNSNAP_PICTURES 0x26B // 0x26B -> 0x296 (inc.) (44 flags)
 
-// Unused 0x297, 0x298
+// Unused 0x297
+#define FLAG_KROOL_DEFEATED 0x298
 #define FLAG_LANKY_MUSH_OPEN 0x299
 #define FLAG_ITEM_DAY 0x29A
 #define FLAG_ITEM_NIGHT 0x29B

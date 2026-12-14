@@ -119,6 +119,7 @@ int hasBeatenDKRapWinCon(void) {
 
 int canAccessWinCondition(int master_win_con, RequirementArg *custom_win_con_data) {
     // Check if the win condition requirements are met
+    int count = 0;
     switch(master_win_con) {                
         case GOAL_POKESNAP:
             // Pokemon Snap - check if all required photos are taken
@@ -149,10 +150,13 @@ int canAccessWinCondition(int master_win_con, RequirementArg *custom_win_con_dat
             for (int i = 0; i < 8; i++) {
                 TaskRequirement *task = &Rando.tasks[i];
                 if (task->active) {
-                    if (!canAccessWinCondition(task->goal_type, &task->req)) {
-                        return 0;
+                    if (canAccessWinCondition(task->goal_type, &task->req)) {
+                        count++;
                     }
                 }
+            }
+            if (count < Rando.required_task_count) {
+                return 0;
             }
             return 1;
         case GOAL_FLAG:
@@ -160,6 +164,39 @@ int canAccessWinCondition(int master_win_con, RequirementArg *custom_win_con_dat
         
         case GOAL_REQITEM:
             return getItemCount_new(custom_win_con_data->item_req_solo.item, custom_win_con_data->item_req_solo.level, 0);
+
+        case GOAL_CBTOTAL:
+            return getItemCountReq(REQITEM_COLOREDBANANA) >= custom_win_con_data->count;
+    }
+    return 0;
+}
+
+int hasKRoolTask(void) {
+    for (int i = 0; i < 8; i++) {
+        TaskRequirement *task = &Rando.tasks[i];
+        if (task->active) {
+            if (task->goal_type == GOAL_FLAG) {
+                if (task->req.flag == FLAG_KROOL_DEFEATED) {
+                    return 1;
+                }
+            }
+        }
+    }
+    return 0;
+}
+
+int isShipSpawned(void) {
+    if (hasKRoolTask()) {
+        return 1;
+    }
+    if (Rando.win_condition_spawns_ship) {
+        if (!canAccessWinCondition(Rando.win_condition, &Rando.win_condition_extra)) {
+            return 1;
+        }
+    } else {
+        if (getItemCount_new(REQITEM_KEY, -1, 0) >= 8) {
+            return 1;
+        }
     }
     return 0;
 }
