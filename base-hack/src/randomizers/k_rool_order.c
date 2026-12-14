@@ -102,7 +102,7 @@ void completeBoss(void) {
 		setPermFlag(FLAG_KROOL_DEFEATED);
 		if (!hasKRoolTask()) {
 			setPermFlag(FLAG_GAME_BEATEN);
-			
+		}
     	save();
 		if (inU8List(CurrentMap, &maps_with_extended_end_cs[0], sizeof(maps_with_extended_end_cs))) {
 			playCutscene(CurrentActorPointer_0, 0x1A, 1);
