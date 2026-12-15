@@ -1155,6 +1155,126 @@ class Settings:
             self.prices = RandomizePrices(spoiler, self.random_prices)
             self.original_prices = self.prices.copy()
 
+    def calculateJamboree(self, target: int, modal_rate: float = 0.75):
+        """Calculate a permutation of tasks to reach a target score."""
+
+        class JamboreeInstance:
+            """Jamboree data set."""
+
+            def __init__(this, score_per_item: int, max_item: int = 1, dynamic: bool = False):
+                """Initialize with given parameters."""
+                if dynamic:
+                    if max_item == 0:
+                        this.score_per_item = 1
+                    else:
+                        this.score_per_item = int(3500 / max_item)
+                else:
+                    this.score_per_item = score_per_item
+                this.max_item = max_item
+                this.picked = False
+                this.picked_count = 0
+                this.min_sel = 1
+                this.max_sel = max_item
+
+            def reset(this):
+                """Reset information."""
+                this.picked = False
+                this.picked_count = 0
+
+            def pick(this, count: int):
+                """Set the picked data for this entry."""
+                if count != int(count):
+                    return
+                if count > this.max_sel:
+                    return
+                if count < 1:
+                    return
+                this.picked = True
+                this.picked_count = count
+
+        jamboree_data = {
+            WinConditionComplex.beat_krool: JamboreeInstance(500),
+            WinConditionComplex.get_key8: JamboreeInstance(100),
+            WinConditionComplex.krem_kapture: JamboreeInstance(50, 44),
+            WinConditionComplex.req_gb: JamboreeInstance(0, self.total_gbs, True),
+            WinConditionComplex.req_bp: JamboreeInstance(35, 40),
+            WinConditionComplex.req_companycoins: JamboreeInstance(500, 2),
+            WinConditionComplex.req_key: JamboreeInstance(120, 8),
+            WinConditionComplex.req_medal: JamboreeInstance(0, self.total_medals, True),
+            WinConditionComplex.req_crown: JamboreeInstance(0, self.total_crowns, True),
+            WinConditionComplex.req_fairy: JamboreeInstance(0, self.total_fairies, True),
+            WinConditionComplex.req_rainbowcoin: JamboreeInstance(0, self.total_rainbow_coins, True),
+            WinConditionComplex.req_bean: JamboreeInstance(400),
+            WinConditionComplex.req_pearl: JamboreeInstance(0, self.total_pearls, True),
+            WinConditionComplex.dk_rap_items: JamboreeInstance(800),
+            WinConditionComplex.req_bosses: JamboreeInstance(140, 7),
+            WinConditionComplex.req_bonuses: JamboreeInstance(30, len(getCompletableBonuses(self))),
+            # WinConditionComplex.kill_the_rabbit: JamboreeInstance(100),  # Disable regular KTR
+            WinConditionComplex.kill_the_rabbit_no_elmer: JamboreeInstance(80),
+            WinConditionComplex.mech_fish: JamboreeInstance(100),
+            WinConditionComplex.arcade: JamboreeInstance(80),
+            WinConditionComplex.jetpac: JamboreeInstance(300),
+            WinConditionComplex.bad_hit_detection_man: JamboreeInstance(70),
+            WinConditionComplex.rareware_gb_check: JamboreeInstance(250),
+            WinConditionComplex.blast_courses: JamboreeInstance(40, 7),
+            WinConditionComplex.spider_boss: JamboreeInstance(75),
+            WinConditionComplex.req_cb: JamboreeInstance(1, 3500),
+            WinConditionComplex.giant_kosha: JamboreeInstance(200),
+            WinConditionComplex.beanstalk: JamboreeInstance(85),
+            WinConditionComplex.shut_down_blast_o_matic: JamboreeInstance(500),
+        }
+        TASK_COUNT = 8
+        VARIANCE_THRESHOLD = 100
+        while True:
+            target_remaining = target
+            tasks = []
+            for win_con, data in jamboree_data.items():
+                data.reset()
+            while target_remaining > VARIANCE_THRESHOLD and len(tasks) < TASK_COUNT:
+                options = []
+                # Get all valid options at this point
+                for win_con, data in jamboree_data.items():
+                    data.min_sel = 1
+                    data.max_sel = data.max_item
+                    if data.picked:
+                        continue
+                    if data.score_per_item > target_remaining:
+                        continue
+                    if len(tasks) == (TASK_COUNT - 1):
+                        # If it's the last task, ONLY allow matches which get within VARIANCE_THRESHOLD score of the end target
+                        # This allows for a little variance and ensures that the 8th goal isn't always the CB goal
+                        value_to_match = int(target_remaining / data.score_per_item)
+                        delta = target_remaining - (data.score_per_item * value_to_match)
+                        if abs(delta) > VARIANCE_THRESHOLD or value_to_match > data.max_item:
+                            continue
+                        data.min_sel = value_to_match
+                        data.max_sel = value_to_match
+                    else:
+                        data.max_sel = max(min(data.max_item, int(target_remaining / data.score_per_item)), 1)
+                    options.append(win_con)
+                # If there's no options, assume that this is just a bad state
+                if len(options) == 0:
+                    break
+                win_con_selected = self.random.choice(options)
+                win_con_data = jamboree_data[win_con_selected]
+                if win_con_data.min_sel == win_con_data.max_sel:
+                    win_con_data.pick(int(win_con_data.max_sel))
+                else:
+                    mode = win_con_data.min_sel + ((win_con_data.max_sel - win_con_data.min_sel) * modal_rate)
+                    value = self.random.triangular(win_con_data.min_sel, win_con_data.max_sel, mode)
+                    win_con_data.pick(int(round(value)))
+                if win_con_data.picked:
+                    tasks.append(
+                        {
+                            "win_con": win_con_selected,
+                            "count": int(win_con_data.picked_count),
+                        }
+                    )
+                    target_remaining -= (win_con_data.picked_count * win_con_data.score_per_item)
+                    if target_remaining == 0 and len(tasks) <= TASK_COUNT:
+                        [print(x["win_con"].name, x["count"]) for x in tasks]
+                        return tasks
+
     def resolve_settings(self):
         """Resolve settings which are not directly set through the UI."""
         reset_global_item_tables()
@@ -2158,6 +2278,11 @@ class Settings:
             WinConditionComplex.medium_random,
             WinConditionComplex.hard_random,
         )
+        wc_jamboree = {
+            WinConditionComplex.jamboree_easy: (1000, 1, 0.5),
+            WinConditionComplex.jamboree_medium: (2000, 1, 0.6),
+            WinConditionComplex.jamboree_hard: (3000, 0, 0.75),
+        }
         self.win_condition_random = self.win_condition_item in random_win_con_settings
         win_con_pool = {}
         wc_diff = random_win_con_settings.index(self.win_condition_item) if self.win_condition_item in random_win_con_settings else None
@@ -2166,7 +2291,24 @@ class Settings:
             wc_info = data.getDifficultyInfo(wc_diff)
             if wc_info is not None:
                 win_con_pool[item] = wc_info.chooseAmount(self.random)
-        if self.win_condition_random:
+        if self.win_condition_item in wc_jamboree:
+            jamb_data = wc_jamboree[self.win_condition_item]
+            score_target = jamb_data[0]
+            slack = jamb_data[1]
+            modal_rate = jamb_data[2]
+            tasks_selected = self.calculateJamboree(score_target, modal_rate)
+            self.win_condition_item = WinConditionComplex.tasks
+            self.win_condition_count = len(tasks_selected)
+            self.required_task_count = max(1, len(tasks_selected) - slack)
+            for task_index in range(1, 9):
+                task_condition = WinConditionComplex.inactive
+                task_count = 0
+                if task_index <= len(tasks_selected):
+                    task_condition = tasks_selected[task_index - 1]["win_con"]
+                    task_count = tasks_selected[task_index - 1]["count"]
+                setattr(self, f"task_{task_index}_condition", task_condition)
+                setattr(self, f"task_{task_index}_count", task_count)
+        elif self.win_condition_random:
             potential_items = list(win_con_pool.keys())
             potential_item_weights = []
             for x in potential_items:
@@ -2180,11 +2322,24 @@ class Settings:
             self.win_condition_count = min(self.win_condition_count, wincon_items[self.win_condition_item].absolute_max)
         if self.win_condition_item == WinConditionComplex.tasks:
             # Each task has the same cap as the equivalent main win condition
+            max_required_tasks = 0
+            has_krool = False
             for task_index in range(1, 9):
                 task_condition = getattr(self, f"task_{task_index}_condition")
+                if task_condition != WinConditionComplex.inactive:
+                    max_required_tasks += 1
+                    if task_condition == WinConditionComplex.beat_krool:
+                        has_krool = True
                 if task_condition in wincon_items.keys():
                     task_count = getattr(self, f"task_{task_index}_count")
                     setattr(self, f"task_{task_index}_count", min(task_count, wincon_items[task_condition].absolute_max))
+            self.required_task_count = max(1, min(self.required_task_count, max_required_tasks))
+            if has_krool:
+                self.win_condition_spawns_ship = False
+        else:
+            internal_tasks = {WinConditionComplex.krools_challenge: 4, WinConditionComplex.get_keys_3_and_8: 2}
+            if self.win_condition_item in internal_tasks:
+                self.required_task_count = internal_tasks[self.win_condition_item]
 
         # Initial Switch Level Placement - Will be corrected if level order rando is on during the fill process. Disable it for vanilla
         if self.level_randomization == LevelRandomization.vanilla:

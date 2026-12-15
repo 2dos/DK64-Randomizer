@@ -666,9 +666,7 @@ def patching_response(fill_result_or_spoiler, settings=None, rom=None):
             "index": WinConROM.custom_item,
             "item": ReqItems.Blueprint,
         },
-        WinConditionComplex.req_cb: {
-            "index": WinConROM.reqitem_cb
-        },
+        WinConditionComplex.req_cb: {"index": WinConROM.reqitem_cb},
         WinConditionComplex.req_companycoins: {
             "index": WinConROM.custom_item,
             "item": ReqItems.CompanyCoin,
@@ -867,6 +865,9 @@ def patching_response(fill_result_or_spoiler, settings=None, rom=None):
         ROM_COPY.seek(sav + 0x1B0)
         byte_data, password = encPass(spoiler)
         ROM_COPY.writeMultipleBytes(byte_data, 4)
+
+    ROM_COPY.seek(sav + 0x02F)
+    ROM_COPY.writeMultipleBytes(spoiler.settings.required_task_count, 1)
 
     # Set K. Rool ship spawn method
     ROM_COPY.seek(sav + 0x1B6)

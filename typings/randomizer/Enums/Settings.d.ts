@@ -1064,6 +1064,7 @@ export enum SettingsStringEnum {
     arcade_minigame_pool_selected = 336,
     jetpac_minigame_pool_selected = 337,
     misc_movement_changes = 338,
+    required_task_count = 339,
 }
 
 export enum SettingsStringDataType {
@@ -1414,6 +1415,7 @@ export const SettingsStringTypeMap = {
     SettingsStringEnum.cb_medal_behavior_new: CBRequirement,
     SettingsStringEnum.random_starting_region_new: RandomStartingRegion,
     SettingsStringEnum.win_condition_count: SettingsStringDataType.u8,
+    SettingsStringEnum.required_task_count: SettingsStringDataType.u8,
     SettingsStringEnum.lives: SettingsStringDataType.u16,
     SettingsStringEnum.task_1_count: SettingsStringDataType.u8,
     SettingsStringEnum.task_2_count: SettingsStringDataType.u8,
@@ -1678,6 +1680,7 @@ export const SettingsStringIntRangeMap = {
     SettingsStringEnum.hint_door_item_count: {'max': 3500, 'min': 0},
     SettingsStringEnum.pause_hints_lockout_timer: {'max': 255, 'min': 0},
     SettingsStringEnum.win_condition_count: {'max': 255, 'min': 0},
+    SettingsStringEnum.required_task_count: {'max': 255, 'min': 0},
     SettingsStringEnum.lives: {'max': 65535, 'min': 1},
     SettingsStringEnum.task_1_count: {'max': 255, 'min': 0},
     SettingsStringEnum.task_2_count: {'max': 255, 'min': 0},

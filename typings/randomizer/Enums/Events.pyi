@@ -216,3 +216,5 @@ class Events(IntEnum):
     JetpacCheck = 213
     BHDMCheck = 214
     RarewareGBCheck = 215
+    SpiderBossCheck = 216
+    BeanstalkGrown = 217

@@ -505,18 +505,12 @@ def getNumberImage(number: int, ROM_COPY: Union[LocalROM, ROM]):
 
 def numberToImage(number: int, dim: Tuple[int, int], ROM_COPY: Union[LocalROM, ROM]):
     """Convert multi-digit number to image."""
-    digits = 1
-    if number < 10:
-        digits = 1
-    elif number < 100:
-        digits = 2
-    else:
-        digits = 3
-    current = number
+    digits = len(str(abs(int(number))))
+    current = int(number)
     nums = []
     total_width = 0
     max_height = 0
-    sep_dist = 1
+    sep_dist = -2 if digits > 3 else 1
     for _ in range(digits):
         base = getNumberImage(current % 10, ROM_COPY)
         bbox = base.getbbox()

@@ -29,7 +29,7 @@
                                                 aria-label="Task {{ i + 1 }} Condition"
                                                 data-toggle="tooltip"
                                                 title="Alter the condition required to show the credits.">
-                                            {{ task_list(True) }}
+                                            {{ task_list(1, "task_") }}
                                         </select>
                                         <input min="0"
                                                 max="255"
@@ -46,6 +46,22 @@
                                 </div>
                             </div>
                         {% endfor %}
+                    </div>
+                    <!-- Required Task Count -->
+                    <div>
+                        <p class="select-title">Required Task Count</p>
+                        <input name="required_task_count"
+                                id="required_task_count"
+                                type="number"
+                                display_name="Required Task Count"
+                                class="form-control me-2"
+                                aria-label="Required Task Count"
+                                data-toggle="tooltip"
+                                title="The amount of tasks you will be required to complete"
+                                min="1"
+                                max="8"
+                                value="1"
+                        />
                     </div>
                 </div>
             </div>

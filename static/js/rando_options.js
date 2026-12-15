@@ -1694,6 +1694,14 @@ function update_win_con_num_access() {
     "rareware_gb_check",
     "tasks",
     "inactive",
+    "kill_the_rabbit_no_elmer",
+    "spider_boss",
+    "giant_kosha",
+    "beanstalk",
+    "shut_down_blast_o_matic",
+    "jamboree_easy",
+    "jamboree_medium",
+    "jamboree_hard",
   ];
   const KROOL_WIN_CONS = [
     "easy_random",

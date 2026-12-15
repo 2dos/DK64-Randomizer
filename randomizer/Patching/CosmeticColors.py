@@ -715,6 +715,7 @@ def showWinConditionInternal(ROM_COPY: LocalROM, win_condition: WinConditionComp
         WinConditionComplex.beanstalk: "base-hack/assets/displays/beanstalk.png",
         WinConditionComplex.shut_down_blast_o_matic: "base-hack/assets/displays/blast_o_matic.png",
     }
+    output_image = None
 
     if win_condition in static_file_assets:
         img_bytes = js.getFile(static_file_assets[win_condition])
@@ -767,7 +768,6 @@ def showWinConditionInternal(ROM_COPY: LocalROM, win_condition: WinConditionComp
         output_image.paste(num_im, (6, 6), num_im)
 
     else:
-        # 4. Standard WinConData mapped values
         win_con_data = {
             WinConditionComplex.req_bp: WinConData(25, 0x1593, TextureFormat.RGBA5551, 48, 42, True, 40),
             WinConditionComplex.req_medal: WinConData(25, 0x156C, TextureFormat.RGBA5551, 44, 44, True, 40),
@@ -814,7 +814,8 @@ def showWinConditionInternal(ROM_COPY: LocalROM, win_condition: WinConditionComp
         num_im = numberToImage(count, (20, 20), ROM_COPY)
         output_image.paste(num_im, (6, 6), num_im)
 
-    # 5. Final render execution
+    print("Found task: ", win_condition.name, output_image is not None, file_index)
+
     if output_image:
         writeWinConImage(output_image, ROM_COPY, file_index)
 
@@ -833,7 +834,8 @@ def showWinCondition(settings: Settings, ROM_COPY: LocalROM):
 
     global_count = settings.win_condition_count
     if win_con == WinConditionComplex.tasks:
-        global_count = 0
+        global_count = settings.required_task_count
+        counter = 0
         task_segments = [
             {"type": settings.task_1_condition, "count": settings.task_1_count},
             {"type": settings.task_2_condition, "count": settings.task_2_count},
@@ -847,7 +849,7 @@ def showWinCondition(settings: Settings, ROM_COPY: LocalROM):
         for task in task_segments:
             if task["type"] == WinConditionComplex.inactive:
                 continue
-            showWinConditionInternal(ROM_COPY, task["type"], task["count"], 196 + global_count)
-            global_count += 1
+            showWinConditionInternal(ROM_COPY, task["type"], task["count"], 196 + counter)
+            counter += 1
 
     showWinConditionInternal(ROM_COPY, win_con, global_count, 195)
