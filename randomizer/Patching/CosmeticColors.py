@@ -704,6 +704,7 @@ def showWinConditionInternal(ROM_COPY: LocalROM, win_condition: WinConditionComp
     """Write an image file with the win condition."""
     static_file_assets = {
         WinConditionComplex.get_key8: "base-hack/assets/displays/key8.png",
+        WinConditionComplex.get_keys_3_and_8: "base-hack/assets/displays/key_3_8.png",
         WinConditionComplex.req_bean: "base-hack/assets/arcade_jetpac/arcade/bean.png",
         WinConditionComplex.kill_the_rabbit: "base-hack/assets/displays/kill_the_rabbit.png",
         WinConditionComplex.kill_the_rabbit_no_elmer: "base-hack/assets/displays/kill_the_rabbit.png",
