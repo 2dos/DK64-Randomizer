@@ -174,6 +174,18 @@ def _convert_to_cumulative_prices(
     return cumulative_prices
 
 
+def get_available_coins(spoiler: Spoiler, options: DK64Options) -> list[int]:
+    """Coins each kong can collect which is their coins plus 5 per Rainbow Coin."""
+    from randomizer.Enums.Collectibles import Collectibles
+
+    coins = [0] * 5
+    for collectibles in spoiler.CollectibleRegions.values():
+        for collectible in collectibles:
+            if collectible.type == Collectibles.coin and collectible.kong < 5:
+                coins[collectible.kong] += collectible.amount
+    return [c + 5 * 16 for c in coins]
+
+
 def generate_prices(spoiler: Spoiler, options: DK64Options, random: Random) -> None:
     """Generate custom shop prices for Archipelago."""
     # Get price distribution parameters (matches standalone)
@@ -214,6 +226,13 @@ def generate_prices(spoiler: Spoiler, options: DK64Options, random: Random) -> N
 
         for location_id in excluded_shop_locations:
             cumulative_prices[location_id] = 0
+
+        available_coins = get_available_coins(spoiler, options)
+        for location_id in shop_locations:
+            kong = spoiler.LocationList[location_id].kong
+            # Shared shops are checked against the starting kong's coins, so use the poorest kong
+            limit = min(available_coins) if kong == Kongs.any else available_coins[kong]
+            cumulative_prices[location_id] = min(cumulative_prices[location_id], limit)
 
         spoiler.settings.prices = cumulative_prices
     else:
