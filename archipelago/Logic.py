@@ -2020,13 +2020,10 @@ class LogicVarHolder:
                 {"type": self.settings.task_7_condition, "count": self.settings.task_7_count},
                 {"type": self.settings.task_8_condition, "count": self.settings.task_8_count},
             ]
-            met_tasks = 0
             for task in task_segments:
                 if task["type"] == WinConditionComplex.inactive:
                     continue
-                if self.WinConditionSegmentMet(task["type"], task["count"]):
-                    met_tasks += 1
-            main_condition = met_tasks >= self.settings.required_task_count
+                main_condition = main_condition and self.WinConditionSegmentMet(task["type"], task["count"])
         else:
             main_condition = self.WinConditionSegmentMet(condition, self.settings.win_condition_count)
         return main_condition

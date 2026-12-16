@@ -728,12 +728,26 @@ class Settings:
         # self.random_enemy_colors = RandomModels.off  # Deprecated
         self.random_kong_colors = False
         self.random_colors_selected = []
+        self.random_sfx_selected = []
         self.bother_klaptrap_model = Model.KlaptrapGreen
         self.beetle_model = Model.Beetle
         self.rabbit_model = Model.Rabbit
         self.panic_fairy_model = Model.BananaFairy
         self.menu_kong = Kongs.donkey
         self.boot_sfx = 0x23C
+        self.voice_sfx_data_randomized = False
+        self.voice_sfx_data = {
+            "get_out": 0x1A2,
+            "hurry": 0x142,
+            "well_done": 0x143,
+            "welcome_to_bonus_stage": 0x3BA,
+            "reload": 0x3BC,
+            "in_the_red_corner": 1057,  # In the cutscene files for each intro
+            "and": 1058,
+            "in_the_blue_corner": 1059,
+            "knock_out": 1060,
+            "saved_by_the_bell": 1061,  # In the cutscene files for each sbtb cutscene
+        }
         self.turtle_model = Model.Turtle
         self.panic_klaptrap_model = Model.KlaptrapGreen
         self.seek_klaptrap_model = Model.KlaptrapGreen
@@ -1155,7 +1169,7 @@ class Settings:
             self.prices = RandomizePrices(spoiler, self.random_prices)
             self.original_prices = self.prices.copy()
 
-    def calculateJamboree(self, target: int, modal_rate: float = 0.75):
+    def calculateJamboree(self, target: int, modal_rate: float = 0.75, existing_tasks: list = [], TASK_COUNT: int = 8):
         """Calculate a permutation of tasks to reach a target score."""
 
         class JamboreeInstance:
@@ -1167,7 +1181,7 @@ class Settings:
                     if max_item == 0:
                         this.score_per_item = 1
                     else:
-                        this.score_per_item = int(3500 / max_item)
+                        this.score_per_item = int(2000 / max_item)
                 else:
                     this.score_per_item = score_per_item
                 this.max_item = max_item
@@ -1223,13 +1237,14 @@ class Settings:
             WinConditionComplex.beanstalk: JamboreeInstance(85),
             WinConditionComplex.shut_down_blast_o_matic: JamboreeInstance(500),
         }
-        TASK_COUNT = 8
         VARIANCE_THRESHOLD = 100
         while True:
-            target_remaining = target
+            target_remaining = target * TASK_COUNT
             tasks = []
             for win_con, data in jamboree_data.items():
                 data.reset()
+                if win_con in existing_tasks or (win_con == WinConditionComplex.kill_the_rabbit_no_elmer and WinConditionComplex.kill_the_rabbit in existing_tasks):
+                    data.picked = True
             while target_remaining > VARIANCE_THRESHOLD and len(tasks) < TASK_COUNT:
                 options = []
                 # Get all valid options at this point
@@ -1270,10 +1285,15 @@ class Settings:
                             "count": int(win_con_data.picked_count),
                         }
                     )
-                    target_remaining -= (win_con_data.picked_count * win_con_data.score_per_item)
-                    if target_remaining == 0 and len(tasks) <= TASK_COUNT:
-                        [print(x["win_con"].name, x["count"]) for x in tasks]
-                        return tasks
+                    target_remaining -= win_con_data.picked_count * win_con_data.score_per_item
+                    if abs(target_remaining) < VARIANCE_THRESHOLD:
+                        if len(tasks) == TASK_COUNT:
+                            # Valid
+                            [print(x["win_con"].name, x["count"]) for x in tasks]
+                            return tasks
+                        else:
+                            # Invalid - something has gone wrong, retry
+                            break
 
     def resolve_settings(self):
         """Resolve settings which are not directly set through the UI."""
@@ -2279,9 +2299,9 @@ class Settings:
             WinConditionComplex.hard_random,
         )
         wc_jamboree = {
-            WinConditionComplex.jamboree_easy: (1000, 1, 0.5),
-            WinConditionComplex.jamboree_medium: (2000, 1, 0.6),
-            WinConditionComplex.jamboree_hard: (3000, 0, 0.75),
+            TaskJamboree.easy: (150, 1, 0.5),
+            TaskJamboree.medium: (300, 1, 0.6),
+            TaskJamboree.hard: (450, 0, 0.75),
         }
         self.win_condition_random = self.win_condition_item in random_win_con_settings
         win_con_pool = {}
@@ -2291,24 +2311,7 @@ class Settings:
             wc_info = data.getDifficultyInfo(wc_diff)
             if wc_info is not None:
                 win_con_pool[item] = wc_info.chooseAmount(self.random)
-        if self.win_condition_item in wc_jamboree:
-            jamb_data = wc_jamboree[self.win_condition_item]
-            score_target = jamb_data[0]
-            slack = jamb_data[1]
-            modal_rate = jamb_data[2]
-            tasks_selected = self.calculateJamboree(score_target, modal_rate)
-            self.win_condition_item = WinConditionComplex.tasks
-            self.win_condition_count = len(tasks_selected)
-            self.required_task_count = max(1, len(tasks_selected) - slack)
-            for task_index in range(1, 9):
-                task_condition = WinConditionComplex.inactive
-                task_count = 0
-                if task_index <= len(tasks_selected):
-                    task_condition = tasks_selected[task_index - 1]["win_con"]
-                    task_count = tasks_selected[task_index - 1]["count"]
-                setattr(self, f"task_{task_index}_condition", task_condition)
-                setattr(self, f"task_{task_index}_count", task_count)
-        elif self.win_condition_random:
+        if self.win_condition_random:
             potential_items = list(win_con_pool.keys())
             potential_item_weights = []
             for x in potential_items:
@@ -2324,6 +2327,34 @@ class Settings:
             # Each task has the same cap as the equivalent main win condition
             max_required_tasks = 0
             has_krool = False
+            # Calculate how many random positions we need to fill
+            random_count = 0
+            existing_tasks = set()
+            for task_index in range(1, 9):
+                task_condition = getattr(self, f"task_{task_index}_condition")
+                if task_condition == WinConditionComplex.random:
+                    random_count += 1
+                elif task_condition != WinConditionComplex.inactive:
+                    existing_tasks.add(task_condition)
+            # Fill random spots with a jamboree task
+            jamb_data = wc_jamboree[self.task_jamboree]
+            score_target = jamb_data[0]
+            slack = jamb_data[1]
+            modal_rate = jamb_data[2]
+            tasks_selected = self.calculateJamboree(score_target, modal_rate, list(existing_tasks), random_count)
+            task_counter = 0
+            for task_index in range(1, 9):
+                task_condition = getattr(self, f"task_{task_index}_condition")
+                if task_condition != WinConditionComplex.random:
+                    continue
+                task_condition = WinConditionComplex.inactive
+                task_count = 0
+                if task_counter < len(tasks_selected):
+                    task_condition = tasks_selected[task_counter]["win_con"]
+                    task_count = tasks_selected[task_counter]["count"]
+                setattr(self, f"task_{task_index}_condition", task_condition)
+                setattr(self, f"task_{task_index}_count", task_count)
+                task_counter += 1
             for task_index in range(1, 9):
                 task_condition = getattr(self, f"task_{task_index}_condition")
                 if task_condition != WinConditionComplex.inactive:

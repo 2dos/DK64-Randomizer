@@ -48,20 +48,46 @@
                         {% endfor %}
                     </div>
                     <!-- Required Task Count -->
-                    <div>
-                        <p class="select-title">Required Task Count</p>
-                        <input name="required_task_count"
-                                id="required_task_count"
-                                type="number"
-                                display_name="Required Task Count"
-                                class="form-control me-2"
-                                aria-label="Required Task Count"
-                                data-toggle="tooltip"
-                                title="The amount of tasks you will be required to complete"
-                                min="1"
-                                max="8"
-                                value="1"
-                        />
+                    <hr />
+                    <div class="row row-cols-2">
+                        <div class="col">
+                            <div class="item-select">
+                                <p class="select-title">Required Task Count</p>
+                                <input name="required_task_count"
+                                        id="required_task_count"
+                                        type="number"
+                                        display_name="Required Task Count"
+                                        class="form-control me-2"
+                                        aria-label="Required Task Count"
+                                        data-toggle="tooltip"
+                                        title="The amount of tasks you will be required to complete"
+                                        min="1"
+                                        max="8"
+                                        value="1"
+                                />
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="item-select">
+                                <p class="select-title">Random Task Length</p>
+                                <select name="task_jamboree"
+                                        id="task_jamboree"
+                                        display_name="Random Task Length"
+                                        title="Determines how long the target length of all 'Random' settings will be"
+                                        class="form-select center-div"
+                                        aria-label="Random Task Length">
+                                    <option selected value="easy">
+                                        Short
+                                    </option>
+                                    <option value="medium">
+                                        Medium
+                                    </option>
+                                    <option value="hard">
+                                        Long
+                                    </option>
+                                </select>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>

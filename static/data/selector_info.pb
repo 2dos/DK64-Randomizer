@@ -290,3922 +290,6 @@ AngryAztecÇ&
 Creepy CastleCreepyCastleÇ
 Castle CryptCastleCryptÇ
 IslesIslesä·“
-˘e
-FairyÔe*Ïe
-ﬁ
-
-CreepyCastleÕ
-2 
-
-Y*W
-*
-name" Creepy Castle: Tree Sniping Room
-)
-value CreepyCastle;Tree Sniping Room
-Q*O
-&
-nameCreepy Castle: Near Car Race
-%
-valueCreepyCastle;Near Car Race
-A*?
-
-nameCreepy Castle: Start
-
-valueCreepyCastle;Start
-K*I
-#
-nameCreepy Castle: Above Tree
-"
-valueCreepyCastle;Above Tree
-K*I
-#
-nameCreepy Castle: Above Moat
-"
-valueCreepyCastle;Above Moat
-Y*W
-*
-name" Creepy Castle: Near Library Exit
-)
-value CreepyCastle;Near Library Exit
-[*Y
-+
-name#!Creepy Castle: Above Highest Shop
-*
-value!CreepyCastle;Above Highest Shop
-U*S
-(
-name Creepy Castle: Near Wind Tower
-'
-valueCreepyCastle;Near Wind Tower
-Q*O
-&
-nameCreepy Castle: Ballroom High
-%
-valueCreepyCastle;Ballroom High
-Q*O
-&
-nameCreepy Castle: Lanky Dungeon
-%
-valueCreepyCastle;Lanky Dungeon
-S*Q
-'
-nameCreepy Castle: Donkey Dungeon
-&
-valueCreepyCastle;Donkey Dungeon
-g*e
-1
-name)'Creepy Castle: Above Mausoleum Entrance
-0
-value'%CreepyCastle;Above Mausoleum Entrance
-U*S
-(
-name Creepy Castle: Lower Cave Shop
-'
-valueCreepyCastle;Lower Cave Shop
-_*]
--
-name%#Creepy Castle: Above Crypt Entrance
-,
-value#!CreepyCastle;Above Crypt Entrance
-K*I
-#
-nameCreepy Castle: Wind Tower
-"
-valueCreepyCastle;Wind Tower
-E*C
- 
-nameCreepy Castle: Library
-
-valueCreepyCastle;Library
-ö
-FranticFactoryá2Ñ
-Q*O
-&
-nameFrantic Factory: Number Game
-%
-valueFranticFactory;Number Game
-S*Q
-'
-nameFrantic Factory: Testing Shop
-&
-valueFranticFactory;Testing Shop
-K*I
-#
-nameFrantic Factory: Entrance
-"
-valueFranticFactory;Entrance
-O*M
-%
-nameFrantic Factory: Hatch Pole
-$
-valueFranticFactory;Hatch Pole
-e*c
-0
-name(&Frantic Factory: Lower Production Room
-/
-value&$FranticFactory;Lower Production Room
-g*e
-1
-name)'Frantic Factory: Middle Production Room
-0
-value'%FranticFactory;Middle Production Room
-e*c
-0
-name(&Frantic Factory: Upper Production Room
-/
-value&$FranticFactory;Upper Production Room
-S*Q
-'
-nameFrantic Factory: Storage Room
-&
-valueFranticFactory;Storage Room
-U*S
-(
-name Frantic Factory: Storage Shops
-'
-valueFranticFactory;Storage Shops
-U*S
-(
-name Frantic Factory: Arcade Tunnel
-'
-valueFranticFactory;Arcade Tunnel
-Q*O
-&
-nameFrantic Factory: Arcade Room
-%
-valueFranticFactory;Arcade Room
-]*[
-,
-name$"Frantic Factory: Upper Block Tower
-+
-value" FranticFactory;Upper Block Tower
-c*a
-/
-name'%Frantic Factory: Near Dartboard Boxes
-.
-value%#FranticFactory;Near Dartboard Boxes
-K*I
-#
-nameFrantic Factory: R&D Pole
-"
-valueFranticFactory;R&D Pole
-]*[
-,
-name$"Frantic Factory: Car Race Entryway
-+
-value" FranticFactory;Car Race Entryway
-[*Y
-+
-name#!Frantic Factory: Toy Monster Room
-*
-value!FranticFactory;Toy Monster Room
-W*U
-)
-name!Frantic Factory: Diddy R&D Room
-(
-valueFranticFactory;Diddy R&D Room
-e*c
-0
-name(&Frantic Factory: Chute to Storage Room
-/
-value&$FranticFactory;Chute to Storage Room
-M*K
-$
-nameFrantic Factory: Dark Room
-#
-valueFranticFactory;Dark Room
-S*Q
-'
-nameFrantic Factory: Crusher Room
-&
-valueFranticFactory;Crusher Room
-π
-FungiForest©2¶
-Q*O
-&
-nameFungi Forest: Thornvine Barn
-%
-valueFungiForest;Thornvine Barn
-M*K
-$
-nameFungi Forest: Dark Rafters
-#
-valueFungiForest;Dark Rafters
-W*U
-)
-name!Fungi Forest: Above Blue Tunnel
-(
-valueFungiForest;Above Blue Tunnel
-S*Q
-'
-nameFungi Forest: Above the Clock
-&
-valueFungiForest;Above the Clock
-Q*O
-&
-nameFungi Forest: Above the Well
-%
-valueFungiForest;Above the Well
-_*]
--
-name%#Fungi Forest: Near Baboon Blast Pad
-,
-value#!FungiForest;Near Baboon Blast Pad
-i*g
-2
-name*(Fungi Forest: Near Battle Arena Platform
-1
-value(&FungiForest;Near Battle Arena Platform
-_*]
--
-name%#Fungi Forest: Top of Giant Mushroom
-,
-value#!FungiForest;Top of Giant Mushroom
-S*Q
-'
-nameFungi Forest: Owl Tree Tunnel
-&
-valueFungiForest;Owl Tree Tunnel
-W*U
-)
-name!Fungi Forest: Above Rabbit Race
-(
-valueFungiForest;Above Rabbit Race
-a*_
-.
-name&$Fungi Forest: Owl Tree Area Clearing
--
-value$"FungiForest;Owl Tree Area Clearing
-I*G
-"
-nameFungi Forest: Above Mill
-!
-valueFungiForest;Above Mill
-K*I
-#
-nameFungi Forest: Barn Alcove
-"
-valueFungiForest;Barn Alcove
-m*k
-4
-name,*Fungi Forest: Above path to Thornvine Barn
-3
-value*(FungiForest;Above path to Thornvine Barn
-C*A
-
-nameFungi Forest: Anthill
-
-valueFungiForest;Anthill
-I*G
-"
-nameFungi Forest: Winch Room
-!
-valueFungiForest;Winch Room
-S*Q
-'
-nameFungi Forest: Front Mill Room
-&
-valueFungiForest;Front Mill Room
-o*m
-5
-name-+Fungi Forest: Giant Mushroom Interior (Low)
-4
-value+)FungiForest;Giant Mushroom Interior (Low)
-q*o
-6
-name.,Fungi Forest: Giant Mushroom Interior (High)
-5
-value,*FungiForest;Giant Mushroom Interior (High)
-I*G
-"
-nameFungi Forest: Mill Attic
-!
-valueFungiForest;Mill Attic
-Q*O
-&
-nameFungi Forest: Back Mill Room
-%
-valueFungiForest;Back Mill Room
-U*S
-(
-name Fungi Forest: Spider Boss Room
-'
-valueFungiForest;Spider Boss Room
-æ
-GloomyGalleon¨2©
-U*S
-(
-name Gloomy Galleon: In Punch Chest
-'
-valueGloomyGalleon;In Punch Chest
-g*e
-1
-name)'Gloomy Galleon: Inside Tiny 5-Door Ship
-0
-value'%GloomyGalleon;Inside Tiny 5-Door Ship
-Y*W
-*
-name" Gloomy Galleon: Tiny Slam Switch
-)
-value GloomyGalleon;Tiny Slam Switch
-_*]
--
-name%#Gloomy Galleon: Tunnel Intersection
-,
-value#!GloomyGalleon;Tunnel Intersection
-O*M
-%
-nameGloomy Galleon: Cavern Mast
-$
-valueGloomyGalleon;Cavern Mast
-Y*W
-*
-name" Gloomy Galleon: Tunnel to Chests
-)
-value GloomyGalleon;Tunnel to Chests
-g*e
-1
-name)'Gloomy Galleon: Towards the 2-Door Ship
-0
-value'%GloomyGalleon;Towards the 2-Door Ship
-c*a
-/
-name'%Gloomy Galleon: Towards the Seal Race
-.
-value%#GloomyGalleon;Towards the Seal Race
-S*Q
-'
-nameGloomy Galleon: Around Cactus
-&
-valueGloomyGalleon;Around Cactus
-[*Y
-+
-name#!Gloomy Galleon: Around Lighthouse
-*
-value!GloomyGalleon;Around Lighthouse
-Q*O
-&
-nameGloomy Galleon: Seasick Ship
-%
-valueGloomyGalleon;Seasick Ship
-[*Y
-+
-name#!Gloomy Galleon: Top of Lighthouse
-*
-value!GloomyGalleon;Top of Lighthouse
-U*S
-(
-name Gloomy Galleon: Mermaid Window
-'
-valueGloomyGalleon;Mermaid Window
-_*]
--
-name%#Gloomy Galleon: Lanky's 5-Door Ship
-,
-value#!GloomyGalleon;Lanky's 5-Door Ship
-]*[
-,
-name$"Gloomy Galleon: Tiny's 2-Door Ship
-+
-value" GloomyGalleon;Tiny's 2-Door Ship
-K*I
-#
-nameGloomy Galleon: Submarine
-"
-valueGloomyGalleon;Submarine
-k*i
-3
-name+)Gloomy Galleon: Inside the Treasure Chest
-2
-value)'GloomyGalleon;Inside the Treasure Chest
-ﬂ
-DKIsles”2–
-G*E
-"
-nameD.K. Isles: Small Island
-
-valueDKIsles;Small Island
-M*K
-%
-nameD.K. Isles: Upper Krem Isle
-"
-valueDKIsles;Upper Krem Isle
-I*G
-#
-nameD.K. Isles: Factory Lobby
- 
-valueDKIsles;Factory Lobby
-E*C
-!
-nameD.K. Isles: Fungi Lobby
-
-valueDKIsles;Fungi Lobby
-C*A
- 
-nameD.K. Isles: Aztec Roof
-
-valueDKIsles;Aztec Roof
-Y*W
-+
-name#!D.K. Isles: Behind Fungi Building
-(
-valueDKIsles;Behind Fungi Building
-a*_
-/
-name'%D.K. Isles: Above Banana Fairy Island
-,
-value#!DKIsles;Above Banana Fairy Island
-M*K
-%
-nameD.K. Isles: Lower Krem Isle
-"
-valueDKIsles;Lower Krem Isle
-O*M
-&
-nameD.K. Isles: Above the Prison
-#
-valueDKIsles;Above the Prison
-Y*W
-+
-name#!D.K. Isles: Near Lobby 3 Entrance
-(
-valueDKIsles;Near Lobby 3 Entrance
-_*]
-.
-name&$D.K. Isles: Inside Banana Fairy Isle
-+
-value" DKIsles;Inside Banana Fairy Isle
-E*C
-!
-nameD.K. Isles: Aztec Lobby
-
-valueDKIsles;Aztec Lobby
-G*E
-"
-nameD.K. Isles: Castle Lobby
-
-valueDKIsles;Castle Lobby
-E*C
-!
-nameD.K. Isles: Caves Lobby
-
-valueDKIsles;Caves Lobby
-G*E
-"
-nameD.K. Isles: Snide's Room
-
-valueDKIsles;Snide's Room
-a*_
-/
-name'%D.K. Isles: Training Grounds Entrance
-,
-value#!DKIsles;Training Grounds Entrance
-o*m
-6
-name.,D.K. Isles: Training Grounds Hidden Mountain
-3
-value*(DKIsles;Training Grounds Hidden Mountain
-Q*O
-'
-nameD.K. Isles: Treehouse Windows
-$
-valueDKIsles;Treehouse Windows
-µ
-CrystalCaves§2°
-]*[
-,
-name$"Crystal Caves: Diddy Candles Cabin
-+
-value" CrystalCaves;Diddy Candles Cabin
-K*I
-#
-nameCrystal Caves: Tiny Igloo
-"
-valueCrystalCaves;Tiny Igloo
-M*K
-$
-nameCrystal Caves: Level Start
-#
-valueCrystalCaves;Level Start
-Y*W
-*
-name" Crystal Caves: Gorilla Gone Cave
-)
-value CrystalCaves;Gorilla Gone Cave
-W*U
-)
-name!Crystal Caves: Above Ice Castle
-(
-valueCrystalCaves;Above Ice Castle
-[*Y
-+
-name#!Crystal Caves: Near Small Boulder
-*
-value!CrystalCaves;Near Small Boulder
-Y*W
-*
-name" Crystal Caves: Bananaport Pillar
-)
-value CrystalCaves;Bananaport Pillar
-[*Y
-+
-name#!Crystal Caves: Giant Boulder Cave
-*
-value!CrystalCaves;Giant Boulder Cave
-U*S
-(
-name Crystal Caves: Mini Bonus Cave
-'
-valueCrystalCaves;Mini Bonus Cave
-M*K
-$
-nameCrystal Caves: Above Igloo
-#
-valueCrystalCaves;Above Igloo
-_*]
--
-name%#Crystal Caves: Near Bonus Waterfall
-,
-value#!CrystalCaves;Near Bonus Waterfall
-U*S
-(
-name Crystal Caves: Monkeyport Cave
-'
-valueCrystalCaves;Monkeyport Cave
-U*S
-(
-name Crystal Caves: Near the Cabins
-'
-valueCrystalCaves;Near the Cabins
-W*U
-)
-name!Crystal Caves: Near Lanky Cabin
-(
-valueCrystalCaves;Near Lanky Cabin
-c*a
-/
-name'%Crystal Caves: Under Waterfall Bridge
-.
-value%#CrystalCaves;Under Waterfall Bridge
-W*U
-)
-name!Crystal Caves: Tomato Game Room
-(
-valueCrystalCaves;Tomato Game Room
-O*M
-%
-nameCrystal Caves: Chunky Igloo
-$
-valueCrystalCaves;Chunky Igloo
-M*K
-$
-nameCrystal Caves: Diddy Igloo
-#
-valueCrystalCaves;Diddy Igloo
-O*M
-%
-nameCrystal Caves: Donkey Igloo
-$
-valueCrystalCaves;Donkey Igloo
-M*K
-$
-nameCrystal Caves: Lanky Cabin
-#
-valueCrystalCaves;Lanky Cabin
-O*M
-%
-nameCrystal Caves: Chunky Cabin
-$
-valueCrystalCaves;Chunky Cabin
-ª
-HideoutHelm´2®
-Q*O
-&
-nameHideout Helm: Key 8 Room (1)
-%
-valueHideoutHelm;Key 8 Room (1)
-Q*O
-&
-nameHideout Helm: Key 8 Room (2)
-%
-valueHideoutHelm;Key 8 Room (2)
-_*]
--
-name%#Hideout Helm: Pineapple Switch Room
-,
-value#!HideoutHelm;Pineapple Switch Room
-e*c
-0
-name(&Hideout Helm: Under Chunky Room Stairs
-/
-value&$HideoutHelm;Under Chunky Room Stairs
-c*a
-/
-name'%Hideout Helm: Above the Blast-o-Matic
-.
-value%#HideoutHelm;Above the Blast-o-Matic
-S*Q
-'
-nameHideout Helm: Navigation Room
-&
-valueHideoutHelm;Navigation Room
-·
-
-
-AngryAztec“
-2œ
-
-W*U
-)
-name!Angry Aztec: Tiny 5-Door Temple
-(
-valueAngryAztec;Tiny 5-Door Temple
-K*I
-#
-nameAngry Aztec: Llama Temple
-"
-valueAngryAztec;Llama Temple
-E*C
- 
-nameAngry Aztec: Vase Room
-
-valueAngryAztec;Vase Room
-=*;
-
-nameAngry Aztec: Oasis
-
-valueAngryAztec;Oasis
-W*U
-)
-name!Angry Aztec: Behind Tiny Temple
-(
-valueAngryAztec;Behind Tiny Temple
-Q*O
-&
-nameAngry Aztec: Near Snake Road
-%
-valueAngryAztec;Near Snake Road
-G*E
-!
-nameAngry Aztec: Hunky Cage
- 
-valueAngryAztec;Hunky Cage
-K*I
-#
-nameAngry Aztec: Around Totem
-"
-valueAngryAztec;Around Totem
-G*E
-!
-nameAngry Aztec: Gong Tower
- 
-valueAngryAztec;Gong Tower
-G*E
-!
-nameAngry Aztec: Donkey 5DT
- 
-valueAngryAztec;Donkey 5DT
-G*E
-!
-nameAngry Aztec: Chunky 5DT
- 
-valueAngryAztec;Chunky 5DT
-E*C
- 
-nameAngry Aztec: Diddy 5DT
-
-valueAngryAztec;Diddy 5DT
-E*C
- 
-nameAngry Aztec: Lanky 5DT
-
-valueAngryAztec;Lanky 5DT
-]*[
-,
-name$"Angry Aztec: Start of Llama Temple
-+
-value" AngryAztec;Start of Llama Temple
-W*U
-)
-name!Angry Aztec: Matching Game Room
-(
-valueAngryAztec;Matching Game Room
-U*S
-(
-name Angry Aztec: Tiny Temple Start
-'
-valueAngryAztec;Tiny Temple Start
-g*e
-1
-name)'Angry Aztec: Tiny Temple Kong Cage Room
-0
-value'%AngryAztec;Tiny Temple Kong Cage Room
-≤
-JungleJapes¢2ü
-S*Q
-'
-nameJungle Japes: Rambi Door Pool
-&
-valueJungleJapes;Rambi Door Pool
-O*M
-%
-nameJungle Japes: Painting Room
-$
-valueJungleJapes;Painting Room
-Q*O
-&
-nameJungle Japes: Near Kong Cage
-%
-valueJungleJapes;Near Kong Cage
-O*M
-%
-nameJungle Japes: Near Mountain
-$
-valueJungleJapes;Near Mountain
-i*g
-2
-name*(Jungle Japes: Above Underground Entrance
-1
-value(&JungleJapes;Above Underground Entrance
-G*E
-!
-nameJungle Japes: Hive Area
- 
-valueJungleJapes;Hive Area
-I*G
-"
-nameJungle Japes: Storm Area
-!
-valueJungleJapes;Storm Area
-K*I
-#
-nameJungle Japes: Inside Hive
-"
-valueJungleJapes;Inside Hive
-[*Y
-+
-name#!Jungle Japes: Underground Pathway
-*
-value!JungleJapes;Underground Pathway
-_*]
--
-name%#Jungle Japes: Underground Vine Area
-,
-value#!JungleJapes;Underground Vine Area
-I*G
-"
-nameJungle Japes: Mine Entry
-!
-valueJungleJapes;Mine Entry
-⁄√
-KasplatÕ√*…√
-˛5
-CreepyCastleÌ5*Í5
-Ò	
-chunkyÊ	2„	
-c*a
-.
-name&$Castle Kasplat: Behind the Mausoleum
-/
-value&$Castle Kasplat: Behind the Mausoleum
-W*U
-(
-name Castle Kasplat: Dungeon Center
-)
-value Castle Kasplat: Dungeon Center
-g*e
-0
-name(&Castle Kasplat: Lowest Back Small Tree
-1
-value(&Castle Kasplat: Lowest Back Small Tree
-K*I
-"
-nameCastle Kasplat: Ballroom
-#
-valueCastle Kasplat: Ballroom
-M*K
-#
-nameCastle Kasplat: Top Level
-$
-valueCastle Kasplat: Top Level
-]*[
-+
-name#!Castle Kasplat: Lower Cave Center
-,
-value#!Castle Kasplat: Lower Cave Center
-o*m
-4
-name,*Castle Kasplat: Near Rocketbarrel Overhang
-5
-value,*Castle Kasplat: Near Rocketbarrel Overhang
-_*]
-,
-name$"Castle Kasplat: On a lone platform
--
-value$"Castle Kasplat: On a lone platform
-c*a
-.
-name&$Castle Kasplat: Near Upper Cave Shop
-/
-value&$Castle Kasplat: Near Upper Cave Shop
-[*Y
-*
-name" Castle Kasplat: Sewers Near Tree
-+
-value" Castle Kasplat: Sewers Near Tree
-[*Y
-*
-name" Castle Kasplat: Near Middle Shop
-+
-value" Castle Kasplat: Near Middle Shop
-i*g
-1
-name)'Castle Kasplat: Rocketbarrel Battlement
-2
-value)'Castle Kasplat: Rocketbarrel Battlement
-c*a
-.
-name&$Castle Kasplat: Caged in the Dungeon
-/
-value&$Castle Kasplat: Caged in the Dungeon
-«
-
-diddyΩ
-2∫
-
-c*a
-.
-name&$Castle Kasplat: Behind the Mausoleum
-/
-value&$Castle Kasplat: Behind the Mausoleum
-W*U
-(
-name Castle Kasplat: Dungeon Center
-)
-value Castle Kasplat: Dungeon Center
-g*e
-0
-name(&Castle Kasplat: Lowest Back Small Tree
-1
-value(&Castle Kasplat: Lowest Back Small Tree
-K*I
-"
-nameCastle Kasplat: Ballroom
-#
-valueCastle Kasplat: Ballroom
-M*K
-#
-nameCastle Kasplat: Top Level
-$
-valueCastle Kasplat: Top Level
-]*[
-+
-name#!Castle Kasplat: Lower Cave Center
-,
-value#!Castle Kasplat: Lower Cave Center
-o*m
-4
-name,*Castle Kasplat: Near Rocketbarrel Overhang
-5
-value,*Castle Kasplat: Near Rocketbarrel Overhang
-_*]
-,
-name$"Castle Kasplat: On a lone platform
--
-value$"Castle Kasplat: On a lone platform
-c*a
-.
-name&$Castle Kasplat: Near Upper Cave Shop
-/
-value&$Castle Kasplat: Near Upper Cave Shop
-[*Y
-*
-name" Castle Kasplat: Sewers Near Tree
-+
-value" Castle Kasplat: Sewers Near Tree
-[*Y
-*
-name" Castle Kasplat: Near Middle Shop
-+
-value" Castle Kasplat: Near Middle Shop
-i*g
-1
-name)'Castle Kasplat: Rocketbarrel Battlement
-2
-value)'Castle Kasplat: Rocketbarrel Battlement
-c*a
-.
-name&$Castle Kasplat: Caged in the Dungeon
-/
-value&$Castle Kasplat: Caged in the Dungeon
-U*S
-'
-nameCastle Kasplat: In the Clouds
-(
-valueCastle Kasplat: In the Clouds
-¡
-
-lanky∑
-2¥
-
-c*a
-.
-name&$Castle Kasplat: Behind the Mausoleum
-/
-value&$Castle Kasplat: Behind the Mausoleum
-W*U
-(
-name Castle Kasplat: Dungeon Center
-)
-value Castle Kasplat: Dungeon Center
-g*e
-0
-name(&Castle Kasplat: Lowest Back Small Tree
-1
-value(&Castle Kasplat: Lowest Back Small Tree
-K*I
-"
-nameCastle Kasplat: Ballroom
-#
-valueCastle Kasplat: Ballroom
-M*K
-#
-nameCastle Kasplat: Top Level
-$
-valueCastle Kasplat: Top Level
-]*[
-+
-name#!Castle Kasplat: Lower Cave Center
-,
-value#!Castle Kasplat: Lower Cave Center
-o*m
-4
-name,*Castle Kasplat: Near Rocketbarrel Overhang
-5
-value,*Castle Kasplat: Near Rocketbarrel Overhang
-_*]
-,
-name$"Castle Kasplat: On a lone platform
--
-value$"Castle Kasplat: On a lone platform
-c*a
-.
-name&$Castle Kasplat: Near Upper Cave Shop
-/
-value&$Castle Kasplat: Near Upper Cave Shop
-[*Y
-*
-name" Castle Kasplat: Sewers Near Tree
-+
-value" Castle Kasplat: Sewers Near Tree
-[*Y
-*
-name" Castle Kasplat: Near Middle Shop
-+
-value" Castle Kasplat: Near Middle Shop
-i*g
-1
-name)'Castle Kasplat: Rocketbarrel Battlement
-2
-value)'Castle Kasplat: Rocketbarrel Battlement
-O*M
-$
-nameCastle Kasplat: Greenhouse
-%
-valueCastle Kasplat: Greenhouse
-c*a
-.
-name&$Castle Kasplat: Caged in the Dungeon
-/
-value&$Castle Kasplat: Caged in the Dungeon
-‡
-
-tiny◊
-2‘
-
-c*a
-.
-name&$Castle Kasplat: Behind the Mausoleum
-/
-value&$Castle Kasplat: Behind the Mausoleum
-W*U
-(
-name Castle Kasplat: Dungeon Center
-)
-value Castle Kasplat: Dungeon Center
-g*e
-0
-name(&Castle Kasplat: Lowest Back Small Tree
-1
-value(&Castle Kasplat: Lowest Back Small Tree
-K*I
-"
-nameCastle Kasplat: Ballroom
-#
-valueCastle Kasplat: Ballroom
-M*K
-#
-nameCastle Kasplat: Top Level
-$
-valueCastle Kasplat: Top Level
-]*[
-+
-name#!Castle Kasplat: Lower Cave Center
-,
-value#!Castle Kasplat: Lower Cave Center
-o*m
-4
-name,*Castle Kasplat: Near Rocketbarrel Overhang
-5
-value,*Castle Kasplat: Near Rocketbarrel Overhang
-_*]
-,
-name$"Castle Kasplat: On a lone platform
--
-value$"Castle Kasplat: On a lone platform
-c*a
-.
-name&$Castle Kasplat: Near Upper Cave Shop
-/
-value&$Castle Kasplat: Near Upper Cave Shop
-[*Y
-*
-name" Castle Kasplat: Sewers Near Tree
-+
-value" Castle Kasplat: Sewers Near Tree
-[*Y
-*
-name" Castle Kasplat: Near Middle Shop
-+
-value" Castle Kasplat: Near Middle Shop
-i*g
-1
-name)'Castle Kasplat: Rocketbarrel Battlement
-2
-value)'Castle Kasplat: Rocketbarrel Battlement
-o*m
-4
-name,*Castle Kasplat: Museum Mysterious Pedestal
-5
-value,*Castle Kasplat: Museum Mysterious Pedestal
-c*a
-.
-name&$Castle Kasplat: Caged in the Dungeon
-/
-value&$Castle Kasplat: Caged in the Dungeon
-Ç
-donkey˜2Ù
-c*a
-.
-name&$Castle Kasplat: Behind the Mausoleum
-/
-value&$Castle Kasplat: Behind the Mausoleum
-W*U
-(
-name Castle Kasplat: Dungeon Center
-)
-value Castle Kasplat: Dungeon Center
-g*e
-0
-name(&Castle Kasplat: Lowest Back Small Tree
-1
-value(&Castle Kasplat: Lowest Back Small Tree
-K*I
-"
-nameCastle Kasplat: Ballroom
-#
-valueCastle Kasplat: Ballroom
-M*K
-#
-nameCastle Kasplat: Top Level
-$
-valueCastle Kasplat: Top Level
-Y*W
-)
-name!Castle Kasplat: Inside the Tree
-*
-value!Castle Kasplat: Inside the Tree
-]*[
-+
-name#!Castle Kasplat: Lower Cave Center
-,
-value#!Castle Kasplat: Lower Cave Center
-o*m
-4
-name,*Castle Kasplat: Near Rocketbarrel Overhang
-5
-value,*Castle Kasplat: Near Rocketbarrel Overhang
-_*]
-,
-name$"Castle Kasplat: On a lone platform
--
-value$"Castle Kasplat: On a lone platform
-c*a
-.
-name&$Castle Kasplat: Near Upper Cave Shop
-/
-value&$Castle Kasplat: Near Upper Cave Shop
-[*Y
-*
-name" Castle Kasplat: Sewers Near Tree
-+
-value" Castle Kasplat: Sewers Near Tree
-[*Y
-*
-name" Castle Kasplat: Near Middle Shop
-+
-value" Castle Kasplat: Near Middle Shop
-i*g
-1
-name)'Castle Kasplat: Rocketbarrel Battlement
-2
-value)'Castle Kasplat: Rocketbarrel Battlement
-c*a
-.
-name&$Castle Kasplat: Caged in the Dungeon
-/
-value&$Castle Kasplat: Caged in the Dungeon
-i*g
-1
-name)'Castle Kasplat: Entrance to DK Minecart
-2
-value)'Castle Kasplat: Entrance to DK Minecart
-I*G
-!
-nameCastle Kasplat: Library
-"
-valueCastle Kasplat: Library
-Ù1
-FranticFactory·1*ﬁ1
-´	
-chunky†	2ù	
-W*U
-(
-name Factory Kasplat: Starting Area
-)
-value Factory Kasplat: Starting Area
-Y*W
-)
-name!Factory Kasplat: Near Power Hut
-*
-value!Factory Kasplat: Near Power Hut
-_*]
-,
-name$"Factory Kasplat: Hatch Pole Alcove
--
-value$"Factory Kasplat: Hatch Pole Alcove
-O*M
-$
-nameFactory Kasplat: Dark Room
-%
-valueFactory Kasplat: Dark Room
-k*i
-2
-name*(Factory Kasplat: Low Production Platform
-3
-value*(Factory Kasplat: Low Production Platform
-g*e
-0
-name(&Factory Kasplat: Upper Production Pipe
-1
-value(&Factory Kasplat: Upper Production Pipe
-a*_
--
-name%#Factory Kasplat: Base of Production
-.
-value%#Factory Kasplat: Base of Production
-C*A
-
-nameFactory Kasplat: R&D
-
-valueFactory Kasplat: R&D
-Y*W
-)
-name!Factory Kasplat: Pole to Arcade
-*
-value!Factory Kasplat: Pole to Arcade
-S*Q
-&
-nameFactory Kasplat: Block Tower
-'
-valueFactory Kasplat: Block Tower
-[*Y
-*
-name" Factory Kasplat: Window Shopping
-+
-value" Factory Kasplat: Window Shopping
-S*Q
-&
-nameFactory Kasplat: By Car Race
-'
-valueFactory Kasplat: By Car Race
-U*S
-'
-nameFactory Kasplat: Crusher Room
-(
-valueFactory Kasplat: Crusher Room
-™	
-diddy†	2ù	
-W*U
-(
-name Factory Kasplat: Starting Area
-)
-value Factory Kasplat: Starting Area
-Y*W
-)
-name!Factory Kasplat: Near Power Hut
-*
-value!Factory Kasplat: Near Power Hut
-_*]
-,
-name$"Factory Kasplat: Hatch Pole Alcove
--
-value$"Factory Kasplat: Hatch Pole Alcove
-O*M
-$
-nameFactory Kasplat: Dark Room
-%
-valueFactory Kasplat: Dark Room
-k*i
-2
-name*(Factory Kasplat: Low Production Platform
-3
-value*(Factory Kasplat: Low Production Platform
-g*e
-0
-name(&Factory Kasplat: Upper Production Pipe
-1
-value(&Factory Kasplat: Upper Production Pipe
-a*_
--
-name%#Factory Kasplat: Base of Production
-.
-value%#Factory Kasplat: Base of Production
-C*A
-
-nameFactory Kasplat: R&D
-
-valueFactory Kasplat: R&D
-Y*W
-)
-name!Factory Kasplat: Pole to Arcade
-*
-value!Factory Kasplat: Pole to Arcade
-S*Q
-&
-nameFactory Kasplat: Block Tower
-'
-valueFactory Kasplat: Block Tower
-[*Y
-*
-name" Factory Kasplat: Window Shopping
-+
-value" Factory Kasplat: Window Shopping
-S*Q
-&
-nameFactory Kasplat: By Car Race
-'
-valueFactory Kasplat: By Car Race
-U*S
-'
-nameFactory Kasplat: Crusher Room
-(
-valueFactory Kasplat: Crusher Room
-â
-
-lankyˇ	2¸	
-W*U
-(
-name Factory Kasplat: Starting Area
-)
-value Factory Kasplat: Starting Area
-Y*W
-)
-name!Factory Kasplat: Near Power Hut
-*
-value!Factory Kasplat: Near Power Hut
-_*]
-,
-name$"Factory Kasplat: Hatch Pole Alcove
--
-value$"Factory Kasplat: Hatch Pole Alcove
-O*M
-$
-nameFactory Kasplat: Dark Room
-%
-valueFactory Kasplat: Dark Room
-k*i
-2
-name*(Factory Kasplat: Low Production Platform
-3
-value*(Factory Kasplat: Low Production Platform
-g*e
-0
-name(&Factory Kasplat: Upper Production Pipe
-1
-value(&Factory Kasplat: Upper Production Pipe
-a*_
--
-name%#Factory Kasplat: Base of Production
-.
-value%#Factory Kasplat: Base of Production
-C*A
-
-nameFactory Kasplat: R&D
-
-valueFactory Kasplat: R&D
-Y*W
-)
-name!Factory Kasplat: Pole to Arcade
-*
-value!Factory Kasplat: Pole to Arcade
-S*Q
-&
-nameFactory Kasplat: Block Tower
-'
-valueFactory Kasplat: Block Tower
-[*Y
-*
-name" Factory Kasplat: Window Shopping
-+
-value" Factory Kasplat: Window Shopping
-S*Q
-&
-nameFactory Kasplat: By Car Race
-'
-valueFactory Kasplat: By Car Race
-U*S
-'
-nameFactory Kasplat: Crusher Room
-(
-valueFactory Kasplat: Crusher Room
-]*[
-+
-name#!Factory Kasplat: Lanky Piano Game
-,
-value#!Factory Kasplat: Lanky Piano Game
-Ô
-
-tinyÊ
-2„
-
-W*U
-(
-name Factory Kasplat: Starting Area
-)
-value Factory Kasplat: Starting Area
-Y*W
-)
-name!Factory Kasplat: Near Power Hut
-*
-value!Factory Kasplat: Near Power Hut
-_*]
-,
-name$"Factory Kasplat: Hatch Pole Alcove
--
-value$"Factory Kasplat: Hatch Pole Alcove
-O*M
-$
-nameFactory Kasplat: Dark Room
-%
-valueFactory Kasplat: Dark Room
-k*i
-2
-name*(Factory Kasplat: Low Production Platform
-3
-value*(Factory Kasplat: Low Production Platform
-g*e
-0
-name(&Factory Kasplat: Upper Production Pipe
-1
-value(&Factory Kasplat: Upper Production Pipe
-a*_
--
-name%#Factory Kasplat: Base of Production
-.
-value%#Factory Kasplat: Base of Production
-C*A
-
-nameFactory Kasplat: R&D
-
-valueFactory Kasplat: R&D
-Y*W
-)
-name!Factory Kasplat: Pole to Arcade
-*
-value!Factory Kasplat: Pole to Arcade
-S*Q
-&
-nameFactory Kasplat: Block Tower
-'
-valueFactory Kasplat: Block Tower
-[*Y
-*
-name" Factory Kasplat: Window Shopping
-+
-value" Factory Kasplat: Window Shopping
-S*Q
-&
-nameFactory Kasplat: By Car Race
-'
-valueFactory Kasplat: By Car Race
-Y*W
-)
-name!Factory Kasplat: Tiny Dartboard
-*
-value!Factory Kasplat: Tiny Dartboard
-U*S
-'
-nameFactory Kasplat: Crusher Room
-(
-valueFactory Kasplat: Crusher Room
-i*g
-1
-name)'Factory Kasplat: Upper Production Twirl
-2
-value)'Factory Kasplat: Upper Production Twirl
-Ç
-
-donkey˜	2Ù	
-W*U
-(
-name Factory Kasplat: Starting Area
-)
-value Factory Kasplat: Starting Area
-Y*W
-)
-name!Factory Kasplat: Near Power Hut
-*
-value!Factory Kasplat: Near Power Hut
-_*]
-,
-name$"Factory Kasplat: Hatch Pole Alcove
--
-value$"Factory Kasplat: Hatch Pole Alcove
-O*M
-$
-nameFactory Kasplat: Dark Room
-%
-valueFactory Kasplat: Dark Room
-k*i
-2
-name*(Factory Kasplat: Low Production Platform
-3
-value*(Factory Kasplat: Low Production Platform
-g*e
-0
-name(&Factory Kasplat: Upper Production Pipe
-1
-value(&Factory Kasplat: Upper Production Pipe
-a*_
--
-name%#Factory Kasplat: Base of Production
-.
-value%#Factory Kasplat: Base of Production
-C*A
-
-nameFactory Kasplat: R&D
-
-valueFactory Kasplat: R&D
-Y*W
-)
-name!Factory Kasplat: Pole to Arcade
-*
-value!Factory Kasplat: Pole to Arcade
-S*Q
-&
-nameFactory Kasplat: Block Tower
-'
-valueFactory Kasplat: Block Tower
-[*Y
-*
-name" Factory Kasplat: Window Shopping
-+
-value" Factory Kasplat: Window Shopping
-U*S
-'
-nameFactory Kasplat: In Power Hut
-(
-valueFactory Kasplat: In Power Hut
-S*Q
-&
-nameFactory Kasplat: By Car Race
-'
-valueFactory Kasplat: By Car Race
-U*S
-'
-nameFactory Kasplat: Crusher Room
-(
-valueFactory Kasplat: Crusher Room
-˙0
-GloomyGalleonË0*Â0
-È	
-chunkyﬁ	2€	
-c*a
-.
-name&$Galleon Kasplat: Lighthouse Platform
-/
-value&$Galleon Kasplat: Lighthouse Platform
-]*[
-+
-name#!Galleon Kasplat: Diddy Gold Tower
-,
-value#!Galleon Kasplat: Diddy Gold Tower
-_*]
-,
-name$"Galleon Kasplat: Lighthouse Alcove
--
-value$"Galleon Kasplat: Lighthouse Alcove
-]*[
-+
-name#!Galleon Kasplat: Cannon Game Room
-,
-value#!Galleon Kasplat: Cannon Game Room
-Q*O
-%
-nameGalleon Kasplat: Past Vines
-&
-valueGalleon Kasplat: Past Vines
-Y*W
-)
-name!Galleon Kasplat: Musical Cactus
-*
-value!Galleon Kasplat: Musical Cactus
-i*g
-1
-name)'Galleon Kasplat: Punch Wreck Under Shop
-2
-value)'Galleon Kasplat: Punch Wreck Under Shop
-m*k
-3
-name+)Galleon Kasplat: On the Cavern Shop Wreck
-4
-value+)Galleon Kasplat: On the Cavern Shop Wreck
-U*S
-'
-nameGalleon Kasplat: Seasick Ship
-(
-valueGalleon Kasplat: Seasick Ship
-U*S
-'
-nameGalleon Kasplat: Cannon Wreck
-(
-valueGalleon Kasplat: Cannon Wreck
-W*U
-(
-name Galleon Kasplat: Starting Area
-)
-value Galleon Kasplat: Starting Area
-a*_
--
-name%#Galleon Kasplat: Inside Punch Chest
-.
-value%#Galleon Kasplat: Inside Punch Chest
-c*a
-.
-name&$Galleon Kasplat: Also Musical Cactus
-/
-value&$Galleon Kasplat: Also Musical Cactus
-Ó	
-diddy‰	2·	
-c*a
-.
-name&$Galleon Kasplat: Lighthouse Platform
-/
-value&$Galleon Kasplat: Lighthouse Platform
-]*[
-+
-name#!Galleon Kasplat: Diddy Gold Tower
-,
-value#!Galleon Kasplat: Diddy Gold Tower
-_*]
-,
-name$"Galleon Kasplat: Lighthouse Alcove
--
-value$"Galleon Kasplat: Lighthouse Alcove
-]*[
-+
-name#!Galleon Kasplat: Cannon Game Room
-,
-value#!Galleon Kasplat: Cannon Game Room
-Q*O
-%
-nameGalleon Kasplat: Past Vines
-&
-valueGalleon Kasplat: Past Vines
-Y*W
-)
-name!Galleon Kasplat: Musical Cactus
-*
-value!Galleon Kasplat: Musical Cactus
-i*g
-1
-name)'Galleon Kasplat: Punch Wreck Under Shop
-2
-value)'Galleon Kasplat: Punch Wreck Under Shop
-m*k
-3
-name+)Galleon Kasplat: On the Cavern Shop Wreck
-4
-value+)Galleon Kasplat: On the Cavern Shop Wreck
-[*Y
-*
-name" Galleon Kasplat: In the Mechfish
-+
-value" Galleon Kasplat: In the Mechfish
-U*S
-'
-nameGalleon Kasplat: Cannon Wreck
-(
-valueGalleon Kasplat: Cannon Wreck
-W*U
-(
-name Galleon Kasplat: Starting Area
-)
-value Galleon Kasplat: Starting Area
-a*_
--
-name%#Galleon Kasplat: Inside Punch Chest
-.
-value%#Galleon Kasplat: Inside Punch Chest
-c*a
-.
-name&$Galleon Kasplat: Also Musical Cactus
-/
-value&$Galleon Kasplat: Also Musical Cactus
-	
-lankyÊ	2„	
-c*a
-.
-name&$Galleon Kasplat: Lighthouse Platform
-/
-value&$Galleon Kasplat: Lighthouse Platform
-]*[
-+
-name#!Galleon Kasplat: Diddy Gold Tower
-,
-value#!Galleon Kasplat: Diddy Gold Tower
-_*]
-,
-name$"Galleon Kasplat: Lighthouse Alcove
--
-value$"Galleon Kasplat: Lighthouse Alcove
-]*[
-+
-name#!Galleon Kasplat: Cannon Game Room
-,
-value#!Galleon Kasplat: Cannon Game Room
-Q*O
-%
-nameGalleon Kasplat: Past Vines
-&
-valueGalleon Kasplat: Past Vines
-Y*W
-)
-name!Galleon Kasplat: Musical Cactus
-*
-value!Galleon Kasplat: Musical Cactus
-i*g
-1
-name)'Galleon Kasplat: Punch Wreck Under Shop
-2
-value)'Galleon Kasplat: Punch Wreck Under Shop
-m*k
-3
-name+)Galleon Kasplat: On the Cavern Shop Wreck
-4
-value+)Galleon Kasplat: On the Cavern Shop Wreck
-]*[
-+
-name#!Galleon Kasplat: Lanky Gold Tower
-,
-value#!Galleon Kasplat: Lanky Gold Tower
-U*S
-'
-nameGalleon Kasplat: Cannon Wreck
-(
-valueGalleon Kasplat: Cannon Wreck
-W*U
-(
-name Galleon Kasplat: Starting Area
-)
-value Galleon Kasplat: Starting Area
-a*_
--
-name%#Galleon Kasplat: Inside Punch Chest
-.
-value%#Galleon Kasplat: Inside Punch Chest
-c*a
-.
-name&$Galleon Kasplat: Also Musical Cactus
-/
-value&$Galleon Kasplat: Also Musical Cactus
-ê	
-tinyá	2Ñ	
-c*a
-.
-name&$Galleon Kasplat: Lighthouse Platform
-/
-value&$Galleon Kasplat: Lighthouse Platform
-]*[
-+
-name#!Galleon Kasplat: Diddy Gold Tower
-,
-value#!Galleon Kasplat: Diddy Gold Tower
-_*]
-,
-name$"Galleon Kasplat: Lighthouse Alcove
--
-value$"Galleon Kasplat: Lighthouse Alcove
-]*[
-+
-name#!Galleon Kasplat: Cannon Game Room
-,
-value#!Galleon Kasplat: Cannon Game Room
-Q*O
-%
-nameGalleon Kasplat: Past Vines
-&
-valueGalleon Kasplat: Past Vines
-Y*W
-)
-name!Galleon Kasplat: Musical Cactus
-*
-value!Galleon Kasplat: Musical Cactus
-i*g
-1
-name)'Galleon Kasplat: Punch Wreck Under Shop
-2
-value)'Galleon Kasplat: Punch Wreck Under Shop
-m*k
-3
-name+)Galleon Kasplat: On the Cavern Shop Wreck
-4
-value+)Galleon Kasplat: On the Cavern Shop Wreck
-U*S
-'
-nameGalleon Kasplat: Cannon Wreck
-(
-valueGalleon Kasplat: Cannon Wreck
-W*U
-(
-name Galleon Kasplat: Starting Area
-)
-value Galleon Kasplat: Starting Area
-a*_
--
-name%#Galleon Kasplat: Inside Punch Chest
-.
-value%#Galleon Kasplat: Inside Punch Chest
-c*a
-.
-name&$Galleon Kasplat: Also Musical Cactus
-/
-value&$Galleon Kasplat: Also Musical Cactus
-ˇ	
-donkeyÙ	2Ò	
-c*a
-.
-name&$Galleon Kasplat: Lighthouse Platform
-/
-value&$Galleon Kasplat: Lighthouse Platform
-]*[
-+
-name#!Galleon Kasplat: Diddy Gold Tower
-,
-value#!Galleon Kasplat: Diddy Gold Tower
-_*]
-,
-name$"Galleon Kasplat: Lighthouse Alcove
--
-value$"Galleon Kasplat: Lighthouse Alcove
-]*[
-+
-name#!Galleon Kasplat: Cannon Game Room
-,
-value#!Galleon Kasplat: Cannon Game Room
-Q*O
-%
-nameGalleon Kasplat: Past Vines
-&
-valueGalleon Kasplat: Past Vines
-Y*W
-)
-name!Galleon Kasplat: Musical Cactus
-*
-value!Galleon Kasplat: Musical Cactus
-i*g
-1
-name)'Galleon Kasplat: Punch Wreck Under Shop
-2
-value)'Galleon Kasplat: Punch Wreck Under Shop
-m*k
-3
-name+)Galleon Kasplat: On the Cavern Shop Wreck
-4
-value+)Galleon Kasplat: On the Cavern Shop Wreck
-k*i
-2
-name*(Galleon Kasplat: Atop Whomp's Lighthouse
-3
-value*(Galleon Kasplat: Atop Whomp's Lighthouse
-U*S
-'
-nameGalleon Kasplat: Cannon Wreck
-(
-valueGalleon Kasplat: Cannon Wreck
-W*U
-(
-name Galleon Kasplat: Starting Area
-)
-value Galleon Kasplat: Starting Area
-a*_
--
-name%#Galleon Kasplat: Inside Punch Chest
-.
-value%#Galleon Kasplat: Inside Punch Chest
-c*a
-.
-name&$Galleon Kasplat: Also Musical Cactus
-/
-value&$Galleon Kasplat: Also Musical Cactus
-ã?
-DKIslesˇ>*¸>
-•
-chunkyö2ó
-Q*O
-%
-nameIsles Kasplat: Beaver Beach
-&
-valueIsles Kasplat: Beaver Beach
-m*k
-3
-name+)Isles Kasplat: Factory Lobby above Portal
-4
-value+)Isles Kasplat: Factory Lobby above Portal
-M*K
-#
-nameIsles Kasplat: Helm Lobby
-$
-valueIsles Kasplat: Helm Lobby
-Q*O
-%
-nameIsles Kasplat: Castle Lobby
-&
-valueIsles Kasplat: Castle Lobby
-[*Y
-*
-name" Isles Kasplat: Caves Lobby Punch
-+
-value" Isles Kasplat: Caves Lobby Punch
-[*Y
-*
-name" Isles Kasplat: Factory Lobby Box
-+
-value" Isles Kasplat: Factory Lobby Box
-S*Q
-&
-nameIsles Kasplat: Galleon Lobby
-'
-valueIsles Kasplat: Galleon Lobby
-g*e
-0
-name(&Isles Kasplat: Inside Pound the X Rock
-1
-value(&Isles Kasplat: Inside Pound the X Rock
-i*g
-1
-name)'Isles Kasplat: Middle Back of Krem Isle
-2
-value)'Isles Kasplat: Middle Back of Krem Isle
-U*S
-'
-nameIsles Kasplat: Big X Platform
-(
-valueIsles Kasplat: Big X Platform
-]*[
-+
-name#!Isles Kasplat: Back of Cabin Isle
-,
-value#!Isles Kasplat: Back of Cabin Isle
-c*a
-.
-name&$Isles Kasplat: Aztec Lobby Back Room
-/
-value&$Isles Kasplat: Aztec Lobby Back Room
-]*[
-+
-name#!Isles Kasplat: Prison Sprint Cage
-,
-value#!Isles Kasplat: Prison Sprint Cage
-O*M
-$
-nameIsles Kasplat: Japes Lobby
-%
-valueIsles Kasplat: Japes Lobby
-Y*W
-)
-name!Isles Kasplat: Top of Krem Isle
-*
-value!Isles Kasplat: Top of Krem Isle
-Q*O
-%
-nameIsles Kasplat: Snide's Room
-&
-valueIsles Kasplat: Snide's Room
-U*S
-'
-nameIsles Kasplat: Waterfall Pool
-(
-valueIsles Kasplat: Waterfall Pool
-‹
-diddy“2œ
-Q*O
-%
-nameIsles Kasplat: Beaver Beach
-&
-valueIsles Kasplat: Beaver Beach
-m*k
-3
-name+)Isles Kasplat: Factory Lobby above Portal
-4
-value+)Isles Kasplat: Factory Lobby above Portal
-M*K
-#
-nameIsles Kasplat: Helm Lobby
-$
-valueIsles Kasplat: Helm Lobby
-Q*O
-%
-nameIsles Kasplat: Castle Lobby
-&
-valueIsles Kasplat: Castle Lobby
-[*Y
-*
-name" Isles Kasplat: Caves Lobby Punch
-+
-value" Isles Kasplat: Caves Lobby Punch
-[*Y
-*
-name" Isles Kasplat: Factory Lobby Box
-+
-value" Isles Kasplat: Factory Lobby Box
-S*Q
-&
-nameIsles Kasplat: Galleon Lobby
-'
-valueIsles Kasplat: Galleon Lobby
-g*e
-0
-name(&Isles Kasplat: Inside Pound the X Rock
-1
-value(&Isles Kasplat: Inside Pound the X Rock
-i*g
-1
-name)'Isles Kasplat: Middle Back of Krem Isle
-2
-value)'Isles Kasplat: Middle Back of Krem Isle
-U*S
-'
-nameIsles Kasplat: Big X Platform
-(
-valueIsles Kasplat: Big X Platform
-]*[
-+
-name#!Isles Kasplat: Back of Cabin Isle
-,
-value#!Isles Kasplat: Back of Cabin Isle
-[*Y
-*
-name" Isles Kasplat: Caves Lobby Ledge
-+
-value" Isles Kasplat: Caves Lobby Ledge
-c*a
-.
-name&$Isles Kasplat: Aztec Lobby Back Room
-/
-value&$Isles Kasplat: Aztec Lobby Back Room
-]*[
-+
-name#!Isles Kasplat: Prison Sprint Cage
-,
-value#!Isles Kasplat: Prison Sprint Cage
-O*M
-$
-nameIsles Kasplat: Japes Lobby
-%
-valueIsles Kasplat: Japes Lobby
-Y*W
-)
-name!Isles Kasplat: Top of Krem Isle
-*
-value!Isles Kasplat: Top of Krem Isle
-Q*O
-%
-nameIsles Kasplat: Snide's Room
-&
-valueIsles Kasplat: Snide's Room
-Y*W
-)
-name!Isles Kasplat: Aztec Lobby Roof
-*
-value!Isles Kasplat: Aztec Lobby Roof
-U*S
-'
-nameIsles Kasplat: Waterfall Pool
-(
-valueIsles Kasplat: Waterfall Pool
-§
-lankyö2ó
-Q*O
-%
-nameIsles Kasplat: Beaver Beach
-&
-valueIsles Kasplat: Beaver Beach
-m*k
-3
-name+)Isles Kasplat: Factory Lobby above Portal
-4
-value+)Isles Kasplat: Factory Lobby above Portal
-M*K
-#
-nameIsles Kasplat: Helm Lobby
-$
-valueIsles Kasplat: Helm Lobby
-Q*O
-%
-nameIsles Kasplat: Castle Lobby
-&
-valueIsles Kasplat: Castle Lobby
-[*Y
-*
-name" Isles Kasplat: Caves Lobby Punch
-+
-value" Isles Kasplat: Caves Lobby Punch
-[*Y
-*
-name" Isles Kasplat: Factory Lobby Box
-+
-value" Isles Kasplat: Factory Lobby Box
-S*Q
-&
-nameIsles Kasplat: Galleon Lobby
-'
-valueIsles Kasplat: Galleon Lobby
-g*e
-0
-name(&Isles Kasplat: Inside Pound the X Rock
-1
-value(&Isles Kasplat: Inside Pound the X Rock
-i*g
-1
-name)'Isles Kasplat: Middle Back of Krem Isle
-2
-value)'Isles Kasplat: Middle Back of Krem Isle
-U*S
-'
-nameIsles Kasplat: Big X Platform
-(
-valueIsles Kasplat: Big X Platform
-]*[
-+
-name#!Isles Kasplat: Back of Cabin Isle
-,
-value#!Isles Kasplat: Back of Cabin Isle
-c*a
-.
-name&$Isles Kasplat: Aztec Lobby Back Room
-/
-value&$Isles Kasplat: Aztec Lobby Back Room
-]*[
-+
-name#!Isles Kasplat: Prison Sprint Cage
-,
-value#!Isles Kasplat: Prison Sprint Cage
-O*M
-$
-nameIsles Kasplat: Japes Lobby
-%
-valueIsles Kasplat: Japes Lobby
-Y*W
-)
-name!Isles Kasplat: Top of Krem Isle
-*
-value!Isles Kasplat: Top of Krem Isle
-Q*O
-%
-nameIsles Kasplat: Snide's Room
-&
-valueIsles Kasplat: Snide's Room
-U*S
-'
-nameIsles Kasplat: Waterfall Pool
-(
-valueIsles Kasplat: Waterfall Pool
-£
-tinyö2ó
-Q*O
-%
-nameIsles Kasplat: Beaver Beach
-&
-valueIsles Kasplat: Beaver Beach
-m*k
-3
-name+)Isles Kasplat: Factory Lobby above Portal
-4
-value+)Isles Kasplat: Factory Lobby above Portal
-M*K
-#
-nameIsles Kasplat: Helm Lobby
-$
-valueIsles Kasplat: Helm Lobby
-Q*O
-%
-nameIsles Kasplat: Castle Lobby
-&
-valueIsles Kasplat: Castle Lobby
-[*Y
-*
-name" Isles Kasplat: Caves Lobby Punch
-+
-value" Isles Kasplat: Caves Lobby Punch
-[*Y
-*
-name" Isles Kasplat: Factory Lobby Box
-+
-value" Isles Kasplat: Factory Lobby Box
-S*Q
-&
-nameIsles Kasplat: Galleon Lobby
-'
-valueIsles Kasplat: Galleon Lobby
-g*e
-0
-name(&Isles Kasplat: Inside Pound the X Rock
-1
-value(&Isles Kasplat: Inside Pound the X Rock
-i*g
-1
-name)'Isles Kasplat: Middle Back of Krem Isle
-2
-value)'Isles Kasplat: Middle Back of Krem Isle
-U*S
-'
-nameIsles Kasplat: Big X Platform
-(
-valueIsles Kasplat: Big X Platform
-]*[
-+
-name#!Isles Kasplat: Back of Cabin Isle
-,
-value#!Isles Kasplat: Back of Cabin Isle
-c*a
-.
-name&$Isles Kasplat: Aztec Lobby Back Room
-/
-value&$Isles Kasplat: Aztec Lobby Back Room
-]*[
-+
-name#!Isles Kasplat: Prison Sprint Cage
-,
-value#!Isles Kasplat: Prison Sprint Cage
-O*M
-$
-nameIsles Kasplat: Japes Lobby
-%
-valueIsles Kasplat: Japes Lobby
-Y*W
-)
-name!Isles Kasplat: Top of Krem Isle
-*
-value!Isles Kasplat: Top of Krem Isle
-Q*O
-%
-nameIsles Kasplat: Snide's Room
-&
-valueIsles Kasplat: Snide's Room
-U*S
-'
-nameIsles Kasplat: Waterfall Pool
-(
-valueIsles Kasplat: Waterfall Pool
-•
-donkeyö2ó
-Q*O
-%
-nameIsles Kasplat: Beaver Beach
-&
-valueIsles Kasplat: Beaver Beach
-m*k
-3
-name+)Isles Kasplat: Factory Lobby above Portal
-4
-value+)Isles Kasplat: Factory Lobby above Portal
-M*K
-#
-nameIsles Kasplat: Helm Lobby
-$
-valueIsles Kasplat: Helm Lobby
-Q*O
-%
-nameIsles Kasplat: Castle Lobby
-&
-valueIsles Kasplat: Castle Lobby
-[*Y
-*
-name" Isles Kasplat: Caves Lobby Punch
-+
-value" Isles Kasplat: Caves Lobby Punch
-[*Y
-*
-name" Isles Kasplat: Factory Lobby Box
-+
-value" Isles Kasplat: Factory Lobby Box
-S*Q
-&
-nameIsles Kasplat: Galleon Lobby
-'
-valueIsles Kasplat: Galleon Lobby
-g*e
-0
-name(&Isles Kasplat: Inside Pound the X Rock
-1
-value(&Isles Kasplat: Inside Pound the X Rock
-i*g
-1
-name)'Isles Kasplat: Middle Back of Krem Isle
-2
-value)'Isles Kasplat: Middle Back of Krem Isle
-U*S
-'
-nameIsles Kasplat: Big X Platform
-(
-valueIsles Kasplat: Big X Platform
-]*[
-+
-name#!Isles Kasplat: Back of Cabin Isle
-,
-value#!Isles Kasplat: Back of Cabin Isle
-c*a
-.
-name&$Isles Kasplat: Aztec Lobby Back Room
-/
-value&$Isles Kasplat: Aztec Lobby Back Room
-]*[
-+
-name#!Isles Kasplat: Prison Sprint Cage
-,
-value#!Isles Kasplat: Prison Sprint Cage
-O*M
-$
-nameIsles Kasplat: Japes Lobby
-%
-valueIsles Kasplat: Japes Lobby
-Y*W
-)
-name!Isles Kasplat: Top of Krem Isle
-*
-value!Isles Kasplat: Top of Krem Isle
-Q*O
-%
-nameIsles Kasplat: Snide's Room
-&
-valueIsles Kasplat: Snide's Room
-U*S
-'
-nameIsles Kasplat: Waterfall Pool
-(
-valueIsles Kasplat: Waterfall Pool
-ﬁ<
-CrystalCavesÕ<* <
-ù
-chunkyí2è
-S*Q
-&
-nameCaves Kasplat: Ice Cave Shop
-'
-valueCaves Kasplat: Ice Cave Shop
-W*U
-(
-name Caves Kasplat: Mini Bonus Cave
-)
-value Caves Kasplat: Mini Bonus Cave
-W*U
-(
-name Caves Kasplat: Breakable igloo
-)
-value Caves Kasplat: Breakable igloo
-[*Y
-*
-name" Caves Kasplat: Near 5-door Cabin
-+
-value" Caves Kasplat: Near 5-door Cabin
-g*e
-0
-name(&Caves Kasplat: Across river from Candy
-1
-value(&Caves Kasplat: Across river from Candy
-]*[
-+
-name#!Caves Kasplat: Giant Boulder Room
-,
-value#!Caves Kasplat: Giant Boulder Room
-W*U
-(
-name Caves Kasplat: Near Ice Castle
-)
-value Caves Kasplat: Near Ice Castle
-Y*W
-)
-name!Caves Kasplat: On Warp 5 Pillar
-*
-value!Caves Kasplat: On Warp 5 Pillar
-_*]
-,
-name$"Caves Kasplat: Cabins Central Rise
--
-value$"Caves Kasplat: Cabins Central Rise
-Q*O
-%
-nameCaves Kasplat: On the Igloo
-&
-valueCaves Kasplat: On the Igloo
-]*[
-+
-name#!Caves Kasplat: Water by Blast Pad
-,
-value#!Caves Kasplat: Water by Blast Pad
-q*o
-5
-name-+Caves Kasplat: Tied to the Bananaport Spire
-6
-value-+Caves Kasplat: Tied to the Bananaport Spire
-u*s
-7
-name/-Caves Kasplat: Low Left Ledge Near Ice Castle
-8
-value/-Caves Kasplat: Low Left Ledge Near Ice Castle
-[*Y
-*
-name" Caves Kasplat: Gorilla Gone Cave
-+
-value" Caves Kasplat: Gorilla Gone Cave
-S*Q
-&
-nameCaves Kasplat: Starting Area
-'
-valueCaves Kasplat: Starting Area
-Ã
-diddy¬2ø
-S*Q
-&
-nameCaves Kasplat: Ice Cave Shop
-'
-valueCaves Kasplat: Ice Cave Shop
-W*U
-(
-name Caves Kasplat: Mini Bonus Cave
-)
-value Caves Kasplat: Mini Bonus Cave
-W*U
-(
-name Caves Kasplat: Breakable igloo
-)
-value Caves Kasplat: Breakable igloo
-[*Y
-*
-name" Caves Kasplat: Near 5-door Cabin
-+
-value" Caves Kasplat: Near 5-door Cabin
-g*e
-0
-name(&Caves Kasplat: Across river from Candy
-1
-value(&Caves Kasplat: Across river from Candy
-]*[
-+
-name#!Caves Kasplat: Giant Boulder Room
-,
-value#!Caves Kasplat: Giant Boulder Room
-W*U
-(
-name Caves Kasplat: Near Ice Castle
-)
-value Caves Kasplat: Near Ice Castle
-]*[
-+
-name#!Caves Kasplat: Mini Room by Funky
-,
-value#!Caves Kasplat: Mini Room by Funky
-Y*W
-)
-name!Caves Kasplat: On Warp 5 Pillar
-*
-value!Caves Kasplat: On Warp 5 Pillar
-_*]
-,
-name$"Caves Kasplat: Cabins Central Rise
--
-value$"Caves Kasplat: Cabins Central Rise
-Q*O
-%
-nameCaves Kasplat: On the Igloo
-&
-valueCaves Kasplat: On the Igloo
-]*[
-+
-name#!Caves Kasplat: Water by Blast Pad
-,
-value#!Caves Kasplat: Water by Blast Pad
-q*o
-5
-name-+Caves Kasplat: Tied to the Bananaport Spire
-6
-value-+Caves Kasplat: Tied to the Bananaport Spire
-u*s
-7
-name/-Caves Kasplat: Low Left Ledge Near Ice Castle
-8
-value/-Caves Kasplat: Low Left Ledge Near Ice Castle
-O*M
-$
-nameCaves Kasplat: Diddy Igloo
-%
-valueCaves Kasplat: Diddy Igloo
-[*Y
-*
-name" Caves Kasplat: Gorilla Gone Cave
-+
-value" Caves Kasplat: Gorilla Gone Cave
-S*Q
-&
-nameCaves Kasplat: Starting Area
-'
-valueCaves Kasplat: Starting Area
-˚
-lankyÒ2Ó
-S*Q
-&
-nameCaves Kasplat: Ice Cave Shop
-'
-valueCaves Kasplat: Ice Cave Shop
-W*U
-(
-name Caves Kasplat: Mini Bonus Cave
-)
-value Caves Kasplat: Mini Bonus Cave
-W*U
-(
-name Caves Kasplat: Breakable igloo
-)
-value Caves Kasplat: Breakable igloo
-[*Y
-*
-name" Caves Kasplat: Near 5-door Cabin
-+
-value" Caves Kasplat: Near 5-door Cabin
-g*e
-0
-name(&Caves Kasplat: Across river from Candy
-1
-value(&Caves Kasplat: Across river from Candy
-]*[
-+
-name#!Caves Kasplat: Giant Boulder Room
-,
-value#!Caves Kasplat: Giant Boulder Room
-W*U
-(
-name Caves Kasplat: Near Ice Castle
-)
-value Caves Kasplat: Near Ice Castle
-Y*W
-)
-name!Caves Kasplat: On Warp 5 Pillar
-*
-value!Caves Kasplat: On Warp 5 Pillar
-_*]
-,
-name$"Caves Kasplat: Cabins Central Rise
--
-value$"Caves Kasplat: Cabins Central Rise
-Q*O
-%
-nameCaves Kasplat: On the Igloo
-&
-valueCaves Kasplat: On the Igloo
-]*[
-+
-name#!Caves Kasplat: Water by Blast Pad
-,
-value#!Caves Kasplat: Water by Blast Pad
-q*o
-5
-name-+Caves Kasplat: Tied to the Bananaport Spire
-6
-value-+Caves Kasplat: Tied to the Bananaport Spire
-u*s
-7
-name/-Caves Kasplat: Low Left Ledge Near Ice Castle
-8
-value/-Caves Kasplat: Low Left Ledge Near Ice Castle
-]*[
-+
-name#!Caves Kasplat: In the Beetle Race
-,
-value#!Caves Kasplat: In the Beetle Race
-[*Y
-*
-name" Caves Kasplat: Gorilla Gone Cave
-+
-value" Caves Kasplat: Gorilla Gone Cave
-S*Q
-&
-nameCaves Kasplat: Starting Area
-'
-valueCaves Kasplat: Starting Area
-›
-tiny‘2—
-S*Q
-&
-nameCaves Kasplat: Ice Cave Shop
-'
-valueCaves Kasplat: Ice Cave Shop
-W*U
-(
-name Caves Kasplat: Mini Bonus Cave
-)
-value Caves Kasplat: Mini Bonus Cave
-W*U
-(
-name Caves Kasplat: Breakable igloo
-)
-value Caves Kasplat: Breakable igloo
-[*Y
-*
-name" Caves Kasplat: Near 5-door Cabin
-+
-value" Caves Kasplat: Near 5-door Cabin
-g*e
-0
-name(&Caves Kasplat: Across river from Candy
-1
-value(&Caves Kasplat: Across river from Candy
-]*[
-+
-name#!Caves Kasplat: Giant Boulder Room
-,
-value#!Caves Kasplat: Giant Boulder Room
-W*U
-(
-name Caves Kasplat: Near Ice Castle
-)
-value Caves Kasplat: Near Ice Castle
-]*[
-+
-name#!Caves Kasplat: Mini Room by Funky
-,
-value#!Caves Kasplat: Mini Room by Funky
-Y*W
-)
-name!Caves Kasplat: On Warp 5 Pillar
-*
-value!Caves Kasplat: On Warp 5 Pillar
-_*]
-,
-name$"Caves Kasplat: Cabins Central Rise
--
-value$"Caves Kasplat: Cabins Central Rise
-Q*O
-%
-nameCaves Kasplat: On the Igloo
-&
-valueCaves Kasplat: On the Igloo
-]*[
-+
-name#!Caves Kasplat: Water by Blast Pad
-,
-value#!Caves Kasplat: Water by Blast Pad
-q*o
-5
-name-+Caves Kasplat: Tied to the Bananaport Spire
-6
-value-+Caves Kasplat: Tied to the Bananaport Spire
-u*s
-7
-name/-Caves Kasplat: Low Left Ledge Near Ice Castle
-8
-value/-Caves Kasplat: Low Left Ledge Near Ice Castle
-a*_
--
-name%#Caves Kasplat: With the Giant Kosha
-.
-value%#Caves Kasplat: With the Giant Kosha
-[*Y
-*
-name" Caves Kasplat: Gorilla Gone Cave
-+
-value" Caves Kasplat: Gorilla Gone Cave
-S*Q
-&
-nameCaves Kasplat: Starting Area
-'
-valueCaves Kasplat: Starting Area
-˙
-donkeyÔ2Ï
-S*Q
-&
-nameCaves Kasplat: Ice Cave Shop
-'
-valueCaves Kasplat: Ice Cave Shop
-W*U
-(
-name Caves Kasplat: Mini Bonus Cave
-)
-value Caves Kasplat: Mini Bonus Cave
-W*U
-(
-name Caves Kasplat: Breakable igloo
-)
-value Caves Kasplat: Breakable igloo
-[*Y
-*
-name" Caves Kasplat: Near 5-door Cabin
-+
-value" Caves Kasplat: Near 5-door Cabin
-g*e
-0
-name(&Caves Kasplat: Across river from Candy
-1
-value(&Caves Kasplat: Across river from Candy
-]*[
-+
-name#!Caves Kasplat: Giant Boulder Room
-,
-value#!Caves Kasplat: Giant Boulder Room
-W*U
-(
-name Caves Kasplat: Near Ice Castle
-)
-value Caves Kasplat: Near Ice Castle
-Y*W
-)
-name!Caves Kasplat: On Warp 5 Pillar
-*
-value!Caves Kasplat: On Warp 5 Pillar
-_*]
-,
-name$"Caves Kasplat: Cabins Central Rise
--
-value$"Caves Kasplat: Cabins Central Rise
-Q*O
-%
-nameCaves Kasplat: On the Igloo
-&
-valueCaves Kasplat: On the Igloo
-]*[
-+
-name#!Caves Kasplat: Water by Blast Pad
-,
-value#!Caves Kasplat: Water by Blast Pad
-q*o
-5
-name-+Caves Kasplat: Tied to the Bananaport Spire
-6
-value-+Caves Kasplat: Tied to the Bananaport Spire
-u*s
-7
-name/-Caves Kasplat: Low Left Ledge Near Ice Castle
-8
-value/-Caves Kasplat: Low Left Ledge Near Ice Castle
-[*Y
-*
-name" Caves Kasplat: DK Shooting Cabin
-+
-value" Caves Kasplat: DK Shooting Cabin
-[*Y
-*
-name" Caves Kasplat: Gorilla Gone Cave
-+
-value" Caves Kasplat: Gorilla Gone Cave
-S*Q
-&
-nameCaves Kasplat: Starting Area
-'
-valueCaves Kasplat: Starting Area
-ñD
-FungiForestÜD*ÉD
-ª
-chunky∞2≠
-a*_
--
-name%#Forest Kasplat: Behind Rafters Barn
-.
-value%#Forest Kasplat: Behind Rafters Barn
-[*Y
-*
-name" Forest Kasplat: Behind beanstalk
-+
-value" Forest Kasplat: Behind beanstalk
-w*u
-8
-name0.Forest Kasplat: By Giant Mushroom Rocketbarrel
-9
-value0.Forest Kasplat: By Giant Mushroom Rocketbarrel
-q*o
-5
-name-+Forest Kasplat: Mushroom Exterior Top Floor
-6
-value-+Forest Kasplat: Mushroom Exterior Top Floor
-Y*W
-)
-name!Forest Kasplat: Near the Rabbit
-*
-value!Forest Kasplat: Near the Rabbit
-]*[
-+
-name#!Forest Kasplat: Owl Tree Clearing
-,
-value#!Forest Kasplat: Owl Tree Clearing
-e*c
-/
-name'%Forest Kasplat: Behind Thornvine Barn
-0
-value'%Forest Kasplat: Behind Thornvine Barn
-e*c
-/
-name'%Forest Kasplat: Inside Giant Mushroom
-0
-value'%Forest Kasplat: Inside Giant Mushroom
-W*U
-(
-name Forest Kasplat: Under Owl Tree
-)
-value Forest Kasplat: Under Owl Tree
-u*s
-7
-name/-Forest Kasplat: Mushroom Exterior Lower Floor
-8
-value/-Forest Kasplat: Mushroom Exterior Lower Floor
-s*q
-6
-name.,Forest Kasplat: Mushroom Exterior Night Door
-7
-value.,Forest Kasplat: Mushroom Exterior Night Door
-S*Q
-&
-nameForest Kasplat: Behind Clock
-'
-valueForest Kasplat: Behind Clock
-Y*W
-)
-name!Forest Kasplat: Front Mill Room
-*
-value!Forest Kasplat: Front Mill Room
-a*_
--
-name%#Forest Kasplat: Giant Mushroom Moat
-.
-value%#Forest Kasplat: Giant Mushroom Moat
-S*Q
-&
-nameForest Kasplat: On Mill Roof
-'
-valueForest Kasplat: On Mill Roof
-_*]
-,
-name$"Forest Kasplat: Minecart Exit Well
--
-value$"Forest Kasplat: Minecart Exit Well
-i*g
-1
-name)'Forest Kasplat: Chunky Face Puzzle Room
-2
-value)'Forest Kasplat: Chunky Face Puzzle Room
-ë
-diddyá2Ñ
-a*_
--
-name%#Forest Kasplat: Behind Rafters Barn
-.
-value%#Forest Kasplat: Behind Rafters Barn
-[*Y
-*
-name" Forest Kasplat: Behind beanstalk
-+
-value" Forest Kasplat: Behind beanstalk
-w*u
-8
-name0.Forest Kasplat: By Giant Mushroom Rocketbarrel
-9
-value0.Forest Kasplat: By Giant Mushroom Rocketbarrel
-q*o
-5
-name-+Forest Kasplat: Mushroom Exterior Top Floor
-6
-value-+Forest Kasplat: Mushroom Exterior Top Floor
-Y*W
-)
-name!Forest Kasplat: Near the Rabbit
-*
-value!Forest Kasplat: Near the Rabbit
-]*[
-+
-name#!Forest Kasplat: Owl Tree Clearing
-,
-value#!Forest Kasplat: Owl Tree Clearing
-e*c
-/
-name'%Forest Kasplat: Behind Thornvine Barn
-0
-value'%Forest Kasplat: Behind Thornvine Barn
-e*c
-/
-name'%Forest Kasplat: Inside Giant Mushroom
-0
-value'%Forest Kasplat: Inside Giant Mushroom
-W*U
-(
-name Forest Kasplat: Under Owl Tree
-)
-value Forest Kasplat: Under Owl Tree
-u*s
-7
-name/-Forest Kasplat: Mushroom Exterior Lower Floor
-8
-value/-Forest Kasplat: Mushroom Exterior Lower Floor
-s*q
-6
-name.,Forest Kasplat: Mushroom Exterior Night Door
-7
-value.,Forest Kasplat: Mushroom Exterior Night Door
-S*Q
-&
-nameForest Kasplat: Behind Clock
-'
-valueForest Kasplat: Behind Clock
-Y*W
-)
-name!Forest Kasplat: Front Mill Room
-*
-value!Forest Kasplat: Front Mill Room
-a*_
--
-name%#Forest Kasplat: Giant Mushroom Moat
-.
-value%#Forest Kasplat: Giant Mushroom Moat
-o*m
-4
-name,*Forest Kasplat: Very Top of Giant Mushroom
-5
-value,*Forest Kasplat: Very Top of Giant Mushroom
-S*Q
-&
-nameForest Kasplat: On Mill Roof
-'
-valueForest Kasplat: On Mill Roof
-_*]
-,
-name$"Forest Kasplat: Minecart Exit Well
--
-value$"Forest Kasplat: Minecart Exit Well
-O*M
-$
-nameForest Kasplat: Winch Room
-%
-valueForest Kasplat: Winch Room
-≠
-lanky£2†
-a*_
--
-name%#Forest Kasplat: Behind Rafters Barn
-.
-value%#Forest Kasplat: Behind Rafters Barn
-[*Y
-*
-name" Forest Kasplat: Behind beanstalk
-+
-value" Forest Kasplat: Behind beanstalk
-w*u
-8
-name0.Forest Kasplat: By Giant Mushroom Rocketbarrel
-9
-value0.Forest Kasplat: By Giant Mushroom Rocketbarrel
-q*o
-5
-name-+Forest Kasplat: Mushroom Exterior Top Floor
-6
-value-+Forest Kasplat: Mushroom Exterior Top Floor
-Y*W
-)
-name!Forest Kasplat: Near the Rabbit
-*
-value!Forest Kasplat: Near the Rabbit
-]*[
-+
-name#!Forest Kasplat: Owl Tree Clearing
-,
-value#!Forest Kasplat: Owl Tree Clearing
-e*c
-/
-name'%Forest Kasplat: Behind Thornvine Barn
-0
-value'%Forest Kasplat: Behind Thornvine Barn
-e*c
-/
-name'%Forest Kasplat: Inside Giant Mushroom
-0
-value'%Forest Kasplat: Inside Giant Mushroom
-W*U
-(
-name Forest Kasplat: Under Owl Tree
-)
-value Forest Kasplat: Under Owl Tree
-u*s
-7
-name/-Forest Kasplat: Mushroom Exterior Lower Floor
-8
-value/-Forest Kasplat: Mushroom Exterior Lower Floor
-s*q
-6
-name.,Forest Kasplat: Mushroom Exterior Night Door
-7
-value.,Forest Kasplat: Mushroom Exterior Night Door
-S*Q
-&
-nameForest Kasplat: Behind Clock
-'
-valueForest Kasplat: Behind Clock
-Y*W
-)
-name!Forest Kasplat: Front Mill Room
-*
-value!Forest Kasplat: Front Mill Room
-a*_
--
-name%#Forest Kasplat: Giant Mushroom Moat
-.
-value%#Forest Kasplat: Giant Mushroom Moat
-o*m
-4
-name,*Forest Kasplat: Very Top of Giant Mushroom
-5
-value,*Forest Kasplat: Very Top of Giant Mushroom
-S*Q
-&
-nameForest Kasplat: On Mill Roof
-'
-valueForest Kasplat: On Mill Roof
-_*]
-,
-name$"Forest Kasplat: Minecart Exit Well
--
-value$"Forest Kasplat: Minecart Exit Well
-k*i
-2
-name*(Forest Kasplat: Lanky Mushroom Slam Room
-3
-value*(Forest Kasplat: Lanky Mushroom Slam Room
-´
-tiny¢2ü
-a*_
--
-name%#Forest Kasplat: Behind Rafters Barn
-.
-value%#Forest Kasplat: Behind Rafters Barn
-[*Y
-*
-name" Forest Kasplat: Behind beanstalk
-+
-value" Forest Kasplat: Behind beanstalk
-w*u
-8
-name0.Forest Kasplat: By Giant Mushroom Rocketbarrel
-9
-value0.Forest Kasplat: By Giant Mushroom Rocketbarrel
-q*o
-5
-name-+Forest Kasplat: Mushroom Exterior Top Floor
-6
-value-+Forest Kasplat: Mushroom Exterior Top Floor
-Y*W
-)
-name!Forest Kasplat: Near the Rabbit
-*
-value!Forest Kasplat: Near the Rabbit
-]*[
-+
-name#!Forest Kasplat: Owl Tree Clearing
-,
-value#!Forest Kasplat: Owl Tree Clearing
-e*c
-/
-name'%Forest Kasplat: Behind Thornvine Barn
-0
-value'%Forest Kasplat: Behind Thornvine Barn
-e*c
-/
-name'%Forest Kasplat: Inside Giant Mushroom
-0
-value'%Forest Kasplat: Inside Giant Mushroom
-W*U
-(
-name Forest Kasplat: Under Owl Tree
-)
-value Forest Kasplat: Under Owl Tree
-u*s
-7
-name/-Forest Kasplat: Mushroom Exterior Lower Floor
-8
-value/-Forest Kasplat: Mushroom Exterior Lower Floor
-s*q
-6
-name.,Forest Kasplat: Mushroom Exterior Night Door
-7
-value.,Forest Kasplat: Mushroom Exterior Night Door
-S*Q
-&
-nameForest Kasplat: Behind Clock
-'
-valueForest Kasplat: Behind Clock
-Y*W
-)
-name!Forest Kasplat: Front Mill Room
-*
-value!Forest Kasplat: Front Mill Room
-a*_
--
-name%#Forest Kasplat: Giant Mushroom Moat
-.
-value%#Forest Kasplat: Giant Mushroom Moat
-S*Q
-&
-nameForest Kasplat: On Mill Roof
-'
-valueForest Kasplat: On Mill Roof
-_*]
-,
-name$"Forest Kasplat: Minecart Exit Well
--
-value$"Forest Kasplat: Minecart Exit Well
-[*Y
-*
-name" Forest Kasplat: Spider Boss Room
-+
-value" Forest Kasplat: Spider Boss Room
-–
-donkey≈2¬
-a*_
--
-name%#Forest Kasplat: Behind Rafters Barn
-.
-value%#Forest Kasplat: Behind Rafters Barn
-[*Y
-*
-name" Forest Kasplat: Behind beanstalk
-+
-value" Forest Kasplat: Behind beanstalk
-w*u
-8
-name0.Forest Kasplat: By Giant Mushroom Rocketbarrel
-9
-value0.Forest Kasplat: By Giant Mushroom Rocketbarrel
-q*o
-5
-name-+Forest Kasplat: Mushroom Exterior Top Floor
-6
-value-+Forest Kasplat: Mushroom Exterior Top Floor
-Y*W
-)
-name!Forest Kasplat: Near the Rabbit
-*
-value!Forest Kasplat: Near the Rabbit
-]*[
-+
-name#!Forest Kasplat: Owl Tree Clearing
-,
-value#!Forest Kasplat: Owl Tree Clearing
-e*c
-/
-name'%Forest Kasplat: Behind Thornvine Barn
-0
-value'%Forest Kasplat: Behind Thornvine Barn
-e*c
-/
-name'%Forest Kasplat: Inside Giant Mushroom
-0
-value'%Forest Kasplat: Inside Giant Mushroom
-W*U
-(
-name Forest Kasplat: Under Owl Tree
-)
-value Forest Kasplat: Under Owl Tree
-u*s
-7
-name/-Forest Kasplat: Mushroom Exterior Lower Floor
-8
-value/-Forest Kasplat: Mushroom Exterior Lower Floor
-s*q
-6
-name.,Forest Kasplat: Mushroom Exterior Night Door
-7
-value.,Forest Kasplat: Mushroom Exterior Night Door
-S*Q
-&
-nameForest Kasplat: Behind Clock
-'
-valueForest Kasplat: Behind Clock
-Y*W
-)
-name!Forest Kasplat: Front Mill Room
-*
-value!Forest Kasplat: Front Mill Room
-a*_
--
-name%#Forest Kasplat: Giant Mushroom Moat
-.
-value%#Forest Kasplat: Giant Mushroom Moat
-S*Q
-&
-nameForest Kasplat: On Mill Roof
-'
-valueForest Kasplat: On Mill Roof
-_*]
-,
-name$"Forest Kasplat: Minecart Exit Well
--
-value$"Forest Kasplat: Minecart Exit Well
-û4
-
-AngryAztecè4*å4
-∆
-
-chunkyª
-2∏
-
-g*e
-0
-name(&Aztec Kasplat: Sealed Quicksand Tunnel
-1
-value(&Aztec Kasplat: Sealed Quicksand Tunnel
-Q*O
-%
-nameAztec Kasplat: On the Oasis
-&
-valueAztec Kasplat: On the Oasis
-S*Q
-&
-nameAztec Kasplat: On Llama Cage
-'
-valueAztec Kasplat: On Llama Cage
-]*[
-+
-name#!Aztec Kasplat: Near giant boulder
-,
-value#!Aztec Kasplat: Near giant boulder
-[*Y
-*
-name" Aztec Kasplat: Llama Temple Lava
-+
-value" Aztec Kasplat: Llama Temple Lava
-_*]
-,
-name$"Aztec Kasplat: Hunky Chunky Barrel
--
-value$"Aztec Kasplat: Hunky Chunky Barrel
-Q*O
-%
-nameAztec Kasplat: In Vase Room
-&
-valueAztec Kasplat: In Vase Room
-a*_
--
-name%#Aztec Kasplat: Behind 5-Door Temple
-.
-value%#Aztec Kasplat: Behind 5-Door Temple
-e*c
-/
-name'%Aztec Kasplat: Far Back Triple Stairs
-0
-value'%Aztec Kasplat: Far Back Triple Stairs
-m*k
-3
-name+)Aztec Kasplat: By the Llama in his Temple
-4
-value+)Aztec Kasplat: By the Llama in his Temple
-U*S
-'
-nameAztec Kasplat: Free Tiny Room
-(
-valueAztec Kasplat: Free Tiny Room
-a*_
--
-name%#Aztec Kasplat: Chunky 5-Door Temple
-.
-value%#Aztec Kasplat: Chunky 5-Door Temple
-Y*W
-)
-name!Aztec Kasplat: Behind the Gongs
-*
-value!Aztec Kasplat: Behind the Gongs
-g*e
-0
-name(&Aztec Kasplat: Tiny Temple Mini Monkey
-1
-value(&Aztec Kasplat: Tiny Temple Mini Monkey
-π
-
-diddyØ
-2¨
-
-g*e
-0
-name(&Aztec Kasplat: Sealed Quicksand Tunnel
-1
-value(&Aztec Kasplat: Sealed Quicksand Tunnel
-Q*O
-%
-nameAztec Kasplat: On the Oasis
-&
-valueAztec Kasplat: On the Oasis
-S*Q
-&
-nameAztec Kasplat: On Llama Cage
-'
-valueAztec Kasplat: On Llama Cage
-]*[
-+
-name#!Aztec Kasplat: Near giant boulder
-,
-value#!Aztec Kasplat: Near giant boulder
-[*Y
-*
-name" Aztec Kasplat: Llama Temple Lava
-+
-value" Aztec Kasplat: Llama Temple Lava
-_*]
-,
-name$"Aztec Kasplat: Hunky Chunky Barrel
--
-value$"Aztec Kasplat: Hunky Chunky Barrel
-U*S
-'
-nameAztec Kasplat: On Tiny Temple
-(
-valueAztec Kasplat: On Tiny Temple
-Q*O
-%
-nameAztec Kasplat: In Vase Room
-&
-valueAztec Kasplat: In Vase Room
-a*_
--
-name%#Aztec Kasplat: Behind 5-Door Temple
-.
-value%#Aztec Kasplat: Behind 5-Door Temple
-e*c
-/
-name'%Aztec Kasplat: Far Back Triple Stairs
-0
-value'%Aztec Kasplat: Far Back Triple Stairs
-m*k
-3
-name+)Aztec Kasplat: By the Llama in his Temple
-4
-value+)Aztec Kasplat: By the Llama in his Temple
-U*S
-'
-nameAztec Kasplat: Free Tiny Room
-(
-valueAztec Kasplat: Free Tiny Room
-Y*W
-)
-name!Aztec Kasplat: Behind the Gongs
-*
-value!Aztec Kasplat: Behind the Gongs
-g*e
-0
-name(&Aztec Kasplat: Tiny Temple Mini Monkey
-1
-value(&Aztec Kasplat: Tiny Temple Mini Monkey
-—
-
-lanky«
-2ƒ
-
-g*e
-0
-name(&Aztec Kasplat: Sealed Quicksand Tunnel
-1
-value(&Aztec Kasplat: Sealed Quicksand Tunnel
-Q*O
-%
-nameAztec Kasplat: On the Oasis
-&
-valueAztec Kasplat: On the Oasis
-S*Q
-&
-nameAztec Kasplat: On Llama Cage
-'
-valueAztec Kasplat: On Llama Cage
-]*[
-+
-name#!Aztec Kasplat: Near giant boulder
-,
-value#!Aztec Kasplat: Near giant boulder
-[*Y
-*
-name" Aztec Kasplat: Llama Temple Lava
-+
-value" Aztec Kasplat: Llama Temple Lava
-_*]
-,
-name$"Aztec Kasplat: Hunky Chunky Barrel
--
-value$"Aztec Kasplat: Hunky Chunky Barrel
-Q*O
-%
-nameAztec Kasplat: In Vase Room
-&
-valueAztec Kasplat: In Vase Room
-a*_
--
-name%#Aztec Kasplat: Behind 5-Door Temple
-.
-value%#Aztec Kasplat: Behind 5-Door Temple
-e*c
-/
-name'%Aztec Kasplat: Far Back Triple Stairs
-0
-value'%Aztec Kasplat: Far Back Triple Stairs
-m*k
-3
-name+)Aztec Kasplat: By the Llama in his Temple
-4
-value+)Aztec Kasplat: By the Llama in his Temple
-U*S
-'
-nameAztec Kasplat: Free Tiny Room
-(
-valueAztec Kasplat: Free Tiny Room
-Y*W
-)
-name!Aztec Kasplat: Behind the Gongs
-*
-value!Aztec Kasplat: Behind the Gongs
-m*k
-3
-name+)Aztec Kasplat: Llama Temple Matching Game
-4
-value+)Aztec Kasplat: Llama Temple Matching Game
-g*e
-0
-name(&Aztec Kasplat: Tiny Temple Mini Monkey
-1
-value(&Aztec Kasplat: Tiny Temple Mini Monkey
-ƒ
-
-tinyª
-2∏
-
-g*e
-0
-name(&Aztec Kasplat: Sealed Quicksand Tunnel
-1
-value(&Aztec Kasplat: Sealed Quicksand Tunnel
-Q*O
-%
-nameAztec Kasplat: On the Oasis
-&
-valueAztec Kasplat: On the Oasis
-S*Q
-&
-nameAztec Kasplat: On Llama Cage
-'
-valueAztec Kasplat: On Llama Cage
-]*[
-+
-name#!Aztec Kasplat: Near giant boulder
-,
-value#!Aztec Kasplat: Near giant boulder
-a*_
--
-name%#Aztec Kasplat: Behind DK Stone Door
-.
-value%#Aztec Kasplat: Behind DK Stone Door
-[*Y
-*
-name" Aztec Kasplat: Llama Temple Lava
-+
-value" Aztec Kasplat: Llama Temple Lava
-_*]
-,
-name$"Aztec Kasplat: Hunky Chunky Barrel
--
-value$"Aztec Kasplat: Hunky Chunky Barrel
-Q*O
-%
-nameAztec Kasplat: In Vase Room
-&
-valueAztec Kasplat: In Vase Room
-a*_
--
-name%#Aztec Kasplat: Behind 5-Door Temple
-.
-value%#Aztec Kasplat: Behind 5-Door Temple
-e*c
-/
-name'%Aztec Kasplat: Far Back Triple Stairs
-0
-value'%Aztec Kasplat: Far Back Triple Stairs
-m*k
-3
-name+)Aztec Kasplat: By the Llama in his Temple
-4
-value+)Aztec Kasplat: By the Llama in his Temple
-U*S
-'
-nameAztec Kasplat: Free Tiny Room
-(
-valueAztec Kasplat: Free Tiny Room
-Y*W
-)
-name!Aztec Kasplat: Behind the Gongs
-*
-value!Aztec Kasplat: Behind the Gongs
-g*e
-0
-name(&Aztec Kasplat: Tiny Temple Mini Monkey
-1
-value(&Aztec Kasplat: Tiny Temple Mini Monkey
-È	
-donkeyﬁ	2€	
-g*e
-0
-name(&Aztec Kasplat: Sealed Quicksand Tunnel
-1
-value(&Aztec Kasplat: Sealed Quicksand Tunnel
-Q*O
-%
-nameAztec Kasplat: On the Oasis
-&
-valueAztec Kasplat: On the Oasis
-S*Q
-&
-nameAztec Kasplat: On Llama Cage
-'
-valueAztec Kasplat: On Llama Cage
-]*[
-+
-name#!Aztec Kasplat: Near giant boulder
-,
-value#!Aztec Kasplat: Near giant boulder
-a*_
--
-name%#Aztec Kasplat: Behind DK Stone Door
-.
-value%#Aztec Kasplat: Behind DK Stone Door
-[*Y
-*
-name" Aztec Kasplat: Llama Temple Lava
-+
-value" Aztec Kasplat: Llama Temple Lava
-_*]
-,
-name$"Aztec Kasplat: Hunky Chunky Barrel
--
-value$"Aztec Kasplat: Hunky Chunky Barrel
-Q*O
-%
-nameAztec Kasplat: In Vase Room
-&
-valueAztec Kasplat: In Vase Room
-a*_
--
-name%#Aztec Kasplat: Behind 5-Door Temple
-.
-value%#Aztec Kasplat: Behind 5-Door Temple
-e*c
-/
-name'%Aztec Kasplat: Far Back Triple Stairs
-0
-value'%Aztec Kasplat: Far Back Triple Stairs
-m*k
-3
-name+)Aztec Kasplat: By the Llama in his Temple
-4
-value+)Aztec Kasplat: By the Llama in his Temple
-Y*W
-)
-name!Aztec Kasplat: Behind the Gongs
-*
-value!Aztec Kasplat: Behind the Gongs
-a*_
--
-name%#Aztec Kasplat: Donkey 5-Door Temple
-.
-value%#Aztec Kasplat: Donkey 5-Door Temple
-®6
-JungleJapesò6*ï6
-œ
-
-chunkyƒ
-2¡
-
-[*Y
-*
-name" Japes Kasplat: Behind Rambi Wall
-+
-value" Japes Kasplat: Behind Rambi Wall
-W*U
-(
-name Japes Kasplat: Top of mountain
-)
-value Japes Kasplat: Top of mountain
-Q*O
-%
-nameJapes Kasplat: Beehive Area
-&
-valueJapes Kasplat: Beehive Area
-[*Y
-*
-name" Japes Kasplat: Hive Tunnel Lower
-+
-value" Japes Kasplat: Hive Tunnel Lower
-[*Y
-*
-name" Japes Kasplat: Hive Tunnel Upper
-+
-value" Japes Kasplat: Hive Tunnel Upper
-O*M
-$
-nameJapes Kasplat: Underground
-%
-valueJapes Kasplat: Underground
-a*_
--
-name%#Japes Kasplat: By Lanky Slope Bonus
-.
-value%#Japes Kasplat: By Lanky Slope Bonus
-k*i
-2
-name*(Japes Kasplat: Tunnel Near Painting Room
-3
-value*(Japes Kasplat: Tunnel Near Painting Room
-S*Q
-&
-nameJapes Kasplat: Starting Area
-'
-valueJapes Kasplat: Starting Area
-[*Y
-*
-name" Japes Kasplat: Diddy Peanut Cave
-+
-value" Japes Kasplat: Diddy Peanut Cave
-Q*O
-%
-nameJapes Kasplat: In the river
-&
-valueJapes Kasplat: In the river
-Y*W
-)
-name!Japes Kasplat: Rambi Water Pool
-*
-value!Japes Kasplat: Rambi Water Pool
-M*K
-#
-nameJapes Kasplat: Near Rambi
-$
-valueJapes Kasplat: Near Rambi
-W*U
-(
-name Japes Kasplat: Hillside Alcove
-)
-value Japes Kasplat: Hillside Alcove
-S*Q
-&
-nameJapes Kasplat: Minecart Exit
-'
-valueJapes Kasplat: Minecart Exit
-ﬁ
-
-diddy‘
-2—
-
-[*Y
-*
-name" Japes Kasplat: Behind Rambi Wall
-+
-value" Japes Kasplat: Behind Rambi Wall
-W*U
-(
-name Japes Kasplat: Top of mountain
-)
-value Japes Kasplat: Top of mountain
-Q*O
-%
-nameJapes Kasplat: Beehive Area
-&
-valueJapes Kasplat: Beehive Area
-[*Y
-*
-name" Japes Kasplat: Hive Tunnel Lower
-+
-value" Japes Kasplat: Hive Tunnel Lower
-[*Y
-*
-name" Japes Kasplat: Hive Tunnel Upper
-+
-value" Japes Kasplat: Hive Tunnel Upper
-a*_
--
-name%#Japes Kasplat: By Lanky Slope Bonus
-.
-value%#Japes Kasplat: By Lanky Slope Bonus
-k*i
-2
-name*(Japes Kasplat: Tunnel Near Painting Room
-3
-value*(Japes Kasplat: Tunnel Near Painting Room
-S*Q
-&
-nameJapes Kasplat: Starting Area
-'
-valueJapes Kasplat: Starting Area
-[*Y
-*
-name" Japes Kasplat: Diddy Peanut Cave
-+
-value" Japes Kasplat: Diddy Peanut Cave
-Q*O
-%
-nameJapes Kasplat: In the river
-&
-valueJapes Kasplat: In the river
-Y*W
-)
-name!Japes Kasplat: Rambi Water Pool
-*
-value!Japes Kasplat: Rambi Water Pool
-M*K
-#
-nameJapes Kasplat: Near Rambi
-$
-valueJapes Kasplat: Near Rambi
-W*U
-(
-name Japes Kasplat: Hillside Alcove
-)
-value Japes Kasplat: Hillside Alcove
-_*]
-,
-name$"Japes Kasplat: Inside the Mountain
--
-value$"Japes Kasplat: Inside the Mountain
-S*Q
-&
-nameJapes Kasplat: Minecart Exit
-'
-valueJapes Kasplat: Minecart Exit
-“
-
-lanky»
-2≈
-
-[*Y
-*
-name" Japes Kasplat: Behind Rambi Wall
-+
-value" Japes Kasplat: Behind Rambi Wall
-W*U
-(
-name Japes Kasplat: Top of mountain
-)
-value Japes Kasplat: Top of mountain
-Q*O
-%
-nameJapes Kasplat: Beehive Area
-&
-valueJapes Kasplat: Beehive Area
-[*Y
-*
-name" Japes Kasplat: Hive Tunnel Lower
-+
-value" Japes Kasplat: Hive Tunnel Lower
-[*Y
-*
-name" Japes Kasplat: Hive Tunnel Upper
-+
-value" Japes Kasplat: Hive Tunnel Upper
-a*_
--
-name%#Japes Kasplat: By Lanky Slope Bonus
-.
-value%#Japes Kasplat: By Lanky Slope Bonus
-k*i
-2
-name*(Japes Kasplat: Tunnel Near Painting Room
-3
-value*(Japes Kasplat: Tunnel Near Painting Room
-S*Q
-&
-nameJapes Kasplat: Starting Area
-'
-valueJapes Kasplat: Starting Area
-[*Y
-*
-name" Japes Kasplat: Diddy Peanut Cave
-+
-value" Japes Kasplat: Diddy Peanut Cave
-Q*O
-%
-nameJapes Kasplat: In the river
-&
-valueJapes Kasplat: In the river
-Y*W
-)
-name!Japes Kasplat: Rambi Water Pool
-*
-value!Japes Kasplat: Rambi Water Pool
-M*K
-#
-nameJapes Kasplat: Near Rambi
-$
-valueJapes Kasplat: Near Rambi
-W*U
-(
-name Japes Kasplat: Hillside Alcove
-)
-value Japes Kasplat: Hillside Alcove
-S*Q
-&
-nameJapes Kasplat: Painting Hill
-'
-valueJapes Kasplat: Painting Hill
-S*Q
-&
-nameJapes Kasplat: Minecart Exit
-'
-valueJapes Kasplat: Minecart Exit
-â
-tinyÄ2˝
-[*Y
-*
-name" Japes Kasplat: Behind Rambi Wall
-+
-value" Japes Kasplat: Behind Rambi Wall
-W*U
-(
-name Japes Kasplat: Top of mountain
-)
-value Japes Kasplat: Top of mountain
-Q*O
-%
-nameJapes Kasplat: Beehive Area
-&
-valueJapes Kasplat: Beehive Area
-[*Y
-*
-name" Japes Kasplat: Hive Tunnel Lower
-+
-value" Japes Kasplat: Hive Tunnel Lower
-[*Y
-*
-name" Japes Kasplat: Hive Tunnel Upper
-+
-value" Japes Kasplat: Hive Tunnel Upper
-a*_
--
-name%#Japes Kasplat: By Lanky Slope Bonus
-.
-value%#Japes Kasplat: By Lanky Slope Bonus
-k*i
-2
-name*(Japes Kasplat: Tunnel Near Painting Room
-3
-value*(Japes Kasplat: Tunnel Near Painting Room
-]*[
-+
-name#!Japes Kasplat: Inside Tiny's Cage
-,
-value#!Japes Kasplat: Inside Tiny's Cage
-S*Q
-&
-nameJapes Kasplat: Starting Area
-'
-valueJapes Kasplat: Starting Area
-[*Y
-*
-name" Japes Kasplat: Diddy Peanut Cave
-+
-value" Japes Kasplat: Diddy Peanut Cave
-Q*O
-%
-nameJapes Kasplat: In the river
-&
-valueJapes Kasplat: In the river
-Y*W
-)
-name!Japes Kasplat: Rambi Water Pool
-*
-value!Japes Kasplat: Rambi Water Pool
-M*K
-#
-nameJapes Kasplat: Near Rambi
-$
-valueJapes Kasplat: Near Rambi
-W*U
-(
-name Japes Kasplat: Hillside Alcove
-)
-value Japes Kasplat: Hillside Alcove
-W*U
-(
-name Japes Kasplat: Inside the Hive
-)
-value Japes Kasplat: Inside the Hive
-S*Q
-&
-nameJapes Kasplat: Painting Hill
-'
-valueJapes Kasplat: Painting Hill
-S*Q
-&
-nameJapes Kasplat: Minecart Exit
-'
-valueJapes Kasplat: Minecart Exit
-˛	
-donkeyÛ	2	
-[*Y
-*
-name" Japes Kasplat: Behind Rambi Wall
-+
-value" Japes Kasplat: Behind Rambi Wall
-W*U
-(
-name Japes Kasplat: Top of mountain
-)
-value Japes Kasplat: Top of mountain
-Q*O
-%
-nameJapes Kasplat: Beehive Area
-&
-valueJapes Kasplat: Beehive Area
-[*Y
-*
-name" Japes Kasplat: Hive Tunnel Lower
-+
-value" Japes Kasplat: Hive Tunnel Lower
-[*Y
-*
-name" Japes Kasplat: Hive Tunnel Upper
-+
-value" Japes Kasplat: Hive Tunnel Upper
-a*_
--
-name%#Japes Kasplat: By Lanky Slope Bonus
-.
-value%#Japes Kasplat: By Lanky Slope Bonus
-k*i
-2
-name*(Japes Kasplat: Tunnel Near Painting Room
-3
-value*(Japes Kasplat: Tunnel Near Painting Room
-S*Q
-&
-nameJapes Kasplat: Starting Area
-'
-valueJapes Kasplat: Starting Area
-[*Y
-*
-name" Japes Kasplat: Diddy Peanut Cave
-+
-value" Japes Kasplat: Diddy Peanut Cave
-Q*O
-%
-nameJapes Kasplat: In the river
-&
-valueJapes Kasplat: In the river
-Y*W
-)
-name!Japes Kasplat: Rambi Water Pool
-*
-value!Japes Kasplat: Rambi Water Pool
-M*K
-#
-nameJapes Kasplat: Near Rambi
-$
-valueJapes Kasplat: Near Rambi
-W*U
-(
-name Japes Kasplat: Hillside Alcove
-)
-value Japes Kasplat: Hillside Alcove
-S*Q
-&
-nameJapes Kasplat: Minecart Exit
-'
-valueJapes Kasplat: Minecart Exit
 äá
 	DirtPatch˚Ü2˜Ü
 Y*W
@@ -6743,6 +2827,5730 @@ $
 name$"D.K. Isles: Prison: Under K. Lumsy
 )
 value DKIsles;Prison: Under K. Lumsy
+˘€
+CrownPadÎ€*Á€
+/
+CreepyCastleﬂ/2‹/
+N*L
++
+name#!Creepy Castle: Greenhouse: Center
+
+valueGreenhouse: Center
+X*V
+0
+name(&Creepy Castle: Top of Castle Near Shop
+"
+valueTop of Castle Near Shop
+P*N
+,
+name$"Creepy Castle: Greenhouse: GB area
+
+valueGreenhouse: GB area
+D*B
+&
+nameCreepy Castle: Near the Tree
+
+valueNear the Tree
+P*N
+,
+name$"Creepy Castle: Next to lowest tree
+
+valueNext to lowest tree
+`*^
+4
+name,*Creepy Castle: Near lower entrance - right
+&
+valueNear lower entrance - right
+Z*X
+1
+name)'Creepy Castle: Lowest ledge near ladder
+#
+valueLowest ledge near ladder
+V*T
+/
+name'%Creepy Castle: Graveyard behind stone
+!
+valueGraveyard behind stone
+h*f
+8
+name0.Creepy Castle: Lowest ledge towards Lone Cliff
+*
+value!Lowest ledge towards Lone Cliff
+P*N
+,
+name$"Creepy Castle: Near the lower door
+
+valueNear the lower door
+J*H
+)
+name!Creepy Castle: Upper Gravestone
+
+valueUpper Gravestone
+\*Z
+2
+name*(Creepy Castle: Near Dungeon Tunnel Steps
+$
+valueNear Dungeon Tunnel Steps
+P*N
+,
+name$"Creepy Castle: Near Dungeon Tunnel
+
+valueNear Dungeon Tunnel
+H*F
+(
+name Creepy Castle: On square stone
+
+valueOn square stone
+V*T
+/
+name'%Creepy Castle: Next to the drawbridge
+!
+valueNext to the drawbridge
+X*V
+0
+name(&Creepy Castle: Near Lower Rocketbarrel
+"
+valueNear Lower Rocketbarrel
+T*R
+.
+name&$Creepy Castle: Near Lower Tag Barrel
+ 
+valueNear Lower Tag Barrel
+H*F
+(
+name Creepy Castle: Near Headphones
+
+valueNear Headphones
+R*P
+-
+name%#Creepy Castle: Near Drawbridge Exit
+
+valueNear Drawbridge Exit
+J*H
+)
+name!Creepy Castle: Near middle shop
+
+valueNear middle shop
+<*:
+"
+nameCreepy Castle: Near Shed
+
+value	Near Shed
+N*L
++
+name#!Creepy Castle: Next to Greenhouse
+
+valueNext to Greenhouse
+H*F
+(
+name Creepy Castle: Near Wind Tower
+
+valueNear Wind Tower
+Z*X
+1
+name)'Creepy Castle: Top of Castle near fence
+#
+valueTop of Castle near fence
+D*B
+&
+nameCreepy Castle: Near top shop
+
+valueNear top shop
+D*B
+&
+nameCreepy Castle: On Wind Tower
+
+valueOn Wind Tower
+X*V
+0
+name(&Creepy Castle: Vanilla Overhang Warp 2
+"
+valueVanilla Overhang Warp 2
+N*L
++
+name#!Creepy Castle: Vanilla Top Warp 5
+
+valueVanilla Top Warp 5
+P*N
+,
+name$"Creepy Castle: Vanilla Moat Warp 1
+
+valueVanilla Moat Warp 1
+P*N
+,
+name$"Creepy Castle: Vanilla Moat Warp 5
+
+valueVanilla Moat Warp 5
+P*N
+,
+name$"Creepy Castle: Vanilla Back Warp 1
+
+valueVanilla Back Warp 1
+P*N
+,
+name$"Creepy Castle: Vanilla Moat Warp 3
+
+valueVanilla Moat Warp 3
+P*N
+,
+name$"Creepy Castle: Vanilla Moat Warp 2
+
+valueVanilla Moat Warp 2
+P*N
+,
+name$"Creepy Castle: Vanilla Moat Warp 4
+
+valueVanilla Moat Warp 4
+P*N
+,
+name$"Creepy Castle: Vanilla Shop Warp 3
+
+valueVanilla Shop Warp 3
+P*N
+,
+name$"Creepy Castle: Vanilla Shed Warp 4
+
+valueVanilla Shed Warp 4
+^*\
+3
+name+)Creepy Castle: Ballroom: Near Left Candle
+%
+valueBallroom: Near Left Candle
+`*^
+4
+name,*Creepy Castle: Ballroom: Near Right Candle
+&
+valueBallroom: Near Right Candle
+P*N
+,
+name$"Creepy Castle: Ballroom: Back Left
+
+valueBallroom: Back Left
+R*P
+-
+name%#Creepy Castle: Ballroom: Back Right
+
+valueBallroom: Back Right
+Z*X
+1
+name)'Creepy Castle: Dungeon: Near Diddy Room
+#
+valueDungeon: Near Diddy Room
+R*P
+-
+name%#Creepy Castle: Dungeon: Donkey Room
+
+valueDungeon: Donkey Room
+^*\
+3
+name+)Creepy Castle: Dungeon: Behind punch gate
+%
+valueDungeon: Behind punch gate
+P*N
+,
+name$"Creepy Castle: Shed: Near Entrance
+
+valueShed: Near Entrance
+\*Z
+2
+name*(Creepy Castle: Lower cave: Lower Portion
+$
+valueLower cave: Lower Portion
+l*j
+:
+name20Creepy Castle: Lower cave: Also Behind Mausoleum
+,
+value#!Lower cave: Also Behind Mausoleum
+T*R
+.
+name&$Creepy Castle: Lower cave: Near shop
+ 
+valueLower cave: Near shop
+b*`
+5
+name-+Creepy Castle: Lower Cave: Behind Mausoleum
+'
+valueLower Cave: Behind Mausoleum
+H*F
+(
+name Creepy Castle: Crypt: entrance
+
+valueCrypt: entrance
+\*Z
+2
+name*(Creepy Castle: Crypt: Near Chunky Coffin
+$
+valueCrypt: Near Chunky Coffin
+Z*X
+1
+name)'Creepy Castle: Crypt: Near Diddy Coffin
+#
+valueCrypt: Near Diddy Coffin
+\*Z
+2
+name*(Creepy Castle: Crypt: Vanilla Far Warp 1
+$
+valueCrypt: Vanilla Far Warp 1
+`*^
+4
+name,*Creepy Castle: Crypt: Vanilla Close Warp 1
+&
+valueCrypt: Vanilla Close Warp 1
+`*^
+4
+name,*Creepy Castle: Crypt: Vanilla Close Warp 2
+&
+valueCrypt: Vanilla Close Warp 2
+`*^
+4
+name,*Creepy Castle: Crypt: Vanilla Close Warp 3
+&
+valueCrypt: Vanilla Close Warp 3
+\*Z
+2
+name*(Creepy Castle: Crypt: Vanilla Far Warp 3
+$
+valueCrypt: Vanilla Far Warp 3
+\*Z
+2
+name*(Creepy Castle: Crypt: Vanilla Far Warp 2
+$
+valueCrypt: Vanilla Far Warp 2
+P*N
+,
+name$"Creepy Castle: Mausoleum: entrance
+
+valueMausoleum: entrance
+X*V
+0
+name(&Creepy Castle: Mausoleum: Lanky Tunnel
+"
+valueMausoleum: Lanky Tunnel
+R*P
+-
+name%#Creepy Castle: Upper cave: Near Pit
+
+valueUpper cave: Near Pit
+T*R
+.
+name&$Creepy Castle: Upper cave: Near shop
+ 
+valueUpper cave: Near shop
+P*N
+,
+name$"Creepy Castle: Library: Crossroads
+
+valueLibrary: Crossroads
+\*Z
+2
+name*(Creepy Castle: Library: Flying Book Room
+$
+valueLibrary: Flying Book Room
+L*J
+*
+name" Creepy Castle: Museum: Near Race
+
+valueMuseum: Near Race
+R*P
+-
+name%#Creepy Castle: Museum: Pillar Front
+
+valueMuseum: Pillar Front
+\*Z
+2
+name*(Creepy Castle: Museum: Pillar Back Right
+$
+valueMuseum: Pillar Back Right
+T*R
+.
+name&$Creepy Castle: Museum: Behind Pillar
+ 
+valueMuseum: Behind Pillar
+Z*X
+1
+name)'Creepy Castle: Museum: Pillar Back Left
+#
+valueMuseum: Pillar Back Left
+L*J
+*
+name" Creepy Castle: Museum: Main Room
+
+valueMuseum: Main Room
+V*T
+/
+name'%Creepy Castle: Trash Can: Near Cheese
+!
+valueTrash Can: Near Cheese
+P*N
+,
+name$"Creepy Castle: Tree: Starting Room
+
+valueTree: Starting Room
+ì
+HideoutHelmÉ2Ä
+k*i
+9
+name1/Hideout Helm: Metal grate by Mini Monkey barrel
+,
+value#!Metal grate by Mini Monkey barrel
+_*]
+3
+name+)Hideout Helm: Mini Monkey room right side
+&
+valueMini Monkey room right side
+q*o
+<
+name42Hideout Helm: Pineapple switch room in ammo alcove
+/
+value&$Pineapple switch room in ammo alcove
+c*a
+5
+name-+Hideout Helm: First room left of Tag barrel
+(
+valueFirst room left of Tag barrel
+Q*O
+,
+name$"Hideout Helm: Top of Blast-o-Matic
+
+valueTop of Blast-o-Matic
+i*g
+8
+name0.Hideout Helm: Blast-o-Matic platform left side
++
+value" Blast-o-Matic platform left side
+k*i
+9
+name1/Hideout Helm: Blast-o-Matic platform right side
+,
+value#!Blast-o-Matic platform right side
+M*K
+*
+name" Hideout Helm: Under K. Rool door
+
+valueUnder K. Rool door
+U*S
+.
+name&$Hideout Helm: Just past K. Rool door
+!
+valueJust past K. Rool door
+e*c
+6
+name.,Hideout Helm: Navigation room near terminals
+)
+value Navigation room near terminals
+i*g
+8
+name0.Hideout Helm: Navigation room near left window
++
+value" Navigation room near left window
+k*i
+9
+name1/Hideout Helm: Navigation room near right window
+,
+value#!Navigation room near right window
+a*_
+4
+name,*Hideout Helm: K. Rool room near kong faces
+'
+valueK. Rool room near kong faces
+e*c
+6
+name.,Hideout Helm: K. Rool room in front of chair
+)
+value K. Rool room in front of chair
+·
+GloomyGalleonœ2Ã
+M*K
++
+name#!Gloomy Galleon: Under Cavern Shop
+
+valueUnder Cavern Shop
+]*[
+3
+name+)Gloomy Galleon: Lighthouse: Interior Rear
+$
+valueLighthouse: Interior Rear
+Q*O
+-
+name%#Gloomy Galleon: Front of cannonball
+
+valueFront of cannonball
+U*S
+/
+name'%Gloomy Galleon: Behind the cannonball
+ 
+valueBehind the cannonball
+]*[
+3
+name+)Gloomy Galleon: Next to cannonball cannon
+$
+valueNext to cannonball cannon
+[*Y
+2
+name*(Gloomy Galleon: Entrance tunnel crossing
+#
+valueEntrance tunnel crossing
+S*Q
+.
+name&$Gloomy Galleon: Tunnel to chests far
+
+valueTunnel to chests far
+W*U
+0
+name(&Gloomy Galleon: Tunnel to chests close
+!
+valueTunnel to chests close
+S*Q
+.
+name&$Gloomy Galleon: Chests tunnel alcove
+
+valueChests tunnel alcove
+A*?
+%
+nameGloomy Galleon: Chests room
+
+valueChests room
+U*S
+/
+name'%Gloomy Galleon: Behind Punch GB Chest
+ 
+valueBehind Punch GB Chest
+Y*W
+1
+name)'Gloomy Galleon: Behind the cannon wreck
+"
+valueBehind the cannon wreck
+Q*O
+-
+name%#Gloomy Galleon: Left of cavern shop
+
+valueLeft of cavern shop
+S*Q
+.
+name&$Gloomy Galleon: Front of cavern shop
+
+valueFront of cavern shop
+O*M
+,
+name$"Gloomy Galleon: Near Bridge Warp 3
+
+valueNear Bridge Warp 3
+U*S
+/
+name'%Gloomy Galleon: Near the Rocketbarrel
+ 
+valueNear the Rocketbarrel
+U*S
+/
+name'%Gloomy Galleon: Near the Baboon Blast
+ 
+valueNear the Baboon Blast
+]*[
+3
+name+)Gloomy Galleon: Next to Lighthouse ladder
+$
+valueNext to Lighthouse ladder
+[*Y
+2
+name*(Gloomy Galleon: On Rocketbarrel platform
+#
+valueOn Rocketbarrel platform
+M*K
++
+name#!Gloomy Galleon: Lighthouse Alcove
+
+valueLighthouse Alcove
+E*C
+'
+nameGloomy Galleon: On Gold Tower
+
+valueOn Gold Tower
+Y*W
+1
+name)'Gloomy Galleon: Vanilla Floating Warp 5
+"
+valueVanilla Floating Warp 5
+]*[
+3
+name+)Gloomy Galleon: Vanilla Lighthouse Warp 1
+$
+valueVanilla Lighthouse Warp 1
+U*S
+/
+name'%Gloomy Galleon: Vanilla Alcove Warp 3
+ 
+valueVanilla Alcove Warp 3
+]*[
+3
+name+)Gloomy Galleon: Vanilla Lighthouse Warp 5
+$
+valueVanilla Lighthouse Warp 5
+U*S
+/
+name'%Gloomy Galleon: Vanilla Cavern Warp 2
+ 
+valueVanilla Cavern Warp 2
+U*S
+/
+name'%Gloomy Galleon: Vanilla Bridge Warp 3
+ 
+valueVanilla Bridge Warp 3
+Y*W
+1
+name)'Gloomy Galleon: Vanilla Floating Warp 2
+"
+valueVanilla Floating Warp 2
+]*[
+3
+name+)Gloomy Galleon: Vanilla Gold Tower Warp 4
+$
+valueVanilla Gold Tower Warp 4
+U*S
+/
+name'%Gloomy Galleon: Vanilla Cavern Warp 1
+ 
+valueVanilla Cavern Warp 1
+Y*W
+1
+name)'Gloomy Galleon: Vanilla Floating Warp 4
+"
+valueVanilla Floating Warp 4
+c*a
+6
+name.,Gloomy Galleon: Seasick Ship: Left of Cannon
+'
+valueSeasick Ship: Left of Cannon
+W*U
+0
+name(&Gloomy Galleon: Seasick Ship: Entrance
+!
+valueSeasick Ship: Entrance
+e*c
+7
+name/-Gloomy Galleon: Seasick Ship: Right of Cannon
+(
+valueSeasick Ship: Right of Cannon
+g*e
+8
+name0.Gloomy Galleon: Seasick Ship: Back left corner
+)
+value Seasick Ship: Back left corner
+Ñ*Å
+F
+name><Gloomy Galleon: Seasick Ship: Behind the non-alcoholic tower
+7
+value.,Seasick Ship: Behind the non-alcoholic tower
+u*s
+?
+name75Gloomy Galleon: Seasick Ship: Behind Spinning Barrels
+0
+value'%Seasick Ship: Behind Spinning Barrels
+Y*W
+1
+name)'Gloomy Galleon: Lighthouse: Bottom Left
+"
+valueLighthouse: Bottom Left
+W*U
+0
+name(&Gloomy Galleon: Lighthouse: Back Right
+!
+valueLighthouse: Back Right
+Å*
+E
+name=;Gloomy Galleon: Lighthouse: Behind Whomp's Fortress floor 2
+6
+value-+Lighthouse: Behind Whomp's Fortress floor 2
+w*u
+@
+name86Gloomy Galleon: Lighthouse: On top of Whomp's Fortress
+1
+value(&Lighthouse: On top of Whomp's Fortress
+ 8
+DKIslesæ82ª8
+W*U
+.
+name&$D.K. Isles: Snide's Room: Under Rock
+#
+valueSnide's Room: Under Rock
+a*_
+3
+name+)D.K. Isles: Fungi Lobby: Gorilla Gone Box
+(
+valueFungi Lobby: Gorilla Gone Box
+U*S
+-
+name%#D.K. Isles: Front of Fungi Building
+"
+valueFront of Fungi Building
+I*G
+'
+nameD.K. Isles: On Aztec Building
+
+valueOn Aztec Building
+[*Y
+0
+name(&D.K. Isles: Under Caves Lobby Entrance
+%
+valueUnder Caves Lobby Entrance
+O*M
+*
+name" D.K. Isles: Castle Lobby: Center
+
+valueCastle Lobby: Center
+c*a
+4
+name,*D.K. Isles: Training Grounds: Banana Hoard
+)
+value Training Grounds: Banana Hoard
+a*_
+3
+name+)D.K. Isles: Training Grounds: Rear Tunnel
+(
+valueTraining Grounds: Rear Tunnel
+?*=
+"
+nameD.K. Isles: Prison: Back
+
+valuePrison: Back
+Q*O
++
+name#!D.K. Isles: Behind Fungi Building
+ 
+valueBehind Fungi Building
+Q*O
++
+name#!D.K. Isles: Fungi floating island
+ 
+valueFungi floating island
+K*I
+(
+name D.K. Isles: Waterfall Platform
+
+valueWaterfall Platform
+[*Y
+0
+name(&D.K. Isles: Down Near Caves Lobby Tree
+%
+valueDown Near Caves Lobby Tree
+?*=
+"
+nameD.K. Isles: Near K. Rool
+
+valueNear K. Rool
+I*G
+'
+nameD.K. Isles: Near Fungi Cannon
+
+valueNear Fungi Cannon
+O*M
+*
+name" D.K. Isles: In Fungi cannon rock
+
+valueIn Fungi cannon rock
+W*U
+.
+name&$D.K. Isles: Next to Caves Lobby Tree
+#
+valueNext to Caves Lobby Tree
+C*A
+$
+nameD.K. Isles: Isles Boulders
+
+valueIsles Boulders
+U*S
+-
+name%#D.K. Isles: Front of Aztec Building
+"
+valueFront of Aztec Building
+Q*O
++
+name#!D.K. Isles: Behind Aztec Building
+ 
+valueBehind Aztec Building
+C*A
+$
+nameD.K. Isles: Outside Prison
+
+valueOutside Prison
+M*K
+)
+name!D.K. Isles: Near Monkeyport pad
+
+valueNear Monkeyport pad
+I*G
+'
+nameD.K. Isles: Back of Krem Isle
+
+valueBack of Krem Isle
+I*G
+'
+nameD.K. Isles: Under DK Caged GB
+
+valueUnder DK Caged GB
+Y*W
+/
+name'%D.K. Isles: Back of Krem Isle (Lower)
+$
+valueBack of Krem Isle (Lower)
+a*_
+3
+name+)D.K. Isles: Behind Factory Lobby Entrance
+(
+valueBehind Factory Lobby Entrance
+e*c
+5
+name-+D.K. Isles: Right of Factory Lobby Entrance
+*
+value!Right of Factory Lobby Entrance
+[*Y
+0
+name(&D.K. Isles: Behind Helm Lobby Entrance
+%
+valueBehind Helm Lobby Entrance
+Y*W
+/
+name'%D.K. Isles: Left Krem Isle Arm (side)
+$
+valueLeft Krem Isle Arm (side)
+K*I
+(
+name D.K. Isles: Left Krem Isle Arm
+
+valueLeft Krem Isle Arm
+M*K
+)
+name!D.K. Isles: Right Krem Isle Arm
+
+valueRight Krem Isle Arm
+;*9
+ 
+nameD.K. Isles: Fairy Isle
+
+value
+Fairy Isle
+I*G
+'
+nameD.K. Isles: Behind Fairy Isle
+
+valueBehind Fairy Isle
+?*=
+"
+nameD.K. Isles: Small Island
+
+valueSmall Island
+M*K
+)
+name!D.K. Isles: Vanilla Ring Warp 1
+
+valueVanilla Ring Warp 1
+U*S
+-
+name%#D.K. Isles: Vanilla K. Lumsy Warp 1
+"
+valueVanilla K. Lumsy Warp 1
+M*K
+)
+name!D.K. Isles: Vanilla Ring Warp 2
+
+valueVanilla Ring Warp 2
+O*M
+*
+name" D.K. Isles: Vanilla Upper Warp 2
+
+valueVanilla Upper Warp 2
+W*U
+.
+name&$D.K. Isles: Vanilla Waterfall Warp 3
+#
+valueVanilla Waterfall Warp 3
+M*K
+)
+name!D.K. Isles: Vanilla Ring Warp 5
+
+valueVanilla Ring Warp 5
+M*K
+)
+name!D.K. Isles: Vanilla Ring Warp 3
+
+valueVanilla Ring Warp 3
+M*K
+)
+name!D.K. Isles: Vanilla Ring Warp 4
+
+valueVanilla Ring Warp 4
+M*K
+)
+name!D.K. Isles: Vanilla Krem Warp 4
+
+valueVanilla Krem Warp 4
+Q*O
++
+name#!D.K. Isles: Vanilla Island Warp 5
+ 
+valueVanilla Island Warp 5
+_*]
+2
+name*(D.K. Isles: Japes Lobby: Near Tag Barrel
+'
+valueJapes Lobby: Near Tag Barrel
+W*U
+.
+name&$D.K. Isles: Japes Lobby: Near Portal
+#
+valueJapes Lobby: Near Portal
+[*Y
+0
+name(&D.K. Isles: Aztec Lobby: Front of Door
+%
+valueAztec Lobby: Front of Door
+_*]
+2
+name*(D.K. Isles: Aztec Lobby: back room right
+'
+valueAztec Lobby: back room right
+]*[
+1
+name)'D.K. Isles: Aztec Lobby: back room left
+&
+valueAztec Lobby: back room left
+Y*W
+/
+name'%D.K. Isles: Factory Lobby: Near Lever
+$
+valueFactory Lobby: Near Lever
+_*]
+2
+name*(D.K. Isles: Factory Lobby: High Platform
+'
+valueFactory Lobby: High Platform
+]*[
+1
+name)'D.K. Isles: Factory Lobby: Above Portal
+&
+valueFactory Lobby: Above Portal
+c*a
+4
+name,*D.K. Isles: Galleon Lobby: Right of Portal
+)
+value Galleon Lobby: Right of Portal
+a*_
+3
+name+)D.K. Isles: Galleon Lobby: Left of Portal
+(
+valueGalleon Lobby: Left of Portal
+[*Y
+0
+name(&D.K. Isles: Forest Lobby: On Tag Crate
+%
+valueForest Lobby: On Tag Crate
+_*]
+2
+name*(D.K. Isles: Caves Lobby: Right of Portal
+'
+valueCaves Lobby: Right of Portal
+W*U
+.
+name&$D.K. Isles: Caves Lobby: Diddy ledge
+#
+valueCaves Lobby: Diddy ledge
+Y*W
+/
+name'%D.K. Isles: Caves Lobby: boulder room
+$
+valueCaves Lobby: boulder room
+i*g
+7
+name/-D.K. Isles: Castle Lobby: Behind the entrance
+,
+value#!Castle Lobby: Behind the entrance
+e*c
+5
+name-+D.K. Isles: Castle Lobby: Right of Entrance
+*
+value!Castle Lobby: Right of Entrance
+_*]
+2
+name*(D.K. Isles: Castle Lobby: Left of Portal
+'
+valueCastle Lobby: Left of Portal
+c*a
+4
+name,*D.K. Isles: Helm Lobby: Next to Tag Barrel
+)
+value Helm Lobby: Next to Tag Barrel
+[*Y
+0
+name(&D.K. Isles: Helm Lobby: Bonus Platform
+%
+valueHelm Lobby: Bonus Platform
+[*Y
+0
+name(&D.K. Isles: Helm Lobby: Kasplat island
+%
+valueHelm Lobby: Kasplat island
+c*a
+4
+name,*D.K. Isles: Training Grounds: Far Mountain
+)
+value Training Grounds: Far Mountain
+k*i
+8
+name0.D.K. Isles: Training Grounds: On the rear hill
+-
+value$"Training Grounds: On the rear hill
+s*q
+<
+name42D.K. Isles: Training Grounds: On the entrance hill
+1
+value(&Training Grounds: On the entrance hill
+e*c
+5
+name-+D.K. Isles: Training Grounds: Near Mountain
+*
+value!Training Grounds: Near Mountain
+]*[
+1
+name)'D.K. Isles: Training Grounds: Rear Cave
+&
+valueTraining Grounds: Rear Cave
+q*o
+;
+name31D.K. Isles: Training Grounds: Banana Hoard (back)
+0
+value'%Training Grounds: Banana Hoard (back)
+]*[
+1
+name)'D.K. Isles: Training Grounds: Near Pool
+&
+valueTraining Grounds: Near Pool
+E*C
+%
+nameD.K. Isles: Treehouse: back
+
+valueTreehouse: back
+i*g
+7
+name/-D.K. Isles: Banana Fairy Room: Right of Queen
+,
+value#!Banana Fairy Room: Right of Queen
+e*c
+5
+name-+D.K. Isles: Banana Fairy Room: Behind Queen
+*
+value!Banana Fairy Room: Behind Queen
+q*o
+;
+name31D.K. Isles: Banana Fairy Room: Behind Fairy Chair
+0
+value'%Banana Fairy Room: Behind Fairy Chair
+g*e
+6
+name.,D.K. Isles: Banana Fairy Room: Rareware room
++
+value" Banana Fairy Room: Rareware room
+s*q
+<
+name42D.K. Isles: Banana Fairy Room: Rareware Room right
+1
+value(&Banana Fairy Room: Rareware Room right
+a*_
+3
+name+)D.K. Isles: Snide's Room: Next to Snide's
+(
+valueSnide's Room: Next to Snide's
+K*I
+(
+name D.K. Isles: Prison: Back Right
+
+valuePrison: Back Right
+I*G
+'
+nameD.K. Isles: Prison: Near Left
+
+valuePrison: Near Left
+S*Q
+,
+name$"D.K. Isles: Prison: Under K. Lumsy
+!
+valuePrison: Under K. Lumsy
+¯&
+CrystalCavesÁ&2‰&
+R*P
+-
+name%#Crystal Caves: Rotating Cabin: Wall
+
+valueRotating Cabin: Wall
+@*>
+$
+nameCrystal Caves: Giant Kosha
+
+valueGiant Kosha
+P*N
+,
+name$"Crystal Caves: In Monkeyport igloo
+
+valueIn Monkeyport igloo
+N*L
++
+name#!Crystal Caves: In breakable igloo
+
+valueIn breakable igloo
+H*F
+(
+name Crystal Caves: On igloo Pillar
+
+valueOn igloo Pillar
+`*^
+4
+name,*Crystal Caves: Under tag barrel near igloo
+&
+valueUnder tag barrel near igloo
+V*T
+/
+name'%Crystal Caves: In the Mini Bonus Cave
+!
+valueIn the Mini Bonus Cave
+Z*X
+1
+name)'Crystal Caves: Near ice wall to boulder
+#
+valueNear ice wall to boulder
+T*R
+.
+name&$Crystal Caves: Path to Giant boulder
+ 
+valuePath to Giant boulder
+T*R
+.
+name&$Crystal Caves: In Giant Boulder Room
+ 
+valueIn Giant Boulder Room
+N*L
++
+name#!Crystal Caves: In front of Cranky
+
+valueIn front of Cranky
+\*Z
+2
+name*(Crystal Caves: Below Ice Castle (yellow)
+$
+valueBelow Ice Castle (yellow)
+X*V
+0
+name(&Crystal Caves: Below Ice castle (blue)
+"
+valueBelow Ice castle (blue)
+T*R
+.
+name&$Crystal Caves: Ice Castle Tag barrel
+ 
+valueIce Castle Tag barrel
+N*L
++
+name#!Crystal Caves: Next to Ice Castle
+
+valueNext to Ice Castle
+D*B
+&
+nameCrystal Caves: On Ice Castle
+
+valueOn Ice Castle
+N*L
++
+name#!Crystal Caves: Near Small Boulder
+
+valueNear Small Boulder
+T*R
+.
+name&$Crystal Caves: Near ice wall to shop
+ 
+valueNear ice wall to shop
+F*D
+'
+nameCrystal Caves: Near cave shop
+
+valueNear cave shop
+P*N
+,
+name$"Crystal Caves: Under Small Boulder
+
+valueUnder Small Boulder
+^*\
+3
+name+)Crystal Caves: Near ice wall to Gone room
+%
+valueNear ice wall to Gone room
+V*T
+/
+name'%Crystal Caves: Near Gorilla Gone Room
+!
+valueNear Gorilla Gone Room
+R*P
+-
+name%#Crystal Caves: In Gorilla Gone Room
+
+valueIn Gorilla Gone Room
+N*L
++
+name#!Crystal Caves: Near Kasplat Spire
+
+valueNear Kasplat Spire
+P*N
+,
+name$"Crystal Caves: Near Waterfall Shop
+
+valueNear Waterfall Shop
+\*Z
+2
+name*(Crystal Caves: Under Bridge Rocketbarrel
+$
+valueUnder Bridge Rocketbarrel
+R*P
+-
+name%#Crystal Caves: Mini Monkeyport cave
+
+valueMini Monkeyport cave
+H*F
+(
+name Crystal Caves: Near headphones
+
+valueNear headphones
+J*H
+)
+name!Crystal Caves: Headphones ledge
+
+valueHeadphones ledge
+P*N
+,
+name$"Crystal Caves: Next to Lanky cabin
+
+valueNext to Lanky cabin
+V*T
+/
+name'%Crystal Caves: Left of rotating cabin
+!
+valueLeft of rotating cabin
+V*T
+/
+name'%Crystal Caves: Next to rotating cabin
+!
+valueNext to rotating cabin
+X*V
+0
+name(&Crystal Caves: Right of rotating cabin
+"
+valueRight of rotating cabin
+N*L
++
+name#!Crystal Caves: Cabins Center Rise
+
+valueCabins Center Rise
+Z*X
+1
+name)'Crystal Caves: Near cabins Rocketbarrel
+#
+valueNear cabins Rocketbarrel
+H*F
+(
+name Crystal Caves: Near Tiny cabin
+
+valueNear Tiny cabin
+V*T
+/
+name'%Crystal Caves: Near cabins Tag barrel
+!
+valueNear cabins Tag barrel
+V*T
+/
+name'%Crystal Caves: Near Diddy Upper cabin
+!
+valueNear Diddy Upper cabin
+`*^
+4
+name,*Crystal Caves: Near Diddy upper Cabin door
+&
+valueNear Diddy upper Cabin door
+R*P
+-
+name%#Crystal Caves: Vanilla Close Warp 1
+
+valueVanilla Close Warp 1
+R*P
+-
+name%#Crystal Caves: Vanilla Close Warp 2
+
+valueVanilla Close Warp 2
+R*P
+-
+name%#Crystal Caves: Vanilla Igloo Warp 1
+
+valueVanilla Igloo Warp 1
+T*R
+.
+name&$Crystal Caves: Vanilla Cabins Warp 2
+ 
+valueVanilla Cabins Warp 2
+T*R
+.
+name&$Crystal Caves: Vanilla Pillar Warp 5
+ 
+valueVanilla Pillar Warp 5
+T*R
+.
+name&$Crystal Caves: Vanilla Hidden Warp 3
+ 
+valueVanilla Hidden Warp 3
+R*P
+-
+name%#Crystal Caves: Vanilla Igloo Warp 3
+
+valueVanilla Igloo Warp 3
+T*R
+.
+name&$Crystal Caves: Vanilla Hidden Warp 4
+ 
+valueVanilla Hidden Warp 4
+R*P
+-
+name%#Crystal Caves: Vanilla Spire Warp 4
+
+valueVanilla Spire Warp 4
+R*P
+-
+name%#Crystal Caves: Vanilla Cabin Warp 5
+
+valueVanilla Cabin Warp 5
+T*R
+.
+name&$Crystal Caves: DK igloo: Behind Maze
+ 
+valueDK igloo: Behind Maze
+^*\
+3
+name+)Crystal Caves: Lanky igloo: High Platform
+%
+valueLanky igloo: High Platform
+d*b
+6
+name.,Crystal Caves: Tiny igloo: Opposite Entrance
+(
+valueTiny igloo: Opposite Entrance
+P*N
+,
+name$"Crystal Caves: Lanky cabin: Carpet
+
+valueLanky cabin: Carpet
+Z*X
+1
+name)'Crystal Caves: Diddy Upper cabin: Right
+#
+valueDiddy Upper cabin: Right
+`*^
+4
+name,*Crystal Caves: DK cabin: Opposite Entrance
+&
+valueDK cabin: Opposite Entrance
+^*\
+3
+name+)Crystal Caves: Ice Castle: Left of puzzle
+%
+valueIce Castle: Left of puzzle
+`*^
+4
+name,*Crystal Caves: Ice Castle: Right of puzzle
+&
+valueIce Castle: Right of puzzle
+R*P
+-
+name%#Crystal Caves: Tiny Cabin: Interior
+
+valueTiny Cabin: Interior
+Ì6
+FungiForest›62⁄6
+a*_
+4
+name,*Fungi Forest: Mushroom Exterior Top Ladder
+'
+valueMushroom Exterior Top Ladder
+M*K
+*
+name" Fungi Forest: Front of Beanstalk
+
+valueFront of Beanstalk
+=*;
+"
+nameFungi Forest: Mill Grass
+
+value
+Mill Grass
+;*9
+!
+nameFungi Forest: Near Well
+
+value	Near Well
+K*I
+)
+name!Fungi Forest: Clocktower Stumps
+
+valueClocktower Stumps
+A*?
+$
+nameFungi Forest: Behind Clock
+
+valueBehind Clock
+K*I
+)
+name!Fungi Forest: In front of Clock
+
+valueIn front of Clock
+I*G
+(
+name Fungi Forest: Near Blue Tunnel
+
+valueNear Blue Tunnel
+G*E
+'
+nameFungi Forest: Near Mills shop
+
+valueNear Mills shop
+O*M
++
+name#!Fungi Forest: Behind rafters barn
+
+valueBehind rafters barn
+Q*O
+,
+name$"Fungi Forest: Left of rafters barn
+
+valueLeft of rafters barn
+K*I
+)
+name!Fungi Forest: Next to Diddy Pad
+
+valueNext to Diddy Pad
+O*M
++
+name#!Fungi Forest: Behind Rafters Barn
+
+valueBehind Rafters Barn
+Q*O
+,
+name$"Fungi Forest: Near Mill Tag Barrel
+
+valueNear Mill Tag Barrel
+E*C
+&
+nameFungi Forest: Near Well Exit
+
+valueNear Well Exit
+=*;
+"
+nameFungi Forest: Near Winch
+
+value
+Near Winch
+Q*O
+,
+name$"Fungi Forest: Near Mill Punch Door
+
+valueNear Mill Punch Door
+U*S
+.
+name&$Fungi Forest: Next to Crusher Output
+!
+valueNext to Crusher Output
+]*[
+2
+name*(Fungi Forest: En route to Thornvine Barn
+%
+valueEn route to Thornvine Barn
+W*U
+/
+name'%Fungi Forest: Right of Thornvine Barn
+"
+valueRight of Thornvine Barn
+_*]
+3
+name+)Fungi Forest: Far Right of Thornvine Barn
+&
+valueFar Right of Thornvine Barn
+S*Q
+-
+name%#Fungi Forest: Behind Thornvine Barn
+ 
+valueBehind Thornvine Barn
+]*[
+2
+name*(Fungi Forest: Far Left of Thornvine Barn
+%
+valueFar Left of Thornvine Barn
+O*M
++
+name#!Fungi Forest: Near Thornvine Barn
+
+valueNear Thornvine Barn
+S*Q
+-
+name%#Fungi Forest: Alcove near the apple
+ 
+valueAlcove near the apple
+O*M
++
+name#!Fungi Forest: On the Tomato Field
+
+valueOn the Tomato Field
+O*M
++
+name#!Fungi Forest: Near beanstalk shop
+
+valueNear beanstalk shop
+a*_
+4
+name,*Fungi Forest: Near Beanstalk Area Entrance
+'
+valueNear Beanstalk Area Entrance
+E*C
+&
+nameFungi Forest: Near Beanstalk
+
+valueNear Beanstalk
+]*[
+2
+name*(Fungi Forest: Near Beanstalk Mini Monkey
+%
+valueNear Beanstalk Mini Monkey
+O*M
++
+name#!Fungi Forest: Near Giant Mushroom
+
+valueNear Giant Mushroom
+M*K
+*
+name" Fungi Forest: Near Yellow Tunnel
+
+valueNear Yellow Tunnel
+e*c
+6
+name.,Fungi Forest: Near Lower Baboon Blast Ladder
+)
+value Near Lower Baboon Blast Ladder
+K*I
+)
+name!Fungi Forest: Near Baboon Blast
+
+valueNear Baboon Blast
+g*e
+7
+name/-Fungi Forest: Above Upper Baboon Blast Ladder
+*
+value!Above Upper Baboon Blast Ladder
+_*]
+3
+name+)Fungi Forest: Mushroom Exterior Top Floor
+&
+valueMushroom Exterior Top Floor
+C*A
+%
+nameFungi Forest: Behind Rabbit
+
+valueBehind Rabbit
+U*S
+.
+name&$Fungi Forest: Next to Rabbit's house
+!
+valueNext to Rabbit's house
+E*C
+&
+nameFungi Forest: Under Owl Tree
+
+valueUnder Owl Tree
+M*K
+*
+name" Fungi Forest: Under the Owl Tree
+
+valueUnder the Owl Tree
+K*I
+)
+name!Fungi Forest: Owl Tree Clearing
+
+valueOwl Tree Clearing
+S*Q
+-
+name%#Fungi Forest: Near Owl Rocketbarrel
+ 
+valueNear Owl Rocketbarrel
+_*]
+3
+name+)Fungi Forest: Grass Near Owl Rocketbarrel
+&
+valueGrass Near Owl Rocketbarrel
+G*E
+'
+nameFungi Forest: Top of Owl Tree
+
+valueTop of Owl Tree
+7*5
+
+nameFungi Forest: On Mill
+
+value	On Mill
+Q*O
+,
+name$"Fungi Forest: Vanilla Clock Warp 1
+
+valueVanilla Clock Warp 1
+O*M
++
+name#!Fungi Forest: Vanilla Mill Warp 1
+
+valueVanilla Mill Warp 1
+Q*O
+,
+name$"Fungi Forest: Vanilla Clock Warp 2
+
+valueVanilla Clock Warp 2
+Y*W
+0
+name(&Fungi Forest: Vanilla Beanstalk Warp 2
+#
+valueVanilla Beanstalk Warp 2
+Q*O
+,
+name$"Fungi Forest: Vanilla Clock Warp 3
+
+valueVanilla Clock Warp 3
+Q*O
+,
+name$"Fungi Forest: Vanilla Clock Warp 4
+
+valueVanilla Clock Warp 4
+W*U
+/
+name'%Fungi Forest: Vanilla Owl Tree Warp 4
+"
+valueVanilla Owl Tree Warp 4
+Q*O
+,
+name$"Fungi Forest: Vanilla Lower Warp 5
+
+valueVanilla Lower Warp 5
+Q*O
+,
+name$"Fungi Forest: Vanilla Upper Warp 5
+
+valueVanilla Upper Warp 5
+W*U
+/
+name'%Fungi Forest: Vanilla Mushroom Warp 3
+"
+valueVanilla Mushroom Warp 3
+Y*W
+0
+name(&Fungi Forest: Anthill: Orange Platform
+#
+valueAnthill: Orange Platform
+c*a
+5
+name-+Fungi Forest: Winch Room: Opposite Entrance
+(
+valueWinch Room: Opposite Entrance
+O*M
++
+name#!Fungi Forest: Near Thornvine Barn
+
+valueNear Thornvine Barn
+c*a
+5
+name-+Fungi Forest: Thornvine Barn: Near Entrance
+(
+valueThornvine Barn: Near Entrance
+_*]
+3
+name+)Fungi Forest: Thornvine Barn: Near Ladder
+&
+valueThornvine Barn: Near Ladder
+e*c
+6
+name.,Fungi Forest: Thornvine Barn: Next to ladder
+)
+value Thornvine Barn: Next to ladder
+[*Y
+1
+name)'Fungi Forest: Thornvine Barn: Back Left
+$
+valueThornvine Barn: Back Left
+[*Y
+1
+name)'Fungi Forest: Mill Front: Near Conveyor
+$
+valueMill Front: Near Conveyor
+a*_
+4
+name,*Fungi Forest: Mill Front: Near Mini Monkey
+'
+valueMill Front: Near Mini Monkey
+W*U
+/
+name'%Fungi Forest: Mill front: Near levers
+"
+valueMill front: Near levers
+e*c
+6
+name.,Fungi Forest: Mill Back: near Chunky's coins
+)
+value Mill Back: near Chunky's coins
+g*e
+7
+name/-Fungi Forest: Giant Mushroom: Near Tiny Bonus
+*
+value!Giant Mushroom: Near Tiny Bonus
+k*i
+9
+name1/Fungi Forest: Giant Mushroom: Near Gun Switches
+,
+value#!Giant Mushroom: Near Gun Switches
+m*k
+:
+name20Fungi Forest: Giant Mushroom: Near Bottom Cannon
+-
+value$"Giant Mushroom: Near Bottom Cannon
+]*[
+2
+name*(Fungi Forest: Giant Mushroom: Near vines
+%
+valueGiant Mushroom: Near vines
+i*g
+8
+name0.Fungi Forest: Giant Mushroom: Next to a cannon
++
+value" Giant Mushroom: Next to a cannon
+w*u
+?
+name75Fungi Forest: Giant Mushroom: Cannon below night door
+2
+value)'Giant Mushroom: Cannon below night door
+s*q
+=
+name53Fungi Forest: Giant Mushroom: On Top Viney Platform
+0
+value'%Giant Mushroom: On Top Viney Platform
+[*Y
+1
+name)'Fungi Forest: Giant Mushroom: Top Floor
+$
+valueGiant Mushroom: Top Floor
+Q*O
+,
+name$"Fungi Forest: Mill Attic: Near Box
+
+valueMill Attic: Near Box
+o*m
+;
+name31Fungi Forest: Mushroom Zingers: Opposite Entrance
+.
+value%#Mushroom Zingers: Opposite Entrance
+i*g
+8
+name0.Fungi Forest: Mushroom Slam: Opposite Entrance
++
+value" Mushroom Slam: Opposite Entrance
+Y*W
+0
+name(&Fungi Forest: Face Puzzle: Near Puzzle
+#
+valueFace Puzzle: Near Puzzle
+U*S
+.
+name&$Fungi Forest: Mill Back: Near Thatch
+!
+valueMill Back: Near Thatch
+[*Y
+1
+name)'Fungi Forest: Spider: Opposite Entrance
+$
+valueSpider: Opposite Entrance
+ƒ
+FranticFactory±2Æ
+J*H
+*
+name" Frantic Factory: Under R&D Grate
+
+valueUnder R&D Grate
+>*<
+$
+nameFrantic Factory: Dark Room
+
+value	Dark Room
+J*H
+*
+name" Frantic Factory: On Foyer Carpet
+
+valueOn Foyer Carpet
+N*L
+,
+name$"Frantic Factory: Near Foyer carpet
+
+valueNear Foyer carpet
+P*N
+-
+name%#Frantic Factory: Clock-in room left
+
+valueClock-in room left
+R*P
+.
+name&$Frantic Factory: Clock-in room right
+
+valueClock-in room right
+@*>
+%
+nameFrantic Factory: Near Hatch
+
+value
+Near Hatch
+N*L
+,
+name$"Frantic Factory: Hatch Pole Center
+
+valueHatch Pole Center
+N*L
+,
+name$"Frantic Factory: Hatch Pole Bottom
+
+valueHatch Pole Bottom
+^*\
+4
+name,*Frantic Factory: Tunnel to production room
+$
+valueTunnel to production room
+f*d
+8
+name0.Frantic Factory: Production Room Lower Section
+(
+valueProduction Room Lower Section
+T*R
+/
+name'%Frantic Factory: Under High Conveyors
+
+valueUnder High Conveyors
+`*^
+5
+name-+Frantic Factory: Past Tiny Production Bonus
+%
+valuePast Tiny Production Bonus
+d*b
+7
+name/-Frantic Factory: Vent platform near elevators
+'
+valueVent platform near elevators
+R*P
+.
+name&$Frantic Factory: Storage Room Corner
+
+valueStorage Room Corner
+X*V
+1
+name)'Frantic Factory: Near left storage shop
+!
+valueNear left storage shop
+Z*X
+2
+name*(Frantic Factory: Near Right Storage Shop
+"
+valueNear Right Storage Shop
+L*J
++
+name#!Frantic Factory: Dark Room Corner
+
+valueDark Room Corner
+N*L
+,
+name$"Frantic Factory: Arcade Room Bench
+
+valueArcade Room Bench
+N*L
+,
+name$"Frantic Factory: Next to DK Arcade
+
+valueNext to DK Arcade
+N*L
+,
+name$"Frantic Factory: Glass Window Shop
+
+valueGlass Window Shop
+`*^
+5
+name-+Frantic Factory: Glass Window Shop (hidden)
+%
+valueGlass Window Shop (hidden)
+H*F
+)
+name!Frantic Factory: Right Corridor
+
+valueRight Corridor
+B*@
+&
+nameFrantic Factory: Number Game
+
+valueNumber Game
+\*Z
+3
+name+)Frantic Factory: Under Block Tower Stairs
+#
+valueUnder Block Tower Stairs
+T*R
+/
+name'%Frantic Factory: Under Testing barrel
+
+valueUnder Testing barrel
+`*^
+5
+name-+Frantic Factory: Testing shop entrance left
+%
+valueTesting shop entrance left
+N*L
+,
+name$"Frantic Factory: Testing shop left
+
+valueTesting shop left
+P*N
+-
+name%#Frantic Factory: Testing shop right
+
+valueTesting shop right
+b*`
+6
+name.,Frantic Factory: Testing Shop Entrance Right
+&
+valueTesting Shop Entrance Right
+F*D
+(
+name Frantic Factory: Car Race room
+
+valueCar Race room
+H*F
+)
+name!Frantic Factory: Car Race Lobby
+
+valueCar Race Lobby
+H*F
+)
+name!Frantic Factory: R&D lever room
+
+valueR&D lever room
+X*V
+1
+name)'Frantic Factory: Under second R&D Grate
+!
+valueUnder second R&D Grate
+T*R
+/
+name'%Frantic Factory: Vanilla Foyer Warp 2
+
+valueVanilla Foyer Warp 2
+T*R
+/
+name'%Frantic Factory: Vanilla Foyer Warp 3
+
+valueVanilla Foyer Warp 3
+P*N
+-
+name%#Frantic Factory: Vanilla R&D Warp 2
+
+valueVanilla R&D Warp 2
+T*R
+/
+name'%Frantic Factory: Vanilla Snide Warp 3
+
+valueVanilla Snide Warp 3
+R*P
+.
+name&$Frantic Factory: Vanilla High Warp 4
+
+valueVanilla High Warp 4
+P*N
+-
+name%#Frantic Factory: Vanilla Low Warp 4
+
+valueVanilla Low Warp 4
+X*V
+1
+name)'Frantic Factory: Vanilla Testing Warp 5
+!
+valueVanilla Testing Warp 5
+T*R
+/
+name'%Frantic Factory: Vanilla Foyer Warp 1
+
+valueVanilla Foyer Warp 1
+X*V
+1
+name)'Frantic Factory: Vanilla Storage Warp 1
+!
+valueVanilla Storage Warp 1
+V*T
+0
+name(&Frantic Factory: Vanilla Arcade Warp 5
+ 
+valueVanilla Arcade Warp 5
+`*^
+5
+name-+Frantic Factory: Crusher: Central Safehaven
+%
+valueCrusher: Central Safehaven
+N*L
+,
+name$"Frantic Factory: Power Hut: Corner
+
+valuePower Hut: Corner
+“,
+
+AngryAztec√,2¿,
+Z*X
+0
+name(&Angry Aztec: Tiny Temple: Vulture Room
+$
+valueTiny Temple: Vulture Room
+2*0
+
+nameAngry Aztec: Oasis
+
+valueOasis
+<*:
+!
+nameAngry Aztec: Chunky 5DT
+
+value
+Chunky 5DT
+h*f
+7
+name/-Angry Aztec: Tiny Temple: Main room back left
++
+value" Tiny Temple: Main room back left
+h*f
+7
+name/-Angry Aztec: Tiny Temple: Starting Room (Low)
++
+value" Tiny Temple: Starting Room (Low)
+j*h
+8
+name0.Angry Aztec: Tiny Temple: Starting Room (High)
+,
+value#!Tiny Temple: Starting Room (High)
+^*\
+2
+name*(Angry Aztec: Tiny Temple: Kong Free Room
+&
+valueTiny Temple: Kong Free Room
+d*b
+5
+name-+Angry Aztec: Tiny Temple: Next to Kong cage
+)
+value Tiny Temple: Next to Kong cage
+d*b
+5
+name-+Angry Aztec: Entrance tunnel - near DK door
+)
+value Entrance tunnel - near DK door
+R*P
+,
+name$"Angry Aztec: Quicksand Bridge Room
+ 
+valueQuicksand Bridge Room
+F*D
+&
+nameAngry Aztec: Near Oasis Sand
+
+valueNear Oasis Sand
+L*J
+)
+name!Angry Aztec: Behind Tiny Temple
+
+valueBehind Tiny Temple
+\*Z
+1
+name)'Angry Aztec: Next to Tiny Temple - left
+%
+valueNext to Tiny Temple - left
+^*\
+2
+name*(Angry Aztec: Next to Tiny Temple - right
+&
+valueNext to Tiny Temple - right
+D*B
+%
+nameAngry Aztec: On Tiny Temple
+
+valueOn Tiny Temple
+F*D
+&
+nameAngry Aztec: Near Oasis Shop
+
+valueNear Oasis Shop
+J*H
+(
+name Angry Aztec: Behind Llama Cage
+
+valueBehind Llama Cage
+X*V
+/
+name'%Angry Aztec: Near Hunky Chunky Barrel
+#
+valueNear Hunky Chunky Barrel
+L*J
+)
+name!Angry Aztec: Left of Hunky Cage
+
+valueLeft of Hunky Cage
+N*L
+*
+name" Angry Aztec: Right of Hunky Cage
+
+valueRight of Hunky Cage
+J*H
+(
+name Angry Aztec: Behind Hunky Cage
+
+valueBehind Hunky Cage
+X*V
+/
+name'%Angry Aztec: Near Llama Temple (Left)
+#
+valueNear Llama Temple (Left)
+Z*X
+0
+name(&Angry Aztec: Near Llama Temple (Right)
+$
+valueNear Llama Temple (Right)
+P*N
++
+name#!Angry Aztec: Next to Llama Temple
+
+valueNext to Llama Temple
+T*R
+-
+name%#Angry Aztec: On Llama Temple - back
+!
+valueOn Llama Temple - back
+F*D
+&
+nameAngry Aztec: On Llama Temple
+
+valueOn Llama Temple
+\*Z
+1
+name)'Angry Aztec: Near Quicksand Tunnel Shop
+%
+valueNear Quicksand Tunnel Shop
+H*F
+'
+nameAngry Aztec: On 5-Door Temple
+
+valueOn 5-Door Temple
+R*P
+,
+name$"Angry Aztec: Near Strong Kong Warp
+ 
+valueNear Strong Kong Warp
+J*H
+(
+name Angry Aztec: Near Vulture Cage
+
+valueNear Vulture Cage
+L*J
+)
+name!Angry Aztec: Under Vulture Cage
+
+valueUnder Vulture Cage
+Z*X
+0
+name(&Angry Aztec: Next to Vulture cage shop
+$
+valueNext to Vulture cage shop
+J*H
+(
+name Angry Aztec: Behind Gong tower
+
+valueBehind Gong tower
+L*J
+)
+name!Angry Aztec: Left of Gong tower
+
+valueLeft of Gong tower
+F*D
+&
+nameAngry Aztec: Near Gong Tower
+
+valueNear Gong Tower
+V*T
+.
+name&$Angry Aztec: Sealed Quicksand Tunnel
+"
+valueSealed Quicksand Tunnel
+R*P
+,
+name$"Angry Aztec: Vanilla Tunnel Warp 1
+ 
+valueVanilla Tunnel Warp 1
+P*N
++
+name#!Angry Aztec: Vanilla Oasis Warp 2
+
+valueVanilla Oasis Warp 2
+P*N
++
+name#!Angry Aztec: Vanilla Totem Warp 2
+
+valueVanilla Totem Warp 2
+P*N
++
+name#!Angry Aztec: Vanilla Totem Warp 5
+
+valueVanilla Totem Warp 5
+P*N
++
+name#!Angry Aztec: Vanilla Totem Warp 3
+
+valueVanilla Totem Warp 3
+P*N
++
+name#!Angry Aztec: Vanilla Oasis Warp 1
+
+valueVanilla Oasis Warp 1
+P*N
++
+name#!Angry Aztec: Vanilla Totem Warp 4
+
+valueVanilla Totem Warp 4
+R*P
+,
+name$"Angry Aztec: Vanilla Tunnel Warp 3
+ 
+valueVanilla Tunnel Warp 3
+P*N
++
+name#!Angry Aztec: Vanilla Funky Warp 4
+
+valueVanilla Funky Warp 4
+R*P
+,
+name$"Angry Aztec: Vanilla Tunnel Warp 5
+ 
+valueVanilla Tunnel Warp 5
+P*N
++
+name#!Angry Aztec: Donkey 5DT: Dead End
+
+valueDonkey 5DT: Dead End
+N*L
+*
+name" Angry Aztec: Diddy 5DT: Dead End
+
+valueDiddy 5DT: Dead End
+N*L
+*
+name" Angry Aztec: Lanky 5DT: Dead End
+
+valueLanky 5DT: Dead End
+R*P
+,
+name$"Angry Aztec: Lanky 5DT: Right side
+ 
+valueLanky 5DT: Right side
+L*J
+)
+name!Angry Aztec: Tiny 5DT: Dead End
+
+valueTiny 5DT: Dead End
+P*N
++
+name#!Angry Aztec: Tiny 5DT: Right side
+
+valueTiny 5DT: Right side
+T*R
+-
+name%#Angry Aztec: Chunky 5DT: Right side
+!
+valueChunky 5DT: Right side
+R*P
+,
+name$"Angry Aztec: Chunky 5DT: Left side
+ 
+valueChunky 5DT: Left side
+Z*X
+0
+name(&Angry Aztec: Llama Temple: Llama Right
+$
+valueLlama Temple: Llama Right
+T*R
+-
+name%#Angry Aztec: Llama Temple: Entrance
+!
+valueLlama Temple: Entrance
+j*h
+8
+name0.Angry Aztec: Llama Temple: Next to Llama Right
+,
+value#!Llama Temple: Next to Llama Right
+h*f
+7
+name/-Angry Aztec: Llama Temple: Next to Llama Left
++
+value" Llama Temple: Next to Llama Left
+X*V
+/
+name'%Angry Aztec: Llama Temple: Llama Left
+#
+valueLlama Temple: Llama Left
+^*\
+2
+name*(Angry Aztec: Llama Temple: Matching Room
+&
+valueLlama Temple: Matching Room
+l*j
+9
+name1/Angry Aztec: Llama Temple: Vanilla Close Warp 1
+-
+value$"Llama Temple: Vanilla Close Warp 1
+h*f
+7
+name/-Angry Aztec: Llama Temple: Vanilla Far Warp 1
++
+value" Llama Temple: Vanilla Far Warp 1
+j*h
+8
+name0.Angry Aztec: Llama Temple: Vanilla Lava Warp 2
+,
+value#!Llama Temple: Vanilla Lava Warp 2
+l*j
+9
+name1/Angry Aztec: Llama Temple: Vanilla Close Warp 2
+-
+value$"Llama Temple: Vanilla Close Warp 2
+V*T
+.
+name&$Angry Aztec: Llama Temple: DK Switch
+"
+valueLlama Temple: DK Switch
+V*T
+.
+name&$Angry Aztec: Llama Temple: Lava Room
+"
+valueLlama Temple: Lava Room
+£!
+JungleJapesì!2ê!
+M*K
+*
+name" Jungle Japes: Near Low Hill Shop
+
+valueNear Low Hill Shop
+I*G
+(
+name Jungle Japes: On Painting Hill
+
+valueOn Painting Hill
+U*S
+.
+name&$Jungle Japes: Next to level entrance
+!
+valueNext to level entrance
+W*U
+/
+name'%Jungle Japes: On Tree (Starting Area)
+"
+valueOn Tree (Starting Area)
+c*a
+5
+name-+Jungle Japes: Next to first tunnel entrance
+(
+valueNext to first tunnel entrance
+K*I
+)
+name!Jungle Japes: First Tunnel Cave
+
+valueFirst Tunnel Cave
+Q*O
+,
+name$"Jungle Japes: In First Tunnel Cave
+
+valueIn First Tunnel Cave
+[*Y
+1
+name)'Jungle Japes: First tunnel - later half
+$
+valueFirst tunnel - later half
+C*A
+%
+nameJungle Japes: Painting Hill
+
+valuePainting Hill
+_*]
+3
+name+)Jungle Japes: Hive area near Hunky barrel
+&
+valueHive area near Hunky barrel
+=*;
+"
+nameJungle Japes: Near Stump
+
+value
+Near Stump
+9*7
+ 
+nameJungle Japes: Near Log
+
+value
+Near Log
+K*I
+)
+name!Jungle Japes: Near the Vine Pit
+
+valueNear the Vine Pit
+9*7
+ 
+nameJungle Japes: Vine Pit
+
+value
+Vine Pit
+a*_
+4
+name,*Jungle Japes: Useless Lanky Slope - Middle
+'
+valueUseless Lanky Slope - Middle
+]*[
+2
+name*(Jungle Japes: Useless Lanky Slope - Left
+%
+valueUseless Lanky Slope - Left
+U*S
+.
+name&$Jungle Japes: Stormy Tunnel Crossing
+!
+valueStormy Tunnel Crossing
+=*;
+"
+nameJungle Japes: Rambi Pool
+
+value
+Rambi Pool
+I*G
+(
+name Jungle Japes: Behind Lanky Hut
+
+valueBehind Lanky Hut
+C*A
+%
+nameJungle Japes: Behind DK Hut
+
+valueBehind DK Hut
+E*C
+&
+nameJungle Japes: Left of DK hut
+
+valueLeft of DK hut
+O*M
++
+name#!Jungle Japes: Near the Rambi cage
+
+valueNear the Rambi cage
+M*K
+*
+name" Jungle Japes: Behind Stormy Shop
+
+valueBehind Stormy Shop
+G*E
+'
+nameJungle Japes: Minecart Alcove
+
+valueMinecart Alcove
+K*I
+)
+name!Jungle Japes: Near highest shop
+
+valueNear highest shop
+W*U
+/
+name'%Jungle Japes: Behind Diddy's Mountain
+"
+valueBehind Diddy's Mountain
+E*C
+&
+nameJungle Japes: Near Kong Cage
+
+valueNear Kong Cage
+G*E
+'
+nameJungle Japes: Near the cannon
+
+valueNear the cannon
+O*M
++
+name#!Jungle Japes: Behind the Mountain
+
+valueBehind the Mountain
+Q*O
+,
+name$"Jungle Japes: Near Cannon Platform
+
+valueNear Cannon Platform
+[*Y
+1
+name)'Jungle Japes: In Troff 'n' Scoff Alcove
+$
+valueIn Troff 'n' Scoff Alcove
+?*=
+#
+nameJungle Japes: Lower River
+
+valueLower River
+O*M
++
+name#!Jungle Japes: Vanilla Near Warp 1
+
+valueVanilla Near Warp 1
+O*M
++
+name#!Jungle Japes: Vanilla Hive Warp 5
+
+valueVanilla Hive Warp 5
+O*M
++
+name#!Jungle Japes: Vanilla Near Warp 2
+
+valueVanilla Near Warp 2
+W*U
+/
+name'%Jungle Japes: Vanilla Painting Warp 3
+"
+valueVanilla Painting Warp 3
+M*K
+*
+name" Jungle Japes: Vanilla Far Warp 1
+
+valueVanilla Far Warp 1
+Q*O
+,
+name$"Jungle Japes: Vanilla Blast Warp 3
+
+valueVanilla Blast Warp 3
+W*U
+/
+name'%Jungle Japes: Vanilla Mountain Warp 2
+"
+valueVanilla Mountain Warp 2
+S*Q
+-
+name%#Jungle Japes: Vanilla Tunnel Warp 4
+ 
+valueVanilla Tunnel Warp 4
+W*U
+/
+name'%Jungle Japes: Vanilla Mountain Warp 5
+"
+valueVanilla Mountain Warp 5
+S*Q
+-
+name%#Jungle Japes: Vanilla Stormy Warp 4
+ 
+valueVanilla Stormy Warp 4
+M*K
+*
+name" Jungle Japes: Behind the boulder
+
+valueBehind the boulder
+]*[
+2
+name*(Jungle Japes: Underground: Behind Cannon
+%
+valueUnderground: Behind Cannon
+W*U
+/
+name'%Jungle Japes: Underground: Near Vines
+"
+valueUnderground: Near Vines
+i*g
+8
+name0.Jungle Japes: Mountain: Near Entrance (Ground)
++
+value" Mountain: Near Entrance (Ground)
+e*c
+6
+name.,Jungle Japes: Mountain: Near Entrance (High)
+)
+value Mountain: Near Entrance (High)
+O*M
++
+name#!Jungle Japes: Mountain: On Barrel
+
+valueMountain: On Barrel
+_*]
+3
+name+)Jungle Japes: Mountain: Near HiLo Machine
+&
+valueMountain: Near HiLo Machine
+G*E
+'
+nameJungle Japes: Hive: Main Room
+
+valueHive: Main Room
+E*C
+&
+nameJungle Japes: Hive: 1st Room
+
+valueHive: 1st Room
+E*C
+&
+nameJungle Japes: Hive: 3rd Room
+
+valueHive: 3rd Room
+⁄√
+KasplatÕ√*…√
+˛5
+CreepyCastleÌ5*Í5
+Ò	
+chunkyÊ	2„	
+c*a
+.
+name&$Castle Kasplat: Behind the Mausoleum
+/
+value&$Castle Kasplat: Behind the Mausoleum
+W*U
+(
+name Castle Kasplat: Dungeon Center
+)
+value Castle Kasplat: Dungeon Center
+g*e
+0
+name(&Castle Kasplat: Lowest Back Small Tree
+1
+value(&Castle Kasplat: Lowest Back Small Tree
+K*I
+"
+nameCastle Kasplat: Ballroom
+#
+valueCastle Kasplat: Ballroom
+M*K
+#
+nameCastle Kasplat: Top Level
+$
+valueCastle Kasplat: Top Level
+]*[
++
+name#!Castle Kasplat: Lower Cave Center
+,
+value#!Castle Kasplat: Lower Cave Center
+o*m
+4
+name,*Castle Kasplat: Near Rocketbarrel Overhang
+5
+value,*Castle Kasplat: Near Rocketbarrel Overhang
+_*]
+,
+name$"Castle Kasplat: On a lone platform
+-
+value$"Castle Kasplat: On a lone platform
+c*a
+.
+name&$Castle Kasplat: Near Upper Cave Shop
+/
+value&$Castle Kasplat: Near Upper Cave Shop
+[*Y
+*
+name" Castle Kasplat: Sewers Near Tree
++
+value" Castle Kasplat: Sewers Near Tree
+[*Y
+*
+name" Castle Kasplat: Near Middle Shop
++
+value" Castle Kasplat: Near Middle Shop
+i*g
+1
+name)'Castle Kasplat: Rocketbarrel Battlement
+2
+value)'Castle Kasplat: Rocketbarrel Battlement
+c*a
+.
+name&$Castle Kasplat: Caged in the Dungeon
+/
+value&$Castle Kasplat: Caged in the Dungeon
+¡
+
+lanky∑
+2¥
+
+c*a
+.
+name&$Castle Kasplat: Behind the Mausoleum
+/
+value&$Castle Kasplat: Behind the Mausoleum
+W*U
+(
+name Castle Kasplat: Dungeon Center
+)
+value Castle Kasplat: Dungeon Center
+g*e
+0
+name(&Castle Kasplat: Lowest Back Small Tree
+1
+value(&Castle Kasplat: Lowest Back Small Tree
+K*I
+"
+nameCastle Kasplat: Ballroom
+#
+valueCastle Kasplat: Ballroom
+M*K
+#
+nameCastle Kasplat: Top Level
+$
+valueCastle Kasplat: Top Level
+]*[
++
+name#!Castle Kasplat: Lower Cave Center
+,
+value#!Castle Kasplat: Lower Cave Center
+o*m
+4
+name,*Castle Kasplat: Near Rocketbarrel Overhang
+5
+value,*Castle Kasplat: Near Rocketbarrel Overhang
+_*]
+,
+name$"Castle Kasplat: On a lone platform
+-
+value$"Castle Kasplat: On a lone platform
+c*a
+.
+name&$Castle Kasplat: Near Upper Cave Shop
+/
+value&$Castle Kasplat: Near Upper Cave Shop
+[*Y
+*
+name" Castle Kasplat: Sewers Near Tree
++
+value" Castle Kasplat: Sewers Near Tree
+[*Y
+*
+name" Castle Kasplat: Near Middle Shop
++
+value" Castle Kasplat: Near Middle Shop
+i*g
+1
+name)'Castle Kasplat: Rocketbarrel Battlement
+2
+value)'Castle Kasplat: Rocketbarrel Battlement
+O*M
+$
+nameCastle Kasplat: Greenhouse
+%
+valueCastle Kasplat: Greenhouse
+c*a
+.
+name&$Castle Kasplat: Caged in the Dungeon
+/
+value&$Castle Kasplat: Caged in the Dungeon
+‡
+
+tiny◊
+2‘
+
+c*a
+.
+name&$Castle Kasplat: Behind the Mausoleum
+/
+value&$Castle Kasplat: Behind the Mausoleum
+W*U
+(
+name Castle Kasplat: Dungeon Center
+)
+value Castle Kasplat: Dungeon Center
+g*e
+0
+name(&Castle Kasplat: Lowest Back Small Tree
+1
+value(&Castle Kasplat: Lowest Back Small Tree
+K*I
+"
+nameCastle Kasplat: Ballroom
+#
+valueCastle Kasplat: Ballroom
+M*K
+#
+nameCastle Kasplat: Top Level
+$
+valueCastle Kasplat: Top Level
+]*[
++
+name#!Castle Kasplat: Lower Cave Center
+,
+value#!Castle Kasplat: Lower Cave Center
+o*m
+4
+name,*Castle Kasplat: Near Rocketbarrel Overhang
+5
+value,*Castle Kasplat: Near Rocketbarrel Overhang
+_*]
+,
+name$"Castle Kasplat: On a lone platform
+-
+value$"Castle Kasplat: On a lone platform
+c*a
+.
+name&$Castle Kasplat: Near Upper Cave Shop
+/
+value&$Castle Kasplat: Near Upper Cave Shop
+[*Y
+*
+name" Castle Kasplat: Sewers Near Tree
++
+value" Castle Kasplat: Sewers Near Tree
+[*Y
+*
+name" Castle Kasplat: Near Middle Shop
++
+value" Castle Kasplat: Near Middle Shop
+i*g
+1
+name)'Castle Kasplat: Rocketbarrel Battlement
+2
+value)'Castle Kasplat: Rocketbarrel Battlement
+o*m
+4
+name,*Castle Kasplat: Museum Mysterious Pedestal
+5
+value,*Castle Kasplat: Museum Mysterious Pedestal
+c*a
+.
+name&$Castle Kasplat: Caged in the Dungeon
+/
+value&$Castle Kasplat: Caged in the Dungeon
+Ç
+donkey˜2Ù
+c*a
+.
+name&$Castle Kasplat: Behind the Mausoleum
+/
+value&$Castle Kasplat: Behind the Mausoleum
+W*U
+(
+name Castle Kasplat: Dungeon Center
+)
+value Castle Kasplat: Dungeon Center
+g*e
+0
+name(&Castle Kasplat: Lowest Back Small Tree
+1
+value(&Castle Kasplat: Lowest Back Small Tree
+K*I
+"
+nameCastle Kasplat: Ballroom
+#
+valueCastle Kasplat: Ballroom
+M*K
+#
+nameCastle Kasplat: Top Level
+$
+valueCastle Kasplat: Top Level
+Y*W
+)
+name!Castle Kasplat: Inside the Tree
+*
+value!Castle Kasplat: Inside the Tree
+]*[
++
+name#!Castle Kasplat: Lower Cave Center
+,
+value#!Castle Kasplat: Lower Cave Center
+o*m
+4
+name,*Castle Kasplat: Near Rocketbarrel Overhang
+5
+value,*Castle Kasplat: Near Rocketbarrel Overhang
+_*]
+,
+name$"Castle Kasplat: On a lone platform
+-
+value$"Castle Kasplat: On a lone platform
+c*a
+.
+name&$Castle Kasplat: Near Upper Cave Shop
+/
+value&$Castle Kasplat: Near Upper Cave Shop
+[*Y
+*
+name" Castle Kasplat: Sewers Near Tree
++
+value" Castle Kasplat: Sewers Near Tree
+[*Y
+*
+name" Castle Kasplat: Near Middle Shop
++
+value" Castle Kasplat: Near Middle Shop
+i*g
+1
+name)'Castle Kasplat: Rocketbarrel Battlement
+2
+value)'Castle Kasplat: Rocketbarrel Battlement
+c*a
+.
+name&$Castle Kasplat: Caged in the Dungeon
+/
+value&$Castle Kasplat: Caged in the Dungeon
+i*g
+1
+name)'Castle Kasplat: Entrance to DK Minecart
+2
+value)'Castle Kasplat: Entrance to DK Minecart
+I*G
+!
+nameCastle Kasplat: Library
+"
+valueCastle Kasplat: Library
+«
+
+diddyΩ
+2∫
+
+c*a
+.
+name&$Castle Kasplat: Behind the Mausoleum
+/
+value&$Castle Kasplat: Behind the Mausoleum
+W*U
+(
+name Castle Kasplat: Dungeon Center
+)
+value Castle Kasplat: Dungeon Center
+g*e
+0
+name(&Castle Kasplat: Lowest Back Small Tree
+1
+value(&Castle Kasplat: Lowest Back Small Tree
+K*I
+"
+nameCastle Kasplat: Ballroom
+#
+valueCastle Kasplat: Ballroom
+M*K
+#
+nameCastle Kasplat: Top Level
+$
+valueCastle Kasplat: Top Level
+]*[
++
+name#!Castle Kasplat: Lower Cave Center
+,
+value#!Castle Kasplat: Lower Cave Center
+o*m
+4
+name,*Castle Kasplat: Near Rocketbarrel Overhang
+5
+value,*Castle Kasplat: Near Rocketbarrel Overhang
+_*]
+,
+name$"Castle Kasplat: On a lone platform
+-
+value$"Castle Kasplat: On a lone platform
+c*a
+.
+name&$Castle Kasplat: Near Upper Cave Shop
+/
+value&$Castle Kasplat: Near Upper Cave Shop
+[*Y
+*
+name" Castle Kasplat: Sewers Near Tree
++
+value" Castle Kasplat: Sewers Near Tree
+[*Y
+*
+name" Castle Kasplat: Near Middle Shop
++
+value" Castle Kasplat: Near Middle Shop
+i*g
+1
+name)'Castle Kasplat: Rocketbarrel Battlement
+2
+value)'Castle Kasplat: Rocketbarrel Battlement
+c*a
+.
+name&$Castle Kasplat: Caged in the Dungeon
+/
+value&$Castle Kasplat: Caged in the Dungeon
+U*S
+'
+nameCastle Kasplat: In the Clouds
+(
+valueCastle Kasplat: In the Clouds
+˙0
+GloomyGalleonË0*Â0
+È	
+chunkyﬁ	2€	
+c*a
+.
+name&$Galleon Kasplat: Lighthouse Platform
+/
+value&$Galleon Kasplat: Lighthouse Platform
+]*[
++
+name#!Galleon Kasplat: Diddy Gold Tower
+,
+value#!Galleon Kasplat: Diddy Gold Tower
+_*]
+,
+name$"Galleon Kasplat: Lighthouse Alcove
+-
+value$"Galleon Kasplat: Lighthouse Alcove
+]*[
++
+name#!Galleon Kasplat: Cannon Game Room
+,
+value#!Galleon Kasplat: Cannon Game Room
+Q*O
+%
+nameGalleon Kasplat: Past Vines
+&
+valueGalleon Kasplat: Past Vines
+Y*W
+)
+name!Galleon Kasplat: Musical Cactus
+*
+value!Galleon Kasplat: Musical Cactus
+i*g
+1
+name)'Galleon Kasplat: Punch Wreck Under Shop
+2
+value)'Galleon Kasplat: Punch Wreck Under Shop
+m*k
+3
+name+)Galleon Kasplat: On the Cavern Shop Wreck
+4
+value+)Galleon Kasplat: On the Cavern Shop Wreck
+U*S
+'
+nameGalleon Kasplat: Seasick Ship
+(
+valueGalleon Kasplat: Seasick Ship
+U*S
+'
+nameGalleon Kasplat: Cannon Wreck
+(
+valueGalleon Kasplat: Cannon Wreck
+W*U
+(
+name Galleon Kasplat: Starting Area
+)
+value Galleon Kasplat: Starting Area
+a*_
+-
+name%#Galleon Kasplat: Inside Punch Chest
+.
+value%#Galleon Kasplat: Inside Punch Chest
+c*a
+.
+name&$Galleon Kasplat: Also Musical Cactus
+/
+value&$Galleon Kasplat: Also Musical Cactus
+	
+lankyÊ	2„	
+c*a
+.
+name&$Galleon Kasplat: Lighthouse Platform
+/
+value&$Galleon Kasplat: Lighthouse Platform
+]*[
++
+name#!Galleon Kasplat: Diddy Gold Tower
+,
+value#!Galleon Kasplat: Diddy Gold Tower
+_*]
+,
+name$"Galleon Kasplat: Lighthouse Alcove
+-
+value$"Galleon Kasplat: Lighthouse Alcove
+]*[
++
+name#!Galleon Kasplat: Cannon Game Room
+,
+value#!Galleon Kasplat: Cannon Game Room
+Q*O
+%
+nameGalleon Kasplat: Past Vines
+&
+valueGalleon Kasplat: Past Vines
+Y*W
+)
+name!Galleon Kasplat: Musical Cactus
+*
+value!Galleon Kasplat: Musical Cactus
+i*g
+1
+name)'Galleon Kasplat: Punch Wreck Under Shop
+2
+value)'Galleon Kasplat: Punch Wreck Under Shop
+m*k
+3
+name+)Galleon Kasplat: On the Cavern Shop Wreck
+4
+value+)Galleon Kasplat: On the Cavern Shop Wreck
+]*[
++
+name#!Galleon Kasplat: Lanky Gold Tower
+,
+value#!Galleon Kasplat: Lanky Gold Tower
+U*S
+'
+nameGalleon Kasplat: Cannon Wreck
+(
+valueGalleon Kasplat: Cannon Wreck
+W*U
+(
+name Galleon Kasplat: Starting Area
+)
+value Galleon Kasplat: Starting Area
+a*_
+-
+name%#Galleon Kasplat: Inside Punch Chest
+.
+value%#Galleon Kasplat: Inside Punch Chest
+c*a
+.
+name&$Galleon Kasplat: Also Musical Cactus
+/
+value&$Galleon Kasplat: Also Musical Cactus
+ê	
+tinyá	2Ñ	
+c*a
+.
+name&$Galleon Kasplat: Lighthouse Platform
+/
+value&$Galleon Kasplat: Lighthouse Platform
+]*[
++
+name#!Galleon Kasplat: Diddy Gold Tower
+,
+value#!Galleon Kasplat: Diddy Gold Tower
+_*]
+,
+name$"Galleon Kasplat: Lighthouse Alcove
+-
+value$"Galleon Kasplat: Lighthouse Alcove
+]*[
++
+name#!Galleon Kasplat: Cannon Game Room
+,
+value#!Galleon Kasplat: Cannon Game Room
+Q*O
+%
+nameGalleon Kasplat: Past Vines
+&
+valueGalleon Kasplat: Past Vines
+Y*W
+)
+name!Galleon Kasplat: Musical Cactus
+*
+value!Galleon Kasplat: Musical Cactus
+i*g
+1
+name)'Galleon Kasplat: Punch Wreck Under Shop
+2
+value)'Galleon Kasplat: Punch Wreck Under Shop
+m*k
+3
+name+)Galleon Kasplat: On the Cavern Shop Wreck
+4
+value+)Galleon Kasplat: On the Cavern Shop Wreck
+U*S
+'
+nameGalleon Kasplat: Cannon Wreck
+(
+valueGalleon Kasplat: Cannon Wreck
+W*U
+(
+name Galleon Kasplat: Starting Area
+)
+value Galleon Kasplat: Starting Area
+a*_
+-
+name%#Galleon Kasplat: Inside Punch Chest
+.
+value%#Galleon Kasplat: Inside Punch Chest
+c*a
+.
+name&$Galleon Kasplat: Also Musical Cactus
+/
+value&$Galleon Kasplat: Also Musical Cactus
+ˇ	
+donkeyÙ	2Ò	
+c*a
+.
+name&$Galleon Kasplat: Lighthouse Platform
+/
+value&$Galleon Kasplat: Lighthouse Platform
+]*[
++
+name#!Galleon Kasplat: Diddy Gold Tower
+,
+value#!Galleon Kasplat: Diddy Gold Tower
+_*]
+,
+name$"Galleon Kasplat: Lighthouse Alcove
+-
+value$"Galleon Kasplat: Lighthouse Alcove
+]*[
++
+name#!Galleon Kasplat: Cannon Game Room
+,
+value#!Galleon Kasplat: Cannon Game Room
+Q*O
+%
+nameGalleon Kasplat: Past Vines
+&
+valueGalleon Kasplat: Past Vines
+Y*W
+)
+name!Galleon Kasplat: Musical Cactus
+*
+value!Galleon Kasplat: Musical Cactus
+i*g
+1
+name)'Galleon Kasplat: Punch Wreck Under Shop
+2
+value)'Galleon Kasplat: Punch Wreck Under Shop
+m*k
+3
+name+)Galleon Kasplat: On the Cavern Shop Wreck
+4
+value+)Galleon Kasplat: On the Cavern Shop Wreck
+k*i
+2
+name*(Galleon Kasplat: Atop Whomp's Lighthouse
+3
+value*(Galleon Kasplat: Atop Whomp's Lighthouse
+U*S
+'
+nameGalleon Kasplat: Cannon Wreck
+(
+valueGalleon Kasplat: Cannon Wreck
+W*U
+(
+name Galleon Kasplat: Starting Area
+)
+value Galleon Kasplat: Starting Area
+a*_
+-
+name%#Galleon Kasplat: Inside Punch Chest
+.
+value%#Galleon Kasplat: Inside Punch Chest
+c*a
+.
+name&$Galleon Kasplat: Also Musical Cactus
+/
+value&$Galleon Kasplat: Also Musical Cactus
+Ó	
+diddy‰	2·	
+c*a
+.
+name&$Galleon Kasplat: Lighthouse Platform
+/
+value&$Galleon Kasplat: Lighthouse Platform
+]*[
++
+name#!Galleon Kasplat: Diddy Gold Tower
+,
+value#!Galleon Kasplat: Diddy Gold Tower
+_*]
+,
+name$"Galleon Kasplat: Lighthouse Alcove
+-
+value$"Galleon Kasplat: Lighthouse Alcove
+]*[
++
+name#!Galleon Kasplat: Cannon Game Room
+,
+value#!Galleon Kasplat: Cannon Game Room
+Q*O
+%
+nameGalleon Kasplat: Past Vines
+&
+valueGalleon Kasplat: Past Vines
+Y*W
+)
+name!Galleon Kasplat: Musical Cactus
+*
+value!Galleon Kasplat: Musical Cactus
+i*g
+1
+name)'Galleon Kasplat: Punch Wreck Under Shop
+2
+value)'Galleon Kasplat: Punch Wreck Under Shop
+m*k
+3
+name+)Galleon Kasplat: On the Cavern Shop Wreck
+4
+value+)Galleon Kasplat: On the Cavern Shop Wreck
+[*Y
+*
+name" Galleon Kasplat: In the Mechfish
++
+value" Galleon Kasplat: In the Mechfish
+U*S
+'
+nameGalleon Kasplat: Cannon Wreck
+(
+valueGalleon Kasplat: Cannon Wreck
+W*U
+(
+name Galleon Kasplat: Starting Area
+)
+value Galleon Kasplat: Starting Area
+a*_
+-
+name%#Galleon Kasplat: Inside Punch Chest
+.
+value%#Galleon Kasplat: Inside Punch Chest
+c*a
+.
+name&$Galleon Kasplat: Also Musical Cactus
+/
+value&$Galleon Kasplat: Also Musical Cactus
+ã?
+DKIslesˇ>*¸>
+•
+chunkyö2ó
+Q*O
+%
+nameIsles Kasplat: Beaver Beach
+&
+valueIsles Kasplat: Beaver Beach
+m*k
+3
+name+)Isles Kasplat: Factory Lobby above Portal
+4
+value+)Isles Kasplat: Factory Lobby above Portal
+M*K
+#
+nameIsles Kasplat: Helm Lobby
+$
+valueIsles Kasplat: Helm Lobby
+Q*O
+%
+nameIsles Kasplat: Castle Lobby
+&
+valueIsles Kasplat: Castle Lobby
+[*Y
+*
+name" Isles Kasplat: Caves Lobby Punch
++
+value" Isles Kasplat: Caves Lobby Punch
+[*Y
+*
+name" Isles Kasplat: Factory Lobby Box
++
+value" Isles Kasplat: Factory Lobby Box
+S*Q
+&
+nameIsles Kasplat: Galleon Lobby
+'
+valueIsles Kasplat: Galleon Lobby
+g*e
+0
+name(&Isles Kasplat: Inside Pound the X Rock
+1
+value(&Isles Kasplat: Inside Pound the X Rock
+i*g
+1
+name)'Isles Kasplat: Middle Back of Krem Isle
+2
+value)'Isles Kasplat: Middle Back of Krem Isle
+U*S
+'
+nameIsles Kasplat: Big X Platform
+(
+valueIsles Kasplat: Big X Platform
+]*[
++
+name#!Isles Kasplat: Back of Cabin Isle
+,
+value#!Isles Kasplat: Back of Cabin Isle
+c*a
+.
+name&$Isles Kasplat: Aztec Lobby Back Room
+/
+value&$Isles Kasplat: Aztec Lobby Back Room
+]*[
++
+name#!Isles Kasplat: Prison Sprint Cage
+,
+value#!Isles Kasplat: Prison Sprint Cage
+O*M
+$
+nameIsles Kasplat: Japes Lobby
+%
+valueIsles Kasplat: Japes Lobby
+Y*W
+)
+name!Isles Kasplat: Top of Krem Isle
+*
+value!Isles Kasplat: Top of Krem Isle
+Q*O
+%
+nameIsles Kasplat: Snide's Room
+&
+valueIsles Kasplat: Snide's Room
+U*S
+'
+nameIsles Kasplat: Waterfall Pool
+(
+valueIsles Kasplat: Waterfall Pool
+§
+lankyö2ó
+Q*O
+%
+nameIsles Kasplat: Beaver Beach
+&
+valueIsles Kasplat: Beaver Beach
+m*k
+3
+name+)Isles Kasplat: Factory Lobby above Portal
+4
+value+)Isles Kasplat: Factory Lobby above Portal
+M*K
+#
+nameIsles Kasplat: Helm Lobby
+$
+valueIsles Kasplat: Helm Lobby
+Q*O
+%
+nameIsles Kasplat: Castle Lobby
+&
+valueIsles Kasplat: Castle Lobby
+[*Y
+*
+name" Isles Kasplat: Caves Lobby Punch
++
+value" Isles Kasplat: Caves Lobby Punch
+[*Y
+*
+name" Isles Kasplat: Factory Lobby Box
++
+value" Isles Kasplat: Factory Lobby Box
+S*Q
+&
+nameIsles Kasplat: Galleon Lobby
+'
+valueIsles Kasplat: Galleon Lobby
+g*e
+0
+name(&Isles Kasplat: Inside Pound the X Rock
+1
+value(&Isles Kasplat: Inside Pound the X Rock
+i*g
+1
+name)'Isles Kasplat: Middle Back of Krem Isle
+2
+value)'Isles Kasplat: Middle Back of Krem Isle
+U*S
+'
+nameIsles Kasplat: Big X Platform
+(
+valueIsles Kasplat: Big X Platform
+]*[
++
+name#!Isles Kasplat: Back of Cabin Isle
+,
+value#!Isles Kasplat: Back of Cabin Isle
+c*a
+.
+name&$Isles Kasplat: Aztec Lobby Back Room
+/
+value&$Isles Kasplat: Aztec Lobby Back Room
+]*[
++
+name#!Isles Kasplat: Prison Sprint Cage
+,
+value#!Isles Kasplat: Prison Sprint Cage
+O*M
+$
+nameIsles Kasplat: Japes Lobby
+%
+valueIsles Kasplat: Japes Lobby
+Y*W
+)
+name!Isles Kasplat: Top of Krem Isle
+*
+value!Isles Kasplat: Top of Krem Isle
+Q*O
+%
+nameIsles Kasplat: Snide's Room
+&
+valueIsles Kasplat: Snide's Room
+U*S
+'
+nameIsles Kasplat: Waterfall Pool
+(
+valueIsles Kasplat: Waterfall Pool
+£
+tinyö2ó
+Q*O
+%
+nameIsles Kasplat: Beaver Beach
+&
+valueIsles Kasplat: Beaver Beach
+m*k
+3
+name+)Isles Kasplat: Factory Lobby above Portal
+4
+value+)Isles Kasplat: Factory Lobby above Portal
+M*K
+#
+nameIsles Kasplat: Helm Lobby
+$
+valueIsles Kasplat: Helm Lobby
+Q*O
+%
+nameIsles Kasplat: Castle Lobby
+&
+valueIsles Kasplat: Castle Lobby
+[*Y
+*
+name" Isles Kasplat: Caves Lobby Punch
++
+value" Isles Kasplat: Caves Lobby Punch
+[*Y
+*
+name" Isles Kasplat: Factory Lobby Box
++
+value" Isles Kasplat: Factory Lobby Box
+S*Q
+&
+nameIsles Kasplat: Galleon Lobby
+'
+valueIsles Kasplat: Galleon Lobby
+g*e
+0
+name(&Isles Kasplat: Inside Pound the X Rock
+1
+value(&Isles Kasplat: Inside Pound the X Rock
+i*g
+1
+name)'Isles Kasplat: Middle Back of Krem Isle
+2
+value)'Isles Kasplat: Middle Back of Krem Isle
+U*S
+'
+nameIsles Kasplat: Big X Platform
+(
+valueIsles Kasplat: Big X Platform
+]*[
++
+name#!Isles Kasplat: Back of Cabin Isle
+,
+value#!Isles Kasplat: Back of Cabin Isle
+c*a
+.
+name&$Isles Kasplat: Aztec Lobby Back Room
+/
+value&$Isles Kasplat: Aztec Lobby Back Room
+]*[
++
+name#!Isles Kasplat: Prison Sprint Cage
+,
+value#!Isles Kasplat: Prison Sprint Cage
+O*M
+$
+nameIsles Kasplat: Japes Lobby
+%
+valueIsles Kasplat: Japes Lobby
+Y*W
+)
+name!Isles Kasplat: Top of Krem Isle
+*
+value!Isles Kasplat: Top of Krem Isle
+Q*O
+%
+nameIsles Kasplat: Snide's Room
+&
+valueIsles Kasplat: Snide's Room
+U*S
+'
+nameIsles Kasplat: Waterfall Pool
+(
+valueIsles Kasplat: Waterfall Pool
+•
+donkeyö2ó
+Q*O
+%
+nameIsles Kasplat: Beaver Beach
+&
+valueIsles Kasplat: Beaver Beach
+m*k
+3
+name+)Isles Kasplat: Factory Lobby above Portal
+4
+value+)Isles Kasplat: Factory Lobby above Portal
+M*K
+#
+nameIsles Kasplat: Helm Lobby
+$
+valueIsles Kasplat: Helm Lobby
+Q*O
+%
+nameIsles Kasplat: Castle Lobby
+&
+valueIsles Kasplat: Castle Lobby
+[*Y
+*
+name" Isles Kasplat: Caves Lobby Punch
++
+value" Isles Kasplat: Caves Lobby Punch
+[*Y
+*
+name" Isles Kasplat: Factory Lobby Box
++
+value" Isles Kasplat: Factory Lobby Box
+S*Q
+&
+nameIsles Kasplat: Galleon Lobby
+'
+valueIsles Kasplat: Galleon Lobby
+g*e
+0
+name(&Isles Kasplat: Inside Pound the X Rock
+1
+value(&Isles Kasplat: Inside Pound the X Rock
+i*g
+1
+name)'Isles Kasplat: Middle Back of Krem Isle
+2
+value)'Isles Kasplat: Middle Back of Krem Isle
+U*S
+'
+nameIsles Kasplat: Big X Platform
+(
+valueIsles Kasplat: Big X Platform
+]*[
++
+name#!Isles Kasplat: Back of Cabin Isle
+,
+value#!Isles Kasplat: Back of Cabin Isle
+c*a
+.
+name&$Isles Kasplat: Aztec Lobby Back Room
+/
+value&$Isles Kasplat: Aztec Lobby Back Room
+]*[
++
+name#!Isles Kasplat: Prison Sprint Cage
+,
+value#!Isles Kasplat: Prison Sprint Cage
+O*M
+$
+nameIsles Kasplat: Japes Lobby
+%
+valueIsles Kasplat: Japes Lobby
+Y*W
+)
+name!Isles Kasplat: Top of Krem Isle
+*
+value!Isles Kasplat: Top of Krem Isle
+Q*O
+%
+nameIsles Kasplat: Snide's Room
+&
+valueIsles Kasplat: Snide's Room
+U*S
+'
+nameIsles Kasplat: Waterfall Pool
+(
+valueIsles Kasplat: Waterfall Pool
+‹
+diddy“2œ
+Q*O
+%
+nameIsles Kasplat: Beaver Beach
+&
+valueIsles Kasplat: Beaver Beach
+m*k
+3
+name+)Isles Kasplat: Factory Lobby above Portal
+4
+value+)Isles Kasplat: Factory Lobby above Portal
+M*K
+#
+nameIsles Kasplat: Helm Lobby
+$
+valueIsles Kasplat: Helm Lobby
+Q*O
+%
+nameIsles Kasplat: Castle Lobby
+&
+valueIsles Kasplat: Castle Lobby
+[*Y
+*
+name" Isles Kasplat: Caves Lobby Punch
++
+value" Isles Kasplat: Caves Lobby Punch
+[*Y
+*
+name" Isles Kasplat: Factory Lobby Box
++
+value" Isles Kasplat: Factory Lobby Box
+S*Q
+&
+nameIsles Kasplat: Galleon Lobby
+'
+valueIsles Kasplat: Galleon Lobby
+g*e
+0
+name(&Isles Kasplat: Inside Pound the X Rock
+1
+value(&Isles Kasplat: Inside Pound the X Rock
+i*g
+1
+name)'Isles Kasplat: Middle Back of Krem Isle
+2
+value)'Isles Kasplat: Middle Back of Krem Isle
+U*S
+'
+nameIsles Kasplat: Big X Platform
+(
+valueIsles Kasplat: Big X Platform
+]*[
++
+name#!Isles Kasplat: Back of Cabin Isle
+,
+value#!Isles Kasplat: Back of Cabin Isle
+[*Y
+*
+name" Isles Kasplat: Caves Lobby Ledge
++
+value" Isles Kasplat: Caves Lobby Ledge
+c*a
+.
+name&$Isles Kasplat: Aztec Lobby Back Room
+/
+value&$Isles Kasplat: Aztec Lobby Back Room
+]*[
++
+name#!Isles Kasplat: Prison Sprint Cage
+,
+value#!Isles Kasplat: Prison Sprint Cage
+O*M
+$
+nameIsles Kasplat: Japes Lobby
+%
+valueIsles Kasplat: Japes Lobby
+Y*W
+)
+name!Isles Kasplat: Top of Krem Isle
+*
+value!Isles Kasplat: Top of Krem Isle
+Q*O
+%
+nameIsles Kasplat: Snide's Room
+&
+valueIsles Kasplat: Snide's Room
+Y*W
+)
+name!Isles Kasplat: Aztec Lobby Roof
+*
+value!Isles Kasplat: Aztec Lobby Roof
+U*S
+'
+nameIsles Kasplat: Waterfall Pool
+(
+valueIsles Kasplat: Waterfall Pool
+ﬁ<
+CrystalCavesÕ<* <
+ù
+chunkyí2è
+S*Q
+&
+nameCaves Kasplat: Ice Cave Shop
+'
+valueCaves Kasplat: Ice Cave Shop
+W*U
+(
+name Caves Kasplat: Mini Bonus Cave
+)
+value Caves Kasplat: Mini Bonus Cave
+W*U
+(
+name Caves Kasplat: Breakable igloo
+)
+value Caves Kasplat: Breakable igloo
+[*Y
+*
+name" Caves Kasplat: Near 5-door Cabin
++
+value" Caves Kasplat: Near 5-door Cabin
+g*e
+0
+name(&Caves Kasplat: Across river from Candy
+1
+value(&Caves Kasplat: Across river from Candy
+]*[
++
+name#!Caves Kasplat: Giant Boulder Room
+,
+value#!Caves Kasplat: Giant Boulder Room
+W*U
+(
+name Caves Kasplat: Near Ice Castle
+)
+value Caves Kasplat: Near Ice Castle
+Y*W
+)
+name!Caves Kasplat: On Warp 5 Pillar
+*
+value!Caves Kasplat: On Warp 5 Pillar
+_*]
+,
+name$"Caves Kasplat: Cabins Central Rise
+-
+value$"Caves Kasplat: Cabins Central Rise
+Q*O
+%
+nameCaves Kasplat: On the Igloo
+&
+valueCaves Kasplat: On the Igloo
+]*[
++
+name#!Caves Kasplat: Water by Blast Pad
+,
+value#!Caves Kasplat: Water by Blast Pad
+q*o
+5
+name-+Caves Kasplat: Tied to the Bananaport Spire
+6
+value-+Caves Kasplat: Tied to the Bananaport Spire
+u*s
+7
+name/-Caves Kasplat: Low Left Ledge Near Ice Castle
+8
+value/-Caves Kasplat: Low Left Ledge Near Ice Castle
+[*Y
+*
+name" Caves Kasplat: Gorilla Gone Cave
++
+value" Caves Kasplat: Gorilla Gone Cave
+S*Q
+&
+nameCaves Kasplat: Starting Area
+'
+valueCaves Kasplat: Starting Area
+˚
+lankyÒ2Ó
+S*Q
+&
+nameCaves Kasplat: Ice Cave Shop
+'
+valueCaves Kasplat: Ice Cave Shop
+W*U
+(
+name Caves Kasplat: Mini Bonus Cave
+)
+value Caves Kasplat: Mini Bonus Cave
+W*U
+(
+name Caves Kasplat: Breakable igloo
+)
+value Caves Kasplat: Breakable igloo
+[*Y
+*
+name" Caves Kasplat: Near 5-door Cabin
++
+value" Caves Kasplat: Near 5-door Cabin
+g*e
+0
+name(&Caves Kasplat: Across river from Candy
+1
+value(&Caves Kasplat: Across river from Candy
+]*[
++
+name#!Caves Kasplat: Giant Boulder Room
+,
+value#!Caves Kasplat: Giant Boulder Room
+W*U
+(
+name Caves Kasplat: Near Ice Castle
+)
+value Caves Kasplat: Near Ice Castle
+Y*W
+)
+name!Caves Kasplat: On Warp 5 Pillar
+*
+value!Caves Kasplat: On Warp 5 Pillar
+_*]
+,
+name$"Caves Kasplat: Cabins Central Rise
+-
+value$"Caves Kasplat: Cabins Central Rise
+Q*O
+%
+nameCaves Kasplat: On the Igloo
+&
+valueCaves Kasplat: On the Igloo
+]*[
++
+name#!Caves Kasplat: Water by Blast Pad
+,
+value#!Caves Kasplat: Water by Blast Pad
+q*o
+5
+name-+Caves Kasplat: Tied to the Bananaport Spire
+6
+value-+Caves Kasplat: Tied to the Bananaport Spire
+u*s
+7
+name/-Caves Kasplat: Low Left Ledge Near Ice Castle
+8
+value/-Caves Kasplat: Low Left Ledge Near Ice Castle
+]*[
++
+name#!Caves Kasplat: In the Beetle Race
+,
+value#!Caves Kasplat: In the Beetle Race
+[*Y
+*
+name" Caves Kasplat: Gorilla Gone Cave
++
+value" Caves Kasplat: Gorilla Gone Cave
+S*Q
+&
+nameCaves Kasplat: Starting Area
+'
+valueCaves Kasplat: Starting Area
+›
+tiny‘2—
+S*Q
+&
+nameCaves Kasplat: Ice Cave Shop
+'
+valueCaves Kasplat: Ice Cave Shop
+W*U
+(
+name Caves Kasplat: Mini Bonus Cave
+)
+value Caves Kasplat: Mini Bonus Cave
+W*U
+(
+name Caves Kasplat: Breakable igloo
+)
+value Caves Kasplat: Breakable igloo
+[*Y
+*
+name" Caves Kasplat: Near 5-door Cabin
++
+value" Caves Kasplat: Near 5-door Cabin
+g*e
+0
+name(&Caves Kasplat: Across river from Candy
+1
+value(&Caves Kasplat: Across river from Candy
+]*[
++
+name#!Caves Kasplat: Giant Boulder Room
+,
+value#!Caves Kasplat: Giant Boulder Room
+W*U
+(
+name Caves Kasplat: Near Ice Castle
+)
+value Caves Kasplat: Near Ice Castle
+]*[
++
+name#!Caves Kasplat: Mini Room by Funky
+,
+value#!Caves Kasplat: Mini Room by Funky
+Y*W
+)
+name!Caves Kasplat: On Warp 5 Pillar
+*
+value!Caves Kasplat: On Warp 5 Pillar
+_*]
+,
+name$"Caves Kasplat: Cabins Central Rise
+-
+value$"Caves Kasplat: Cabins Central Rise
+Q*O
+%
+nameCaves Kasplat: On the Igloo
+&
+valueCaves Kasplat: On the Igloo
+]*[
++
+name#!Caves Kasplat: Water by Blast Pad
+,
+value#!Caves Kasplat: Water by Blast Pad
+q*o
+5
+name-+Caves Kasplat: Tied to the Bananaport Spire
+6
+value-+Caves Kasplat: Tied to the Bananaport Spire
+u*s
+7
+name/-Caves Kasplat: Low Left Ledge Near Ice Castle
+8
+value/-Caves Kasplat: Low Left Ledge Near Ice Castle
+a*_
+-
+name%#Caves Kasplat: With the Giant Kosha
+.
+value%#Caves Kasplat: With the Giant Kosha
+[*Y
+*
+name" Caves Kasplat: Gorilla Gone Cave
++
+value" Caves Kasplat: Gorilla Gone Cave
+S*Q
+&
+nameCaves Kasplat: Starting Area
+'
+valueCaves Kasplat: Starting Area
+˙
+donkeyÔ2Ï
+S*Q
+&
+nameCaves Kasplat: Ice Cave Shop
+'
+valueCaves Kasplat: Ice Cave Shop
+W*U
+(
+name Caves Kasplat: Mini Bonus Cave
+)
+value Caves Kasplat: Mini Bonus Cave
+W*U
+(
+name Caves Kasplat: Breakable igloo
+)
+value Caves Kasplat: Breakable igloo
+[*Y
+*
+name" Caves Kasplat: Near 5-door Cabin
++
+value" Caves Kasplat: Near 5-door Cabin
+g*e
+0
+name(&Caves Kasplat: Across river from Candy
+1
+value(&Caves Kasplat: Across river from Candy
+]*[
++
+name#!Caves Kasplat: Giant Boulder Room
+,
+value#!Caves Kasplat: Giant Boulder Room
+W*U
+(
+name Caves Kasplat: Near Ice Castle
+)
+value Caves Kasplat: Near Ice Castle
+Y*W
+)
+name!Caves Kasplat: On Warp 5 Pillar
+*
+value!Caves Kasplat: On Warp 5 Pillar
+_*]
+,
+name$"Caves Kasplat: Cabins Central Rise
+-
+value$"Caves Kasplat: Cabins Central Rise
+Q*O
+%
+nameCaves Kasplat: On the Igloo
+&
+valueCaves Kasplat: On the Igloo
+]*[
++
+name#!Caves Kasplat: Water by Blast Pad
+,
+value#!Caves Kasplat: Water by Blast Pad
+q*o
+5
+name-+Caves Kasplat: Tied to the Bananaport Spire
+6
+value-+Caves Kasplat: Tied to the Bananaport Spire
+u*s
+7
+name/-Caves Kasplat: Low Left Ledge Near Ice Castle
+8
+value/-Caves Kasplat: Low Left Ledge Near Ice Castle
+[*Y
+*
+name" Caves Kasplat: DK Shooting Cabin
++
+value" Caves Kasplat: DK Shooting Cabin
+[*Y
+*
+name" Caves Kasplat: Gorilla Gone Cave
++
+value" Caves Kasplat: Gorilla Gone Cave
+S*Q
+&
+nameCaves Kasplat: Starting Area
+'
+valueCaves Kasplat: Starting Area
+Ã
+diddy¬2ø
+S*Q
+&
+nameCaves Kasplat: Ice Cave Shop
+'
+valueCaves Kasplat: Ice Cave Shop
+W*U
+(
+name Caves Kasplat: Mini Bonus Cave
+)
+value Caves Kasplat: Mini Bonus Cave
+W*U
+(
+name Caves Kasplat: Breakable igloo
+)
+value Caves Kasplat: Breakable igloo
+[*Y
+*
+name" Caves Kasplat: Near 5-door Cabin
++
+value" Caves Kasplat: Near 5-door Cabin
+g*e
+0
+name(&Caves Kasplat: Across river from Candy
+1
+value(&Caves Kasplat: Across river from Candy
+]*[
++
+name#!Caves Kasplat: Giant Boulder Room
+,
+value#!Caves Kasplat: Giant Boulder Room
+W*U
+(
+name Caves Kasplat: Near Ice Castle
+)
+value Caves Kasplat: Near Ice Castle
+]*[
++
+name#!Caves Kasplat: Mini Room by Funky
+,
+value#!Caves Kasplat: Mini Room by Funky
+Y*W
+)
+name!Caves Kasplat: On Warp 5 Pillar
+*
+value!Caves Kasplat: On Warp 5 Pillar
+_*]
+,
+name$"Caves Kasplat: Cabins Central Rise
+-
+value$"Caves Kasplat: Cabins Central Rise
+Q*O
+%
+nameCaves Kasplat: On the Igloo
+&
+valueCaves Kasplat: On the Igloo
+]*[
++
+name#!Caves Kasplat: Water by Blast Pad
+,
+value#!Caves Kasplat: Water by Blast Pad
+q*o
+5
+name-+Caves Kasplat: Tied to the Bananaport Spire
+6
+value-+Caves Kasplat: Tied to the Bananaport Spire
+u*s
+7
+name/-Caves Kasplat: Low Left Ledge Near Ice Castle
+8
+value/-Caves Kasplat: Low Left Ledge Near Ice Castle
+O*M
+$
+nameCaves Kasplat: Diddy Igloo
+%
+valueCaves Kasplat: Diddy Igloo
+[*Y
+*
+name" Caves Kasplat: Gorilla Gone Cave
++
+value" Caves Kasplat: Gorilla Gone Cave
+S*Q
+&
+nameCaves Kasplat: Starting Area
+'
+valueCaves Kasplat: Starting Area
+ñD
+FungiForestÜD*ÉD
+ª
+chunky∞2≠
+a*_
+-
+name%#Forest Kasplat: Behind Rafters Barn
+.
+value%#Forest Kasplat: Behind Rafters Barn
+[*Y
+*
+name" Forest Kasplat: Behind beanstalk
++
+value" Forest Kasplat: Behind beanstalk
+w*u
+8
+name0.Forest Kasplat: By Giant Mushroom Rocketbarrel
+9
+value0.Forest Kasplat: By Giant Mushroom Rocketbarrel
+q*o
+5
+name-+Forest Kasplat: Mushroom Exterior Top Floor
+6
+value-+Forest Kasplat: Mushroom Exterior Top Floor
+Y*W
+)
+name!Forest Kasplat: Near the Rabbit
+*
+value!Forest Kasplat: Near the Rabbit
+]*[
++
+name#!Forest Kasplat: Owl Tree Clearing
+,
+value#!Forest Kasplat: Owl Tree Clearing
+e*c
+/
+name'%Forest Kasplat: Behind Thornvine Barn
+0
+value'%Forest Kasplat: Behind Thornvine Barn
+e*c
+/
+name'%Forest Kasplat: Inside Giant Mushroom
+0
+value'%Forest Kasplat: Inside Giant Mushroom
+W*U
+(
+name Forest Kasplat: Under Owl Tree
+)
+value Forest Kasplat: Under Owl Tree
+u*s
+7
+name/-Forest Kasplat: Mushroom Exterior Lower Floor
+8
+value/-Forest Kasplat: Mushroom Exterior Lower Floor
+s*q
+6
+name.,Forest Kasplat: Mushroom Exterior Night Door
+7
+value.,Forest Kasplat: Mushroom Exterior Night Door
+S*Q
+&
+nameForest Kasplat: Behind Clock
+'
+valueForest Kasplat: Behind Clock
+Y*W
+)
+name!Forest Kasplat: Front Mill Room
+*
+value!Forest Kasplat: Front Mill Room
+a*_
+-
+name%#Forest Kasplat: Giant Mushroom Moat
+.
+value%#Forest Kasplat: Giant Mushroom Moat
+S*Q
+&
+nameForest Kasplat: On Mill Roof
+'
+valueForest Kasplat: On Mill Roof
+_*]
+,
+name$"Forest Kasplat: Minecart Exit Well
+-
+value$"Forest Kasplat: Minecart Exit Well
+i*g
+1
+name)'Forest Kasplat: Chunky Face Puzzle Room
+2
+value)'Forest Kasplat: Chunky Face Puzzle Room
+≠
+lanky£2†
+a*_
+-
+name%#Forest Kasplat: Behind Rafters Barn
+.
+value%#Forest Kasplat: Behind Rafters Barn
+[*Y
+*
+name" Forest Kasplat: Behind beanstalk
++
+value" Forest Kasplat: Behind beanstalk
+w*u
+8
+name0.Forest Kasplat: By Giant Mushroom Rocketbarrel
+9
+value0.Forest Kasplat: By Giant Mushroom Rocketbarrel
+q*o
+5
+name-+Forest Kasplat: Mushroom Exterior Top Floor
+6
+value-+Forest Kasplat: Mushroom Exterior Top Floor
+Y*W
+)
+name!Forest Kasplat: Near the Rabbit
+*
+value!Forest Kasplat: Near the Rabbit
+]*[
++
+name#!Forest Kasplat: Owl Tree Clearing
+,
+value#!Forest Kasplat: Owl Tree Clearing
+e*c
+/
+name'%Forest Kasplat: Behind Thornvine Barn
+0
+value'%Forest Kasplat: Behind Thornvine Barn
+e*c
+/
+name'%Forest Kasplat: Inside Giant Mushroom
+0
+value'%Forest Kasplat: Inside Giant Mushroom
+W*U
+(
+name Forest Kasplat: Under Owl Tree
+)
+value Forest Kasplat: Under Owl Tree
+u*s
+7
+name/-Forest Kasplat: Mushroom Exterior Lower Floor
+8
+value/-Forest Kasplat: Mushroom Exterior Lower Floor
+s*q
+6
+name.,Forest Kasplat: Mushroom Exterior Night Door
+7
+value.,Forest Kasplat: Mushroom Exterior Night Door
+S*Q
+&
+nameForest Kasplat: Behind Clock
+'
+valueForest Kasplat: Behind Clock
+Y*W
+)
+name!Forest Kasplat: Front Mill Room
+*
+value!Forest Kasplat: Front Mill Room
+a*_
+-
+name%#Forest Kasplat: Giant Mushroom Moat
+.
+value%#Forest Kasplat: Giant Mushroom Moat
+o*m
+4
+name,*Forest Kasplat: Very Top of Giant Mushroom
+5
+value,*Forest Kasplat: Very Top of Giant Mushroom
+S*Q
+&
+nameForest Kasplat: On Mill Roof
+'
+valueForest Kasplat: On Mill Roof
+_*]
+,
+name$"Forest Kasplat: Minecart Exit Well
+-
+value$"Forest Kasplat: Minecart Exit Well
+k*i
+2
+name*(Forest Kasplat: Lanky Mushroom Slam Room
+3
+value*(Forest Kasplat: Lanky Mushroom Slam Room
+´
+tiny¢2ü
+a*_
+-
+name%#Forest Kasplat: Behind Rafters Barn
+.
+value%#Forest Kasplat: Behind Rafters Barn
+[*Y
+*
+name" Forest Kasplat: Behind beanstalk
++
+value" Forest Kasplat: Behind beanstalk
+w*u
+8
+name0.Forest Kasplat: By Giant Mushroom Rocketbarrel
+9
+value0.Forest Kasplat: By Giant Mushroom Rocketbarrel
+q*o
+5
+name-+Forest Kasplat: Mushroom Exterior Top Floor
+6
+value-+Forest Kasplat: Mushroom Exterior Top Floor
+Y*W
+)
+name!Forest Kasplat: Near the Rabbit
+*
+value!Forest Kasplat: Near the Rabbit
+]*[
++
+name#!Forest Kasplat: Owl Tree Clearing
+,
+value#!Forest Kasplat: Owl Tree Clearing
+e*c
+/
+name'%Forest Kasplat: Behind Thornvine Barn
+0
+value'%Forest Kasplat: Behind Thornvine Barn
+e*c
+/
+name'%Forest Kasplat: Inside Giant Mushroom
+0
+value'%Forest Kasplat: Inside Giant Mushroom
+W*U
+(
+name Forest Kasplat: Under Owl Tree
+)
+value Forest Kasplat: Under Owl Tree
+u*s
+7
+name/-Forest Kasplat: Mushroom Exterior Lower Floor
+8
+value/-Forest Kasplat: Mushroom Exterior Lower Floor
+s*q
+6
+name.,Forest Kasplat: Mushroom Exterior Night Door
+7
+value.,Forest Kasplat: Mushroom Exterior Night Door
+S*Q
+&
+nameForest Kasplat: Behind Clock
+'
+valueForest Kasplat: Behind Clock
+Y*W
+)
+name!Forest Kasplat: Front Mill Room
+*
+value!Forest Kasplat: Front Mill Room
+a*_
+-
+name%#Forest Kasplat: Giant Mushroom Moat
+.
+value%#Forest Kasplat: Giant Mushroom Moat
+S*Q
+&
+nameForest Kasplat: On Mill Roof
+'
+valueForest Kasplat: On Mill Roof
+_*]
+,
+name$"Forest Kasplat: Minecart Exit Well
+-
+value$"Forest Kasplat: Minecart Exit Well
+[*Y
+*
+name" Forest Kasplat: Spider Boss Room
++
+value" Forest Kasplat: Spider Boss Room
+–
+donkey≈2¬
+a*_
+-
+name%#Forest Kasplat: Behind Rafters Barn
+.
+value%#Forest Kasplat: Behind Rafters Barn
+[*Y
+*
+name" Forest Kasplat: Behind beanstalk
++
+value" Forest Kasplat: Behind beanstalk
+w*u
+8
+name0.Forest Kasplat: By Giant Mushroom Rocketbarrel
+9
+value0.Forest Kasplat: By Giant Mushroom Rocketbarrel
+q*o
+5
+name-+Forest Kasplat: Mushroom Exterior Top Floor
+6
+value-+Forest Kasplat: Mushroom Exterior Top Floor
+Y*W
+)
+name!Forest Kasplat: Near the Rabbit
+*
+value!Forest Kasplat: Near the Rabbit
+]*[
++
+name#!Forest Kasplat: Owl Tree Clearing
+,
+value#!Forest Kasplat: Owl Tree Clearing
+e*c
+/
+name'%Forest Kasplat: Behind Thornvine Barn
+0
+value'%Forest Kasplat: Behind Thornvine Barn
+e*c
+/
+name'%Forest Kasplat: Inside Giant Mushroom
+0
+value'%Forest Kasplat: Inside Giant Mushroom
+W*U
+(
+name Forest Kasplat: Under Owl Tree
+)
+value Forest Kasplat: Under Owl Tree
+u*s
+7
+name/-Forest Kasplat: Mushroom Exterior Lower Floor
+8
+value/-Forest Kasplat: Mushroom Exterior Lower Floor
+s*q
+6
+name.,Forest Kasplat: Mushroom Exterior Night Door
+7
+value.,Forest Kasplat: Mushroom Exterior Night Door
+S*Q
+&
+nameForest Kasplat: Behind Clock
+'
+valueForest Kasplat: Behind Clock
+Y*W
+)
+name!Forest Kasplat: Front Mill Room
+*
+value!Forest Kasplat: Front Mill Room
+a*_
+-
+name%#Forest Kasplat: Giant Mushroom Moat
+.
+value%#Forest Kasplat: Giant Mushroom Moat
+S*Q
+&
+nameForest Kasplat: On Mill Roof
+'
+valueForest Kasplat: On Mill Roof
+_*]
+,
+name$"Forest Kasplat: Minecart Exit Well
+-
+value$"Forest Kasplat: Minecart Exit Well
+ë
+diddyá2Ñ
+a*_
+-
+name%#Forest Kasplat: Behind Rafters Barn
+.
+value%#Forest Kasplat: Behind Rafters Barn
+[*Y
+*
+name" Forest Kasplat: Behind beanstalk
++
+value" Forest Kasplat: Behind beanstalk
+w*u
+8
+name0.Forest Kasplat: By Giant Mushroom Rocketbarrel
+9
+value0.Forest Kasplat: By Giant Mushroom Rocketbarrel
+q*o
+5
+name-+Forest Kasplat: Mushroom Exterior Top Floor
+6
+value-+Forest Kasplat: Mushroom Exterior Top Floor
+Y*W
+)
+name!Forest Kasplat: Near the Rabbit
+*
+value!Forest Kasplat: Near the Rabbit
+]*[
++
+name#!Forest Kasplat: Owl Tree Clearing
+,
+value#!Forest Kasplat: Owl Tree Clearing
+e*c
+/
+name'%Forest Kasplat: Behind Thornvine Barn
+0
+value'%Forest Kasplat: Behind Thornvine Barn
+e*c
+/
+name'%Forest Kasplat: Inside Giant Mushroom
+0
+value'%Forest Kasplat: Inside Giant Mushroom
+W*U
+(
+name Forest Kasplat: Under Owl Tree
+)
+value Forest Kasplat: Under Owl Tree
+u*s
+7
+name/-Forest Kasplat: Mushroom Exterior Lower Floor
+8
+value/-Forest Kasplat: Mushroom Exterior Lower Floor
+s*q
+6
+name.,Forest Kasplat: Mushroom Exterior Night Door
+7
+value.,Forest Kasplat: Mushroom Exterior Night Door
+S*Q
+&
+nameForest Kasplat: Behind Clock
+'
+valueForest Kasplat: Behind Clock
+Y*W
+)
+name!Forest Kasplat: Front Mill Room
+*
+value!Forest Kasplat: Front Mill Room
+a*_
+-
+name%#Forest Kasplat: Giant Mushroom Moat
+.
+value%#Forest Kasplat: Giant Mushroom Moat
+o*m
+4
+name,*Forest Kasplat: Very Top of Giant Mushroom
+5
+value,*Forest Kasplat: Very Top of Giant Mushroom
+S*Q
+&
+nameForest Kasplat: On Mill Roof
+'
+valueForest Kasplat: On Mill Roof
+_*]
+,
+name$"Forest Kasplat: Minecart Exit Well
+-
+value$"Forest Kasplat: Minecart Exit Well
+O*M
+$
+nameForest Kasplat: Winch Room
+%
+valueForest Kasplat: Winch Room
+Ù1
+FranticFactory·1*ﬁ1
+´	
+chunky†	2ù	
+W*U
+(
+name Factory Kasplat: Starting Area
+)
+value Factory Kasplat: Starting Area
+Y*W
+)
+name!Factory Kasplat: Near Power Hut
+*
+value!Factory Kasplat: Near Power Hut
+_*]
+,
+name$"Factory Kasplat: Hatch Pole Alcove
+-
+value$"Factory Kasplat: Hatch Pole Alcove
+O*M
+$
+nameFactory Kasplat: Dark Room
+%
+valueFactory Kasplat: Dark Room
+k*i
+2
+name*(Factory Kasplat: Low Production Platform
+3
+value*(Factory Kasplat: Low Production Platform
+g*e
+0
+name(&Factory Kasplat: Upper Production Pipe
+1
+value(&Factory Kasplat: Upper Production Pipe
+a*_
+-
+name%#Factory Kasplat: Base of Production
+.
+value%#Factory Kasplat: Base of Production
+C*A
+
+nameFactory Kasplat: R&D
+
+valueFactory Kasplat: R&D
+Y*W
+)
+name!Factory Kasplat: Pole to Arcade
+*
+value!Factory Kasplat: Pole to Arcade
+S*Q
+&
+nameFactory Kasplat: Block Tower
+'
+valueFactory Kasplat: Block Tower
+[*Y
+*
+name" Factory Kasplat: Window Shopping
++
+value" Factory Kasplat: Window Shopping
+S*Q
+&
+nameFactory Kasplat: By Car Race
+'
+valueFactory Kasplat: By Car Race
+U*S
+'
+nameFactory Kasplat: Crusher Room
+(
+valueFactory Kasplat: Crusher Room
+â
+
+lankyˇ	2¸	
+W*U
+(
+name Factory Kasplat: Starting Area
+)
+value Factory Kasplat: Starting Area
+Y*W
+)
+name!Factory Kasplat: Near Power Hut
+*
+value!Factory Kasplat: Near Power Hut
+_*]
+,
+name$"Factory Kasplat: Hatch Pole Alcove
+-
+value$"Factory Kasplat: Hatch Pole Alcove
+O*M
+$
+nameFactory Kasplat: Dark Room
+%
+valueFactory Kasplat: Dark Room
+k*i
+2
+name*(Factory Kasplat: Low Production Platform
+3
+value*(Factory Kasplat: Low Production Platform
+g*e
+0
+name(&Factory Kasplat: Upper Production Pipe
+1
+value(&Factory Kasplat: Upper Production Pipe
+a*_
+-
+name%#Factory Kasplat: Base of Production
+.
+value%#Factory Kasplat: Base of Production
+C*A
+
+nameFactory Kasplat: R&D
+
+valueFactory Kasplat: R&D
+Y*W
+)
+name!Factory Kasplat: Pole to Arcade
+*
+value!Factory Kasplat: Pole to Arcade
+S*Q
+&
+nameFactory Kasplat: Block Tower
+'
+valueFactory Kasplat: Block Tower
+[*Y
+*
+name" Factory Kasplat: Window Shopping
++
+value" Factory Kasplat: Window Shopping
+S*Q
+&
+nameFactory Kasplat: By Car Race
+'
+valueFactory Kasplat: By Car Race
+U*S
+'
+nameFactory Kasplat: Crusher Room
+(
+valueFactory Kasplat: Crusher Room
+]*[
++
+name#!Factory Kasplat: Lanky Piano Game
+,
+value#!Factory Kasplat: Lanky Piano Game
+Ô
+
+tinyÊ
+2„
+
+W*U
+(
+name Factory Kasplat: Starting Area
+)
+value Factory Kasplat: Starting Area
+Y*W
+)
+name!Factory Kasplat: Near Power Hut
+*
+value!Factory Kasplat: Near Power Hut
+_*]
+,
+name$"Factory Kasplat: Hatch Pole Alcove
+-
+value$"Factory Kasplat: Hatch Pole Alcove
+O*M
+$
+nameFactory Kasplat: Dark Room
+%
+valueFactory Kasplat: Dark Room
+k*i
+2
+name*(Factory Kasplat: Low Production Platform
+3
+value*(Factory Kasplat: Low Production Platform
+g*e
+0
+name(&Factory Kasplat: Upper Production Pipe
+1
+value(&Factory Kasplat: Upper Production Pipe
+a*_
+-
+name%#Factory Kasplat: Base of Production
+.
+value%#Factory Kasplat: Base of Production
+C*A
+
+nameFactory Kasplat: R&D
+
+valueFactory Kasplat: R&D
+Y*W
+)
+name!Factory Kasplat: Pole to Arcade
+*
+value!Factory Kasplat: Pole to Arcade
+S*Q
+&
+nameFactory Kasplat: Block Tower
+'
+valueFactory Kasplat: Block Tower
+[*Y
+*
+name" Factory Kasplat: Window Shopping
++
+value" Factory Kasplat: Window Shopping
+S*Q
+&
+nameFactory Kasplat: By Car Race
+'
+valueFactory Kasplat: By Car Race
+Y*W
+)
+name!Factory Kasplat: Tiny Dartboard
+*
+value!Factory Kasplat: Tiny Dartboard
+U*S
+'
+nameFactory Kasplat: Crusher Room
+(
+valueFactory Kasplat: Crusher Room
+i*g
+1
+name)'Factory Kasplat: Upper Production Twirl
+2
+value)'Factory Kasplat: Upper Production Twirl
+Ç
+
+donkey˜	2Ù	
+W*U
+(
+name Factory Kasplat: Starting Area
+)
+value Factory Kasplat: Starting Area
+Y*W
+)
+name!Factory Kasplat: Near Power Hut
+*
+value!Factory Kasplat: Near Power Hut
+_*]
+,
+name$"Factory Kasplat: Hatch Pole Alcove
+-
+value$"Factory Kasplat: Hatch Pole Alcove
+O*M
+$
+nameFactory Kasplat: Dark Room
+%
+valueFactory Kasplat: Dark Room
+k*i
+2
+name*(Factory Kasplat: Low Production Platform
+3
+value*(Factory Kasplat: Low Production Platform
+g*e
+0
+name(&Factory Kasplat: Upper Production Pipe
+1
+value(&Factory Kasplat: Upper Production Pipe
+a*_
+-
+name%#Factory Kasplat: Base of Production
+.
+value%#Factory Kasplat: Base of Production
+C*A
+
+nameFactory Kasplat: R&D
+
+valueFactory Kasplat: R&D
+Y*W
+)
+name!Factory Kasplat: Pole to Arcade
+*
+value!Factory Kasplat: Pole to Arcade
+S*Q
+&
+nameFactory Kasplat: Block Tower
+'
+valueFactory Kasplat: Block Tower
+[*Y
+*
+name" Factory Kasplat: Window Shopping
++
+value" Factory Kasplat: Window Shopping
+U*S
+'
+nameFactory Kasplat: In Power Hut
+(
+valueFactory Kasplat: In Power Hut
+S*Q
+&
+nameFactory Kasplat: By Car Race
+'
+valueFactory Kasplat: By Car Race
+U*S
+'
+nameFactory Kasplat: Crusher Room
+(
+valueFactory Kasplat: Crusher Room
+™	
+diddy†	2ù	
+W*U
+(
+name Factory Kasplat: Starting Area
+)
+value Factory Kasplat: Starting Area
+Y*W
+)
+name!Factory Kasplat: Near Power Hut
+*
+value!Factory Kasplat: Near Power Hut
+_*]
+,
+name$"Factory Kasplat: Hatch Pole Alcove
+-
+value$"Factory Kasplat: Hatch Pole Alcove
+O*M
+$
+nameFactory Kasplat: Dark Room
+%
+valueFactory Kasplat: Dark Room
+k*i
+2
+name*(Factory Kasplat: Low Production Platform
+3
+value*(Factory Kasplat: Low Production Platform
+g*e
+0
+name(&Factory Kasplat: Upper Production Pipe
+1
+value(&Factory Kasplat: Upper Production Pipe
+a*_
+-
+name%#Factory Kasplat: Base of Production
+.
+value%#Factory Kasplat: Base of Production
+C*A
+
+nameFactory Kasplat: R&D
+
+valueFactory Kasplat: R&D
+Y*W
+)
+name!Factory Kasplat: Pole to Arcade
+*
+value!Factory Kasplat: Pole to Arcade
+S*Q
+&
+nameFactory Kasplat: Block Tower
+'
+valueFactory Kasplat: Block Tower
+[*Y
+*
+name" Factory Kasplat: Window Shopping
++
+value" Factory Kasplat: Window Shopping
+S*Q
+&
+nameFactory Kasplat: By Car Race
+'
+valueFactory Kasplat: By Car Race
+U*S
+'
+nameFactory Kasplat: Crusher Room
+(
+valueFactory Kasplat: Crusher Room
+û4
+
+AngryAztecè4*å4
+∆
+
+chunkyª
+2∏
+
+g*e
+0
+name(&Aztec Kasplat: Sealed Quicksand Tunnel
+1
+value(&Aztec Kasplat: Sealed Quicksand Tunnel
+Q*O
+%
+nameAztec Kasplat: On the Oasis
+&
+valueAztec Kasplat: On the Oasis
+S*Q
+&
+nameAztec Kasplat: On Llama Cage
+'
+valueAztec Kasplat: On Llama Cage
+]*[
++
+name#!Aztec Kasplat: Near giant boulder
+,
+value#!Aztec Kasplat: Near giant boulder
+[*Y
+*
+name" Aztec Kasplat: Llama Temple Lava
++
+value" Aztec Kasplat: Llama Temple Lava
+_*]
+,
+name$"Aztec Kasplat: Hunky Chunky Barrel
+-
+value$"Aztec Kasplat: Hunky Chunky Barrel
+Q*O
+%
+nameAztec Kasplat: In Vase Room
+&
+valueAztec Kasplat: In Vase Room
+a*_
+-
+name%#Aztec Kasplat: Behind 5-Door Temple
+.
+value%#Aztec Kasplat: Behind 5-Door Temple
+e*c
+/
+name'%Aztec Kasplat: Far Back Triple Stairs
+0
+value'%Aztec Kasplat: Far Back Triple Stairs
+m*k
+3
+name+)Aztec Kasplat: By the Llama in his Temple
+4
+value+)Aztec Kasplat: By the Llama in his Temple
+U*S
+'
+nameAztec Kasplat: Free Tiny Room
+(
+valueAztec Kasplat: Free Tiny Room
+a*_
+-
+name%#Aztec Kasplat: Chunky 5-Door Temple
+.
+value%#Aztec Kasplat: Chunky 5-Door Temple
+Y*W
+)
+name!Aztec Kasplat: Behind the Gongs
+*
+value!Aztec Kasplat: Behind the Gongs
+g*e
+0
+name(&Aztec Kasplat: Tiny Temple Mini Monkey
+1
+value(&Aztec Kasplat: Tiny Temple Mini Monkey
+—
+
+lanky«
+2ƒ
+
+g*e
+0
+name(&Aztec Kasplat: Sealed Quicksand Tunnel
+1
+value(&Aztec Kasplat: Sealed Quicksand Tunnel
+Q*O
+%
+nameAztec Kasplat: On the Oasis
+&
+valueAztec Kasplat: On the Oasis
+S*Q
+&
+nameAztec Kasplat: On Llama Cage
+'
+valueAztec Kasplat: On Llama Cage
+]*[
++
+name#!Aztec Kasplat: Near giant boulder
+,
+value#!Aztec Kasplat: Near giant boulder
+[*Y
+*
+name" Aztec Kasplat: Llama Temple Lava
++
+value" Aztec Kasplat: Llama Temple Lava
+_*]
+,
+name$"Aztec Kasplat: Hunky Chunky Barrel
+-
+value$"Aztec Kasplat: Hunky Chunky Barrel
+Q*O
+%
+nameAztec Kasplat: In Vase Room
+&
+valueAztec Kasplat: In Vase Room
+a*_
+-
+name%#Aztec Kasplat: Behind 5-Door Temple
+.
+value%#Aztec Kasplat: Behind 5-Door Temple
+e*c
+/
+name'%Aztec Kasplat: Far Back Triple Stairs
+0
+value'%Aztec Kasplat: Far Back Triple Stairs
+m*k
+3
+name+)Aztec Kasplat: By the Llama in his Temple
+4
+value+)Aztec Kasplat: By the Llama in his Temple
+U*S
+'
+nameAztec Kasplat: Free Tiny Room
+(
+valueAztec Kasplat: Free Tiny Room
+Y*W
+)
+name!Aztec Kasplat: Behind the Gongs
+*
+value!Aztec Kasplat: Behind the Gongs
+m*k
+3
+name+)Aztec Kasplat: Llama Temple Matching Game
+4
+value+)Aztec Kasplat: Llama Temple Matching Game
+g*e
+0
+name(&Aztec Kasplat: Tiny Temple Mini Monkey
+1
+value(&Aztec Kasplat: Tiny Temple Mini Monkey
+ƒ
+
+tinyª
+2∏
+
+g*e
+0
+name(&Aztec Kasplat: Sealed Quicksand Tunnel
+1
+value(&Aztec Kasplat: Sealed Quicksand Tunnel
+Q*O
+%
+nameAztec Kasplat: On the Oasis
+&
+valueAztec Kasplat: On the Oasis
+S*Q
+&
+nameAztec Kasplat: On Llama Cage
+'
+valueAztec Kasplat: On Llama Cage
+]*[
++
+name#!Aztec Kasplat: Near giant boulder
+,
+value#!Aztec Kasplat: Near giant boulder
+a*_
+-
+name%#Aztec Kasplat: Behind DK Stone Door
+.
+value%#Aztec Kasplat: Behind DK Stone Door
+[*Y
+*
+name" Aztec Kasplat: Llama Temple Lava
++
+value" Aztec Kasplat: Llama Temple Lava
+_*]
+,
+name$"Aztec Kasplat: Hunky Chunky Barrel
+-
+value$"Aztec Kasplat: Hunky Chunky Barrel
+Q*O
+%
+nameAztec Kasplat: In Vase Room
+&
+valueAztec Kasplat: In Vase Room
+a*_
+-
+name%#Aztec Kasplat: Behind 5-Door Temple
+.
+value%#Aztec Kasplat: Behind 5-Door Temple
+e*c
+/
+name'%Aztec Kasplat: Far Back Triple Stairs
+0
+value'%Aztec Kasplat: Far Back Triple Stairs
+m*k
+3
+name+)Aztec Kasplat: By the Llama in his Temple
+4
+value+)Aztec Kasplat: By the Llama in his Temple
+U*S
+'
+nameAztec Kasplat: Free Tiny Room
+(
+valueAztec Kasplat: Free Tiny Room
+Y*W
+)
+name!Aztec Kasplat: Behind the Gongs
+*
+value!Aztec Kasplat: Behind the Gongs
+g*e
+0
+name(&Aztec Kasplat: Tiny Temple Mini Monkey
+1
+value(&Aztec Kasplat: Tiny Temple Mini Monkey
+È	
+donkeyﬁ	2€	
+g*e
+0
+name(&Aztec Kasplat: Sealed Quicksand Tunnel
+1
+value(&Aztec Kasplat: Sealed Quicksand Tunnel
+Q*O
+%
+nameAztec Kasplat: On the Oasis
+&
+valueAztec Kasplat: On the Oasis
+S*Q
+&
+nameAztec Kasplat: On Llama Cage
+'
+valueAztec Kasplat: On Llama Cage
+]*[
++
+name#!Aztec Kasplat: Near giant boulder
+,
+value#!Aztec Kasplat: Near giant boulder
+a*_
+-
+name%#Aztec Kasplat: Behind DK Stone Door
+.
+value%#Aztec Kasplat: Behind DK Stone Door
+[*Y
+*
+name" Aztec Kasplat: Llama Temple Lava
++
+value" Aztec Kasplat: Llama Temple Lava
+_*]
+,
+name$"Aztec Kasplat: Hunky Chunky Barrel
+-
+value$"Aztec Kasplat: Hunky Chunky Barrel
+Q*O
+%
+nameAztec Kasplat: In Vase Room
+&
+valueAztec Kasplat: In Vase Room
+a*_
+-
+name%#Aztec Kasplat: Behind 5-Door Temple
+.
+value%#Aztec Kasplat: Behind 5-Door Temple
+e*c
+/
+name'%Aztec Kasplat: Far Back Triple Stairs
+0
+value'%Aztec Kasplat: Far Back Triple Stairs
+m*k
+3
+name+)Aztec Kasplat: By the Llama in his Temple
+4
+value+)Aztec Kasplat: By the Llama in his Temple
+Y*W
+)
+name!Aztec Kasplat: Behind the Gongs
+*
+value!Aztec Kasplat: Behind the Gongs
+a*_
+-
+name%#Aztec Kasplat: Donkey 5-Door Temple
+.
+value%#Aztec Kasplat: Donkey 5-Door Temple
+π
+
+diddyØ
+2¨
+
+g*e
+0
+name(&Aztec Kasplat: Sealed Quicksand Tunnel
+1
+value(&Aztec Kasplat: Sealed Quicksand Tunnel
+Q*O
+%
+nameAztec Kasplat: On the Oasis
+&
+valueAztec Kasplat: On the Oasis
+S*Q
+&
+nameAztec Kasplat: On Llama Cage
+'
+valueAztec Kasplat: On Llama Cage
+]*[
++
+name#!Aztec Kasplat: Near giant boulder
+,
+value#!Aztec Kasplat: Near giant boulder
+[*Y
+*
+name" Aztec Kasplat: Llama Temple Lava
++
+value" Aztec Kasplat: Llama Temple Lava
+_*]
+,
+name$"Aztec Kasplat: Hunky Chunky Barrel
+-
+value$"Aztec Kasplat: Hunky Chunky Barrel
+U*S
+'
+nameAztec Kasplat: On Tiny Temple
+(
+valueAztec Kasplat: On Tiny Temple
+Q*O
+%
+nameAztec Kasplat: In Vase Room
+&
+valueAztec Kasplat: In Vase Room
+a*_
+-
+name%#Aztec Kasplat: Behind 5-Door Temple
+.
+value%#Aztec Kasplat: Behind 5-Door Temple
+e*c
+/
+name'%Aztec Kasplat: Far Back Triple Stairs
+0
+value'%Aztec Kasplat: Far Back Triple Stairs
+m*k
+3
+name+)Aztec Kasplat: By the Llama in his Temple
+4
+value+)Aztec Kasplat: By the Llama in his Temple
+U*S
+'
+nameAztec Kasplat: Free Tiny Room
+(
+valueAztec Kasplat: Free Tiny Room
+Y*W
+)
+name!Aztec Kasplat: Behind the Gongs
+*
+value!Aztec Kasplat: Behind the Gongs
+g*e
+0
+name(&Aztec Kasplat: Tiny Temple Mini Monkey
+1
+value(&Aztec Kasplat: Tiny Temple Mini Monkey
+®6
+JungleJapesò6*ï6
+œ
+
+chunkyƒ
+2¡
+
+[*Y
+*
+name" Japes Kasplat: Behind Rambi Wall
++
+value" Japes Kasplat: Behind Rambi Wall
+W*U
+(
+name Japes Kasplat: Top of mountain
+)
+value Japes Kasplat: Top of mountain
+Q*O
+%
+nameJapes Kasplat: Beehive Area
+&
+valueJapes Kasplat: Beehive Area
+[*Y
+*
+name" Japes Kasplat: Hive Tunnel Lower
++
+value" Japes Kasplat: Hive Tunnel Lower
+[*Y
+*
+name" Japes Kasplat: Hive Tunnel Upper
++
+value" Japes Kasplat: Hive Tunnel Upper
+O*M
+$
+nameJapes Kasplat: Underground
+%
+valueJapes Kasplat: Underground
+a*_
+-
+name%#Japes Kasplat: By Lanky Slope Bonus
+.
+value%#Japes Kasplat: By Lanky Slope Bonus
+k*i
+2
+name*(Japes Kasplat: Tunnel Near Painting Room
+3
+value*(Japes Kasplat: Tunnel Near Painting Room
+S*Q
+&
+nameJapes Kasplat: Starting Area
+'
+valueJapes Kasplat: Starting Area
+[*Y
+*
+name" Japes Kasplat: Diddy Peanut Cave
++
+value" Japes Kasplat: Diddy Peanut Cave
+Q*O
+%
+nameJapes Kasplat: In the river
+&
+valueJapes Kasplat: In the river
+Y*W
+)
+name!Japes Kasplat: Rambi Water Pool
+*
+value!Japes Kasplat: Rambi Water Pool
+M*K
+#
+nameJapes Kasplat: Near Rambi
+$
+valueJapes Kasplat: Near Rambi
+W*U
+(
+name Japes Kasplat: Hillside Alcove
+)
+value Japes Kasplat: Hillside Alcove
+S*Q
+&
+nameJapes Kasplat: Minecart Exit
+'
+valueJapes Kasplat: Minecart Exit
+“
+
+lanky»
+2≈
+
+[*Y
+*
+name" Japes Kasplat: Behind Rambi Wall
++
+value" Japes Kasplat: Behind Rambi Wall
+W*U
+(
+name Japes Kasplat: Top of mountain
+)
+value Japes Kasplat: Top of mountain
+Q*O
+%
+nameJapes Kasplat: Beehive Area
+&
+valueJapes Kasplat: Beehive Area
+[*Y
+*
+name" Japes Kasplat: Hive Tunnel Lower
++
+value" Japes Kasplat: Hive Tunnel Lower
+[*Y
+*
+name" Japes Kasplat: Hive Tunnel Upper
++
+value" Japes Kasplat: Hive Tunnel Upper
+a*_
+-
+name%#Japes Kasplat: By Lanky Slope Bonus
+.
+value%#Japes Kasplat: By Lanky Slope Bonus
+k*i
+2
+name*(Japes Kasplat: Tunnel Near Painting Room
+3
+value*(Japes Kasplat: Tunnel Near Painting Room
+S*Q
+&
+nameJapes Kasplat: Starting Area
+'
+valueJapes Kasplat: Starting Area
+[*Y
+*
+name" Japes Kasplat: Diddy Peanut Cave
++
+value" Japes Kasplat: Diddy Peanut Cave
+Q*O
+%
+nameJapes Kasplat: In the river
+&
+valueJapes Kasplat: In the river
+Y*W
+)
+name!Japes Kasplat: Rambi Water Pool
+*
+value!Japes Kasplat: Rambi Water Pool
+M*K
+#
+nameJapes Kasplat: Near Rambi
+$
+valueJapes Kasplat: Near Rambi
+W*U
+(
+name Japes Kasplat: Hillside Alcove
+)
+value Japes Kasplat: Hillside Alcove
+S*Q
+&
+nameJapes Kasplat: Painting Hill
+'
+valueJapes Kasplat: Painting Hill
+S*Q
+&
+nameJapes Kasplat: Minecart Exit
+'
+valueJapes Kasplat: Minecart Exit
+â
+tinyÄ2˝
+[*Y
+*
+name" Japes Kasplat: Behind Rambi Wall
++
+value" Japes Kasplat: Behind Rambi Wall
+W*U
+(
+name Japes Kasplat: Top of mountain
+)
+value Japes Kasplat: Top of mountain
+Q*O
+%
+nameJapes Kasplat: Beehive Area
+&
+valueJapes Kasplat: Beehive Area
+[*Y
+*
+name" Japes Kasplat: Hive Tunnel Lower
++
+value" Japes Kasplat: Hive Tunnel Lower
+[*Y
+*
+name" Japes Kasplat: Hive Tunnel Upper
++
+value" Japes Kasplat: Hive Tunnel Upper
+a*_
+-
+name%#Japes Kasplat: By Lanky Slope Bonus
+.
+value%#Japes Kasplat: By Lanky Slope Bonus
+k*i
+2
+name*(Japes Kasplat: Tunnel Near Painting Room
+3
+value*(Japes Kasplat: Tunnel Near Painting Room
+]*[
++
+name#!Japes Kasplat: Inside Tiny's Cage
+,
+value#!Japes Kasplat: Inside Tiny's Cage
+S*Q
+&
+nameJapes Kasplat: Starting Area
+'
+valueJapes Kasplat: Starting Area
+[*Y
+*
+name" Japes Kasplat: Diddy Peanut Cave
++
+value" Japes Kasplat: Diddy Peanut Cave
+Q*O
+%
+nameJapes Kasplat: In the river
+&
+valueJapes Kasplat: In the river
+Y*W
+)
+name!Japes Kasplat: Rambi Water Pool
+*
+value!Japes Kasplat: Rambi Water Pool
+M*K
+#
+nameJapes Kasplat: Near Rambi
+$
+valueJapes Kasplat: Near Rambi
+W*U
+(
+name Japes Kasplat: Hillside Alcove
+)
+value Japes Kasplat: Hillside Alcove
+W*U
+(
+name Japes Kasplat: Inside the Hive
+)
+value Japes Kasplat: Inside the Hive
+S*Q
+&
+nameJapes Kasplat: Painting Hill
+'
+valueJapes Kasplat: Painting Hill
+S*Q
+&
+nameJapes Kasplat: Minecart Exit
+'
+valueJapes Kasplat: Minecart Exit
+˛	
+donkeyÛ	2	
+[*Y
+*
+name" Japes Kasplat: Behind Rambi Wall
++
+value" Japes Kasplat: Behind Rambi Wall
+W*U
+(
+name Japes Kasplat: Top of mountain
+)
+value Japes Kasplat: Top of mountain
+Q*O
+%
+nameJapes Kasplat: Beehive Area
+&
+valueJapes Kasplat: Beehive Area
+[*Y
+*
+name" Japes Kasplat: Hive Tunnel Lower
++
+value" Japes Kasplat: Hive Tunnel Lower
+[*Y
+*
+name" Japes Kasplat: Hive Tunnel Upper
++
+value" Japes Kasplat: Hive Tunnel Upper
+a*_
+-
+name%#Japes Kasplat: By Lanky Slope Bonus
+.
+value%#Japes Kasplat: By Lanky Slope Bonus
+k*i
+2
+name*(Japes Kasplat: Tunnel Near Painting Room
+3
+value*(Japes Kasplat: Tunnel Near Painting Room
+S*Q
+&
+nameJapes Kasplat: Starting Area
+'
+valueJapes Kasplat: Starting Area
+[*Y
+*
+name" Japes Kasplat: Diddy Peanut Cave
++
+value" Japes Kasplat: Diddy Peanut Cave
+Q*O
+%
+nameJapes Kasplat: In the river
+&
+valueJapes Kasplat: In the river
+Y*W
+)
+name!Japes Kasplat: Rambi Water Pool
+*
+value!Japes Kasplat: Rambi Water Pool
+M*K
+#
+nameJapes Kasplat: Near Rambi
+$
+valueJapes Kasplat: Near Rambi
+W*U
+(
+name Japes Kasplat: Hillside Alcove
+)
+value Japes Kasplat: Hillside Alcove
+S*Q
+&
+nameJapes Kasplat: Minecart Exit
+'
+valueJapes Kasplat: Minecart Exit
+ﬁ
+
+diddy‘
+2—
+
+[*Y
+*
+name" Japes Kasplat: Behind Rambi Wall
++
+value" Japes Kasplat: Behind Rambi Wall
+W*U
+(
+name Japes Kasplat: Top of mountain
+)
+value Japes Kasplat: Top of mountain
+Q*O
+%
+nameJapes Kasplat: Beehive Area
+&
+valueJapes Kasplat: Beehive Area
+[*Y
+*
+name" Japes Kasplat: Hive Tunnel Lower
++
+value" Japes Kasplat: Hive Tunnel Lower
+[*Y
+*
+name" Japes Kasplat: Hive Tunnel Upper
++
+value" Japes Kasplat: Hive Tunnel Upper
+a*_
+-
+name%#Japes Kasplat: By Lanky Slope Bonus
+.
+value%#Japes Kasplat: By Lanky Slope Bonus
+k*i
+2
+name*(Japes Kasplat: Tunnel Near Painting Room
+3
+value*(Japes Kasplat: Tunnel Near Painting Room
+S*Q
+&
+nameJapes Kasplat: Starting Area
+'
+valueJapes Kasplat: Starting Area
+[*Y
+*
+name" Japes Kasplat: Diddy Peanut Cave
++
+value" Japes Kasplat: Diddy Peanut Cave
+Q*O
+%
+nameJapes Kasplat: In the river
+&
+valueJapes Kasplat: In the river
+Y*W
+)
+name!Japes Kasplat: Rambi Water Pool
+*
+value!Japes Kasplat: Rambi Water Pool
+M*K
+#
+nameJapes Kasplat: Near Rambi
+$
+valueJapes Kasplat: Near Rambi
+W*U
+(
+name Japes Kasplat: Hillside Alcove
+)
+value Japes Kasplat: Hillside Alcove
+_*]
+,
+name$"Japes Kasplat: Inside the Mountain
+-
+value$"Japes Kasplat: Inside the Mountain
+S*Q
+&
+nameJapes Kasplat: Minecart Exit
+'
+valueJapes Kasplat: Minecart Exit
 ‚º
 
 WrinklyDoor—º
@@ -6982,278 +8790,6 @@ n*l
 name%#Chunky crypt - between left coffins
 ;
 value20CreepyCastle;Chunky crypt - between left coffins
-^*\
-%
-nameCrypt - Second intersection
-3
-value*(CreepyCastle;Crypt - Second intersection
-X*V
-"
-nameNear the crypt staircase
-0
-value'%CreepyCastle;Near the crypt staircase
-P*N
-
-nameBehind the mausoleum
-,
-value#!CreepyCastle;Behind the mausoleum
-P*N
-
-nameDungeon - Lanky side
-,
-value#!CreepyCastle;Dungeon - Lanky side
-P*N
-
-nameDungeon - Diddy side
-,
-value#!CreepyCastle;Dungeon - Diddy side
-J*H
-
-nameDungeon - DK side
-)
-value CreepyCastle;Dungeon - DK side
-`*^
-&
-nameUpper Cave Shop Intersection
-4
-value+)CreepyCastle;Upper Cave Shop Intersection
-P*N
-
-nameNext to dungeon door
-,
-value#!CreepyCastle;Next to dungeon door
-J*H
-
-nameNext to the chasm
-)
-value CreepyCastle;Next to the chasm
-T*R
- 
-nameLowest Level Tombstone
-.
-value%#CreepyCastle;Lowest Level Tombstone
-Z*X
-#
-nameTombstone near lower door
-1
-value(&CreepyCastle;Tombstone near lower door
-F*D
-
-nameBehind the shed
-'
-valueCreepyCastle;Behind the shed
-ü'
-diddyï'2í'
-j*h
-+
-name#!Castle Lobby - Central Pillar (1)
-9
-value0.CreepyCastle;Castle Lobby - Central Pillar (1)
-j*h
-+
-name#!Castle Lobby - Central Pillar (2)
-9
-value0.CreepyCastle;Castle Lobby - Central Pillar (2)
-j*h
-+
-name#!Castle Lobby - Central Pillar (3)
-9
-value0.CreepyCastle;Castle Lobby - Central Pillar (3)
-j*h
-+
-name#!Castle Lobby - Central Pillar (4)
-9
-value0.CreepyCastle;Castle Lobby - Central Pillar (4)
-j*h
-+
-name#!Castle Lobby - Central Pillar (5)
-9
-value0.CreepyCastle;Castle Lobby - Central Pillar (5)
-F*D
-
-nameNear Greenhouse
-'
-valueCreepyCastle;Near Greenhouse
-R*P
-
-nameRocketbarrel Overhang
--
-value$"CreepyCastle;Rocketbarrel Overhang
-T*R
- 
-nameLowest ledge near tree
-.
-value%#CreepyCastle;Lowest ledge near tree
-P*N
-
-nameNear Lower Cave Shop
-,
-value#!CreepyCastle;Near Lower Cave Shop
-P*N
-
-nameNear Upper Cave Shop
-,
-value#!CreepyCastle;Near Upper Cave Shop
-P*N
-
-nameAgainst the Big Tree
-,
-value#!CreepyCastle;Against the Big Tree
-V*T
-!
-nameNext to Moat Tag Barrel
-/
-value&$CreepyCastle;Next to Moat Tag Barrel
-N*L
-
-nameNext to Middle Shop
-+
-value" CreepyCastle;Next to Middle Shop
-\*Z
-$
-nameOutside Lanky's Greenhouse
-2
-value)'CreepyCastle;Outside Lanky's Greenhouse
-N*L
-
-namewarp Hub Battlement
-+
-value" CreepyCastle;warp Hub Battlement
-`*^
-&
-nameOn Stairs to Moat Tag Barrel
-4
-value+)CreepyCastle;On Stairs to Moat Tag Barrel
-T*R
- 
-nameBetween Moat and Cliff
-.
-value%#CreepyCastle;Between Moat and Cliff
-\*Z
-$
-nameTop Shop Battlement - left
-2
-value)'CreepyCastle;Top Shop Battlement - left
-`*^
-&
-nameTop Shop Battlement - center
-4
-value+)CreepyCastle;Top Shop Battlement - center
-^*\
-%
-nameTop Shop Battlement - right
-3
-value*(CreepyCastle;Top Shop Battlement - right
-N*L
-
-nameOutside Lanky Tower
-+
-value" CreepyCastle;Outside Lanky Tower
-`*^
-&
-nameNext to Stairs to Drawbridge
-4
-value+)CreepyCastle;Next to Stairs to Drawbridge
-d*b
-(
-name Rocketbarrel Battlement - left
-6
-value-+CreepyCastle;Rocketbarrel Battlement - left
-f*d
-)
-name!Rocketbarrel Battlement - right
-7
-value.,CreepyCastle;Rocketbarrel Battlement - right
-f*d
-)
-name!Moat Underwater by RocketBarrel
-7
-value.,CreepyCastle;Moat Underwater by RocketBarrel
-R*P
-
-nameMoat Under Drawbridge
--
-value$"CreepyCastle;Moat Under Drawbridge
-X*V
-"
-nameNext to Moat Door - left
-0
-value'%CreepyCastle;Next to Moat Door - left
-Z*X
-#
-nameNext to Moat Door - right
-1
-value(&CreepyCastle;Next to Moat Door - right
-\*Z
-$
-nameMoat Next to Ladder - left
-2
-value)'CreepyCastle;Moat Next to Ladder - left
-^*\
-%
-nameMoat Next to Ladder - right
-3
-value*(CreepyCastle;Moat Next to Ladder - right
-J*H
-
-nameTree - First Room
-)
-value CreepyCastle;Tree - First Room
-b*`
-'
-nameBallroom - Left Candle - left
-5
-value,*CreepyCastle;Ballroom - Left Candle - left
-d*b
-(
-name Ballroom - Left Candle - right
-6
-value-+CreepyCastle;Ballroom - Left Candle - right
-b*`
-'
-nameBallroom - Back Candle - left
-5
-value,*CreepyCastle;Ballroom - Back Candle - left
-d*b
-(
-name Ballroom - Back Candle - right
-6
-value-+CreepyCastle;Ballroom - Back Candle - right
-d*b
-(
-name Ballroom - Right Candle - left
-6
-value-+CreepyCastle;Ballroom - Right Candle - left
-f*d
-)
-name!Ballroom - Right Candle - right
-7
-value.,CreepyCastle;Ballroom - Right Candle - right
-b*`
-'
-nameLower Cave - Crypt skull left
-5
-value,*CreepyCastle;Lower Cave - Crypt skull left
-d*b
-(
-name Lower Cave - Crypt skull right
-6
-value-+CreepyCastle;Lower Cave - Crypt skull right
-r*p
-/
-name'%Ballroom - In Front of Monkeyport Pad
-=
-value42CreepyCastle;Ballroom - In Front of Monkeyport Pad
-f*d
-)
-name!Diddy crypt - right of the tomb
-7
-value.,CreepyCastle;Diddy crypt - right of the tomb
-d*b
-(
-name Diddy crypt - left of the tomb
-6
-value-+CreepyCastle;Diddy crypt - left of the tomb
 ^*\
 %
 nameCrypt - Second intersection
@@ -8175,6 +9711,6415 @@ F*D
 nameBehind the shed
 '
 valueCreepyCastle;Behind the shed
+ü'
+diddyï'2í'
+j*h
++
+name#!Castle Lobby - Central Pillar (1)
+9
+value0.CreepyCastle;Castle Lobby - Central Pillar (1)
+j*h
++
+name#!Castle Lobby - Central Pillar (2)
+9
+value0.CreepyCastle;Castle Lobby - Central Pillar (2)
+j*h
++
+name#!Castle Lobby - Central Pillar (3)
+9
+value0.CreepyCastle;Castle Lobby - Central Pillar (3)
+j*h
++
+name#!Castle Lobby - Central Pillar (4)
+9
+value0.CreepyCastle;Castle Lobby - Central Pillar (4)
+j*h
++
+name#!Castle Lobby - Central Pillar (5)
+9
+value0.CreepyCastle;Castle Lobby - Central Pillar (5)
+F*D
+
+nameNear Greenhouse
+'
+valueCreepyCastle;Near Greenhouse
+R*P
+
+nameRocketbarrel Overhang
+-
+value$"CreepyCastle;Rocketbarrel Overhang
+T*R
+ 
+nameLowest ledge near tree
+.
+value%#CreepyCastle;Lowest ledge near tree
+P*N
+
+nameNear Lower Cave Shop
+,
+value#!CreepyCastle;Near Lower Cave Shop
+P*N
+
+nameNear Upper Cave Shop
+,
+value#!CreepyCastle;Near Upper Cave Shop
+P*N
+
+nameAgainst the Big Tree
+,
+value#!CreepyCastle;Against the Big Tree
+V*T
+!
+nameNext to Moat Tag Barrel
+/
+value&$CreepyCastle;Next to Moat Tag Barrel
+N*L
+
+nameNext to Middle Shop
++
+value" CreepyCastle;Next to Middle Shop
+\*Z
+$
+nameOutside Lanky's Greenhouse
+2
+value)'CreepyCastle;Outside Lanky's Greenhouse
+N*L
+
+namewarp Hub Battlement
++
+value" CreepyCastle;warp Hub Battlement
+`*^
+&
+nameOn Stairs to Moat Tag Barrel
+4
+value+)CreepyCastle;On Stairs to Moat Tag Barrel
+T*R
+ 
+nameBetween Moat and Cliff
+.
+value%#CreepyCastle;Between Moat and Cliff
+\*Z
+$
+nameTop Shop Battlement - left
+2
+value)'CreepyCastle;Top Shop Battlement - left
+`*^
+&
+nameTop Shop Battlement - center
+4
+value+)CreepyCastle;Top Shop Battlement - center
+^*\
+%
+nameTop Shop Battlement - right
+3
+value*(CreepyCastle;Top Shop Battlement - right
+N*L
+
+nameOutside Lanky Tower
++
+value" CreepyCastle;Outside Lanky Tower
+`*^
+&
+nameNext to Stairs to Drawbridge
+4
+value+)CreepyCastle;Next to Stairs to Drawbridge
+d*b
+(
+name Rocketbarrel Battlement - left
+6
+value-+CreepyCastle;Rocketbarrel Battlement - left
+f*d
+)
+name!Rocketbarrel Battlement - right
+7
+value.,CreepyCastle;Rocketbarrel Battlement - right
+f*d
+)
+name!Moat Underwater by RocketBarrel
+7
+value.,CreepyCastle;Moat Underwater by RocketBarrel
+R*P
+
+nameMoat Under Drawbridge
+-
+value$"CreepyCastle;Moat Under Drawbridge
+X*V
+"
+nameNext to Moat Door - left
+0
+value'%CreepyCastle;Next to Moat Door - left
+Z*X
+#
+nameNext to Moat Door - right
+1
+value(&CreepyCastle;Next to Moat Door - right
+\*Z
+$
+nameMoat Next to Ladder - left
+2
+value)'CreepyCastle;Moat Next to Ladder - left
+^*\
+%
+nameMoat Next to Ladder - right
+3
+value*(CreepyCastle;Moat Next to Ladder - right
+J*H
+
+nameTree - First Room
+)
+value CreepyCastle;Tree - First Room
+b*`
+'
+nameBallroom - Left Candle - left
+5
+value,*CreepyCastle;Ballroom - Left Candle - left
+d*b
+(
+name Ballroom - Left Candle - right
+6
+value-+CreepyCastle;Ballroom - Left Candle - right
+b*`
+'
+nameBallroom - Back Candle - left
+5
+value,*CreepyCastle;Ballroom - Back Candle - left
+d*b
+(
+name Ballroom - Back Candle - right
+6
+value-+CreepyCastle;Ballroom - Back Candle - right
+d*b
+(
+name Ballroom - Right Candle - left
+6
+value-+CreepyCastle;Ballroom - Right Candle - left
+f*d
+)
+name!Ballroom - Right Candle - right
+7
+value.,CreepyCastle;Ballroom - Right Candle - right
+b*`
+'
+nameLower Cave - Crypt skull left
+5
+value,*CreepyCastle;Lower Cave - Crypt skull left
+d*b
+(
+name Lower Cave - Crypt skull right
+6
+value-+CreepyCastle;Lower Cave - Crypt skull right
+r*p
+/
+name'%Ballroom - In Front of Monkeyport Pad
+=
+value42CreepyCastle;Ballroom - In Front of Monkeyport Pad
+f*d
+)
+name!Diddy crypt - right of the tomb
+7
+value.,CreepyCastle;Diddy crypt - right of the tomb
+d*b
+(
+name Diddy crypt - left of the tomb
+6
+value-+CreepyCastle;Diddy crypt - left of the tomb
+^*\
+%
+nameCrypt - Second intersection
+3
+value*(CreepyCastle;Crypt - Second intersection
+X*V
+"
+nameNear the crypt staircase
+0
+value'%CreepyCastle;Near the crypt staircase
+P*N
+
+nameBehind the mausoleum
+,
+value#!CreepyCastle;Behind the mausoleum
+P*N
+
+nameDungeon - Lanky side
+,
+value#!CreepyCastle;Dungeon - Lanky side
+P*N
+
+nameDungeon - Diddy side
+,
+value#!CreepyCastle;Dungeon - Diddy side
+J*H
+
+nameDungeon - DK side
+)
+value CreepyCastle;Dungeon - DK side
+`*^
+&
+nameUpper Cave Shop Intersection
+4
+value+)CreepyCastle;Upper Cave Shop Intersection
+P*N
+
+nameNext to dungeon door
+,
+value#!CreepyCastle;Next to dungeon door
+J*H
+
+nameNext to the chasm
+)
+value CreepyCastle;Next to the chasm
+T*R
+ 
+nameLowest Level Tombstone
+.
+value%#CreepyCastle;Lowest Level Tombstone
+Z*X
+#
+nameTombstone near lower door
+1
+value(&CreepyCastle;Tombstone near lower door
+F*D
+
+nameBehind the shed
+'
+valueCreepyCastle;Behind the shed
+∞©
+GloomyGalleonù©*ô©
+Ú$
+chunkyÁ$2‰$
+Y*W
+"
+nameGalleon Lobby - Far Left
+1
+value(&GloomyGalleon;Galleon Lobby - Far Left
+[*Y
+#
+nameGalleon Lobby - Far Right
+2
+value)'GloomyGalleon;Galleon Lobby - Far Right
+_*]
+%
+nameGalleon Lobby - Close Right
+4
+value+)GloomyGalleon;Galleon Lobby - Close Right
+e*c
+(
+name Galleon Lobby - Near DK Portal
+7
+value.,GloomyGalleon;Galleon Lobby - Near DK Portal
+]*[
+$
+nameGalleon Lobby - Close Left
+3
+value*(GloomyGalleon;Galleon Lobby - Close Left
+[*Y
+#
+nameCavern Alcove Past Planks
+2
+value)'GloomyGalleon;Cavern Alcove Past Planks
+;*9
+
+name	Deep Hole
+"
+valueGloomyGalleon;Deep Hole
+=*;
+
+name
+Behind 2DS
+#
+valueGloomyGalleon;Behind 2DS
+Q*O
+
+nameBehind Enguarde Door
+-
+value$"GloomyGalleon;Behind Enguarde Door
+5*3
+
+nameCactus
+
+valueGloomyGalleon;Cactus
+i*g
+*
+name" Tunnel to Shipyard - Tiny switch
+9
+value0.GloomyGalleon;Tunnel to Shipyard - Tiny switch
+k*i
++
+name#!Tunnel to Shipyard - Lanky switch
+:
+value1/GloomyGalleon;Tunnel to Shipyard - Lanky switch
+U*S
+ 
+nameTunnel to Punch Chests
+/
+value&$GloomyGalleon;Tunnel to Punch Chests
+K*I
+
+nameEdge of Blast pad
+*
+value!GloomyGalleon;Edge of Blast pad
+U*S
+ 
+nameUnder Baboon Blast pad
+/
+value&$GloomyGalleon;Under Baboon Blast pad
+[*Y
+#
+nameUnder RocketBarrel barrel
+2
+value)'GloomyGalleon;Under RocketBarrel barrel
+W*U
+!
+nameNext to Cannonball game
+0
+value'%GloomyGalleon;Next to Cannonball game
+e*c
+(
+name Next to Lighthouse Gate switch
+7
+value.,GloomyGalleon;Next to Lighthouse Gate switch
+g*e
+)
+name!Entrance Tunnel - near entrance
+8
+value/-GloomyGalleon;Entrance Tunnel - near entrance
+a*_
+&
+nameNext to Shipyard Gate switch
+5
+value,*GloomyGalleon;Next to Shipyard Gate switch
+*}
+5
+name-+Above the water next to the floating warp 5
+D
+value;9GloomyGalleon;Above the water next to the floating warp 5
+[*Y
+#
+nameCactus - bottom back left
+2
+value)'GloomyGalleon;Cactus - bottom back left
+]*[
+$
+nameCactus - bottom front left
+3
+value*(GloomyGalleon;Cactus - bottom front left
+]*[
+$
+nameCactus - bottom back right
+3
+value*(GloomyGalleon;Cactus - bottom back right
+_*]
+%
+nameCactus - bottom front right
+4
+value+)GloomyGalleon;Cactus - bottom front right
+I*G
+
+nameDiddy Gold Tower
+)
+value GloomyGalleon;Diddy Gold Tower
+W*U
+!
+nameTreasure Chest Exterior
+0
+value'%GloomyGalleon;Treasure Chest Exterior
+G*E
+
+nameCavern Mast Top
+(
+valueGloomyGalleon;Cavern Mast Top
+[*Y
+#
+namePunch Chests Room - right
+2
+value)'GloomyGalleon;Punch Chests Room - right
+W*U
+!
+namePunch Under Cavern Shop
+0
+value'%GloomyGalleon;Punch Under Cavern Shop
+o*m
+-
+name%#Low water alcove in lighthouse area
+<
+value31GloomyGalleon;Low water alcove in lighthouse area
+e*c
+(
+name Behind boxes near Cavern Wreck
+7
+value.,GloomyGalleon;Behind boxes near Cavern Wreck
+Y*W
+"
+nameMechfish Gate - far left
+1
+value(&GloomyGalleon;Mechfish Gate - far left
+Q*O
+
+nameMechfish Gate - left
+-
+value$"GloomyGalleon;Mechfish Gate - left
+U*S
+ 
+nameMechfish Gate - middle
+/
+value&$GloomyGalleon;Mechfish Gate - middle
+S*Q
+
+nameMechfish Gate - right
+.
+value%#GloomyGalleon;Mechfish Gate - right
+[*Y
+#
+nameMechfish Gate - far right
+2
+value)'GloomyGalleon;Mechfish Gate - far right
+Q*O
+
+nameCannonball Room Exit
+-
+value$"GloomyGalleon;Cannonball Room Exit
+O*M
+
+name2DS secret 3rd door
+,
+value#!GloomyGalleon;2DS secret 3rd door
+c*a
+'
+nameNear Mermaid's Palace - right
+6
+value-+GloomyGalleon;Near Mermaid's Palace - right
+a*_
+&
+nameNear Mermaid's Palace - left
+5
+value,*GloomyGalleon;Near Mermaid's Palace - left
+y*w
+2
+name*(Near Mermaid's Palace - Under Tag Barrel
+A
+value86GloomyGalleon;Near Mermaid's Palace - Under Tag Barrel
+e*c
+(
+name Cannonball gate tunnel - right
+7
+value.,GloomyGalleon;Cannonball gate tunnel - right
+c*a
+'
+nameCannonball gate tunnel - left
+6
+value-+GloomyGalleon;Cannonball gate tunnel - left
+[*Y
+#
+nameSeasick ship - start left
+2
+value)'GloomyGalleon;Seasick ship - start left
+]*[
+$
+nameSeasick ship - start right
+3
+value*(GloomyGalleon;Seasick ship - start right
+w*u
+1
+name)'Seasick ship - after cannons front left
+@
+value75GloomyGalleon;Seasick ship - after cannons front left
+y*w
+2
+name*(Seasick ship - after cannons front right
+A
+value86GloomyGalleon;Seasick ship - after cannons front right
+o*m
+-
+name%#Seasick ship - after cannons center
+<
+value31GloomyGalleon;Seasick ship - after cannons center
+a*_
+&
+nameChunky 5DS - Against a chest
+5
+value,*GloomyGalleon;Chunky 5DS - Against a chest
+é 
+lankyÑ 2Å 
+Y*W
+"
+nameGalleon Lobby - Far Left
+1
+value(&GloomyGalleon;Galleon Lobby - Far Left
+[*Y
+#
+nameGalleon Lobby - Far Right
+2
+value)'GloomyGalleon;Galleon Lobby - Far Right
+_*]
+%
+nameGalleon Lobby - Close Right
+4
+value+)GloomyGalleon;Galleon Lobby - Close Right
+e*c
+(
+name Galleon Lobby - Near DK Portal
+7
+value.,GloomyGalleon;Galleon Lobby - Near DK Portal
+]*[
+$
+nameGalleon Lobby - Close Left
+3
+value*(GloomyGalleon;Galleon Lobby - Close Left
+[*Y
+#
+nameCavern Alcove Past Planks
+2
+value)'GloomyGalleon;Cavern Alcove Past Planks
+;*9
+
+name	Deep Hole
+"
+valueGloomyGalleon;Deep Hole
+=*;
+
+name
+Behind 2DS
+#
+valueGloomyGalleon;Behind 2DS
+Q*O
+
+nameBehind Enguarde Door
+-
+value$"GloomyGalleon;Behind Enguarde Door
+5*3
+
+nameCactus
+
+valueGloomyGalleon;Cactus
+i*g
+*
+name" Tunnel to Shipyard - Tiny switch
+9
+value0.GloomyGalleon;Tunnel to Shipyard - Tiny switch
+k*i
++
+name#!Tunnel to Shipyard - Lanky switch
+:
+value1/GloomyGalleon;Tunnel to Shipyard - Lanky switch
+U*S
+ 
+nameTunnel to Punch Chests
+/
+value&$GloomyGalleon;Tunnel to Punch Chests
+K*I
+
+nameEdge of Blast pad
+*
+value!GloomyGalleon;Edge of Blast pad
+U*S
+ 
+nameUnder Baboon Blast pad
+/
+value&$GloomyGalleon;Under Baboon Blast pad
+[*Y
+#
+nameUnder RocketBarrel barrel
+2
+value)'GloomyGalleon;Under RocketBarrel barrel
+W*U
+!
+nameNext to Cannonball game
+0
+value'%GloomyGalleon;Next to Cannonball game
+e*c
+(
+name Next to Lighthouse Gate switch
+7
+value.,GloomyGalleon;Next to Lighthouse Gate switch
+g*e
+)
+name!Entrance Tunnel - near entrance
+8
+value/-GloomyGalleon;Entrance Tunnel - near entrance
+a*_
+&
+nameNext to Shipyard Gate switch
+5
+value,*GloomyGalleon;Next to Shipyard Gate switch
+*}
+5
+name-+Above the water next to the floating warp 5
+D
+value;9GloomyGalleon;Above the water next to the floating warp 5
+[*Y
+#
+nameCactus - bottom back left
+2
+value)'GloomyGalleon;Cactus - bottom back left
+]*[
+$
+nameCactus - bottom front left
+3
+value*(GloomyGalleon;Cactus - bottom front left
+]*[
+$
+nameCactus - bottom back right
+3
+value*(GloomyGalleon;Cactus - bottom back right
+_*]
+%
+nameCactus - bottom front right
+4
+value+)GloomyGalleon;Cactus - bottom front right
+I*G
+
+nameDiddy Gold Tower
+)
+value GloomyGalleon;Diddy Gold Tower
+W*U
+!
+nameTreasure Chest Exterior
+0
+value'%GloomyGalleon;Treasure Chest Exterior
+G*E
+
+nameCavern Mast Top
+(
+valueGloomyGalleon;Cavern Mast Top
+[*Y
+#
+namePunch Chests Room - right
+2
+value)'GloomyGalleon;Punch Chests Room - right
+o*m
+-
+name%#Low water alcove in lighthouse area
+<
+value31GloomyGalleon;Low water alcove in lighthouse area
+e*c
+(
+name Behind boxes near Cavern Wreck
+7
+value.,GloomyGalleon;Behind boxes near Cavern Wreck
+Y*W
+"
+nameMechfish Gate - far left
+1
+value(&GloomyGalleon;Mechfish Gate - far left
+Q*O
+
+nameMechfish Gate - left
+-
+value$"GloomyGalleon;Mechfish Gate - left
+U*S
+ 
+nameMechfish Gate - middle
+/
+value&$GloomyGalleon;Mechfish Gate - middle
+S*Q
+
+nameMechfish Gate - right
+.
+value%#GloomyGalleon;Mechfish Gate - right
+[*Y
+#
+nameMechfish Gate - far right
+2
+value)'GloomyGalleon;Mechfish Gate - far right
+Q*O
+
+nameCannonball Room Exit
+-
+value$"GloomyGalleon;Cannonball Room Exit
+O*M
+
+name2DS secret 3rd door
+,
+value#!GloomyGalleon;2DS secret 3rd door
+c*a
+'
+nameNear Mermaid's Palace - right
+6
+value-+GloomyGalleon;Near Mermaid's Palace - right
+a*_
+&
+nameNear Mermaid's Palace - left
+5
+value,*GloomyGalleon;Near Mermaid's Palace - left
+y*w
+2
+name*(Near Mermaid's Palace - Under Tag Barrel
+A
+value86GloomyGalleon;Near Mermaid's Palace - Under Tag Barrel
+;*9
+
+name	Lanky 5DS
+"
+valueGloomyGalleon;Lanky 5DS
+;*9
+
+name	Lanky 2DS
+"
+valueGloomyGalleon;Lanky 2DS
+e*c
+(
+name Cannonball gate tunnel - right
+7
+value.,GloomyGalleon;Cannonball gate tunnel - right
+c*a
+'
+nameCannonball gate tunnel - left
+6
+value-+GloomyGalleon;Cannonball gate tunnel - left
+ü 
+tinyñ 2ì 
+Y*W
+"
+nameGalleon Lobby - Far Left
+1
+value(&GloomyGalleon;Galleon Lobby - Far Left
+[*Y
+#
+nameGalleon Lobby - Far Right
+2
+value)'GloomyGalleon;Galleon Lobby - Far Right
+_*]
+%
+nameGalleon Lobby - Close Right
+4
+value+)GloomyGalleon;Galleon Lobby - Close Right
+e*c
+(
+name Galleon Lobby - Near DK Portal
+7
+value.,GloomyGalleon;Galleon Lobby - Near DK Portal
+]*[
+$
+nameGalleon Lobby - Close Left
+3
+value*(GloomyGalleon;Galleon Lobby - Close Left
+[*Y
+#
+nameCavern Alcove Past Planks
+2
+value)'GloomyGalleon;Cavern Alcove Past Planks
+;*9
+
+name	Deep Hole
+"
+valueGloomyGalleon;Deep Hole
+=*;
+
+name
+Behind 2DS
+#
+valueGloomyGalleon;Behind 2DS
+Q*O
+
+nameBehind Enguarde Door
+-
+value$"GloomyGalleon;Behind Enguarde Door
+5*3
+
+nameCactus
+
+valueGloomyGalleon;Cactus
+i*g
+*
+name" Tunnel to Shipyard - Tiny switch
+9
+value0.GloomyGalleon;Tunnel to Shipyard - Tiny switch
+k*i
++
+name#!Tunnel to Shipyard - Lanky switch
+:
+value1/GloomyGalleon;Tunnel to Shipyard - Lanky switch
+U*S
+ 
+nameTunnel to Punch Chests
+/
+value&$GloomyGalleon;Tunnel to Punch Chests
+K*I
+
+nameEdge of Blast pad
+*
+value!GloomyGalleon;Edge of Blast pad
+U*S
+ 
+nameUnder Baboon Blast pad
+/
+value&$GloomyGalleon;Under Baboon Blast pad
+[*Y
+#
+nameUnder RocketBarrel barrel
+2
+value)'GloomyGalleon;Under RocketBarrel barrel
+W*U
+!
+nameNext to Cannonball game
+0
+value'%GloomyGalleon;Next to Cannonball game
+e*c
+(
+name Next to Lighthouse Gate switch
+7
+value.,GloomyGalleon;Next to Lighthouse Gate switch
+g*e
+)
+name!Entrance Tunnel - near entrance
+8
+value/-GloomyGalleon;Entrance Tunnel - near entrance
+a*_
+&
+nameNext to Shipyard Gate switch
+5
+value,*GloomyGalleon;Next to Shipyard Gate switch
+*}
+5
+name-+Above the water next to the floating warp 5
+D
+value;9GloomyGalleon;Above the water next to the floating warp 5
+[*Y
+#
+nameCactus - bottom back left
+2
+value)'GloomyGalleon;Cactus - bottom back left
+]*[
+$
+nameCactus - bottom front left
+3
+value*(GloomyGalleon;Cactus - bottom front left
+]*[
+$
+nameCactus - bottom back right
+3
+value*(GloomyGalleon;Cactus - bottom back right
+_*]
+%
+nameCactus - bottom front right
+4
+value+)GloomyGalleon;Cactus - bottom front right
+I*G
+
+nameDiddy Gold Tower
+)
+value GloomyGalleon;Diddy Gold Tower
+W*U
+!
+nameTreasure Chest Exterior
+0
+value'%GloomyGalleon;Treasure Chest Exterior
+G*E
+
+nameCavern Mast Top
+(
+valueGloomyGalleon;Cavern Mast Top
+[*Y
+#
+namePunch Chests Room - right
+2
+value)'GloomyGalleon;Punch Chests Room - right
+o*m
+-
+name%#Low water alcove in lighthouse area
+<
+value31GloomyGalleon;Low water alcove in lighthouse area
+e*c
+(
+name Behind boxes near Cavern Wreck
+7
+value.,GloomyGalleon;Behind boxes near Cavern Wreck
+Y*W
+"
+nameMechfish Gate - far left
+1
+value(&GloomyGalleon;Mechfish Gate - far left
+Q*O
+
+nameMechfish Gate - left
+-
+value$"GloomyGalleon;Mechfish Gate - left
+U*S
+ 
+nameMechfish Gate - middle
+/
+value&$GloomyGalleon;Mechfish Gate - middle
+S*Q
+
+nameMechfish Gate - right
+.
+value%#GloomyGalleon;Mechfish Gate - right
+[*Y
+#
+nameMechfish Gate - far right
+2
+value)'GloomyGalleon;Mechfish Gate - far right
+Q*O
+
+nameCannonball Room Exit
+-
+value$"GloomyGalleon;Cannonball Room Exit
+O*M
+
+name2DS secret 3rd door
+,
+value#!GloomyGalleon;2DS secret 3rd door
+c*a
+'
+nameNear Mermaid's Palace - right
+6
+value-+GloomyGalleon;Near Mermaid's Palace - right
+a*_
+&
+nameNear Mermaid's Palace - left
+5
+value,*GloomyGalleon;Near Mermaid's Palace - left
+y*w
+2
+name*(Near Mermaid's Palace - Under Tag Barrel
+A
+value86GloomyGalleon;Near Mermaid's Palace - Under Tag Barrel
+O*M
+
+nameIn Mermaid's Palace
+,
+value#!GloomyGalleon;In Mermaid's Palace
+9*7
+
+name
+Tiny 5DS
+!
+valueGloomyGalleon;Tiny 5DS
+e*c
+(
+name Cannonball gate tunnel - right
+7
+value.,GloomyGalleon;Cannonball gate tunnel - right
+c*a
+'
+nameCannonball gate tunnel - left
+6
+value-+GloomyGalleon;Cannonball gate tunnel - left
+É"
+donkey¯!2ı!
+Y*W
+"
+nameGalleon Lobby - Far Left
+1
+value(&GloomyGalleon;Galleon Lobby - Far Left
+[*Y
+#
+nameGalleon Lobby - Far Right
+2
+value)'GloomyGalleon;Galleon Lobby - Far Right
+_*]
+%
+nameGalleon Lobby - Close Right
+4
+value+)GloomyGalleon;Galleon Lobby - Close Right
+e*c
+(
+name Galleon Lobby - Near DK Portal
+7
+value.,GloomyGalleon;Galleon Lobby - Near DK Portal
+]*[
+$
+nameGalleon Lobby - Close Left
+3
+value*(GloomyGalleon;Galleon Lobby - Close Left
+[*Y
+#
+nameCavern Alcove Past Planks
+2
+value)'GloomyGalleon;Cavern Alcove Past Planks
+;*9
+
+name	Deep Hole
+"
+valueGloomyGalleon;Deep Hole
+=*;
+
+name
+Behind 2DS
+#
+valueGloomyGalleon;Behind 2DS
+Q*O
+
+nameBehind Enguarde Door
+-
+value$"GloomyGalleon;Behind Enguarde Door
+5*3
+
+nameCactus
+
+valueGloomyGalleon;Cactus
+i*g
+*
+name" Tunnel to Shipyard - Tiny switch
+9
+value0.GloomyGalleon;Tunnel to Shipyard - Tiny switch
+k*i
++
+name#!Tunnel to Shipyard - Lanky switch
+:
+value1/GloomyGalleon;Tunnel to Shipyard - Lanky switch
+U*S
+ 
+nameTunnel to Punch Chests
+/
+value&$GloomyGalleon;Tunnel to Punch Chests
+K*I
+
+nameEdge of Blast pad
+*
+value!GloomyGalleon;Edge of Blast pad
+U*S
+ 
+nameUnder Baboon Blast pad
+/
+value&$GloomyGalleon;Under Baboon Blast pad
+[*Y
+#
+nameUnder RocketBarrel barrel
+2
+value)'GloomyGalleon;Under RocketBarrel barrel
+W*U
+!
+nameNext to Cannonball game
+0
+value'%GloomyGalleon;Next to Cannonball game
+e*c
+(
+name Next to Lighthouse Gate switch
+7
+value.,GloomyGalleon;Next to Lighthouse Gate switch
+g*e
+)
+name!Entrance Tunnel - near entrance
+8
+value/-GloomyGalleon;Entrance Tunnel - near entrance
+a*_
+&
+nameNext to Shipyard Gate switch
+5
+value,*GloomyGalleon;Next to Shipyard Gate switch
+*}
+5
+name-+Above the water next to the floating warp 5
+D
+value;9GloomyGalleon;Above the water next to the floating warp 5
+[*Y
+#
+nameCactus - bottom back left
+2
+value)'GloomyGalleon;Cactus - bottom back left
+]*[
+$
+nameCactus - bottom front left
+3
+value*(GloomyGalleon;Cactus - bottom front left
+]*[
+$
+nameCactus - bottom back right
+3
+value*(GloomyGalleon;Cactus - bottom back right
+_*]
+%
+nameCactus - bottom front right
+4
+value+)GloomyGalleon;Cactus - bottom front right
+I*G
+
+nameDiddy Gold Tower
+)
+value GloomyGalleon;Diddy Gold Tower
+W*U
+!
+nameTreasure Chest Exterior
+0
+value'%GloomyGalleon;Treasure Chest Exterior
+G*E
+
+nameCavern Mast Top
+(
+valueGloomyGalleon;Cavern Mast Top
+[*Y
+#
+namePunch Chests Room - right
+2
+value)'GloomyGalleon;Punch Chests Room - right
+o*m
+-
+name%#Low water alcove in lighthouse area
+<
+value31GloomyGalleon;Low water alcove in lighthouse area
+e*c
+(
+name Behind boxes near Cavern Wreck
+7
+value.,GloomyGalleon;Behind boxes near Cavern Wreck
+Y*W
+"
+nameMechfish Gate - far left
+1
+value(&GloomyGalleon;Mechfish Gate - far left
+Q*O
+
+nameMechfish Gate - left
+-
+value$"GloomyGalleon;Mechfish Gate - left
+U*S
+ 
+nameMechfish Gate - middle
+/
+value&$GloomyGalleon;Mechfish Gate - middle
+S*Q
+
+nameMechfish Gate - right
+.
+value%#GloomyGalleon;Mechfish Gate - right
+[*Y
+#
+nameMechfish Gate - far right
+2
+value)'GloomyGalleon;Mechfish Gate - far right
+Q*O
+
+nameCannonball Room Exit
+-
+value$"GloomyGalleon;Cannonball Room Exit
+O*M
+
+name2DS secret 3rd door
+,
+value#!GloomyGalleon;2DS secret 3rd door
+c*a
+'
+nameNear Mermaid's Palace - right
+6
+value-+GloomyGalleon;Near Mermaid's Palace - right
+a*_
+&
+nameNear Mermaid's Palace - left
+5
+value,*GloomyGalleon;Near Mermaid's Palace - left
+y*w
+2
+name*(Near Mermaid's Palace - Under Tag Barrel
+A
+value86GloomyGalleon;Near Mermaid's Palace - Under Tag Barrel
+[*Y
+#
+nameLighthouse - Up the ledge
+2
+value)'GloomyGalleon;Lighthouse - Up the ledge
+K*I
+
+nameLighthouse - Left
+*
+value!GloomyGalleon;Lighthouse - Left
+K*I
+
+nameLighthouse - Back
+*
+value!GloomyGalleon;Lighthouse - Back
+e*c
+(
+name Cannonball gate tunnel - right
+7
+value.,GloomyGalleon;Cannonball gate tunnel - right
+c*a
+'
+nameCannonball gate tunnel - left
+6
+value-+GloomyGalleon;Cannonball gate tunnel - left
+u*s
+0
+name(&Donkey 5DS - Next to the left cell bed
+?
+value64GloomyGalleon;Donkey 5DS - Next to the left cell bed
+Ë!
+diddyﬁ!2€!
+Y*W
+"
+nameGalleon Lobby - Far Left
+1
+value(&GloomyGalleon;Galleon Lobby - Far Left
+[*Y
+#
+nameGalleon Lobby - Far Right
+2
+value)'GloomyGalleon;Galleon Lobby - Far Right
+_*]
+%
+nameGalleon Lobby - Close Right
+4
+value+)GloomyGalleon;Galleon Lobby - Close Right
+e*c
+(
+name Galleon Lobby - Near DK Portal
+7
+value.,GloomyGalleon;Galleon Lobby - Near DK Portal
+]*[
+$
+nameGalleon Lobby - Close Left
+3
+value*(GloomyGalleon;Galleon Lobby - Close Left
+[*Y
+#
+nameCavern Alcove Past Planks
+2
+value)'GloomyGalleon;Cavern Alcove Past Planks
+;*9
+
+name	Deep Hole
+"
+valueGloomyGalleon;Deep Hole
+=*;
+
+name
+Behind 2DS
+#
+valueGloomyGalleon;Behind 2DS
+Q*O
+
+nameBehind Enguarde Door
+-
+value$"GloomyGalleon;Behind Enguarde Door
+5*3
+
+nameCactus
+
+valueGloomyGalleon;Cactus
+i*g
+*
+name" Tunnel to Shipyard - Tiny switch
+9
+value0.GloomyGalleon;Tunnel to Shipyard - Tiny switch
+k*i
++
+name#!Tunnel to Shipyard - Lanky switch
+:
+value1/GloomyGalleon;Tunnel to Shipyard - Lanky switch
+U*S
+ 
+nameTunnel to Punch Chests
+/
+value&$GloomyGalleon;Tunnel to Punch Chests
+K*I
+
+nameEdge of Blast pad
+*
+value!GloomyGalleon;Edge of Blast pad
+U*S
+ 
+nameUnder Baboon Blast pad
+/
+value&$GloomyGalleon;Under Baboon Blast pad
+[*Y
+#
+nameUnder RocketBarrel barrel
+2
+value)'GloomyGalleon;Under RocketBarrel barrel
+W*U
+!
+nameNext to Cannonball game
+0
+value'%GloomyGalleon;Next to Cannonball game
+e*c
+(
+name Next to Lighthouse Gate switch
+7
+value.,GloomyGalleon;Next to Lighthouse Gate switch
+g*e
+)
+name!Entrance Tunnel - near entrance
+8
+value/-GloomyGalleon;Entrance Tunnel - near entrance
+a*_
+&
+nameNext to Shipyard Gate switch
+5
+value,*GloomyGalleon;Next to Shipyard Gate switch
+*}
+5
+name-+Above the water next to the floating warp 5
+D
+value;9GloomyGalleon;Above the water next to the floating warp 5
+[*Y
+#
+nameCactus - bottom back left
+2
+value)'GloomyGalleon;Cactus - bottom back left
+]*[
+$
+nameCactus - bottom front left
+3
+value*(GloomyGalleon;Cactus - bottom front left
+]*[
+$
+nameCactus - bottom back right
+3
+value*(GloomyGalleon;Cactus - bottom back right
+_*]
+%
+nameCactus - bottom front right
+4
+value+)GloomyGalleon;Cactus - bottom front right
+O*M
+
+nameOn top of Seal cage
+,
+value#!GloomyGalleon;On top of Seal cage
+I*G
+
+nameDiddy Gold Tower
+)
+value GloomyGalleon;Diddy Gold Tower
+W*U
+!
+nameTreasure Chest Exterior
+0
+value'%GloomyGalleon;Treasure Chest Exterior
+G*E
+
+nameCavern Mast Top
+(
+valueGloomyGalleon;Cavern Mast Top
+[*Y
+#
+namePunch Chests Room - right
+2
+value)'GloomyGalleon;Punch Chests Room - right
+o*m
+-
+name%#Low water alcove in lighthouse area
+<
+value31GloomyGalleon;Low water alcove in lighthouse area
+e*c
+(
+name Behind boxes near Cavern Wreck
+7
+value.,GloomyGalleon;Behind boxes near Cavern Wreck
+Y*W
+"
+nameMechfish Gate - far left
+1
+value(&GloomyGalleon;Mechfish Gate - far left
+Q*O
+
+nameMechfish Gate - left
+-
+value$"GloomyGalleon;Mechfish Gate - left
+U*S
+ 
+nameMechfish Gate - middle
+/
+value&$GloomyGalleon;Mechfish Gate - middle
+S*Q
+
+nameMechfish Gate - right
+.
+value%#GloomyGalleon;Mechfish Gate - right
+[*Y
+#
+nameMechfish Gate - far right
+2
+value)'GloomyGalleon;Mechfish Gate - far right
+Q*O
+
+nameCannonball Room Exit
+-
+value$"GloomyGalleon;Cannonball Room Exit
+O*M
+
+name2DS secret 3rd door
+,
+value#!GloomyGalleon;2DS secret 3rd door
+c*a
+'
+nameNear Mermaid's Palace - right
+6
+value-+GloomyGalleon;Near Mermaid's Palace - right
+a*_
+&
+nameNear Mermaid's Palace - left
+5
+value,*GloomyGalleon;Near Mermaid's Palace - left
+y*w
+2
+name*(Near Mermaid's Palace - Under Tag Barrel
+A
+value86GloomyGalleon;Near Mermaid's Palace - Under Tag Barrel
+e*c
+(
+name Cannonball gate tunnel - right
+7
+value.,GloomyGalleon;Cannonball gate tunnel - right
+c*a
+'
+nameCannonball gate tunnel - left
+6
+value-+GloomyGalleon;Cannonball gate tunnel - left
+Q*O
+
+nameMechfish - Left wall
+-
+value$"GloomyGalleon;Mechfish - Left wall
+S*Q
+
+nameMechfish - Right wall
+.
+value%#GloomyGalleon;Mechfish - Right wall
+Y*W
+"
+nameOn top of the lighthouse
+1
+value(&GloomyGalleon;On top of the lighthouse
+î»
+FungiForestÉ»*ˇ«
+Ú'
+chunkyÁ'2‰'
+[*Y
+$
+nameForest Lobby - On High Box
+1
+value(&FungiForest;Forest Lobby - On High Box
+q*o
+/
+name'%Forest Lobby - Near Gorilla Gone Door
+<
+value31FungiForest;Forest Lobby - Near Gorilla Gone Door
+y*w
+3
+name+)Forest Lobby - Opposite Gorilla Gone Door
+@
+value75FungiForest;Forest Lobby - Opposite Gorilla Gone Door
+a*_
+'
+nameForest Lobby - Near B. Locker
+4
+value+)FungiForest;Forest Lobby - Near B. Locker
+_*]
+&
+nameForest Lobby - Near Entrance
+3
+value*(FungiForest;Forest Lobby - Near Entrance
+Q*O
+
+nameBehind Thornvine Barn
+,
+value#!FungiForest;Behind Thornvine Barn
+Q*O
+
+nameBeanstalk Area Alcove
+,
+value#!FungiForest;Beanstalk Area Alcove
+E*C
+
+nameNear Mills Shop
+&
+valueFungiForest;Near Mills Shop
+Q*O
+
+nameTop of Giant Mushroom
+,
+value#!FungiForest;Top of Giant Mushroom
+I*G
+
+nameOwl Area Clearing
+(
+valueFungiForest;Owl Area Clearing
+a*_
+'
+nameOn top of Mill Crusher Output
+4
+value+)FungiForest;On top of Mill Crusher Output
+U*S
+!
+nameMill front side - right
+.
+value%#FungiForest;Mill front side - right
+S*Q
+ 
+nameMill right side - left
+-
+value$"FungiForest;Mill right side - left
+U*S
+!
+nameMill right side - right
+.
+value%#FungiForest;Mill right side - right
+K*I
+
+nameMill Roof - Sloped
+)
+value FungiForest;Mill Roof - Sloped
+I*G
+
+nameMill Roof - tower
+(
+valueFungiForest;Mill Roof - tower
+a*_
+'
+nameBoxes outside of Rafters Barn
+4
+value+)FungiForest;Boxes outside of Rafters Barn
+]*[
+%
+nameBehind Night Thorns - right
+2
+value)'FungiForest;Behind Night Thorns - right
+[*Y
+$
+nameBehind Night Thorns - left
+1
+value(&FungiForest;Behind Night Thorns - left
+S*Q
+ 
+nameOutside Thornvine Barn
+-
+value$"FungiForest;Outside Thornvine Barn
+S*Q
+ 
+nameNext to Rabbit's House
+-
+value$"FungiForest;Next to Rabbit's House
+Ñ*Å
+8
+name0.Owl Area - Near Rocketbarrel Barrel - far left
+E
+value<:FungiForest;Owl Area - Near Rocketbarrel Barrel - far left
+a*_
+'
+nameBeanstalk Area - Left of Shop
+4
+value+)FungiForest;Beanstalk Area - Left of Shop
+u*s
+1
+name)'Beanstalk Area - Behind Beanstalk right
+>
+value53FungiForest;Beanstalk Area - Behind Beanstalk right
+*}
+6
+name.,Mushroom Area - Next to Tag Barrel near Shop
+C
+value:8FungiForest;Mushroom Area - Next to Tag Barrel near Shop
+å*â
+<
+name42Mushroom Area - Next to Rocketbarrel Barrel - left
+I
+value@>FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - left
+é*ã
+=
+name53Mushroom Area - Next to Rocketbarrel Barrel - right
+J
+valueA?FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - right
+_*]
+&
+nameMushroom Area - Next to Shop
+3
+value*(FungiForest;Mushroom Area - Next to Shop
+m*k
+-
+name%#Center - Next to Pink Tunnel - left
+:
+value1/FungiForest;Center - Next to Pink Tunnel - left
+o*m
+.
+name&$Center - Next to Pink Tunnel - right
+;
+value20FungiForest;Center - Next to Pink Tunnel - right
+O*M
+
+nameNext to Clock - left
++
+value" FungiForest;Next to Clock - left
+Q*O
+
+nameNext to Clock - right
+,
+value#!FungiForest;Next to Clock - right
+s*q
+0
+name(&Beanstalk Area - Behind Beanstalk left
+=
+value42FungiForest;Beanstalk Area - Behind Beanstalk left
+i*g
++
+name#!Beanstalk Area - Behind Beanstalk
+8
+value/-FungiForest;Beanstalk Area - Behind Beanstalk
+*}
+6
+name.,Giant Mushroom - All Kong Gun Switch - right
+C
+value:8FungiForest;Giant Mushroom - All Kong Gun Switch - right
+}*{
+5
+name-+Giant Mushroom - All Kong Gun Switch - left
+B
+value97FungiForest;Giant Mushroom - All Kong Gun Switch - left
+}*{
+5
+name-+Giant Mushroom - halfway along the Dead End
+B
+value97FungiForest;Giant Mushroom - halfway along the Dead End
+e*c
+)
+name!Giant Mushroom - Vine Mesh Wall
+6
+value-+FungiForest;Giant Mushroom - Vine Mesh Wall
+O*M
+
+nameChunky's Face Puzzle
++
+value" FungiForest;Chunky's Face Puzzle
+_*]
+&
+nameMill - back side - Left Wall
+3
+value*(FungiForest;Mill - back side - Left Wall
+A*?
+
+nameLanky's Attic
+$
+valueFungiForest;Lanky's Attic
+o*m
+.
+name&$Mill - front side - Next to entrance
+;
+value20FungiForest;Mill - front side - Next to entrance
+c*a
+(
+name Mill - front side - In the hay
+5
+value,*FungiForest;Mill - front side - In the hay
+{*y
+4
+name,*Mill - front side - Above the switch crate
+A
+value86FungiForest;Mill - front side - Above the switch crate
+a*_
+'
+nameMill - back side - In the hay
+4
+value+)FungiForest;Mill - back side - In the hay
+Ñ*Å
+8
+name0.Mill - back side - Crates near spider entrance
+E
+value<:FungiForest;Mill - back side - Crates near spider entrance
+u*s
+1
+name)'Giant mushroom - Top towards tag barrel
+>
+value53FungiForest;Giant mushroom - Top towards tag barrel
+m*k
+-
+name%#Top of Giant Mushroom Exterior Exit
+:
+value1/FungiForest;Top of Giant Mushroom Exterior Exit
+c*a
+(
+name Lanky's colored mushrooms room
+5
+value,*FungiForest;Lanky's colored mushrooms room
+W*U
+"
+nameDK's Barn - Second floor
+/
+value&$FungiForest;DK's Barn - Second floor
+Ò'
+lankyÁ'2‰'
+[*Y
+$
+nameForest Lobby - On High Box
+1
+value(&FungiForest;Forest Lobby - On High Box
+q*o
+/
+name'%Forest Lobby - Near Gorilla Gone Door
+<
+value31FungiForest;Forest Lobby - Near Gorilla Gone Door
+y*w
+3
+name+)Forest Lobby - Opposite Gorilla Gone Door
+@
+value75FungiForest;Forest Lobby - Opposite Gorilla Gone Door
+a*_
+'
+nameForest Lobby - Near B. Locker
+4
+value+)FungiForest;Forest Lobby - Near B. Locker
+_*]
+&
+nameForest Lobby - Near Entrance
+3
+value*(FungiForest;Forest Lobby - Near Entrance
+Q*O
+
+nameBehind Thornvine Barn
+,
+value#!FungiForest;Behind Thornvine Barn
+Q*O
+
+nameBeanstalk Area Alcove
+,
+value#!FungiForest;Beanstalk Area Alcove
+E*C
+
+nameNear Mills Shop
+&
+valueFungiForest;Near Mills Shop
+Q*O
+
+nameTop of Giant Mushroom
+,
+value#!FungiForest;Top of Giant Mushroom
+I*G
+
+nameOwl Area Clearing
+(
+valueFungiForest;Owl Area Clearing
+a*_
+'
+nameOn top of Mill Crusher Output
+4
+value+)FungiForest;On top of Mill Crusher Output
+U*S
+!
+nameMill front side - right
+.
+value%#FungiForest;Mill front side - right
+S*Q
+ 
+nameMill right side - left
+-
+value$"FungiForest;Mill right side - left
+U*S
+!
+nameMill right side - right
+.
+value%#FungiForest;Mill right side - right
+K*I
+
+nameMill Roof - Sloped
+)
+value FungiForest;Mill Roof - Sloped
+I*G
+
+nameMill Roof - tower
+(
+valueFungiForest;Mill Roof - tower
+a*_
+'
+nameBoxes outside of Rafters Barn
+4
+value+)FungiForest;Boxes outside of Rafters Barn
+]*[
+%
+nameBehind Night Thorns - right
+2
+value)'FungiForest;Behind Night Thorns - right
+[*Y
+$
+nameBehind Night Thorns - left
+1
+value(&FungiForest;Behind Night Thorns - left
+S*Q
+ 
+nameOutside Thornvine Barn
+-
+value$"FungiForest;Outside Thornvine Barn
+S*Q
+ 
+nameNext to Rabbit's House
+-
+value$"FungiForest;Next to Rabbit's House
+Ñ*Å
+8
+name0.Owl Area - Near Rocketbarrel Barrel - far left
+E
+value<:FungiForest;Owl Area - Near Rocketbarrel Barrel - far left
+a*_
+'
+nameBeanstalk Area - Left of Shop
+4
+value+)FungiForest;Beanstalk Area - Left of Shop
+u*s
+1
+name)'Beanstalk Area - Behind Beanstalk right
+>
+value53FungiForest;Beanstalk Area - Behind Beanstalk right
+*}
+6
+name.,Mushroom Area - Next to Tag Barrel near Shop
+C
+value:8FungiForest;Mushroom Area - Next to Tag Barrel near Shop
+å*â
+<
+name42Mushroom Area - Next to Rocketbarrel Barrel - left
+I
+value@>FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - left
+é*ã
+=
+name53Mushroom Area - Next to Rocketbarrel Barrel - right
+J
+valueA?FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - right
+_*]
+&
+nameMushroom Area - Next to Shop
+3
+value*(FungiForest;Mushroom Area - Next to Shop
+S*Q
+ 
+nameBehind Clocktower Tree
+-
+value$"FungiForest;Behind Clocktower Tree
+m*k
+-
+name%#Center - Next to Pink Tunnel - left
+:
+value1/FungiForest;Center - Next to Pink Tunnel - left
+o*m
+.
+name&$Center - Next to Pink Tunnel - right
+;
+value20FungiForest;Center - Next to Pink Tunnel - right
+O*M
+
+nameNext to Clock - left
++
+value" FungiForest;Next to Clock - left
+Q*O
+
+nameNext to Clock - right
+,
+value#!FungiForest;Next to Clock - right
+s*q
+0
+name(&Beanstalk Area - Behind Beanstalk left
+=
+value42FungiForest;Beanstalk Area - Behind Beanstalk left
+i*g
++
+name#!Beanstalk Area - Behind Beanstalk
+8
+value/-FungiForest;Beanstalk Area - Behind Beanstalk
+*}
+6
+name.,Giant Mushroom - All Kong Gun Switch - right
+C
+value:8FungiForest;Giant Mushroom - All Kong Gun Switch - right
+}*{
+5
+name-+Giant Mushroom - All Kong Gun Switch - left
+B
+value97FungiForest;Giant Mushroom - All Kong Gun Switch - left
+}*{
+5
+name-+Giant Mushroom - halfway along the Dead End
+B
+value97FungiForest;Giant Mushroom - halfway along the Dead End
+e*c
+)
+name!Giant Mushroom - Vine Mesh Wall
+6
+value-+FungiForest;Giant Mushroom - Vine Mesh Wall
+[*Y
+$
+nameLanky's Zinger Bounce Room
+1
+value(&FungiForest;Lanky's Zinger Bounce Room
+A*?
+
+nameLanky's Attic
+$
+valueFungiForest;Lanky's Attic
+o*m
+.
+name&$Mill - front side - Next to entrance
+;
+value20FungiForest;Mill - front side - Next to entrance
+c*a
+(
+name Mill - front side - In the hay
+5
+value,*FungiForest;Mill - front side - In the hay
+{*y
+4
+name,*Mill - front side - Above the switch crate
+A
+value86FungiForest;Mill - front side - Above the switch crate
+a*_
+'
+nameMill - back side - In the hay
+4
+value+)FungiForest;Mill - back side - In the hay
+Ñ*Å
+8
+name0.Mill - back side - Crates near spider entrance
+E
+value<:FungiForest;Mill - back side - Crates near spider entrance
+u*s
+1
+name)'Giant mushroom - Top towards tag barrel
+>
+value53FungiForest;Giant mushroom - Top towards tag barrel
+m*k
+-
+name%#Top of Giant Mushroom Exterior Exit
+:
+value1/FungiForest;Top of Giant Mushroom Exterior Exit
+c*a
+(
+name Lanky's colored mushrooms room
+5
+value,*FungiForest;Lanky's colored mushrooms room
+W*U
+"
+nameDK's Barn - Second floor
+/
+value&$FungiForest;DK's Barn - Second floor
+ü'
+tinyñ'2ì'
+[*Y
+$
+nameForest Lobby - On High Box
+1
+value(&FungiForest;Forest Lobby - On High Box
+q*o
+/
+name'%Forest Lobby - Near Gorilla Gone Door
+<
+value31FungiForest;Forest Lobby - Near Gorilla Gone Door
+y*w
+3
+name+)Forest Lobby - Opposite Gorilla Gone Door
+@
+value75FungiForest;Forest Lobby - Opposite Gorilla Gone Door
+a*_
+'
+nameForest Lobby - Near B. Locker
+4
+value+)FungiForest;Forest Lobby - Near B. Locker
+_*]
+&
+nameForest Lobby - Near Entrance
+3
+value*(FungiForest;Forest Lobby - Near Entrance
+Q*O
+
+nameBehind Thornvine Barn
+,
+value#!FungiForest;Behind Thornvine Barn
+Q*O
+
+nameBeanstalk Area Alcove
+,
+value#!FungiForest;Beanstalk Area Alcove
+E*C
+
+nameNear Mills Shop
+&
+valueFungiForest;Near Mills Shop
+Q*O
+
+nameTop of Giant Mushroom
+,
+value#!FungiForest;Top of Giant Mushroom
+I*G
+
+nameOwl Area Clearing
+(
+valueFungiForest;Owl Area Clearing
+a*_
+'
+nameOn top of Mill Crusher Output
+4
+value+)FungiForest;On top of Mill Crusher Output
+U*S
+!
+nameMill front side - right
+.
+value%#FungiForest;Mill front side - right
+S*Q
+ 
+nameMill right side - left
+-
+value$"FungiForest;Mill right side - left
+U*S
+!
+nameMill right side - right
+.
+value%#FungiForest;Mill right side - right
+K*I
+
+nameMill Roof - Sloped
+)
+value FungiForest;Mill Roof - Sloped
+I*G
+
+nameMill Roof - tower
+(
+valueFungiForest;Mill Roof - tower
+a*_
+'
+nameBoxes outside of Rafters Barn
+4
+value+)FungiForest;Boxes outside of Rafters Barn
+]*[
+%
+nameBehind Night Thorns - right
+2
+value)'FungiForest;Behind Night Thorns - right
+[*Y
+$
+nameBehind Night Thorns - left
+1
+value(&FungiForest;Behind Night Thorns - left
+S*Q
+ 
+nameOutside Thornvine Barn
+-
+value$"FungiForest;Outside Thornvine Barn
+S*Q
+ 
+nameNext to Rabbit's House
+-
+value$"FungiForest;Next to Rabbit's House
+Ñ*Å
+8
+name0.Owl Area - Near Rocketbarrel Barrel - far left
+E
+value<:FungiForest;Owl Area - Near Rocketbarrel Barrel - far left
+a*_
+'
+nameBeanstalk Area - Left of Shop
+4
+value+)FungiForest;Beanstalk Area - Left of Shop
+u*s
+1
+name)'Beanstalk Area - Behind Beanstalk right
+>
+value53FungiForest;Beanstalk Area - Behind Beanstalk right
+*}
+6
+name.,Mushroom Area - Next to Tag Barrel near Shop
+C
+value:8FungiForest;Mushroom Area - Next to Tag Barrel near Shop
+å*â
+<
+name42Mushroom Area - Next to Rocketbarrel Barrel - left
+I
+value@>FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - left
+é*ã
+=
+name53Mushroom Area - Next to Rocketbarrel Barrel - right
+J
+valueA?FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - right
+_*]
+&
+nameMushroom Area - Next to Shop
+3
+value*(FungiForest;Mushroom Area - Next to Shop
+m*k
+-
+name%#Center - Next to Pink Tunnel - left
+:
+value1/FungiForest;Center - Next to Pink Tunnel - left
+o*m
+.
+name&$Center - Next to Pink Tunnel - right
+;
+value20FungiForest;Center - Next to Pink Tunnel - right
+O*M
+
+nameNext to Clock - left
++
+value" FungiForest;Next to Clock - left
+Q*O
+
+nameNext to Clock - right
+,
+value#!FungiForest;Next to Clock - right
+s*q
+0
+name(&Beanstalk Area - Behind Beanstalk left
+=
+value42FungiForest;Beanstalk Area - Behind Beanstalk left
+i*g
++
+name#!Beanstalk Area - Behind Beanstalk
+8
+value/-FungiForest;Beanstalk Area - Behind Beanstalk
+*}
+6
+name.,Giant Mushroom - All Kong Gun Switch - right
+C
+value:8FungiForest;Giant Mushroom - All Kong Gun Switch - right
+}*{
+5
+name-+Giant Mushroom - All Kong Gun Switch - left
+B
+value97FungiForest;Giant Mushroom - All Kong Gun Switch - left
+}*{
+5
+name-+Giant Mushroom - halfway along the Dead End
+B
+value97FungiForest;Giant Mushroom - halfway along the Dead End
+e*c
+)
+name!Giant Mushroom - Vine Mesh Wall
+6
+value-+FungiForest;Giant Mushroom - Vine Mesh Wall
+_*]
+&
+nameMill - back side - Left Wall
+3
+value*(FungiForest;Mill - back side - Left Wall
+A*?
+
+nameLanky's Attic
+$
+valueFungiForest;Lanky's Attic
+o*m
+.
+name&$Mill - front side - Next to entrance
+;
+value20FungiForest;Mill - front side - Next to entrance
+c*a
+(
+name Mill - front side - In the hay
+5
+value,*FungiForest;Mill - front side - In the hay
+{*y
+4
+name,*Mill - front side - Above the switch crate
+A
+value86FungiForest;Mill - front side - Above the switch crate
+a*_
+'
+nameMill - back side - In the hay
+4
+value+)FungiForest;Mill - back side - In the hay
+Ñ*Å
+8
+name0.Mill - back side - Crates near spider entrance
+E
+value<:FungiForest;Mill - back side - Crates near spider entrance
+u*s
+1
+name)'Giant mushroom - Top towards tag barrel
+>
+value53FungiForest;Giant mushroom - Top towards tag barrel
+m*k
+-
+name%#Top of Giant Mushroom Exterior Exit
+:
+value1/FungiForest;Top of Giant Mushroom Exterior Exit
+c*a
+(
+name Lanky's colored mushrooms room
+5
+value,*FungiForest;Lanky's colored mushrooms room
+W*U
+"
+nameDK's Barn - Second floor
+/
+value&$FungiForest;DK's Barn - Second floor
+¢(
+donkeyó(2î(
+[*Y
+$
+nameForest Lobby - On High Box
+1
+value(&FungiForest;Forest Lobby - On High Box
+q*o
+/
+name'%Forest Lobby - Near Gorilla Gone Door
+<
+value31FungiForest;Forest Lobby - Near Gorilla Gone Door
+y*w
+3
+name+)Forest Lobby - Opposite Gorilla Gone Door
+@
+value75FungiForest;Forest Lobby - Opposite Gorilla Gone Door
+a*_
+'
+nameForest Lobby - Near B. Locker
+4
+value+)FungiForest;Forest Lobby - Near B. Locker
+_*]
+&
+nameForest Lobby - Near Entrance
+3
+value*(FungiForest;Forest Lobby - Near Entrance
+Q*O
+
+nameBehind Thornvine Barn
+,
+value#!FungiForest;Behind Thornvine Barn
+Q*O
+
+nameBeanstalk Area Alcove
+,
+value#!FungiForest;Beanstalk Area Alcove
+E*C
+
+nameNear Mills Shop
+&
+valueFungiForest;Near Mills Shop
+Q*O
+
+nameTop of Giant Mushroom
+,
+value#!FungiForest;Top of Giant Mushroom
+I*G
+
+nameOwl Area Clearing
+(
+valueFungiForest;Owl Area Clearing
+a*_
+'
+nameOn top of Mill Crusher Output
+4
+value+)FungiForest;On top of Mill Crusher Output
+U*S
+!
+nameMill front side - right
+.
+value%#FungiForest;Mill front side - right
+S*Q
+ 
+nameMill right side - left
+-
+value$"FungiForest;Mill right side - left
+U*S
+!
+nameMill right side - right
+.
+value%#FungiForest;Mill right side - right
+K*I
+
+nameMill Roof - Sloped
+)
+value FungiForest;Mill Roof - Sloped
+I*G
+
+nameMill Roof - tower
+(
+valueFungiForest;Mill Roof - tower
+a*_
+'
+nameBoxes outside of Rafters Barn
+4
+value+)FungiForest;Boxes outside of Rafters Barn
+]*[
+%
+nameBehind Night Thorns - right
+2
+value)'FungiForest;Behind Night Thorns - right
+[*Y
+$
+nameBehind Night Thorns - left
+1
+value(&FungiForest;Behind Night Thorns - left
+S*Q
+ 
+nameOutside Thornvine Barn
+-
+value$"FungiForest;Outside Thornvine Barn
+S*Q
+ 
+nameNext to Rabbit's House
+-
+value$"FungiForest;Next to Rabbit's House
+Ñ*Å
+8
+name0.Owl Area - Near Rocketbarrel Barrel - far left
+E
+value<:FungiForest;Owl Area - Near Rocketbarrel Barrel - far left
+a*_
+'
+nameBeanstalk Area - Left of Shop
+4
+value+)FungiForest;Beanstalk Area - Left of Shop
+u*s
+1
+name)'Beanstalk Area - Behind Beanstalk right
+>
+value53FungiForest;Beanstalk Area - Behind Beanstalk right
+*}
+6
+name.,Mushroom Area - Next to Tag Barrel near Shop
+C
+value:8FungiForest;Mushroom Area - Next to Tag Barrel near Shop
+å*â
+<
+name42Mushroom Area - Next to Rocketbarrel Barrel - left
+I
+value@>FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - left
+é*ã
+=
+name53Mushroom Area - Next to Rocketbarrel Barrel - right
+J
+valueA?FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - right
+_*]
+&
+nameMushroom Area - Next to Shop
+3
+value*(FungiForest;Mushroom Area - Next to Shop
+m*k
+-
+name%#Center - Next to Pink Tunnel - left
+:
+value1/FungiForest;Center - Next to Pink Tunnel - left
+o*m
+.
+name&$Center - Next to Pink Tunnel - right
+;
+value20FungiForest;Center - Next to Pink Tunnel - right
+O*M
+
+nameNext to Clock - left
++
+value" FungiForest;Next to Clock - left
+Q*O
+
+nameNext to Clock - right
+,
+value#!FungiForest;Next to Clock - right
+s*q
+0
+name(&Beanstalk Area - Behind Beanstalk left
+=
+value42FungiForest;Beanstalk Area - Behind Beanstalk left
+i*g
++
+name#!Beanstalk Area - Behind Beanstalk
+8
+value/-FungiForest;Beanstalk Area - Behind Beanstalk
+*}
+6
+name.,Giant Mushroom - All Kong Gun Switch - right
+C
+value:8FungiForest;Giant Mushroom - All Kong Gun Switch - right
+}*{
+5
+name-+Giant Mushroom - All Kong Gun Switch - left
+B
+value97FungiForest;Giant Mushroom - All Kong Gun Switch - left
+}*{
+5
+name-+Giant Mushroom - halfway along the Dead End
+B
+value97FungiForest;Giant Mushroom - halfway along the Dead End
+e*c
+)
+name!Giant Mushroom - Vine Mesh Wall
+6
+value-+FungiForest;Giant Mushroom - Vine Mesh Wall
+e*c
+)
+name!Mill - front side - Levers Area
+6
+value-+FungiForest;Mill - front side - Levers Area
+A*?
+
+nameLanky's Attic
+$
+valueFungiForest;Lanky's Attic
+y*w
+3
+name+)DK's Barn - Between 2 Barrels near Switch
+@
+value75FungiForest;DK's Barn - Between 2 Barrels near Switch
+o*m
+.
+name&$Mill - front side - Next to entrance
+;
+value20FungiForest;Mill - front side - Next to entrance
+c*a
+(
+name Mill - front side - In the hay
+5
+value,*FungiForest;Mill - front side - In the hay
+{*y
+4
+name,*Mill - front side - Above the switch crate
+A
+value86FungiForest;Mill - front side - Above the switch crate
+a*_
+'
+nameMill - back side - In the hay
+4
+value+)FungiForest;Mill - back side - In the hay
+Ñ*Å
+8
+name0.Mill - back side - Crates near spider entrance
+E
+value<:FungiForest;Mill - back side - Crates near spider entrance
+u*s
+1
+name)'Giant mushroom - Top towards tag barrel
+>
+value53FungiForest;Giant mushroom - Top towards tag barrel
+m*k
+-
+name%#Top of Giant Mushroom Exterior Exit
+:
+value1/FungiForest;Top of Giant Mushroom Exterior Exit
+c*a
+(
+name Lanky's colored mushrooms room
+5
+value,*FungiForest;Lanky's colored mushrooms room
+W*U
+"
+nameDK's Barn - Second floor
+/
+value&$FungiForest;DK's Barn - Second floor
+Ã(
+diddy¬(2ø(
+[*Y
+$
+nameForest Lobby - On High Box
+1
+value(&FungiForest;Forest Lobby - On High Box
+q*o
+/
+name'%Forest Lobby - Near Gorilla Gone Door
+<
+value31FungiForest;Forest Lobby - Near Gorilla Gone Door
+y*w
+3
+name+)Forest Lobby - Opposite Gorilla Gone Door
+@
+value75FungiForest;Forest Lobby - Opposite Gorilla Gone Door
+a*_
+'
+nameForest Lobby - Near B. Locker
+4
+value+)FungiForest;Forest Lobby - Near B. Locker
+_*]
+&
+nameForest Lobby - Near Entrance
+3
+value*(FungiForest;Forest Lobby - Near Entrance
+Q*O
+
+nameBehind Thornvine Barn
+,
+value#!FungiForest;Behind Thornvine Barn
+Q*O
+
+nameBeanstalk Area Alcove
+,
+value#!FungiForest;Beanstalk Area Alcove
+E*C
+
+nameNear Mills Shop
+&
+valueFungiForest;Near Mills Shop
+Q*O
+
+nameTop of Giant Mushroom
+,
+value#!FungiForest;Top of Giant Mushroom
+I*G
+
+nameOwl Area Clearing
+(
+valueFungiForest;Owl Area Clearing
+a*_
+'
+nameOn top of Mill Crusher Output
+4
+value+)FungiForest;On top of Mill Crusher Output
+U*S
+!
+nameMill front side - right
+.
+value%#FungiForest;Mill front side - right
+S*Q
+ 
+nameMill right side - left
+-
+value$"FungiForest;Mill right side - left
+U*S
+!
+nameMill right side - right
+.
+value%#FungiForest;Mill right side - right
+K*I
+
+nameMill Roof - Sloped
+)
+value FungiForest;Mill Roof - Sloped
+I*G
+
+nameMill Roof - tower
+(
+valueFungiForest;Mill Roof - tower
+a*_
+'
+nameBoxes outside of Rafters Barn
+4
+value+)FungiForest;Boxes outside of Rafters Barn
+]*[
+%
+nameBehind Night Thorns - right
+2
+value)'FungiForest;Behind Night Thorns - right
+[*Y
+$
+nameBehind Night Thorns - left
+1
+value(&FungiForest;Behind Night Thorns - left
+S*Q
+ 
+nameOutside Thornvine Barn
+-
+value$"FungiForest;Outside Thornvine Barn
+S*Q
+ 
+nameNext to Rabbit's House
+-
+value$"FungiForest;Next to Rabbit's House
+Ñ*Å
+8
+name0.Owl Area - Near Rocketbarrel Barrel - far left
+E
+value<:FungiForest;Owl Area - Near Rocketbarrel Barrel - far left
+a*_
+'
+nameBeanstalk Area - Left of Shop
+4
+value+)FungiForest;Beanstalk Area - Left of Shop
+u*s
+1
+name)'Beanstalk Area - Behind Beanstalk right
+>
+value53FungiForest;Beanstalk Area - Behind Beanstalk right
+*}
+6
+name.,Mushroom Area - Next to Tag Barrel near Shop
+C
+value:8FungiForest;Mushroom Area - Next to Tag Barrel near Shop
+å*â
+<
+name42Mushroom Area - Next to Rocketbarrel Barrel - left
+I
+value@>FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - left
+é*ã
+=
+name53Mushroom Area - Next to Rocketbarrel Barrel - right
+J
+valueA?FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - right
+_*]
+&
+nameMushroom Area - Next to Shop
+3
+value*(FungiForest;Mushroom Area - Next to Shop
+S*Q
+ 
+nameBehind Clocktower Tree
+-
+value$"FungiForest;Behind Clocktower Tree
+m*k
+-
+name%#Center - Next to Pink Tunnel - left
+:
+value1/FungiForest;Center - Next to Pink Tunnel - left
+o*m
+.
+name&$Center - Next to Pink Tunnel - right
+;
+value20FungiForest;Center - Next to Pink Tunnel - right
+O*M
+
+nameNext to Clock - left
++
+value" FungiForest;Next to Clock - left
+Q*O
+
+nameNext to Clock - right
+,
+value#!FungiForest;Next to Clock - right
+s*q
+0
+name(&Beanstalk Area - Behind Beanstalk left
+=
+value42FungiForest;Beanstalk Area - Behind Beanstalk left
+i*g
++
+name#!Beanstalk Area - Behind Beanstalk
+8
+value/-FungiForest;Beanstalk Area - Behind Beanstalk
+*}
+6
+name.,Giant Mushroom - All Kong Gun Switch - right
+C
+value:8FungiForest;Giant Mushroom - All Kong Gun Switch - right
+}*{
+5
+name-+Giant Mushroom - All Kong Gun Switch - left
+B
+value97FungiForest;Giant Mushroom - All Kong Gun Switch - left
+}*{
+5
+name-+Giant Mushroom - halfway along the Dead End
+B
+value97FungiForest;Giant Mushroom - halfway along the Dead End
+e*c
+)
+name!Giant Mushroom - Vine Mesh Wall
+6
+value-+FungiForest;Giant Mushroom - Vine Mesh Wall
+Y*W
+#
+nameWinch Room - on the Winch
+0
+value'%FungiForest;Winch Room - on the Winch
+A*?
+
+nameLanky's Attic
+$
+valueFungiForest;Lanky's Attic
+o*m
+.
+name&$Mill - front side - Next to entrance
+;
+value20FungiForest;Mill - front side - Next to entrance
+c*a
+(
+name Mill - front side - In the hay
+5
+value,*FungiForest;Mill - front side - In the hay
+{*y
+4
+name,*Mill - front side - Above the switch crate
+A
+value86FungiForest;Mill - front side - Above the switch crate
+a*_
+'
+nameMill - back side - In the hay
+4
+value+)FungiForest;Mill - back side - In the hay
+Ñ*Å
+8
+name0.Mill - back side - Crates near spider entrance
+E
+value<:FungiForest;Mill - back side - Crates near spider entrance
+u*s
+1
+name)'Giant mushroom - Top towards tag barrel
+>
+value53FungiForest;Giant mushroom - Top towards tag barrel
+m*k
+-
+name%#Top of Giant Mushroom Exterior Exit
+:
+value1/FungiForest;Top of Giant Mushroom Exterior Exit
+[*Y
+$
+nameNight door in the owl tree
+1
+value(&FungiForest;Night door in the owl tree
+c*a
+(
+name Lanky's colored mushrooms room
+5
+value,*FungiForest;Lanky's colored mushrooms room
+W*U
+"
+nameDK's Barn - Second floor
+/
+value&$FungiForest;DK's Barn - Second floor
+⁄ü
+FranticFactory∆ü*¬ü
+«
+chunkyº2π
+Z*X
+"
+nameFactory Lobby - Low Left
+2
+value)'FranticFactory;Factory Lobby - Low Left
+Z*X
+"
+nameFactory Lobby - Top Left
+2
+value)'FranticFactory;Factory Lobby - Top Left
+^*\
+$
+nameFactory Lobby - Top Center
+4
+value+)FranticFactory;Factory Lobby - Top Center
+\*Z
+#
+nameFactory Lobby - Top Right
+3
+value*(FranticFactory;Factory Lobby - Top Right
+\*Z
+#
+nameFactory Lobby - Low Right
+3
+value*(FranticFactory;Factory Lobby - Low Right
+@*>
+
+nameArcade Room
+%
+valueFranticFactory;Arcade Room
+H*F
+
+nameProduction Room
+)
+value FranticFactory;Production Room
+^*\
+$
+nameR&D across from Piano Game
+4
+value+)FranticFactory;R&D across from Piano Game
+@*>
+
+nameBlock Tower
+%
+valueFranticFactory;Block Tower
+B*@
+
+nameStorage Room
+&
+valueFranticFactory;Storage Room
+V*T
+ 
+nameBehind Toy Monster Box
+0
+value'%FranticFactory;Behind Toy Monster Box
+R*P
+
+nameNext to Hatch - left
+.
+value%#FranticFactory;Next to Hatch - left
+T*R
+
+nameNext to Hatch - right
+/
+value&$FranticFactory;Next to Hatch - right
+Z*X
+"
+nameBottom of the Hatch Pole
+2
+value)'FranticFactory;Bottom of the Hatch Pole
+l*j
++
+name#!Production Room - Under Conveyors
+;
+value20FranticFactory;Production Room - Under Conveyors
+j*h
+*
+name" Storage Room - Behind Tag Barrel
+:
+value1/FranticFactory;Storage Room - Behind Tag Barrel
+X*V
+!
+nameUnder Left Storage Shop
+1
+value(&FranticFactory;Under Left Storage Shop
+Z*X
+"
+nameUnder Right Storage Shop
+2
+value)'FranticFactory;Under Right Storage Shop
+P*N
+
+nameNext to Number Game
+-
+value$"FranticFactory;Next to Number Game
+Z*X
+"
+nameR&D across from Car Race
+2
+value)'FranticFactory;R&D across from Car Race
+j*h
+*
+name" R&D - Next to Tunnel to Car Race
+:
+value1/FranticFactory;R&D - Next to Tunnel to Car Race
+p*n
+-
+name%#Testing Area - Under Tunnel to Shop
+=
+value42FranticFactory;Testing Area - Under Tunnel to Shop
+F*D
+
+nameR&D - Dead End
+(
+valueFranticFactory;R&D - Dead End
+Ö*Ç
+7
+name/-R&D - Blind Corner Next to Tunnel to Car Race
+G
+value><FranticFactory;R&D - Blind Corner Next to Tunnel to Car Race
+n*l
+,
+name$"Testing Area - Shop Room Left Wall
+<
+value31FranticFactory;Testing Area - Shop Room Left Wall
+Ä*~
+5
+name-+Testing Area - Air Vent Under Arcade Window
+E
+value<:FranticFactory;Testing Area - Air Vent Under Arcade Window
+|*z
+3
+name+)Testing Area - Under Arcade Window - left
+C
+value:8FranticFactory;Testing Area - Under Arcade Window - left
+j*h
+*
+name" Testing Area - Behind Tag Barrel
+:
+value1/FranticFactory;Testing Area - Behind Tag Barrel
+^*\
+$
+nameR&D - Next to Diddy's Room
+4
+value+)FranticFactory;R&D - Next to Diddy's Room
+l*j
++
+name#!Storage Room - Next to Tag Barrel
+;
+value20FranticFactory;Storage Room - Next to Tag Barrel
+z*x
+2
+name*(Production Room - Next to Diddy's Switch
+B
+value97FranticFactory;Production Room - Next to Diddy's Switch
+V*T
+ 
+nameAbove Crusher Entrance
+0
+value'%FranticFactory;Above Crusher Entrance
+R*P
+
+nameArcade Room - Corner
+.
+value%#FranticFactory;Arcade Room - Corner
+R*P
+
+nameUnder Arcade Shelves
+.
+value%#FranticFactory;Under Arcade Shelves
+n*l
+,
+name$"Testing Area - Next to Mini Barrel
+<
+value31FranticFactory;Testing Area - Next to Mini Barrel
+v*t
+0
+name(&Testing Area - Base of the Block Tower
+@
+value75FranticFactory;Testing Area - Base of the Block Tower
+D*B
+
+nameBy Foyer Shop
+'
+valueFranticFactory;By Foyer Shop
+P*N
+
+nameFoyer - Under Clock
+-
+value$"FranticFactory;Foyer - Under Clock
+N*L
+
+nameFoyer - front left
+,
+value#!FranticFactory;Foyer - front left
+L*J
+
+nameFoyer - back left
++
+value" FranticFactory;Foyer - back left
+P*N
+
+nameFoyer - front right
+-
+value$"FranticFactory;Foyer - front right
+<*:
+
+name	Dark Room
+#
+valueFranticFactory;Dark Room
+R*P
+
+nameCrusher Room - start
+.
+value%#FranticFactory;Crusher Room - start
+‹ 
+lanky“ 2œ 
+Z*X
+"
+nameFactory Lobby - Low Left
+2
+value)'FranticFactory;Factory Lobby - Low Left
+Z*X
+"
+nameFactory Lobby - Top Left
+2
+value)'FranticFactory;Factory Lobby - Top Left
+^*\
+$
+nameFactory Lobby - Top Center
+4
+value+)FranticFactory;Factory Lobby - Top Center
+\*Z
+#
+nameFactory Lobby - Top Right
+3
+value*(FranticFactory;Factory Lobby - Top Right
+\*Z
+#
+nameFactory Lobby - Low Right
+3
+value*(FranticFactory;Factory Lobby - Low Right
+@*>
+
+nameArcade Room
+%
+valueFranticFactory;Arcade Room
+H*F
+
+nameProduction Room
+)
+value FranticFactory;Production Room
+^*\
+$
+nameR&D across from Piano Game
+4
+value+)FranticFactory;R&D across from Piano Game
+@*>
+
+nameBlock Tower
+%
+valueFranticFactory;Block Tower
+B*@
+
+nameStorage Room
+&
+valueFranticFactory;Storage Room
+R*P
+
+nameNext to Hatch - left
+.
+value%#FranticFactory;Next to Hatch - left
+T*R
+
+nameNext to Hatch - right
+/
+value&$FranticFactory;Next to Hatch - right
+Z*X
+"
+nameBottom of the Hatch Pole
+2
+value)'FranticFactory;Bottom of the Hatch Pole
+l*j
++
+name#!Production Room - Under Conveyors
+;
+value20FranticFactory;Production Room - Under Conveyors
+j*h
+*
+name" Storage Room - Behind Tag Barrel
+:
+value1/FranticFactory;Storage Room - Behind Tag Barrel
+X*V
+!
+nameUnder Left Storage Shop
+1
+value(&FranticFactory;Under Left Storage Shop
+Z*X
+"
+nameUnder Right Storage Shop
+2
+value)'FranticFactory;Under Right Storage Shop
+P*N
+
+nameNext to Number Game
+-
+value$"FranticFactory;Next to Number Game
+Z*X
+"
+nameR&D across from Car Race
+2
+value)'FranticFactory;R&D across from Car Race
+j*h
+*
+name" R&D - Next to Tunnel to Car Race
+:
+value1/FranticFactory;R&D - Next to Tunnel to Car Race
+p*n
+-
+name%#Testing Area - Under Tunnel to Shop
+=
+value42FranticFactory;Testing Area - Under Tunnel to Shop
+F*D
+
+nameR&D - Dead End
+(
+valueFranticFactory;R&D - Dead End
+Ö*Ç
+7
+name/-R&D - Blind Corner Next to Tunnel to Car Race
+G
+value><FranticFactory;R&D - Blind Corner Next to Tunnel to Car Race
+n*l
+,
+name$"Testing Area - Shop Room Left Wall
+<
+value31FranticFactory;Testing Area - Shop Room Left Wall
+Ä*~
+5
+name-+Testing Area - Air Vent Under Arcade Window
+E
+value<:FranticFactory;Testing Area - Air Vent Under Arcade Window
+|*z
+3
+name+)Testing Area - Under Arcade Window - left
+C
+value:8FranticFactory;Testing Area - Under Arcade Window - left
+j*h
+*
+name" Testing Area - Behind Tag Barrel
+:
+value1/FranticFactory;Testing Area - Behind Tag Barrel
+^*\
+$
+nameR&D - Next to Diddy's Room
+4
+value+)FranticFactory;R&D - Next to Diddy's Room
+l*j
++
+name#!Storage Room - Next to Tag Barrel
+;
+value20FranticFactory;Storage Room - Next to Tag Barrel
+z*x
+2
+name*(Production Room - Next to Diddy's Switch
+B
+value97FranticFactory;Production Room - Next to Diddy's Switch
+V*T
+ 
+nameAbove Crusher Entrance
+0
+value'%FranticFactory;Above Crusher Entrance
+R*P
+
+nameArcade Room - Corner
+.
+value%#FranticFactory;Arcade Room - Corner
+R*P
+
+nameUnder Arcade Shelves
+.
+value%#FranticFactory;Under Arcade Shelves
+n*l
+,
+name$"Testing Area - Next to Mini Barrel
+<
+value31FranticFactory;Testing Area - Next to Mini Barrel
+v*t
+0
+name(&Testing Area - Base of the Block Tower
+@
+value75FranticFactory;Testing Area - Base of the Block Tower
+D*B
+
+nameBy Foyer Shop
+'
+valueFranticFactory;By Foyer Shop
+P*N
+
+nameFoyer - Under Clock
+-
+value$"FranticFactory;Foyer - Under Clock
+N*L
+
+nameFoyer - front left
+,
+value#!FranticFactory;Foyer - front left
+L*J
+
+nameFoyer - back left
++
+value" FranticFactory;Foyer - back left
+P*N
+
+nameFoyer - front right
+-
+value$"FranticFactory;Foyer - front right
+t*r
+/
+name'%Storage Room - Top of Orangstand Pipe
+?
+value64FranticFactory;Storage Room - Top of Orangstand Pipe
+Z*X
+"
+nameLanky Piano Room - right
+2
+value)'FranticFactory;Lanky Piano Room - right
+X*V
+!
+nameLanky Piano Room - left
+1
+value(&FranticFactory;Lanky Piano Room - left
+R*P
+
+nameCrusher Room - start
+.
+value%#FranticFactory;Crusher Room - start
+£ 
+tinyö 2ó 
+Z*X
+"
+nameFactory Lobby - Low Left
+2
+value)'FranticFactory;Factory Lobby - Low Left
+Z*X
+"
+nameFactory Lobby - Top Left
+2
+value)'FranticFactory;Factory Lobby - Top Left
+^*\
+$
+nameFactory Lobby - Top Center
+4
+value+)FranticFactory;Factory Lobby - Top Center
+\*Z
+#
+nameFactory Lobby - Top Right
+3
+value*(FranticFactory;Factory Lobby - Top Right
+\*Z
+#
+nameFactory Lobby - Low Right
+3
+value*(FranticFactory;Factory Lobby - Low Right
+@*>
+
+nameArcade Room
+%
+valueFranticFactory;Arcade Room
+H*F
+
+nameProduction Room
+)
+value FranticFactory;Production Room
+^*\
+$
+nameR&D across from Piano Game
+4
+value+)FranticFactory;R&D across from Piano Game
+@*>
+
+nameBlock Tower
+%
+valueFranticFactory;Block Tower
+B*@
+
+nameStorage Room
+&
+valueFranticFactory;Storage Room
+R*P
+
+nameNext to Hatch - left
+.
+value%#FranticFactory;Next to Hatch - left
+T*R
+
+nameNext to Hatch - right
+/
+value&$FranticFactory;Next to Hatch - right
+Z*X
+"
+nameBottom of the Hatch Pole
+2
+value)'FranticFactory;Bottom of the Hatch Pole
+l*j
++
+name#!Production Room - Under Conveyors
+;
+value20FranticFactory;Production Room - Under Conveyors
+j*h
+*
+name" Storage Room - Behind Tag Barrel
+:
+value1/FranticFactory;Storage Room - Behind Tag Barrel
+X*V
+!
+nameUnder Left Storage Shop
+1
+value(&FranticFactory;Under Left Storage Shop
+Z*X
+"
+nameUnder Right Storage Shop
+2
+value)'FranticFactory;Under Right Storage Shop
+P*N
+
+nameNext to Number Game
+-
+value$"FranticFactory;Next to Number Game
+Z*X
+"
+nameR&D across from Car Race
+2
+value)'FranticFactory;R&D across from Car Race
+j*h
+*
+name" R&D - Next to Tunnel to Car Race
+:
+value1/FranticFactory;R&D - Next to Tunnel to Car Race
+p*n
+-
+name%#Testing Area - Under Tunnel to Shop
+=
+value42FranticFactory;Testing Area - Under Tunnel to Shop
+F*D
+
+nameR&D - Dead End
+(
+valueFranticFactory;R&D - Dead End
+Ö*Ç
+7
+name/-R&D - Blind Corner Next to Tunnel to Car Race
+G
+value><FranticFactory;R&D - Blind Corner Next to Tunnel to Car Race
+n*l
+,
+name$"Testing Area - Shop Room Left Wall
+<
+value31FranticFactory;Testing Area - Shop Room Left Wall
+Ä*~
+5
+name-+Testing Area - Air Vent Under Arcade Window
+E
+value<:FranticFactory;Testing Area - Air Vent Under Arcade Window
+|*z
+3
+name+)Testing Area - Under Arcade Window - left
+C
+value:8FranticFactory;Testing Area - Under Arcade Window - left
+j*h
+*
+name" Testing Area - Behind Tag Barrel
+:
+value1/FranticFactory;Testing Area - Behind Tag Barrel
+^*\
+$
+nameR&D - Next to Diddy's Room
+4
+value+)FranticFactory;R&D - Next to Diddy's Room
+b*`
+&
+nameR&D - Tiny's Race Entry Area
+6
+value-+FranticFactory;R&D - Tiny's Race Entry Area
+l*j
++
+name#!Storage Room - Next to Tag Barrel
+;
+value20FranticFactory;Storage Room - Next to Tag Barrel
+ç*ä
+;
+name31Production Room - in Alcove Next to Tiny's Barrel
+K
+valueB@FranticFactory;Production Room - in Alcove Next to Tiny's Barrel
+z*x
+2
+name*(Production Room - Next to Diddy's Switch
+B
+value97FranticFactory;Production Room - Next to Diddy's Switch
+V*T
+ 
+nameAbove Crusher Entrance
+0
+value'%FranticFactory;Above Crusher Entrance
+R*P
+
+nameArcade Room - Corner
+.
+value%#FranticFactory;Arcade Room - Corner
+R*P
+
+nameUnder Arcade Shelves
+.
+value%#FranticFactory;Under Arcade Shelves
+n*l
+,
+name$"Testing Area - Next to Mini Barrel
+<
+value31FranticFactory;Testing Area - Next to Mini Barrel
+v*t
+0
+name(&Testing Area - Base of the Block Tower
+@
+value75FranticFactory;Testing Area - Base of the Block Tower
+D*B
+
+nameBy Foyer Shop
+'
+valueFranticFactory;By Foyer Shop
+P*N
+
+nameFoyer - Under Clock
+-
+value$"FranticFactory;Foyer - Under Clock
+N*L
+
+nameFoyer - front left
+,
+value#!FranticFactory;Foyer - front left
+L*J
+
+nameFoyer - back left
++
+value" FranticFactory;Foyer - back left
+P*N
+
+nameFoyer - front right
+-
+value$"FranticFactory;Foyer - front right
+R*P
+
+nameCrusher Room - start
+.
+value%#FranticFactory;Crusher Room - start
+˝
+donkeyÚ2Ô
+Z*X
+"
+nameFactory Lobby - Low Left
+2
+value)'FranticFactory;Factory Lobby - Low Left
+Z*X
+"
+nameFactory Lobby - Top Left
+2
+value)'FranticFactory;Factory Lobby - Top Left
+^*\
+$
+nameFactory Lobby - Top Center
+4
+value+)FranticFactory;Factory Lobby - Top Center
+\*Z
+#
+nameFactory Lobby - Top Right
+3
+value*(FranticFactory;Factory Lobby - Top Right
+\*Z
+#
+nameFactory Lobby - Low Right
+3
+value*(FranticFactory;Factory Lobby - Low Right
+@*>
+
+nameArcade Room
+%
+valueFranticFactory;Arcade Room
+H*F
+
+nameProduction Room
+)
+value FranticFactory;Production Room
+^*\
+$
+nameR&D across from Piano Game
+4
+value+)FranticFactory;R&D across from Piano Game
+@*>
+
+nameBlock Tower
+%
+valueFranticFactory;Block Tower
+B*@
+
+nameStorage Room
+&
+valueFranticFactory;Storage Room
+R*P
+
+nameNext to Hatch - left
+.
+value%#FranticFactory;Next to Hatch - left
+T*R
+
+nameNext to Hatch - right
+/
+value&$FranticFactory;Next to Hatch - right
+Z*X
+"
+nameBottom of the Hatch Pole
+2
+value)'FranticFactory;Bottom of the Hatch Pole
+l*j
++
+name#!Production Room - Under Conveyors
+;
+value20FranticFactory;Production Room - Under Conveyors
+j*h
+*
+name" Storage Room - Behind Tag Barrel
+:
+value1/FranticFactory;Storage Room - Behind Tag Barrel
+X*V
+!
+nameUnder Left Storage Shop
+1
+value(&FranticFactory;Under Left Storage Shop
+Z*X
+"
+nameUnder Right Storage Shop
+2
+value)'FranticFactory;Under Right Storage Shop
+P*N
+
+nameNext to Number Game
+-
+value$"FranticFactory;Next to Number Game
+Z*X
+"
+nameR&D across from Car Race
+2
+value)'FranticFactory;R&D across from Car Race
+j*h
+*
+name" R&D - Next to Tunnel to Car Race
+:
+value1/FranticFactory;R&D - Next to Tunnel to Car Race
+p*n
+-
+name%#Testing Area - Under Tunnel to Shop
+=
+value42FranticFactory;Testing Area - Under Tunnel to Shop
+F*D
+
+nameR&D - Dead End
+(
+valueFranticFactory;R&D - Dead End
+Ö*Ç
+7
+name/-R&D - Blind Corner Next to Tunnel to Car Race
+G
+value><FranticFactory;R&D - Blind Corner Next to Tunnel to Car Race
+n*l
+,
+name$"Testing Area - Shop Room Left Wall
+<
+value31FranticFactory;Testing Area - Shop Room Left Wall
+Ä*~
+5
+name-+Testing Area - Air Vent Under Arcade Window
+E
+value<:FranticFactory;Testing Area - Air Vent Under Arcade Window
+|*z
+3
+name+)Testing Area - Under Arcade Window - left
+C
+value:8FranticFactory;Testing Area - Under Arcade Window - left
+j*h
+*
+name" Testing Area - Behind Tag Barrel
+:
+value1/FranticFactory;Testing Area - Behind Tag Barrel
+^*\
+$
+nameR&D - Next to Diddy's Room
+4
+value+)FranticFactory;R&D - Next to Diddy's Room
+l*j
++
+name#!Storage Room - Next to Tag Barrel
+;
+value20FranticFactory;Storage Room - Next to Tag Barrel
+z*x
+2
+name*(Production Room - Next to Diddy's Switch
+B
+value97FranticFactory;Production Room - Next to Diddy's Switch
+V*T
+ 
+nameAbove Crusher Entrance
+0
+value'%FranticFactory;Above Crusher Entrance
+R*P
+
+nameArcade Room - Corner
+.
+value%#FranticFactory;Arcade Room - Corner
+R*P
+
+nameUnder Arcade Shelves
+.
+value%#FranticFactory;Under Arcade Shelves
+n*l
+,
+name$"Testing Area - Next to Mini Barrel
+<
+value31FranticFactory;Testing Area - Next to Mini Barrel
+v*t
+0
+name(&Testing Area - Base of the Block Tower
+@
+value75FranticFactory;Testing Area - Base of the Block Tower
+D*B
+
+nameBy Foyer Shop
+'
+valueFranticFactory;By Foyer Shop
+P*N
+
+nameFoyer - Under Clock
+-
+value$"FranticFactory;Foyer - Under Clock
+N*L
+
+nameFoyer - front left
+,
+value#!FranticFactory;Foyer - front left
+L*J
+
+nameFoyer - back left
++
+value" FranticFactory;Foyer - back left
+P*N
+
+nameFoyer - front right
+-
+value$"FranticFactory;Foyer - front right
+R*P
+
+nameCrusher Room - start
+.
+value%#FranticFactory;Crusher Room - start
+J*H
+
+nameIn the power hut
+*
+value!FranticFactory;In the power hut
+
+diddyÊ2„
+Z*X
+"
+nameFactory Lobby - Low Left
+2
+value)'FranticFactory;Factory Lobby - Low Left
+Z*X
+"
+nameFactory Lobby - Top Left
+2
+value)'FranticFactory;Factory Lobby - Top Left
+^*\
+$
+nameFactory Lobby - Top Center
+4
+value+)FranticFactory;Factory Lobby - Top Center
+\*Z
+#
+nameFactory Lobby - Top Right
+3
+value*(FranticFactory;Factory Lobby - Top Right
+\*Z
+#
+nameFactory Lobby - Low Right
+3
+value*(FranticFactory;Factory Lobby - Low Right
+@*>
+
+nameArcade Room
+%
+valueFranticFactory;Arcade Room
+H*F
+
+nameProduction Room
+)
+value FranticFactory;Production Room
+^*\
+$
+nameR&D across from Piano Game
+4
+value+)FranticFactory;R&D across from Piano Game
+@*>
+
+nameBlock Tower
+%
+valueFranticFactory;Block Tower
+B*@
+
+nameStorage Room
+&
+valueFranticFactory;Storage Room
+R*P
+
+nameNext to Hatch - left
+.
+value%#FranticFactory;Next to Hatch - left
+T*R
+
+nameNext to Hatch - right
+/
+value&$FranticFactory;Next to Hatch - right
+Z*X
+"
+nameBottom of the Hatch Pole
+2
+value)'FranticFactory;Bottom of the Hatch Pole
+l*j
++
+name#!Production Room - Under Conveyors
+;
+value20FranticFactory;Production Room - Under Conveyors
+Z*X
+"
+nameAbove Storage Spring Pad
+2
+value)'FranticFactory;Above Storage Spring Pad
+j*h
+*
+name" Storage Room - Behind Tag Barrel
+:
+value1/FranticFactory;Storage Room - Behind Tag Barrel
+X*V
+!
+nameUnder Left Storage Shop
+1
+value(&FranticFactory;Under Left Storage Shop
+Z*X
+"
+nameUnder Right Storage Shop
+2
+value)'FranticFactory;Under Right Storage Shop
+P*N
+
+nameNext to Number Game
+-
+value$"FranticFactory;Next to Number Game
+Z*X
+"
+nameR&D across from Car Race
+2
+value)'FranticFactory;R&D across from Car Race
+j*h
+*
+name" R&D - Next to Tunnel to Car Race
+:
+value1/FranticFactory;R&D - Next to Tunnel to Car Race
+p*n
+-
+name%#Testing Area - Under Tunnel to Shop
+=
+value42FranticFactory;Testing Area - Under Tunnel to Shop
+F*D
+
+nameR&D - Dead End
+(
+valueFranticFactory;R&D - Dead End
+Ö*Ç
+7
+name/-R&D - Blind Corner Next to Tunnel to Car Race
+G
+value><FranticFactory;R&D - Blind Corner Next to Tunnel to Car Race
+n*l
+,
+name$"Testing Area - Shop Room Left Wall
+<
+value31FranticFactory;Testing Area - Shop Room Left Wall
+Ä*~
+5
+name-+Testing Area - Air Vent Under Arcade Window
+E
+value<:FranticFactory;Testing Area - Air Vent Under Arcade Window
+|*z
+3
+name+)Testing Area - Under Arcade Window - left
+C
+value:8FranticFactory;Testing Area - Under Arcade Window - left
+j*h
+*
+name" Testing Area - Behind Tag Barrel
+:
+value1/FranticFactory;Testing Area - Behind Tag Barrel
+^*\
+$
+nameR&D - Next to Diddy's Room
+4
+value+)FranticFactory;R&D - Next to Diddy's Room
+l*j
++
+name#!Storage Room - Next to Tag Barrel
+;
+value20FranticFactory;Storage Room - Next to Tag Barrel
+z*x
+2
+name*(Production Room - Next to Diddy's Switch
+B
+value97FranticFactory;Production Room - Next to Diddy's Switch
+V*T
+ 
+nameAbove Crusher Entrance
+0
+value'%FranticFactory;Above Crusher Entrance
+R*P
+
+nameArcade Room - Corner
+.
+value%#FranticFactory;Arcade Room - Corner
+R*P
+
+nameUnder Arcade Shelves
+.
+value%#FranticFactory;Under Arcade Shelves
+n*l
+,
+name$"Testing Area - Next to Mini Barrel
+<
+value31FranticFactory;Testing Area - Next to Mini Barrel
+v*t
+0
+name(&Testing Area - Base of the Block Tower
+@
+value75FranticFactory;Testing Area - Base of the Block Tower
+D*B
+
+nameBy Foyer Shop
+'
+valueFranticFactory;By Foyer Shop
+P*N
+
+nameFoyer - Under Clock
+-
+value$"FranticFactory;Foyer - Under Clock
+N*L
+
+nameFoyer - front left
+,
+value#!FranticFactory;Foyer - front left
+L*J
+
+nameFoyer - back left
++
+value" FranticFactory;Foyer - back left
+P*N
+
+nameFoyer - front right
+-
+value$"FranticFactory;Foyer - front right
+b*`
+&
+nameDiddy R&D Room - front-right
+6
+value-+FranticFactory;Diddy R&D Room - front-right
+R*P
+
+nameCrusher Room - start
+.
+value%#FranticFactory;Crusher Room - start
+É›
+
+AngryAztecÛ‹*Ô‹
+¡,
+chunky∂,2≥,
+X*V
+#
+nameAztec Lobby - Pillar Wall
+/
+value&$AngryAztec;Aztec Lobby - Pillar Wall
+X*V
+#
+nameAztec Lobby - Lower Right
+/
+value&$AngryAztec;Aztec Lobby - Lower Right
+^*\
+&
+nameAztec Lobby - Left of Portal
+2
+value)'AngryAztec;Aztec Lobby - Left of Portal
+`*^
+'
+nameAztec Lobby - Right of Portal
+3
+value*(AngryAztec;Aztec Lobby - Right of Portal
+T*R
+!
+nameAztec Lobby - Back Room
+-
+value$"AngryAztec;Aztec Lobby - Back Room
+b*`
+(
+name Right of Quicksand Tunnel Shop
+4
+value+)AngryAztec;Right of Quicksand Tunnel Shop
+L*J
+
+nameLeft of Tunnel Shop
+)
+value AngryAztec;Left of Tunnel Shop
+D*B
+
+nameNear Oasis Shop
+%
+valueAngryAztec;Near Oasis Shop
+R*P
+ 
+nameNear Vulture Cage Shop
+,
+value#!AngryAztec;Near Vulture Cage Shop
+:*8
+
+name
+Behind 5DT
+ 
+valueAngryAztec;Behind 5DT
+J*H
+
+nameOasis Shop - right
+(
+valueAngryAztec;Oasis Shop - right
+V*T
+"
+nameGong Tower Stairs - left
+.
+value%#AngryAztec;Gong Tower Stairs - left
+n*l
+.
+name&$Next to Tag Barrel near Vulture Cage
+:
+value1/AngryAztec;Next to Tag Barrel near Vulture Cage
+R*P
+ 
+nameUnder the Vulture Cage
+,
+value#!AngryAztec;Under the Vulture Cage
+V*T
+"
+name5 Door Temple's 6th Door
+.
+value%#AngryAztec;5 Door Temple's 6th Door
+N*L
+
+nameRight of Tunnel Shop
+*
+value!AngryAztec;Right of Tunnel Shop
+V*T
+"
+nameNear Hunky Barrel - left
+.
+value%#AngryAztec;Near Hunky Barrel - left
+X*V
+#
+nameNear Hunky Barrel - right
+/
+value&$AngryAztec;Near Hunky Barrel - right
+R*P
+ 
+nameNear Snake Road - left
+,
+value#!AngryAztec;Near Snake Road - left
+T*R
+!
+nameNear Snake Road - right
+-
+value$"AngryAztec;Near Snake Road - right
+d*b
+)
+name!5 Door Temple Staircase - front
+5
+value,*AngryAztec;5 Door Temple Staircase - front
+b*`
+(
+name 5 Door Temple Staircase - back
+4
+value+)AngryAztec;5 Door Temple Staircase - back
+R*P
+ 
+nameAcross from Vases Room
+,
+value#!AngryAztec;Across from Vases Room
+b*`
+(
+name First Tunnel - next to DK Door
+4
+value+)AngryAztec;First Tunnel - next to DK Door
+X*V
+#
+nameFirst Tunnel - Near Oasis
+/
+value&$AngryAztec;First Tunnel - Near Oasis
+\*Z
+%
+nameInside Quicksand Bonus Cave
+1
+value(&AngryAztec;Inside Quicksand Bonus Cave
+`*^
+'
+nameLeft of Quicksand Tunnel Shop
+3
+value*(AngryAztec;Left of Quicksand Tunnel Shop
+f*d
+*
+name" Next to Tiny Temple - front left
+6
+value-+AngryAztec;Next to Tiny Temple - front left
+d*b
+)
+name!Next to Tiny Temple - back left
+5
+value,*AngryAztec;Next to Tiny Temple - back left
+h*f
++
+name#!Oasis - Next to Tunnel - far left
+7
+value.,AngryAztec;Oasis - Next to Tunnel - far left
+`*^
+'
+nameOasis - Next to Tunnel - left
+3
+value*(AngryAztec;Oasis - Next to Tunnel - left
+\*Z
+%
+nameFar Back Triple Stairs Wall
+1
+value(&AngryAztec;Far Back Triple Stairs Wall
+\*Z
+%
+nameNext to Llama Temple - left
+1
+value(&AngryAztec;Next to Llama Temple - left
+b*`
+(
+name Tiny Temple - Main Room - left
+4
+value+)AngryAztec;Tiny Temple - Main Room - left
+b*`
+(
+name Tiny Temple - Main Room - back
+4
+value+)AngryAztec;Tiny Temple - Main Room - back
+z*x
+4
+name,*Tiny Temple - Across from KONG Room - left
+@
+value75AngryAztec;Tiny Temple - Across from KONG Room - left
+|*z
+5
+name-+Tiny Temple - Across from KONG Room - right
+A
+value86AngryAztec;Tiny Temple - Across from KONG Room - right
+á*Ñ
+:
+name20Tiny Temple - Next to Opening to Underwater Room
+F
+value=;AngryAztec;Tiny Temple - Next to Opening to Underwater Room
+è*å
+>
+name64Tiny Temple - Across from Opening to Underwater Room
+J
+valueA?AngryAztec;Tiny Temple - Across from Opening to Underwater Room
+Z*X
+$
+nameLlama Temple Stairs - left
+0
+value'%AngryAztec;Llama Temple Stairs - left
+\*Z
+%
+nameLlama Temple Stairs - right
+1
+value(&AngryAztec;Llama Temple Stairs - right
+v*t
+2
+name*(Llama Temple - Entrance Staircase - left
+>
+value53AngryAztec;Llama Temple - Entrance Staircase - left
+x*v
+3
+name+)Llama Temple - Entrance Staircase - right
+?
+value64AngryAztec;Llama Temple - Entrance Staircase - right
+v*t
+2
+name*(Llama Temple - Across from the Spit Gate
+>
+value53AngryAztec;Llama Temple - Across from the Spit Gate
+X*V
+#
+nameChunky 5DT - Intersection
+/
+value&$AngryAztec;Chunky 5DT - Intersection
+R*P
+ 
+nameChunky 5DT - Left side
+,
+value#!AngryAztec;Chunky 5DT - Left side
+r*p
+0
+name(&Llama Temple - Down the stairs - right
+<
+value31AngryAztec;Llama Temple - Down the stairs - right
+p*n
+/
+name'%Llama Temple - Down the stairs - left
+;
+value20AngryAztec;Llama Temple - Down the stairs - left
+p*n
+/
+name'%Llama Temple - Near top stairs - left
+;
+value20AngryAztec;Llama Temple - Near top stairs - left
+r*p
+0
+name(&Llama Temple - Near top stairs - right
+<
+value31AngryAztec;Llama Temple - Near top stairs - right
+z*x
+4
+name,*Llama Temple - Center torch below entrance
+@
+value75AngryAztec;Llama Temple - Center torch below entrance
+j*h
+,
+name$"Llama Temple - Next to mini tunnel
+8
+value/-AngryAztec;Llama Temple - Next to mini tunnel
+Ä*~
+7
+name/-Tiny Temple - Little alcove above mini barrel
+C
+value:8AngryAztec;Tiny Temple - Little alcove above mini barrel
+j*h
+,
+name$"Tiny Temple - Next to triangle pad
+8
+value/-AngryAztec;Tiny Temple - Next to triangle pad
+n*l
+.
+name&$Tiny Temple - Vulture room back wall
+:
+value1/AngryAztec;Tiny Temple - Vulture room back wall
+j*h
+,
+name$"Tiny Temple - Tiny room right wall
+8
+value/-AngryAztec;Tiny Temple - Tiny room right wall
+P*N
+
+nameBehind the llama cage
++
+value" AngryAztec;Behind the llama cage
+é.
+lankyÑ.2Å.
+X*V
+#
+nameAztec Lobby - Pillar Wall
+/
+value&$AngryAztec;Aztec Lobby - Pillar Wall
+X*V
+#
+nameAztec Lobby - Lower Right
+/
+value&$AngryAztec;Aztec Lobby - Lower Right
+^*\
+&
+nameAztec Lobby - Left of Portal
+2
+value)'AngryAztec;Aztec Lobby - Left of Portal
+`*^
+'
+nameAztec Lobby - Right of Portal
+3
+value*(AngryAztec;Aztec Lobby - Right of Portal
+T*R
+!
+nameAztec Lobby - Back Room
+-
+value$"AngryAztec;Aztec Lobby - Back Room
+b*`
+(
+name Right of Quicksand Tunnel Shop
+4
+value+)AngryAztec;Right of Quicksand Tunnel Shop
+L*J
+
+nameLeft of Tunnel Shop
+)
+value AngryAztec;Left of Tunnel Shop
+D*B
+
+nameNear Oasis Shop
+%
+valueAngryAztec;Near Oasis Shop
+R*P
+ 
+nameNear Vulture Cage Shop
+,
+value#!AngryAztec;Near Vulture Cage Shop
+:*8
+
+name
+Behind 5DT
+ 
+valueAngryAztec;Behind 5DT
+J*H
+
+nameOasis Shop - right
+(
+valueAngryAztec;Oasis Shop - right
+V*T
+"
+nameGong Tower Stairs - left
+.
+value%#AngryAztec;Gong Tower Stairs - left
+n*l
+.
+name&$Next to Tag Barrel near Vulture Cage
+:
+value1/AngryAztec;Next to Tag Barrel near Vulture Cage
+R*P
+ 
+nameUnder the Vulture Cage
+,
+value#!AngryAztec;Under the Vulture Cage
+V*T
+"
+name5 Door Temple's 6th Door
+.
+value%#AngryAztec;5 Door Temple's 6th Door
+N*L
+
+nameRight of Tunnel Shop
+*
+value!AngryAztec;Right of Tunnel Shop
+V*T
+"
+nameNear Hunky Barrel - left
+.
+value%#AngryAztec;Near Hunky Barrel - left
+X*V
+#
+nameNear Hunky Barrel - right
+/
+value&$AngryAztec;Near Hunky Barrel - right
+R*P
+ 
+nameNear Snake Road - left
+,
+value#!AngryAztec;Near Snake Road - left
+T*R
+!
+nameNear Snake Road - right
+-
+value$"AngryAztec;Near Snake Road - right
+d*b
+)
+name!5 Door Temple Staircase - front
+5
+value,*AngryAztec;5 Door Temple Staircase - front
+b*`
+(
+name 5 Door Temple Staircase - back
+4
+value+)AngryAztec;5 Door Temple Staircase - back
+R*P
+ 
+nameAcross from Vases Room
+,
+value#!AngryAztec;Across from Vases Room
+b*`
+(
+name First Tunnel - next to DK Door
+4
+value+)AngryAztec;First Tunnel - next to DK Door
+X*V
+#
+nameFirst Tunnel - Near Oasis
+/
+value&$AngryAztec;First Tunnel - Near Oasis
+\*Z
+%
+nameInside Quicksand Bonus Cave
+1
+value(&AngryAztec;Inside Quicksand Bonus Cave
+`*^
+'
+nameLeft of Quicksand Tunnel Shop
+3
+value*(AngryAztec;Left of Quicksand Tunnel Shop
+j*h
+,
+name$"Llama Temple Matching Room - right
+8
+value/-AngryAztec;Llama Temple Matching Room - right
+h*f
++
+name#!Llama Temple Matching Room - left
+7
+value.,AngryAztec;Llama Temple Matching Room - left
+f*d
+*
+name" Next to Tiny Temple - front left
+6
+value-+AngryAztec;Next to Tiny Temple - front left
+d*b
+)
+name!Next to Tiny Temple - back left
+5
+value,*AngryAztec;Next to Tiny Temple - back left
+h*f
++
+name#!Oasis - Next to Tunnel - far left
+7
+value.,AngryAztec;Oasis - Next to Tunnel - far left
+`*^
+'
+nameOasis - Next to Tunnel - left
+3
+value*(AngryAztec;Oasis - Next to Tunnel - left
+\*Z
+%
+nameFar Back Triple Stairs Wall
+1
+value(&AngryAztec;Far Back Triple Stairs Wall
+\*Z
+%
+nameNext to Llama Temple - left
+1
+value(&AngryAztec;Next to Llama Temple - left
+b*`
+(
+name Tiny Temple - Main Room - left
+4
+value+)AngryAztec;Tiny Temple - Main Room - left
+b*`
+(
+name Tiny Temple - Main Room - back
+4
+value+)AngryAztec;Tiny Temple - Main Room - back
+z*x
+4
+name,*Tiny Temple - Across from KONG Room - left
+@
+value75AngryAztec;Tiny Temple - Across from KONG Room - left
+|*z
+5
+name-+Tiny Temple - Across from KONG Room - right
+A
+value86AngryAztec;Tiny Temple - Across from KONG Room - right
+á*Ñ
+:
+name20Tiny Temple - Next to Opening to Underwater Room
+F
+value=;AngryAztec;Tiny Temple - Next to Opening to Underwater Room
+è*å
+>
+name64Tiny Temple - Across from Opening to Underwater Room
+J
+valueA?AngryAztec;Tiny Temple - Across from Opening to Underwater Room
+Z*X
+$
+nameLlama Temple Stairs - left
+0
+value'%AngryAztec;Llama Temple Stairs - left
+\*Z
+%
+nameLlama Temple Stairs - right
+1
+value(&AngryAztec;Llama Temple Stairs - right
+v*t
+2
+name*(Llama Temple - Entrance Staircase - left
+>
+value53AngryAztec;Llama Temple - Entrance Staircase - left
+x*v
+3
+name+)Llama Temple - Entrance Staircase - right
+?
+value64AngryAztec;Llama Temple - Entrance Staircase - right
+v*t
+2
+name*(Llama Temple - Across from the Spit Gate
+>
+value53AngryAztec;Llama Temple - Across from the Spit Gate
+P*N
+
+nameLanky 5DT - Left side
++
+value" AngryAztec;Lanky 5DT - Left side
+R*P
+ 
+nameLanky 5DT - Right side
+,
+value#!AngryAztec;Lanky 5DT - Right side
+r*p
+0
+name(&Llama Temple - Down the stairs - right
+<
+value31AngryAztec;Llama Temple - Down the stairs - right
+p*n
+/
+name'%Llama Temple - Down the stairs - left
+;
+value20AngryAztec;Llama Temple - Down the stairs - left
+p*n
+/
+name'%Llama Temple - Near top stairs - left
+;
+value20AngryAztec;Llama Temple - Near top stairs - left
+r*p
+0
+name(&Llama Temple - Near top stairs - right
+<
+value31AngryAztec;Llama Temple - Near top stairs - right
+z*x
+4
+name,*Llama Temple - Center torch below entrance
+@
+value75AngryAztec;Llama Temple - Center torch below entrance
+j*h
+,
+name$"Llama Temple - Next to mini tunnel
+8
+value/-AngryAztec;Llama Temple - Next to mini tunnel
+Ä*~
+7
+name/-Tiny Temple - Little alcove above mini barrel
+C
+value:8AngryAztec;Tiny Temple - Little alcove above mini barrel
+j*h
+,
+name$"Tiny Temple - Next to triangle pad
+8
+value/-AngryAztec;Tiny Temple - Next to triangle pad
+n*l
+.
+name&$Tiny Temple - Vulture room back wall
+:
+value1/AngryAztec;Tiny Temple - Vulture room back wall
+j*h
+,
+name$"Tiny Temple - Tiny room right wall
+8
+value/-AngryAztec;Tiny Temple - Tiny room right wall
+P*N
+
+nameBehind the llama cage
++
+value" AngryAztec;Behind the llama cage
+ô.
+tinyê.2ç.
+X*V
+#
+nameAztec Lobby - Pillar Wall
+/
+value&$AngryAztec;Aztec Lobby - Pillar Wall
+X*V
+#
+nameAztec Lobby - Lower Right
+/
+value&$AngryAztec;Aztec Lobby - Lower Right
+^*\
+&
+nameAztec Lobby - Left of Portal
+2
+value)'AngryAztec;Aztec Lobby - Left of Portal
+`*^
+'
+nameAztec Lobby - Right of Portal
+3
+value*(AngryAztec;Aztec Lobby - Right of Portal
+T*R
+!
+nameAztec Lobby - Back Room
+-
+value$"AngryAztec;Aztec Lobby - Back Room
+b*`
+(
+name Right of Quicksand Tunnel Shop
+4
+value+)AngryAztec;Right of Quicksand Tunnel Shop
+L*J
+
+nameLeft of Tunnel Shop
+)
+value AngryAztec;Left of Tunnel Shop
+D*B
+
+nameNear Oasis Shop
+%
+valueAngryAztec;Near Oasis Shop
+R*P
+ 
+nameNear Vulture Cage Shop
+,
+value#!AngryAztec;Near Vulture Cage Shop
+:*8
+
+name
+Behind 5DT
+ 
+valueAngryAztec;Behind 5DT
+J*H
+
+nameOasis Shop - right
+(
+valueAngryAztec;Oasis Shop - right
+V*T
+"
+nameGong Tower Stairs - left
+.
+value%#AngryAztec;Gong Tower Stairs - left
+n*l
+.
+name&$Next to Tag Barrel near Vulture Cage
+:
+value1/AngryAztec;Next to Tag Barrel near Vulture Cage
+R*P
+ 
+nameUnder the Vulture Cage
+,
+value#!AngryAztec;Under the Vulture Cage
+V*T
+"
+name5 Door Temple's 6th Door
+.
+value%#AngryAztec;5 Door Temple's 6th Door
+N*L
+
+nameRight of Tunnel Shop
+*
+value!AngryAztec;Right of Tunnel Shop
+V*T
+"
+nameNear Hunky Barrel - left
+.
+value%#AngryAztec;Near Hunky Barrel - left
+X*V
+#
+nameNear Hunky Barrel - right
+/
+value&$AngryAztec;Near Hunky Barrel - right
+R*P
+ 
+nameNear Snake Road - left
+,
+value#!AngryAztec;Near Snake Road - left
+T*R
+!
+nameNear Snake Road - right
+-
+value$"AngryAztec;Near Snake Road - right
+d*b
+)
+name!5 Door Temple Staircase - front
+5
+value,*AngryAztec;5 Door Temple Staircase - front
+b*`
+(
+name 5 Door Temple Staircase - back
+4
+value+)AngryAztec;5 Door Temple Staircase - back
+R*P
+ 
+nameAcross from Vases Room
+,
+value#!AngryAztec;Across from Vases Room
+b*`
+(
+name First Tunnel - next to DK Door
+4
+value+)AngryAztec;First Tunnel - next to DK Door
+X*V
+#
+nameFirst Tunnel - Near Oasis
+/
+value&$AngryAztec;First Tunnel - Near Oasis
+\*Z
+%
+nameInside Quicksand Bonus Cave
+1
+value(&AngryAztec;Inside Quicksand Bonus Cave
+`*^
+'
+nameLeft of Quicksand Tunnel Shop
+3
+value*(AngryAztec;Left of Quicksand Tunnel Shop
+f*d
+*
+name" Next to Tiny Temple - front left
+6
+value-+AngryAztec;Next to Tiny Temple - front left
+d*b
+)
+name!Next to Tiny Temple - back left
+5
+value,*AngryAztec;Next to Tiny Temple - back left
+h*f
++
+name#!Oasis - Next to Tunnel - far left
+7
+value.,AngryAztec;Oasis - Next to Tunnel - far left
+`*^
+'
+nameOasis - Next to Tunnel - left
+3
+value*(AngryAztec;Oasis - Next to Tunnel - left
+\*Z
+%
+nameFar Back Triple Stairs Wall
+1
+value(&AngryAztec;Far Back Triple Stairs Wall
+\*Z
+%
+nameNext to Llama Temple - left
+1
+value(&AngryAztec;Next to Llama Temple - left
+b*`
+(
+name Tiny Temple - Main Room - left
+4
+value+)AngryAztec;Tiny Temple - Main Room - left
+b*`
+(
+name Tiny Temple - Main Room - back
+4
+value+)AngryAztec;Tiny Temple - Main Room - back
+z*x
+4
+name,*Tiny Temple - Across from KONG Room - left
+@
+value75AngryAztec;Tiny Temple - Across from KONG Room - left
+|*z
+5
+name-+Tiny Temple - Across from KONG Room - right
+A
+value86AngryAztec;Tiny Temple - Across from KONG Room - right
+á*Ñ
+:
+name20Tiny Temple - Next to Opening to Underwater Room
+F
+value=;AngryAztec;Tiny Temple - Next to Opening to Underwater Room
+è*å
+>
+name64Tiny Temple - Across from Opening to Underwater Room
+J
+valueA?AngryAztec;Tiny Temple - Across from Opening to Underwater Room
+Z*X
+$
+nameLlama Temple Stairs - left
+0
+value'%AngryAztec;Llama Temple Stairs - left
+\*Z
+%
+nameLlama Temple Stairs - right
+1
+value(&AngryAztec;Llama Temple Stairs - right
+v*t
+2
+name*(Llama Temple - Entrance Staircase - left
+>
+value53AngryAztec;Llama Temple - Entrance Staircase - left
+x*v
+3
+name+)Llama Temple - Entrance Staircase - right
+?
+value64AngryAztec;Llama Temple - Entrance Staircase - right
+v*t
+2
+name*(Llama Temple - Across from the Spit Gate
+>
+value53AngryAztec;Llama Temple - Across from the Spit Gate
+N*L
+
+nameTiny 5DT - Left side
+*
+value!AngryAztec;Tiny 5DT - Left side
+d*b
+)
+name!Tiny 5DT - Second center tunnel
+5
+value,*AngryAztec;Tiny 5DT - Second center tunnel
+r*p
+0
+name(&Llama Temple - Down the stairs - right
+<
+value31AngryAztec;Llama Temple - Down the stairs - right
+p*n
+/
+name'%Llama Temple - Down the stairs - left
+;
+value20AngryAztec;Llama Temple - Down the stairs - left
+p*n
+/
+name'%Llama Temple - Near top stairs - left
+;
+value20AngryAztec;Llama Temple - Near top stairs - left
+r*p
+0
+name(&Llama Temple - Near top stairs - right
+<
+value31AngryAztec;Llama Temple - Near top stairs - right
+z*x
+4
+name,*Llama Temple - Center torch below entrance
+@
+value75AngryAztec;Llama Temple - Center torch below entrance
+j*h
+,
+name$"Llama Temple - Next to mini tunnel
+8
+value/-AngryAztec;Llama Temple - Next to mini tunnel
+Ä*~
+7
+name/-Tiny Temple - Little alcove above mini barrel
+C
+value:8AngryAztec;Tiny Temple - Little alcove above mini barrel
+j*h
+,
+name$"Tiny Temple - Next to triangle pad
+8
+value/-AngryAztec;Tiny Temple - Next to triangle pad
+n*l
+.
+name&$Tiny Temple - Vulture room back wall
+:
+value1/AngryAztec;Tiny Temple - Vulture room back wall
+j*h
+,
+name$"Tiny Temple - Tiny room right wall
+8
+value/-AngryAztec;Tiny Temple - Tiny room right wall
+j*h
+,
+name$"Tiny Temple - Tiny room - on the K
+8
+value/-AngryAztec;Tiny Temple - Tiny room - on the K
+P*N
+
+nameBehind the llama cage
++
+value" AngryAztec;Behind the llama cage
+d*b
+)
+name!Behind the start of beetle race
+5
+value,*AngryAztec;Behind the start of beetle race
+ä%
+donkeyˇ$2¸$
+X*V
+#
+nameAztec Lobby - Pillar Wall
+/
+value&$AngryAztec;Aztec Lobby - Pillar Wall
+X*V
+#
+nameAztec Lobby - Lower Right
+/
+value&$AngryAztec;Aztec Lobby - Lower Right
+^*\
+&
+nameAztec Lobby - Left of Portal
+2
+value)'AngryAztec;Aztec Lobby - Left of Portal
+`*^
+'
+nameAztec Lobby - Right of Portal
+3
+value*(AngryAztec;Aztec Lobby - Right of Portal
+T*R
+!
+nameAztec Lobby - Back Room
+-
+value$"AngryAztec;Aztec Lobby - Back Room
+b*`
+(
+name Right of Quicksand Tunnel Shop
+4
+value+)AngryAztec;Right of Quicksand Tunnel Shop
+L*J
+
+nameLeft of Tunnel Shop
+)
+value AngryAztec;Left of Tunnel Shop
+D*B
+
+nameNear Oasis Shop
+%
+valueAngryAztec;Near Oasis Shop
+R*P
+ 
+nameNear Vulture Cage Shop
+,
+value#!AngryAztec;Near Vulture Cage Shop
+:*8
+
+name
+Behind 5DT
+ 
+valueAngryAztec;Behind 5DT
+J*H
+
+nameOasis Shop - right
+(
+valueAngryAztec;Oasis Shop - right
+V*T
+"
+nameGong Tower Stairs - left
+.
+value%#AngryAztec;Gong Tower Stairs - left
+n*l
+.
+name&$Next to Tag Barrel near Vulture Cage
+:
+value1/AngryAztec;Next to Tag Barrel near Vulture Cage
+R*P
+ 
+nameUnder the Vulture Cage
+,
+value#!AngryAztec;Under the Vulture Cage
+V*T
+"
+name5 Door Temple's 6th Door
+.
+value%#AngryAztec;5 Door Temple's 6th Door
+N*L
+
+nameRight of Tunnel Shop
+*
+value!AngryAztec;Right of Tunnel Shop
+V*T
+"
+nameNear Hunky Barrel - left
+.
+value%#AngryAztec;Near Hunky Barrel - left
+X*V
+#
+nameNear Hunky Barrel - right
+/
+value&$AngryAztec;Near Hunky Barrel - right
+R*P
+ 
+nameNear Snake Road - left
+,
+value#!AngryAztec;Near Snake Road - left
+T*R
+!
+nameNear Snake Road - right
+-
+value$"AngryAztec;Near Snake Road - right
+d*b
+)
+name!5 Door Temple Staircase - front
+5
+value,*AngryAztec;5 Door Temple Staircase - front
+b*`
+(
+name 5 Door Temple Staircase - back
+4
+value+)AngryAztec;5 Door Temple Staircase - back
+R*P
+ 
+nameAcross from Vases Room
+,
+value#!AngryAztec;Across from Vases Room
+b*`
+(
+name First Tunnel - next to DK Door
+4
+value+)AngryAztec;First Tunnel - next to DK Door
+X*V
+#
+nameFirst Tunnel - Near Oasis
+/
+value&$AngryAztec;First Tunnel - Near Oasis
+b*`
+(
+name In the sealed quicksand tunnel
+4
+value+)AngryAztec;In the sealed quicksand tunnel
+\*Z
+%
+nameInside Quicksand Bonus Cave
+1
+value(&AngryAztec;Inside Quicksand Bonus Cave
+`*^
+'
+nameLeft of Quicksand Tunnel Shop
+3
+value*(AngryAztec;Left of Quicksand Tunnel Shop
+f*d
+*
+name" Far Back Triple Stairs Quicksand
+6
+value-+AngryAztec;Far Back Triple Stairs Quicksand
+f*d
+*
+name" Next to Tiny Temple - front left
+6
+value-+AngryAztec;Next to Tiny Temple - front left
+d*b
+)
+name!Next to Tiny Temple - back left
+5
+value,*AngryAztec;Next to Tiny Temple - back left
+h*f
++
+name#!Oasis - Next to Tunnel - far left
+7
+value.,AngryAztec;Oasis - Next to Tunnel - far left
+`*^
+'
+nameOasis - Next to Tunnel - left
+3
+value*(AngryAztec;Oasis - Next to Tunnel - left
+\*Z
+%
+nameFar Back Triple Stairs Wall
+1
+value(&AngryAztec;Far Back Triple Stairs Wall
+\*Z
+%
+nameNext to Llama Temple - left
+1
+value(&AngryAztec;Next to Llama Temple - left
+Z*X
+$
+nameLlama Temple Stairs - left
+0
+value'%AngryAztec;Llama Temple Stairs - left
+\*Z
+%
+nameLlama Temple Stairs - right
+1
+value(&AngryAztec;Llama Temple Stairs - right
+v*t
+2
+name*(Llama Temple - Entrance Staircase - left
+>
+value53AngryAztec;Llama Temple - Entrance Staircase - left
+x*v
+3
+name+)Llama Temple - Entrance Staircase - right
+?
+value64AngryAztec;Llama Temple - Entrance Staircase - right
+v*t
+2
+name*(Llama Temple - Across from the Spit Gate
+>
+value53AngryAztec;Llama Temple - Across from the Spit Gate
+d*b
+)
+name!Donkey 5DT - First right branch
+5
+value,*AngryAztec;Donkey 5DT - First right branch
+r*p
+0
+name(&Llama Temple - Down the stairs - right
+<
+value31AngryAztec;Llama Temple - Down the stairs - right
+p*n
+/
+name'%Llama Temple - Down the stairs - left
+;
+value20AngryAztec;Llama Temple - Down the stairs - left
+p*n
+/
+name'%Llama Temple - Near top stairs - left
+;
+value20AngryAztec;Llama Temple - Near top stairs - left
+r*p
+0
+name(&Llama Temple - Near top stairs - right
+<
+value31AngryAztec;Llama Temple - Near top stairs - right
+z*x
+4
+name,*Llama Temple - Center torch below entrance
+@
+value75AngryAztec;Llama Temple - Center torch below entrance
+j*h
+,
+name$"Llama Temple - Next to mini tunnel
+8
+value/-AngryAztec;Llama Temple - Next to mini tunnel
+P*N
+
+nameBehind the llama cage
++
+value" AngryAztec;Behind the llama cage
+l*j
+-
+name%#In the quicksand near 5-door temple
+9
+value0.AngryAztec;In the quicksand near 5-door temple
+Ó.
+diddy‰.2·.
+X*V
+#
+nameAztec Lobby - Pillar Wall
+/
+value&$AngryAztec;Aztec Lobby - Pillar Wall
+X*V
+#
+nameAztec Lobby - Lower Right
+/
+value&$AngryAztec;Aztec Lobby - Lower Right
+^*\
+&
+nameAztec Lobby - Left of Portal
+2
+value)'AngryAztec;Aztec Lobby - Left of Portal
+`*^
+'
+nameAztec Lobby - Right of Portal
+3
+value*(AngryAztec;Aztec Lobby - Right of Portal
+T*R
+!
+nameAztec Lobby - Back Room
+-
+value$"AngryAztec;Aztec Lobby - Back Room
+b*`
+(
+name Right of Quicksand Tunnel Shop
+4
+value+)AngryAztec;Right of Quicksand Tunnel Shop
+L*J
+
+nameLeft of Tunnel Shop
+)
+value AngryAztec;Left of Tunnel Shop
+D*B
+
+nameNear Oasis Shop
+%
+valueAngryAztec;Near Oasis Shop
+R*P
+ 
+nameNear Vulture Cage Shop
+,
+value#!AngryAztec;Near Vulture Cage Shop
+:*8
+
+name
+Behind 5DT
+ 
+valueAngryAztec;Behind 5DT
+J*H
+
+nameOasis Shop - right
+(
+valueAngryAztec;Oasis Shop - right
+V*T
+"
+nameGong Tower Stairs - left
+.
+value%#AngryAztec;Gong Tower Stairs - left
+n*l
+.
+name&$Next to Tag Barrel near Vulture Cage
+:
+value1/AngryAztec;Next to Tag Barrel near Vulture Cage
+R*P
+ 
+nameUnder the Vulture Cage
+,
+value#!AngryAztec;Under the Vulture Cage
+V*T
+"
+name5 Door Temple's 6th Door
+.
+value%#AngryAztec;5 Door Temple's 6th Door
+N*L
+
+nameRight of Tunnel Shop
+*
+value!AngryAztec;Right of Tunnel Shop
+V*T
+"
+nameNear Hunky Barrel - left
+.
+value%#AngryAztec;Near Hunky Barrel - left
+X*V
+#
+nameNear Hunky Barrel - right
+/
+value&$AngryAztec;Near Hunky Barrel - right
+R*P
+ 
+nameNear Snake Road - left
+,
+value#!AngryAztec;Near Snake Road - left
+T*R
+!
+nameNear Snake Road - right
+-
+value$"AngryAztec;Near Snake Road - right
+d*b
+)
+name!5 Door Temple Staircase - front
+5
+value,*AngryAztec;5 Door Temple Staircase - front
+b*`
+(
+name 5 Door Temple Staircase - back
+4
+value+)AngryAztec;5 Door Temple Staircase - back
+R*P
+ 
+nameAcross from Vases Room
+,
+value#!AngryAztec;Across from Vases Room
+b*`
+(
+name First Tunnel - next to DK Door
+4
+value+)AngryAztec;First Tunnel - next to DK Door
+X*V
+#
+nameFirst Tunnel - Near Oasis
+/
+value&$AngryAztec;First Tunnel - Near Oasis
+\*Z
+%
+nameInside Quicksand Bonus Cave
+1
+value(&AngryAztec;Inside Quicksand Bonus Cave
+`*^
+'
+nameLeft of Quicksand Tunnel Shop
+3
+value*(AngryAztec;Left of Quicksand Tunnel Shop
+F*D
+
+nameAtop Tiny Temple
+&
+valueAngryAztec;Atop Tiny Temple
+f*d
+*
+name" Next to Tiny Temple - front left
+6
+value-+AngryAztec;Next to Tiny Temple - front left
+d*b
+)
+name!Next to Tiny Temple - back left
+5
+value,*AngryAztec;Next to Tiny Temple - back left
+h*f
++
+name#!Oasis - Next to Tunnel - far left
+7
+value.,AngryAztec;Oasis - Next to Tunnel - far left
+`*^
+'
+nameOasis - Next to Tunnel - left
+3
+value*(AngryAztec;Oasis - Next to Tunnel - left
+\*Z
+%
+nameFar Back Triple Stairs Wall
+1
+value(&AngryAztec;Far Back Triple Stairs Wall
+\*Z
+%
+nameNext to Llama Temple - left
+1
+value(&AngryAztec;Next to Llama Temple - left
+b*`
+(
+name Tiny Temple - Main Room - left
+4
+value+)AngryAztec;Tiny Temple - Main Room - left
+b*`
+(
+name Tiny Temple - Main Room - back
+4
+value+)AngryAztec;Tiny Temple - Main Room - back
+z*x
+4
+name,*Tiny Temple - Across from KONG Room - left
+@
+value75AngryAztec;Tiny Temple - Across from KONG Room - left
+|*z
+5
+name-+Tiny Temple - Across from KONG Room - right
+A
+value86AngryAztec;Tiny Temple - Across from KONG Room - right
+á*Ñ
+:
+name20Tiny Temple - Next to Opening to Underwater Room
+F
+value=;AngryAztec;Tiny Temple - Next to Opening to Underwater Room
+è*å
+>
+name64Tiny Temple - Across from Opening to Underwater Room
+J
+valueA?AngryAztec;Tiny Temple - Across from Opening to Underwater Room
+Z*X
+$
+nameLlama Temple Stairs - left
+0
+value'%AngryAztec;Llama Temple Stairs - left
+\*Z
+%
+nameLlama Temple Stairs - right
+1
+value(&AngryAztec;Llama Temple Stairs - right
+v*t
+2
+name*(Llama Temple - Entrance Staircase - left
+>
+value53AngryAztec;Llama Temple - Entrance Staircase - left
+x*v
+3
+name+)Llama Temple - Entrance Staircase - right
+?
+value64AngryAztec;Llama Temple - Entrance Staircase - right
+v*t
+2
+name*(Llama Temple - Across from the Spit Gate
+>
+value53AngryAztec;Llama Temple - Across from the Spit Gate
+d*b
+)
+name!Diddy 5DT - Second right branch
+5
+value,*AngryAztec;Diddy 5DT - Second right branch
+r*p
+0
+name(&Llama Temple - Down the stairs - right
+<
+value31AngryAztec;Llama Temple - Down the stairs - right
+p*n
+/
+name'%Llama Temple - Down the stairs - left
+;
+value20AngryAztec;Llama Temple - Down the stairs - left
+p*n
+/
+name'%Llama Temple - Near top stairs - left
+;
+value20AngryAztec;Llama Temple - Near top stairs - left
+r*p
+0
+name(&Llama Temple - Near top stairs - right
+<
+value31AngryAztec;Llama Temple - Near top stairs - right
+z*x
+4
+name,*Llama Temple - Center torch below entrance
+@
+value75AngryAztec;Llama Temple - Center torch below entrance
+j*h
+,
+name$"Llama Temple - Next to mini tunnel
+8
+value/-AngryAztec;Llama Temple - Next to mini tunnel
+l*j
+-
+name%#Tiny Temple - Behind the guitar pad
+9
+value0.AngryAztec;Tiny Temple - Behind the guitar pad
+Ä*~
+7
+name/-Tiny Temple - Little alcove above mini barrel
+C
+value:8AngryAztec;Tiny Temple - Little alcove above mini barrel
+j*h
+,
+name$"Tiny Temple - Next to triangle pad
+8
+value/-AngryAztec;Tiny Temple - Next to triangle pad
+n*l
+.
+name&$Tiny Temple - Vulture room back wall
+:
+value1/AngryAztec;Tiny Temple - Vulture room back wall
+j*h
+,
+name$"Tiny Temple - Tiny room right wall
+8
+value/-AngryAztec;Tiny Temple - Tiny room right wall
+j*h
+,
+name$"Tiny Temple - Tiny room - on the K
+8
+value/-AngryAztec;Tiny Temple - Tiny room - on the K
+P*N
+
+nameBehind the llama cage
++
+value" AngryAztec;Behind the llama cage
+R*P
+ 
+nameOn top of llama temple
+,
+value#!AngryAztec;On top of llama temple
+Ù•
+JungleJapes„•*ﬂ•
+ƒ
+chunkyπ2∂
+[*Y
+$
+nameJapes Lobby - Middle Right
+1
+value(&JungleJapes;Japes Lobby - Middle Right
+S*Q
+ 
+nameJapes Lobby - Far Left
+-
+value$"JungleJapes;Japes Lobby - Far Left
+Y*W
+#
+nameJapes Lobby - Close Right
+0
+value'%JungleJapes;Japes Lobby - Close Right
+U*S
+!
+nameJapes Lobby - Far Right
+.
+value%#JungleJapes;Japes Lobby - Far Right
+W*U
+"
+nameJapes Lobby - Close Left
+/
+value&$JungleJapes;Japes Lobby - Close Left
+I*G
+
+nameFirst Tunnel Cave
+(
+valueJungleJapes;First Tunnel Cave
+K*I
+
+nameNear Painting Room
+)
+value JungleJapes;Near Painting Room
+K*I
+
+nameRambi Boulder Cave
+)
+value JungleJapes;Rambi Boulder Cave
+[*Y
+$
+nameNext to Diddy Cage - right
+1
+value(&JungleJapes;Next to Diddy Cage - right
+k*i
+,
+name$"Alcove Above Stormy Tunnel - right
+9
+value0.JungleJapes;Alcove Above Stormy Tunnel - right
+i*g
++
+name#!Alcove Above Stormy Tunnel - left
+8
+value/-JungleJapes;Alcove Above Stormy Tunnel - left
+a*_
+'
+nameNext to Minecart Exit - right
+4
+value+)JungleJapes;Next to Minecart Exit - right
+Y*W
+#
+nameAcross From Minecart Exit
+0
+value'%JungleJapes;Across From Minecart Exit
+M*K
+
+nameNext to Hive Tunnel
+*
+value!JungleJapes;Next to Hive Tunnel
+m*k
+-
+name%#Hive Area - Next to Hive - far left
+:
+value1/JungleJapes;Hive Area - Next to Hive - far left
+e*c
+)
+name!Hive Area - Next to Hive - left
+6
+value-+JungleJapes;Hive Area - Next to Hive - left
+I*G
+
+nameRambi Pool - left
+(
+valueJungleJapes;Rambi Pool - left
+K*I
+
+nameRambi Pool - right
+)
+value JungleJapes;Rambi Pool - right
+M*K
+
+nameRiver by Tag Barrel
+*
+value!JungleJapes;River by Tag Barrel
+]*[
+%
+nameRiver by Chunky Underground
+2
+value)'JungleJapes;River by Chunky Underground
+Q*O
+
+nameLow Hill Shop - right
+,
+value#!JungleJapes;Low Hill Shop - right
+[*Y
+$
+nameFirst Tunnel Switch - left
+1
+value(&JungleJapes;First Tunnel Switch - left
+]*[
+%
+nameFirst Tunnel Switch - right
+2
+value)'JungleJapes;First Tunnel Switch - right
+W*U
+"
+nameFirst Tunnel - back left
+/
+value&$JungleJapes;First Tunnel - back left
+Y*W
+#
+nameFirst Tunnel - front left
+0
+value'%JungleJapes;First Tunnel - front left
+c*a
+(
+name First Tunnel - Near River Exit
+5
+value,*JungleJapes;First Tunnel - Near River Exit
+m*k
+-
+name%#Stormy Tunnel - Near Pit River Side
+:
+value1/JungleJapes;Stormy Tunnel - Near Pit River Side
+[*Y
+$
+nameStormy Tunnel - River Side
+1
+value(&JungleJapes;Stormy Tunnel - River Side
+e*c
+)
+name!Stormy Tunnel Threeway crossing
+6
+value-+JungleJapes;Stormy Tunnel Threeway crossing
+Y*W
+#
+nameStormy Tunnel - Crossroad
+0
+value'%JungleJapes;Stormy Tunnel - Crossroad
+Y*W
+#
+nameStormy Area - front right
+0
+value'%JungleJapes;Stormy Area - front right
+W*U
+"
+nameStormy Area - front left
+/
+value&$JungleJapes;Stormy Area - front left
+Y*W
+#
+nameStormy Area - center left
+0
+value'%JungleJapes;Stormy Area - center left
+[*Y
+$
+nameStormy Area - center right
+1
+value(&JungleJapes;Stormy Area - center right
+U*S
+!
+nameStormy Area - back left
+.
+value%#JungleJapes;Stormy Area - back left
+W*U
+"
+nameStormy Area - back right
+/
+value&$JungleJapes;Stormy Area - back right
+c*a
+(
+name Chunky underground - left wall
+5
+value,*JungleJapes;Chunky underground - left wall
+e*c
+)
+name!Chunky underground - right wall
+6
+value-+JungleJapes;Chunky underground - right wall
+q*o
+/
+name'%Chunky underground - Kasplat platform
+<
+value31JungleJapes;Chunky underground - Kasplat platform
+_*]
+&
+nameNext to the baboon blast pad
+3
+value*(JungleJapes;Next to the baboon blast pad
+O*M
+
+nameEntrance door switch
++
+value" JungleJapes;Entrance door switch
+S*Q
+ 
+nameNext to level entrance
+-
+value$"JungleJapes;Next to level entrance
+O*M
+
+nameAgainst the mountain
++
+value" JungleJapes;Against the mountain
+K*I
+
+nameSlope to Kong Cage
+)
+value JungleJapes;Slope to Kong Cage
+∞#
+lanky¶#2£#
+[*Y
+$
+nameJapes Lobby - Middle Right
+1
+value(&JungleJapes;Japes Lobby - Middle Right
+S*Q
+ 
+nameJapes Lobby - Far Left
+-
+value$"JungleJapes;Japes Lobby - Far Left
+Y*W
+#
+nameJapes Lobby - Close Right
+0
+value'%JungleJapes;Japes Lobby - Close Right
+U*S
+!
+nameJapes Lobby - Far Right
+.
+value%#JungleJapes;Japes Lobby - Far Right
+W*U
+"
+nameJapes Lobby - Close Left
+/
+value&$JungleJapes;Japes Lobby - Close Left
+I*G
+
+nameFirst Tunnel Cave
+(
+valueJungleJapes;First Tunnel Cave
+K*I
+
+nameNear Painting Room
+)
+value JungleJapes;Near Painting Room
+K*I
+
+nameRambi Boulder Cave
+)
+value JungleJapes;Rambi Boulder Cave
+[*Y
+$
+nameNext to Diddy Cage - right
+1
+value(&JungleJapes;Next to Diddy Cage - right
+k*i
+,
+name$"Alcove Above Stormy Tunnel - right
+9
+value0.JungleJapes;Alcove Above Stormy Tunnel - right
+i*g
++
+name#!Alcove Above Stormy Tunnel - left
+8
+value/-JungleJapes;Alcove Above Stormy Tunnel - left
+a*_
+'
+nameNext to Minecart Exit - right
+4
+value+)JungleJapes;Next to Minecart Exit - right
+Y*W
+#
+nameAcross From Minecart Exit
+0
+value'%JungleJapes;Across From Minecart Exit
+M*K
+
+nameNext to Hive Tunnel
+*
+value!JungleJapes;Next to Hive Tunnel
+m*k
+-
+name%#Hive Area - Next to Hive - far left
+:
+value1/JungleJapes;Hive Area - Next to Hive - far left
+e*c
+)
+name!Hive Area - Next to Hive - left
+6
+value-+JungleJapes;Hive Area - Next to Hive - left
+I*G
+
+nameRambi Pool - left
+(
+valueJungleJapes;Rambi Pool - left
+K*I
+
+nameRambi Pool - right
+)
+value JungleJapes;Rambi Pool - right
+i*g
++
+name#!Top of Lanky Useless Slope - left
+8
+value/-JungleJapes;Top of Lanky Useless Slope - left
+k*i
+,
+name$"Top of Lanky Useless Slope - right
+9
+value0.JungleJapes;Top of Lanky Useless Slope - right
+M*K
+
+nameRiver by Tag Barrel
+*
+value!JungleJapes;River by Tag Barrel
+]*[
+%
+nameRiver by Chunky Underground
+2
+value)'JungleJapes;River by Chunky Underground
+Q*O
+
+nameLow Hill Shop - right
+,
+value#!JungleJapes;Low Hill Shop - right
+O*M
+
+namePainting Hill - left
++
+value" JungleJapes;Painting Hill - left
+Q*O
+
+namePainting Hill - right
+,
+value#!JungleJapes;Painting Hill - right
+[*Y
+$
+nameFirst Tunnel Switch - left
+1
+value(&JungleJapes;First Tunnel Switch - left
+]*[
+%
+nameFirst Tunnel Switch - right
+2
+value)'JungleJapes;First Tunnel Switch - right
+W*U
+"
+nameFirst Tunnel - back left
+/
+value&$JungleJapes;First Tunnel - back left
+Y*W
+#
+nameFirst Tunnel - front left
+0
+value'%JungleJapes;First Tunnel - front left
+c*a
+(
+name First Tunnel - Near River Exit
+5
+value,*JungleJapes;First Tunnel - Near River Exit
+m*k
+-
+name%#Stormy Tunnel - Near Pit River Side
+:
+value1/JungleJapes;Stormy Tunnel - Near Pit River Side
+[*Y
+$
+nameStormy Tunnel - River Side
+1
+value(&JungleJapes;Stormy Tunnel - River Side
+e*c
+)
+name!Stormy Tunnel Threeway crossing
+6
+value-+JungleJapes;Stormy Tunnel Threeway crossing
+Y*W
+#
+nameStormy Tunnel - Crossroad
+0
+value'%JungleJapes;Stormy Tunnel - Crossroad
+Y*W
+#
+nameStormy Area - front right
+0
+value'%JungleJapes;Stormy Area - front right
+W*U
+"
+nameStormy Area - front left
+/
+value&$JungleJapes;Stormy Area - front left
+Y*W
+#
+nameStormy Area - center left
+0
+value'%JungleJapes;Stormy Area - center left
+[*Y
+$
+nameStormy Area - center right
+1
+value(&JungleJapes;Stormy Area - center right
+U*S
+!
+nameStormy Area - back left
+.
+value%#JungleJapes;Stormy Area - back left
+W*U
+"
+nameStormy Area - back right
+/
+value&$JungleJapes;Stormy Area - back right
+o*m
+.
+name&$Painting Room - Next to the Entrance
+;
+value20JungleJapes;Painting Room - Next to the Entrance
+g*e
+*
+name" Painting room - Left of painting
+7
+value.,JungleJapes;Painting room - Left of painting
+i*g
++
+name#!Painting room - Right of painting
+8
+value/-JungleJapes;Painting room - Right of painting
+c*a
+(
+name Chunky underground - left wall
+5
+value,*JungleJapes;Chunky underground - left wall
+e*c
+)
+name!Chunky underground - right wall
+6
+value-+JungleJapes;Chunky underground - right wall
+O*M
+
+nameEntrance door switch
++
+value" JungleJapes;Entrance door switch
+S*Q
+ 
+nameNext to level entrance
+-
+value$"JungleJapes;Next to level entrance
+O*M
+
+nameAgainst the mountain
++
+value" JungleJapes;Against the mountain
+K*I
+
+nameSlope to Kong Cage
+)
+value JungleJapes;Slope to Kong Cage
+ä
+tinyÅ2˛
+[*Y
+$
+nameJapes Lobby - Middle Right
+1
+value(&JungleJapes;Japes Lobby - Middle Right
+S*Q
+ 
+nameJapes Lobby - Far Left
+-
+value$"JungleJapes;Japes Lobby - Far Left
+Y*W
+#
+nameJapes Lobby - Close Right
+0
+value'%JungleJapes;Japes Lobby - Close Right
+U*S
+!
+nameJapes Lobby - Far Right
+.
+value%#JungleJapes;Japes Lobby - Far Right
+W*U
+"
+nameJapes Lobby - Close Left
+/
+value&$JungleJapes;Japes Lobby - Close Left
+I*G
+
+nameFirst Tunnel Cave
+(
+valueJungleJapes;First Tunnel Cave
+K*I
+
+nameNear Painting Room
+)
+value JungleJapes;Near Painting Room
+K*I
+
+nameRambi Boulder Cave
+)
+value JungleJapes;Rambi Boulder Cave
+[*Y
+$
+nameNext to Diddy Cage - right
+1
+value(&JungleJapes;Next to Diddy Cage - right
+k*i
+,
+name$"Alcove Above Stormy Tunnel - right
+9
+value0.JungleJapes;Alcove Above Stormy Tunnel - right
+i*g
++
+name#!Alcove Above Stormy Tunnel - left
+8
+value/-JungleJapes;Alcove Above Stormy Tunnel - left
+a*_
+'
+nameNext to Minecart Exit - right
+4
+value+)JungleJapes;Next to Minecart Exit - right
+Y*W
+#
+nameAcross From Minecart Exit
+0
+value'%JungleJapes;Across From Minecart Exit
+M*K
+
+nameNext to Hive Tunnel
+*
+value!JungleJapes;Next to Hive Tunnel
+m*k
+-
+name%#Hive Area - Next to Hive - far left
+:
+value1/JungleJapes;Hive Area - Next to Hive - far left
+e*c
+)
+name!Hive Area - Next to Hive - left
+6
+value-+JungleJapes;Hive Area - Next to Hive - left
+I*G
+
+nameRambi Pool - left
+(
+valueJungleJapes;Rambi Pool - left
+K*I
+
+nameRambi Pool - right
+)
+value JungleJapes;Rambi Pool - right
+M*K
+
+nameRiver by Tag Barrel
+*
+value!JungleJapes;River by Tag Barrel
+]*[
+%
+nameRiver by Chunky Underground
+2
+value)'JungleJapes;River by Chunky Underground
+Q*O
+
+nameLow Hill Shop - right
+,
+value#!JungleJapes;Low Hill Shop - right
+[*Y
+$
+nameFirst Tunnel Switch - left
+1
+value(&JungleJapes;First Tunnel Switch - left
+]*[
+%
+nameFirst Tunnel Switch - right
+2
+value)'JungleJapes;First Tunnel Switch - right
+W*U
+"
+nameFirst Tunnel - back left
+/
+value&$JungleJapes;First Tunnel - back left
+Y*W
+#
+nameFirst Tunnel - front left
+0
+value'%JungleJapes;First Tunnel - front left
+c*a
+(
+name First Tunnel - Near River Exit
+5
+value,*JungleJapes;First Tunnel - Near River Exit
+m*k
+-
+name%#Stormy Tunnel - Near Pit River Side
+:
+value1/JungleJapes;Stormy Tunnel - Near Pit River Side
+[*Y
+$
+nameStormy Tunnel - River Side
+1
+value(&JungleJapes;Stormy Tunnel - River Side
+e*c
+)
+name!Stormy Tunnel Threeway crossing
+6
+value-+JungleJapes;Stormy Tunnel Threeway crossing
+Y*W
+#
+nameStormy Tunnel - Crossroad
+0
+value'%JungleJapes;Stormy Tunnel - Crossroad
+Y*W
+#
+nameStormy Area - front right
+0
+value'%JungleJapes;Stormy Area - front right
+W*U
+"
+nameStormy Area - front left
+/
+value&$JungleJapes;Stormy Area - front left
+Y*W
+#
+nameStormy Area - center left
+0
+value'%JungleJapes;Stormy Area - center left
+[*Y
+$
+nameStormy Area - center right
+1
+value(&JungleJapes;Stormy Area - center right
+U*S
+!
+nameStormy Area - back left
+.
+value%#JungleJapes;Stormy Area - back left
+W*U
+"
+nameStormy Area - back right
+/
+value&$JungleJapes;Stormy Area - back right
+K*I
+
+nameHive Room 2 - left
+)
+value JungleJapes;Hive Room 2 - left
+M*K
+
+nameHive Room 2 - right
+*
+value!JungleJapes;Hive Room 2 - right
+c*a
+(
+name Chunky underground - left wall
+5
+value,*JungleJapes;Chunky underground - left wall
+e*c
+)
+name!Chunky underground - right wall
+6
+value-+JungleJapes;Chunky underground - right wall
+O*M
+
+nameEntrance door switch
++
+value" JungleJapes;Entrance door switch
+S*Q
+ 
+nameNext to level entrance
+-
+value$"JungleJapes;Next to level entrance
+O*M
+
+nameAgainst the mountain
++
+value" JungleJapes;Against the mountain
+K*I
+
+nameSlope to Kong Cage
+)
+value JungleJapes;Slope to Kong Cage
+—
+donkey∆2√
+[*Y
+$
+nameJapes Lobby - Middle Right
+1
+value(&JungleJapes;Japes Lobby - Middle Right
+S*Q
+ 
+nameJapes Lobby - Far Left
+-
+value$"JungleJapes;Japes Lobby - Far Left
+Y*W
+#
+nameJapes Lobby - Close Right
+0
+value'%JungleJapes;Japes Lobby - Close Right
+U*S
+!
+nameJapes Lobby - Far Right
+.
+value%#JungleJapes;Japes Lobby - Far Right
+W*U
+"
+nameJapes Lobby - Close Left
+/
+value&$JungleJapes;Japes Lobby - Close Left
+I*G
+
+nameFirst Tunnel Cave
+(
+valueJungleJapes;First Tunnel Cave
+K*I
+
+nameNear Painting Room
+)
+value JungleJapes;Near Painting Room
+K*I
+
+nameRambi Boulder Cave
+)
+value JungleJapes;Rambi Boulder Cave
+[*Y
+$
+nameNext to Diddy Cage - right
+1
+value(&JungleJapes;Next to Diddy Cage - right
+k*i
+,
+name$"Alcove Above Stormy Tunnel - right
+9
+value0.JungleJapes;Alcove Above Stormy Tunnel - right
+i*g
++
+name#!Alcove Above Stormy Tunnel - left
+8
+value/-JungleJapes;Alcove Above Stormy Tunnel - left
+a*_
+'
+nameNext to Minecart Exit - right
+4
+value+)JungleJapes;Next to Minecart Exit - right
+Y*W
+#
+nameAcross From Minecart Exit
+0
+value'%JungleJapes;Across From Minecart Exit
+M*K
+
+nameNext to Hive Tunnel
+*
+value!JungleJapes;Next to Hive Tunnel
+m*k
+-
+name%#Hive Area - Next to Hive - far left
+:
+value1/JungleJapes;Hive Area - Next to Hive - far left
+e*c
+)
+name!Hive Area - Next to Hive - left
+6
+value-+JungleJapes;Hive Area - Next to Hive - left
+I*G
+
+nameRambi Pool - left
+(
+valueJungleJapes;Rambi Pool - left
+K*I
+
+nameRambi Pool - right
+)
+value JungleJapes;Rambi Pool - right
+M*K
+
+nameRiver by Tag Barrel
+*
+value!JungleJapes;River by Tag Barrel
+]*[
+%
+nameRiver by Chunky Underground
+2
+value)'JungleJapes;River by Chunky Underground
+Q*O
+
+nameLow Hill Shop - right
+,
+value#!JungleJapes;Low Hill Shop - right
+[*Y
+$
+nameFirst Tunnel Switch - left
+1
+value(&JungleJapes;First Tunnel Switch - left
+]*[
+%
+nameFirst Tunnel Switch - right
+2
+value)'JungleJapes;First Tunnel Switch - right
+W*U
+"
+nameFirst Tunnel - back left
+/
+value&$JungleJapes;First Tunnel - back left
+Y*W
+#
+nameFirst Tunnel - front left
+0
+value'%JungleJapes;First Tunnel - front left
+c*a
+(
+name First Tunnel - Near River Exit
+5
+value,*JungleJapes;First Tunnel - Near River Exit
+m*k
+-
+name%#Stormy Tunnel - Near Pit River Side
+:
+value1/JungleJapes;Stormy Tunnel - Near Pit River Side
+[*Y
+$
+nameStormy Tunnel - River Side
+1
+value(&JungleJapes;Stormy Tunnel - River Side
+e*c
+)
+name!Stormy Tunnel Threeway crossing
+6
+value-+JungleJapes;Stormy Tunnel Threeway crossing
+Y*W
+#
+nameStormy Tunnel - Crossroad
+0
+value'%JungleJapes;Stormy Tunnel - Crossroad
+Y*W
+#
+nameStormy Area - front right
+0
+value'%JungleJapes;Stormy Area - front right
+W*U
+"
+nameStormy Area - front left
+/
+value&$JungleJapes;Stormy Area - front left
+Y*W
+#
+nameStormy Area - center left
+0
+value'%JungleJapes;Stormy Area - center left
+[*Y
+$
+nameStormy Area - center right
+1
+value(&JungleJapes;Stormy Area - center right
+U*S
+!
+nameStormy Area - back left
+.
+value%#JungleJapes;Stormy Area - back left
+W*U
+"
+nameStormy Area - back right
+/
+value&$JungleJapes;Stormy Area - back right
+c*a
+(
+name Chunky underground - left wall
+5
+value,*JungleJapes;Chunky underground - left wall
+e*c
+)
+name!Chunky underground - right wall
+6
+value-+JungleJapes;Chunky underground - right wall
+_*]
+&
+nameNext to the baboon blast pad
+3
+value*(JungleJapes;Next to the baboon blast pad
+O*M
+
+nameEntrance door switch
++
+value" JungleJapes;Entrance door switch
+S*Q
+ 
+nameNext to level entrance
+-
+value$"JungleJapes;Next to level entrance
+O*M
+
+nameAgainst the mountain
++
+value" JungleJapes;Against the mountain
+K*I
+
+nameSlope to Kong Cage
+)
+value JungleJapes;Slope to Kong Cage
+Å%
+diddy˜$2Ù$
+[*Y
+$
+nameJapes Lobby - Middle Right
+1
+value(&JungleJapes;Japes Lobby - Middle Right
+S*Q
+ 
+nameJapes Lobby - Far Left
+-
+value$"JungleJapes;Japes Lobby - Far Left
+Y*W
+#
+nameJapes Lobby - Close Right
+0
+value'%JungleJapes;Japes Lobby - Close Right
+U*S
+!
+nameJapes Lobby - Far Right
+.
+value%#JungleJapes;Japes Lobby - Far Right
+W*U
+"
+nameJapes Lobby - Close Left
+/
+value&$JungleJapes;Japes Lobby - Close Left
+I*G
+
+nameFirst Tunnel Cave
+(
+valueJungleJapes;First Tunnel Cave
+K*I
+
+nameNear Painting Room
+)
+value JungleJapes;Near Painting Room
+K*I
+
+nameRambi Boulder Cave
+)
+value JungleJapes;Rambi Boulder Cave
+[*Y
+$
+nameNext to Diddy Cage - right
+1
+value(&JungleJapes;Next to Diddy Cage - right
+k*i
+,
+name$"Alcove Above Stormy Tunnel - right
+9
+value0.JungleJapes;Alcove Above Stormy Tunnel - right
+i*g
++
+name#!Alcove Above Stormy Tunnel - left
+8
+value/-JungleJapes;Alcove Above Stormy Tunnel - left
+a*_
+'
+nameNext to Minecart Exit - right
+4
+value+)JungleJapes;Next to Minecart Exit - right
+Y*W
+#
+nameAcross From Minecart Exit
+0
+value'%JungleJapes;Across From Minecart Exit
+M*K
+
+nameNext to Hive Tunnel
+*
+value!JungleJapes;Next to Hive Tunnel
+m*k
+-
+name%#Hive Area - Next to Hive - far left
+:
+value1/JungleJapes;Hive Area - Next to Hive - far left
+e*c
+)
+name!Hive Area - Next to Hive - left
+6
+value-+JungleJapes;Hive Area - Next to Hive - left
+I*G
+
+nameRambi Pool - left
+(
+valueJungleJapes;Rambi Pool - left
+K*I
+
+nameRambi Pool - right
+)
+value JungleJapes;Rambi Pool - right
+M*K
+
+nameRiver by Tag Barrel
+*
+value!JungleJapes;River by Tag Barrel
+]*[
+%
+nameRiver by Chunky Underground
+2
+value)'JungleJapes;River by Chunky Underground
+Q*O
+
+nameLow Hill Shop - right
+,
+value#!JungleJapes;Low Hill Shop - right
+[*Y
+$
+nameFirst Tunnel Switch - left
+1
+value(&JungleJapes;First Tunnel Switch - left
+]*[
+%
+nameFirst Tunnel Switch - right
+2
+value)'JungleJapes;First Tunnel Switch - right
+W*U
+"
+nameFirst Tunnel - back left
+/
+value&$JungleJapes;First Tunnel - back left
+Y*W
+#
+nameFirst Tunnel - front left
+0
+value'%JungleJapes;First Tunnel - front left
+c*a
+(
+name First Tunnel - Near River Exit
+5
+value,*JungleJapes;First Tunnel - Near River Exit
+m*k
+-
+name%#Stormy Tunnel - Near Pit River Side
+:
+value1/JungleJapes;Stormy Tunnel - Near Pit River Side
+[*Y
+$
+nameStormy Tunnel - River Side
+1
+value(&JungleJapes;Stormy Tunnel - River Side
+e*c
+)
+name!Stormy Tunnel Threeway crossing
+6
+value-+JungleJapes;Stormy Tunnel Threeway crossing
+Y*W
+#
+nameStormy Tunnel - Crossroad
+0
+value'%JungleJapes;Stormy Tunnel - Crossroad
+Y*W
+#
+nameStormy Area - front right
+0
+value'%JungleJapes;Stormy Area - front right
+W*U
+"
+nameStormy Area - front left
+/
+value&$JungleJapes;Stormy Area - front left
+Y*W
+#
+nameStormy Area - center left
+0
+value'%JungleJapes;Stormy Area - center left
+[*Y
+$
+nameStormy Area - center right
+1
+value(&JungleJapes;Stormy Area - center right
+U*S
+!
+nameStormy Area - back left
+.
+value%#JungleJapes;Stormy Area - back left
+W*U
+"
+nameStormy Area - back right
+/
+value&$JungleJapes;Stormy Area - back right
+{*y
+4
+name,*Diddy Mountain - Next to Conveyor Controls
+A
+value86JungleJapes;Diddy Mountain - Next to Conveyor Controls
+*}
+6
+name.,Diddy Mountain - between River and GB switch
+C
+value:8JungleJapes;Diddy Mountain - between River and GB switch
+à*Ö
+:
+name20Diddy Mountain - between River and Peanut Switch
+G
+value><JungleJapes;Diddy Mountain - between River and Peanut Switch
+w*u
+2
+name*(Diddy Mountain - Next to the slam switch
+?
+value64JungleJapes;Diddy Mountain - Next to the slam switch
+c*a
+(
+name Diddy Mountain - River grate 1
+5
+value,*JungleJapes;Diddy Mountain - River grate 1
+c*a
+(
+name Diddy Mountain - River grate 2
+5
+value,*JungleJapes;Diddy Mountain - River grate 2
+c*a
+(
+name Diddy Mountain - Minecart room
+5
+value,*JungleJapes;Diddy Mountain - Minecart room
+c*a
+(
+name Chunky underground - left wall
+5
+value,*JungleJapes;Chunky underground - left wall
+e*c
+)
+name!Chunky underground - right wall
+6
+value-+JungleJapes;Chunky underground - right wall
+_*]
+&
+nameNext to the baboon blast pad
+3
+value*(JungleJapes;Next to the baboon blast pad
+O*M
+
+nameEntrance door switch
++
+value" JungleJapes;Entrance door switch
+S*Q
+ 
+nameNext to level entrance
+-
+value$"JungleJapes;Next to level entrance
+O*M
+
+nameAgainst the mountain
++
+value" JungleJapes;Against the mountain
+K*I
+
+nameSlope to Kong Cage
+)
+value JungleJapes;Slope to Kong Cage
 ≥⁄
 CrystalCaves°⁄*ù⁄
 ∏+
@@ -8365,309 +16310,6 @@ X*V
 nameChunky Cabin - Bookshelf
 0
 value'%CrystalCaves;Chunky Cabin - Bookshelf
-d*b
-(
-name Cabin Area - Near Shop - right
-6
-value-+CrystalCaves;Cabin Area - Near Shop - right
-l*j
-,
-name$"Cabin Area - Near Shop - far right
-:
-value1/CrystalCaves;Cabin Area - Near Shop - far right
-L*J
-
-nameOutside Tiny Cabin
-*
-value!CrystalCaves;Outside Tiny Cabin
-R*P
-
-nameNear Cabin Tag Barrel
--
-value$"CrystalCaves;Near Cabin Tag Barrel
-\*Z
-$
-nameBottom of the Slope - left
-2
-value)'CrystalCaves;Bottom of the Slope - left
-v*t
-1
-name)'Wall between Donkey cabin and waterfall
-?
-value64CrystalCaves;Wall between Donkey cabin and waterfall
-h*f
-*
-name" Donkey cabin - Right of entrance
-8
-value/-CrystalCaves;Donkey cabin - Right of entrance
-X*V
-"
-nameDonkey cabin - Back wall
-0
-value'%CrystalCaves;Donkey cabin - Back wall
-r*p
-/
-name'%Diddy upper cabin - Near right corner
-=
-value42CrystalCaves;Diddy upper cabin - Near right corner
-p*n
-.
-name&$Diddy upper cabin - Far right corner
-<
-value31CrystalCaves;Diddy upper cabin - Far right corner
-l*j
-,
-name$"Diddy upper cabin - Back bookshelf
-:
-value1/CrystalCaves;Diddy upper cabin - Back bookshelf
-X*V
-"
-nameTiny cabin - Near corner
-0
-value'%CrystalCaves;Tiny cabin - Near corner
-V*T
-!
-nameTiny cabin - Far corner
-/
-value&$CrystalCaves;Tiny cabin - Far corner
-\*Z
-$
-nameChunky cabin - Near corner
-2
-value)'CrystalCaves;Chunky cabin - Near corner
-Z*X
-#
-nameChunky cabin - Back shelf
-1
-value(&CrystalCaves;Chunky cabin - Back shelf
-f*d
-)
-name!Donkey igloo - Under the swords
-7
-value.,CrystalCaves;Donkey igloo - Under the swords
-T*R
- 
-nameTiny igloo - Back wall
-.
-value%#CrystalCaves;Tiny igloo - Back wall
-\*Z
-$
-nameNear ice castle tag barrel
-2
-value)'CrystalCaves;Near ice castle tag barrel
-b*`
-'
-nameBehind giant boulder ice wall
-5
-value,*CrystalCaves;Behind giant boulder ice wall
-`*^
-&
-nameBehind gorilla gone ice wall
-4
-value+)CrystalCaves;Behind gorilla gone ice wall
-`*^
-&
-nameStarting room of beetle race
-4
-value+)CrystalCaves;Starting room of beetle race
-«,
-diddyΩ,2∫,
-T*R
- 
-nameCaves Lobby - Far Left
-.
-value%#CrystalCaves;Caves Lobby - Far Left
-V*T
-!
-nameCaves Lobby - Top Ledge
-/
-value&$CrystalCaves;Caves Lobby - Top Ledge
-V*T
-!
-nameCaves Lobby - Near Left
-/
-value&$CrystalCaves;Caves Lobby - Near Left
-V*T
-!
-nameCaves Lobby - Far Right
-/
-value&$CrystalCaves;Caves Lobby - Far Right
-X*V
-"
-nameCaves Lobby - Near Right
-0
-value'%CrystalCaves;Caves Lobby - Near Right
-J*H
-
-nameOn Rotating Cabin
-)
-value CrystalCaves;On Rotating Cabin
-L*J
-
-nameIce Cave Near Shop
-*
-value!CrystalCaves;Ice Cave Near Shop
-L*J
-
-nameGiant Boulder Room
-*
-value!CrystalCaves;Giant Boulder Room
-D*B
-
-nameOn Lanky Cabin
-&
-valueCrystalCaves;On Lanky Cabin
-<*:
-
-name
-Near Igloo
-"
-valueCrystalCaves;Near Igloo
-N*L
-
-nameOutside Lanky Cabin
-+
-value" CrystalCaves;Outside Lanky Cabin
-P*N
-
-nameOutside Chunky Cabin
-,
-value#!CrystalCaves;Outside Chunky Cabin
-Z*X
-#
-nameOutside Diddy Lower Cabin
-1
-value(&CrystalCaves;Outside Diddy Lower Cabin
-Z*X
-#
-nameOutside Diddy Upper Cabin
-1
-value(&CrystalCaves;Outside Diddy Upper Cabin
-j*h
-+
-name#!Under the Waterfall (Cabins Area)
-9
-value0.CrystalCaves;Under the Waterfall (Cabins Area)
-P*N
-
-nameCabins Useless Ledge
-,
-value#!CrystalCaves;Cabins Useless Ledge
-\*Z
-$
-nameBeneath Igloo triangle pad
-2
-value)'CrystalCaves;Beneath Igloo triangle pad
-b*`
-'
-nameNear the small Boulder Switch
-5
-value,*CrystalCaves;Near the small Boulder Switch
-`*^
-&
-nameBeneath Ice Castle - on land
-4
-value+)CrystalCaves;Beneath Ice Castle - on land
-f*d
-)
-name!Beneath Ice Castle - underwater
-7
-value.,CrystalCaves;Beneath Ice Castle - underwater
-h*f
-*
-name" Water under Blast pillar - right
-8
-value/-CrystalCaves;Water under Blast pillar - right
-f*d
-)
-name!Water under Blast pillar - left
-7
-value.,CrystalCaves;Water under Blast pillar - left
-f*d
-)
-name!Under Bridge to Shop near Igloo
-7
-value.,CrystalCaves;Under Bridge to Shop near Igloo
-^*\
-%
-nameBottom of the Slope - right
-3
-value*(CrystalCaves;Bottom of the Slope - right
-J*H
-
-nameMini Monkey Ledge
-)
-value CrystalCaves;Mini Monkey Ledge
-P*N
-
-nameAcross from Ice Shop
-,
-value#!CrystalCaves;Across from Ice Shop
-V*T
-!
-nameLeft of Mini Bonus Cave
-/
-value&$CrystalCaves;Left of Mini Bonus Cave
-F*D
-
-nameMini Bonus Cave
-'
-valueCrystalCaves;Mini Bonus Cave
-T*R
- 
-nameLevel Entrance - right
-.
-value%#CrystalCaves;Level Entrance - right
-R*P
-
-nameLevel Entrance - left
--
-value$"CrystalCaves;Level Entrance - left
-b*`
-'
-nameIgloo Area - left of entrance
-5
-value,*CrystalCaves;Igloo Area - left of entrance
-r*p
-/
-name'%Igloo Area - Behind Tag Barrel Island
-=
-value42CrystalCaves;Igloo Area - Behind Tag Barrel Island
-j*h
-+
-name#!Igloo Area - Behind Lone Platform
-9
-value0.CrystalCaves;Igloo Area - Behind Lone Platform
-d*b
-(
-name Igloo Area - right of entrance
-6
-value-+CrystalCaves;Igloo Area - right of entrance
-j*h
-+
-name#!Water Under Shop Near Cabins Area
-9
-value0.CrystalCaves;Water Under Shop Near Cabins Area
-b*`
-'
-nameWater Under Mini Monkey Ledge
-5
-value,*CrystalCaves;Water Under Mini Monkey Ledge
-r*p
-/
-name'%Water Under Mini-Rocket Bridge - left
-=
-value42CrystalCaves;Water Under Mini-Rocket Bridge - left
-v*t
-1
-name)'Water Under Mini-Rocket Bridge - center
-?
-value64CrystalCaves;Water Under Mini-Rocket Bridge - center
-t*r
-0
-name(&Water Under Mini-Rocket Bridge - right
->
-value53CrystalCaves;Water Under Mini-Rocket Bridge - right
 d*b
 (
 name Cabin Area - Near Shop - right
@@ -9652,8718 +17294,309 @@ b*`
 nameStarting room of beetle race
 4
 value+)CrystalCaves;Starting room of beetle race
-⁄ü
-FranticFactory∆ü*¬ü
-«
-chunkyº2π
-Z*X
-"
-nameFactory Lobby - Low Left
-2
-value)'FranticFactory;Factory Lobby - Low Left
-Z*X
-"
-nameFactory Lobby - Top Left
-2
-value)'FranticFactory;Factory Lobby - Top Left
-^*\
-$
-nameFactory Lobby - Top Center
-4
-value+)FranticFactory;Factory Lobby - Top Center
-\*Z
-#
-nameFactory Lobby - Top Right
-3
-value*(FranticFactory;Factory Lobby - Top Right
-\*Z
-#
-nameFactory Lobby - Low Right
-3
-value*(FranticFactory;Factory Lobby - Low Right
-@*>
-
-nameArcade Room
-%
-valueFranticFactory;Arcade Room
-H*F
-
-nameProduction Room
-)
-value FranticFactory;Production Room
-^*\
-$
-nameR&D across from Piano Game
-4
-value+)FranticFactory;R&D across from Piano Game
-@*>
-
-nameBlock Tower
-%
-valueFranticFactory;Block Tower
-B*@
-
-nameStorage Room
-&
-valueFranticFactory;Storage Room
-V*T
- 
-nameBehind Toy Monster Box
-0
-value'%FranticFactory;Behind Toy Monster Box
-R*P
-
-nameNext to Hatch - left
-.
-value%#FranticFactory;Next to Hatch - left
+«,
+diddyΩ,2∫,
 T*R
-
-nameNext to Hatch - right
-/
-value&$FranticFactory;Next to Hatch - right
-Z*X
-"
-nameBottom of the Hatch Pole
-2
-value)'FranticFactory;Bottom of the Hatch Pole
-l*j
-+
-name#!Production Room - Under Conveyors
-;
-value20FranticFactory;Production Room - Under Conveyors
-j*h
-*
-name" Storage Room - Behind Tag Barrel
-:
-value1/FranticFactory;Storage Room - Behind Tag Barrel
-X*V
-!
-nameUnder Left Storage Shop
-1
-value(&FranticFactory;Under Left Storage Shop
-Z*X
-"
-nameUnder Right Storage Shop
-2
-value)'FranticFactory;Under Right Storage Shop
-P*N
-
-nameNext to Number Game
--
-value$"FranticFactory;Next to Number Game
-Z*X
-"
-nameR&D across from Car Race
-2
-value)'FranticFactory;R&D across from Car Race
-j*h
-*
-name" R&D - Next to Tunnel to Car Race
-:
-value1/FranticFactory;R&D - Next to Tunnel to Car Race
-p*n
--
-name%#Testing Area - Under Tunnel to Shop
-=
-value42FranticFactory;Testing Area - Under Tunnel to Shop
-F*D
-
-nameR&D - Dead End
-(
-valueFranticFactory;R&D - Dead End
-Ö*Ç
-7
-name/-R&D - Blind Corner Next to Tunnel to Car Race
-G
-value><FranticFactory;R&D - Blind Corner Next to Tunnel to Car Race
-n*l
-,
-name$"Testing Area - Shop Room Left Wall
-<
-value31FranticFactory;Testing Area - Shop Room Left Wall
-Ä*~
-5
-name-+Testing Area - Air Vent Under Arcade Window
-E
-value<:FranticFactory;Testing Area - Air Vent Under Arcade Window
-|*z
-3
-name+)Testing Area - Under Arcade Window - left
-C
-value:8FranticFactory;Testing Area - Under Arcade Window - left
-j*h
-*
-name" Testing Area - Behind Tag Barrel
-:
-value1/FranticFactory;Testing Area - Behind Tag Barrel
-^*\
-$
-nameR&D - Next to Diddy's Room
-4
-value+)FranticFactory;R&D - Next to Diddy's Room
-l*j
-+
-name#!Storage Room - Next to Tag Barrel
-;
-value20FranticFactory;Storage Room - Next to Tag Barrel
-z*x
-2
-name*(Production Room - Next to Diddy's Switch
-B
-value97FranticFactory;Production Room - Next to Diddy's Switch
-V*T
  
-nameAbove Crusher Entrance
-0
-value'%FranticFactory;Above Crusher Entrance
-R*P
-
-nameArcade Room - Corner
+nameCaves Lobby - Far Left
 .
-value%#FranticFactory;Arcade Room - Corner
-R*P
-
-nameUnder Arcade Shelves
-.
-value%#FranticFactory;Under Arcade Shelves
-n*l
-,
-name$"Testing Area - Next to Mini Barrel
-<
-value31FranticFactory;Testing Area - Next to Mini Barrel
-v*t
+value%#CrystalCaves;Caves Lobby - Far Left
+V*T
+!
+nameCaves Lobby - Top Ledge
+/
+value&$CrystalCaves;Caves Lobby - Top Ledge
+V*T
+!
+nameCaves Lobby - Near Left
+/
+value&$CrystalCaves;Caves Lobby - Near Left
+V*T
+!
+nameCaves Lobby - Far Right
+/
+value&$CrystalCaves;Caves Lobby - Far Right
+X*V
+"
+nameCaves Lobby - Near Right
 0
-name(&Testing Area - Base of the Block Tower
-@
-value75FranticFactory;Testing Area - Base of the Block Tower
-D*B
-
-nameBy Foyer Shop
-'
-valueFranticFactory;By Foyer Shop
-P*N
-
-nameFoyer - Under Clock
--
-value$"FranticFactory;Foyer - Under Clock
-N*L
-
-nameFoyer - front left
-,
-value#!FranticFactory;Foyer - front left
-L*J
+value'%CrystalCaves;Caves Lobby - Near Right
+J*H
 
-nameFoyer - back left
-+
-value" FranticFactory;Foyer - back left
-P*N
-
-nameFoyer - front right
--
-value$"FranticFactory;Foyer - front right
+nameOn Rotating Cabin
+)
+value CrystalCaves;On Rotating Cabin
+L*J
+
+nameIce Cave Near Shop
+*
+value!CrystalCaves;Ice Cave Near Shop
+L*J
+
+nameGiant Boulder Room
+*
+value!CrystalCaves;Giant Boulder Room
+D*B
+
+nameOn Lanky Cabin
+&
+valueCrystalCaves;On Lanky Cabin
 <*:
-
-name	Dark Room
-#
-valueFranticFactory;Dark Room
-R*P
-
-nameCrusher Room - start
-.
-value%#FranticFactory;Crusher Room - start
-
-diddyÊ2„
-Z*X
+
+name
+Near Igloo
 "
-nameFactory Lobby - Low Left
-2
-value)'FranticFactory;Factory Lobby - Low Left
-Z*X
-"
-nameFactory Lobby - Top Left
-2
-value)'FranticFactory;Factory Lobby - Top Left
-^*\
-$
-nameFactory Lobby - Top Center
-4
-value+)FranticFactory;Factory Lobby - Top Center
-\*Z
-#
-nameFactory Lobby - Top Right
-3
-value*(FranticFactory;Factory Lobby - Top Right
-\*Z
-#
-nameFactory Lobby - Low Right
-3
-value*(FranticFactory;Factory Lobby - Low Right
-@*>
-
-nameArcade Room
-%
-valueFranticFactory;Arcade Room
-H*F
-
-nameProduction Room
-)
-value FranticFactory;Production Room
-^*\
-$
-nameR&D across from Piano Game
-4
-value+)FranticFactory;R&D across from Piano Game
-@*>
-
-nameBlock Tower
-%
-valueFranticFactory;Block Tower
-B*@
-
-nameStorage Room
-&
-valueFranticFactory;Storage Room
-R*P
-
-nameNext to Hatch - left
-.
-value%#FranticFactory;Next to Hatch - left
-T*R
-
-nameNext to Hatch - right
-/
-value&$FranticFactory;Next to Hatch - right
-Z*X
-"
-nameBottom of the Hatch Pole
-2
-value)'FranticFactory;Bottom of the Hatch Pole
-l*j
-+
-name#!Production Room - Under Conveyors
-;
-value20FranticFactory;Production Room - Under Conveyors
-Z*X
-"
-nameAbove Storage Spring Pad
-2
-value)'FranticFactory;Above Storage Spring Pad
-j*h
-*
-name" Storage Room - Behind Tag Barrel
-:
-value1/FranticFactory;Storage Room - Behind Tag Barrel
-X*V
-!
-nameUnder Left Storage Shop
-1
-value(&FranticFactory;Under Left Storage Shop
-Z*X
-"
-nameUnder Right Storage Shop
-2
-value)'FranticFactory;Under Right Storage Shop
-P*N
-
-nameNext to Number Game
--
-value$"FranticFactory;Next to Number Game
-Z*X
-"
-nameR&D across from Car Race
-2
-value)'FranticFactory;R&D across from Car Race
-j*h
-*
-name" R&D - Next to Tunnel to Car Race
-:
-value1/FranticFactory;R&D - Next to Tunnel to Car Race
-p*n
--
-name%#Testing Area - Under Tunnel to Shop
-=
-value42FranticFactory;Testing Area - Under Tunnel to Shop
-F*D
-
-nameR&D - Dead End
-(
-valueFranticFactory;R&D - Dead End
-Ö*Ç
-7
-name/-R&D - Blind Corner Next to Tunnel to Car Race
-G
-value><FranticFactory;R&D - Blind Corner Next to Tunnel to Car Race
-n*l
-,
-name$"Testing Area - Shop Room Left Wall
-<
-value31FranticFactory;Testing Area - Shop Room Left Wall
-Ä*~
-5
-name-+Testing Area - Air Vent Under Arcade Window
-E
-value<:FranticFactory;Testing Area - Air Vent Under Arcade Window
-|*z
-3
-name+)Testing Area - Under Arcade Window - left
-C
-value:8FranticFactory;Testing Area - Under Arcade Window - left
-j*h
-*
-name" Testing Area - Behind Tag Barrel
-:
-value1/FranticFactory;Testing Area - Behind Tag Barrel
-^*\
-$
-nameR&D - Next to Diddy's Room
-4
-value+)FranticFactory;R&D - Next to Diddy's Room
-l*j
-+
-name#!Storage Room - Next to Tag Barrel
-;
-value20FranticFactory;Storage Room - Next to Tag Barrel
-z*x
-2
-name*(Production Room - Next to Diddy's Switch
-B
-value97FranticFactory;Production Room - Next to Diddy's Switch
-V*T
- 
-nameAbove Crusher Entrance
-0
-value'%FranticFactory;Above Crusher Entrance
-R*P
-
-nameArcade Room - Corner
-.
-value%#FranticFactory;Arcade Room - Corner
-R*P
-
-nameUnder Arcade Shelves
-.
-value%#FranticFactory;Under Arcade Shelves
-n*l
-,
-name$"Testing Area - Next to Mini Barrel
-<
-value31FranticFactory;Testing Area - Next to Mini Barrel
-v*t
-0
-name(&Testing Area - Base of the Block Tower
-@
-value75FranticFactory;Testing Area - Base of the Block Tower
-D*B
-
-nameBy Foyer Shop
-'
-valueFranticFactory;By Foyer Shop
-P*N
-
-nameFoyer - Under Clock
--
-value$"FranticFactory;Foyer - Under Clock
+valueCrystalCaves;Near Igloo
 N*L
-
-nameFoyer - front left
-,
-value#!FranticFactory;Foyer - front left
-L*J
-
-nameFoyer - back left
-+
-value" FranticFactory;Foyer - back left
-P*N
 
-nameFoyer - front right
--
-value$"FranticFactory;Foyer - front right
+nameOutside Lanky Cabin
++
+value" CrystalCaves;Outside Lanky Cabin
+P*N
+
+nameOutside Chunky Cabin
+,
+value#!CrystalCaves;Outside Chunky Cabin
+Z*X
+#
+nameOutside Diddy Lower Cabin
+1
+value(&CrystalCaves;Outside Diddy Lower Cabin
+Z*X
+#
+nameOutside Diddy Upper Cabin
+1
+value(&CrystalCaves;Outside Diddy Upper Cabin
+j*h
++
+name#!Under the Waterfall (Cabins Area)
+9
+value0.CrystalCaves;Under the Waterfall (Cabins Area)
+P*N
+
+nameCabins Useless Ledge
+,
+value#!CrystalCaves;Cabins Useless Ledge
+\*Z
+$
+nameBeneath Igloo triangle pad
+2
+value)'CrystalCaves;Beneath Igloo triangle pad
 b*`
-&
-nameDiddy R&D Room - front-right
-6
-value-+FranticFactory;Diddy R&D Room - front-right
-R*P
-
-nameCrusher Room - start
-.
-value%#FranticFactory;Crusher Room - start
-‹ 
-lanky“ 2œ 
-Z*X
-"
-nameFactory Lobby - Low Left
-2
-value)'FranticFactory;Factory Lobby - Low Left
-Z*X
-"
-nameFactory Lobby - Top Left
-2
-value)'FranticFactory;Factory Lobby - Top Left
-^*\
-$
-nameFactory Lobby - Top Center
-4
-value+)FranticFactory;Factory Lobby - Top Center
-\*Z
-#
-nameFactory Lobby - Top Right
-3
-value*(FranticFactory;Factory Lobby - Top Right
-\*Z
-#
-nameFactory Lobby - Low Right
-3
-value*(FranticFactory;Factory Lobby - Low Right
-@*>
-
-nameArcade Room
-%
-valueFranticFactory;Arcade Room
-H*F
-
-nameProduction Room
-)
-value FranticFactory;Production Room
-^*\
-$
-nameR&D across from Piano Game
-4
-value+)FranticFactory;R&D across from Piano Game
-@*>
-
-nameBlock Tower
-%
-valueFranticFactory;Block Tower
-B*@
-
-nameStorage Room
-&
-valueFranticFactory;Storage Room
-R*P
-
-nameNext to Hatch - left
-.
-value%#FranticFactory;Next to Hatch - left
-T*R
-
-nameNext to Hatch - right
-/
-value&$FranticFactory;Next to Hatch - right
-Z*X
-"
-nameBottom of the Hatch Pole
-2
-value)'FranticFactory;Bottom of the Hatch Pole
-l*j
-+
-name#!Production Room - Under Conveyors
-;
-value20FranticFactory;Production Room - Under Conveyors
-j*h
-*
-name" Storage Room - Behind Tag Barrel
-:
-value1/FranticFactory;Storage Room - Behind Tag Barrel
-X*V
-!
-nameUnder Left Storage Shop
-1
-value(&FranticFactory;Under Left Storage Shop
-Z*X
-"
-nameUnder Right Storage Shop
-2
-value)'FranticFactory;Under Right Storage Shop
-P*N
-
-nameNext to Number Game
--
-value$"FranticFactory;Next to Number Game
-Z*X
-"
-nameR&D across from Car Race
-2
-value)'FranticFactory;R&D across from Car Race
-j*h
-*
-name" R&D - Next to Tunnel to Car Race
-:
-value1/FranticFactory;R&D - Next to Tunnel to Car Race
-p*n
--
-name%#Testing Area - Under Tunnel to Shop
-=
-value42FranticFactory;Testing Area - Under Tunnel to Shop
-F*D
-
-nameR&D - Dead End
-(
-valueFranticFactory;R&D - Dead End
-Ö*Ç
-7
-name/-R&D - Blind Corner Next to Tunnel to Car Race
-G
-value><FranticFactory;R&D - Blind Corner Next to Tunnel to Car Race
-n*l
-,
-name$"Testing Area - Shop Room Left Wall
-<
-value31FranticFactory;Testing Area - Shop Room Left Wall
-Ä*~
-5
-name-+Testing Area - Air Vent Under Arcade Window
-E
-value<:FranticFactory;Testing Area - Air Vent Under Arcade Window
-|*z
-3
-name+)Testing Area - Under Arcade Window - left
-C
-value:8FranticFactory;Testing Area - Under Arcade Window - left
-j*h
-*
-name" Testing Area - Behind Tag Barrel
-:
-value1/FranticFactory;Testing Area - Behind Tag Barrel
-^*\
-$
-nameR&D - Next to Diddy's Room
-4
-value+)FranticFactory;R&D - Next to Diddy's Room
-l*j
-+
-name#!Storage Room - Next to Tag Barrel
-;
-value20FranticFactory;Storage Room - Next to Tag Barrel
-z*x
-2
-name*(Production Room - Next to Diddy's Switch
-B
-value97FranticFactory;Production Room - Next to Diddy's Switch
-V*T
- 
-nameAbove Crusher Entrance
-0
-value'%FranticFactory;Above Crusher Entrance
-R*P
-
-nameArcade Room - Corner
-.
-value%#FranticFactory;Arcade Room - Corner
-R*P
-
-nameUnder Arcade Shelves
-.
-value%#FranticFactory;Under Arcade Shelves
-n*l
-,
-name$"Testing Area - Next to Mini Barrel
-<
-value31FranticFactory;Testing Area - Next to Mini Barrel
-v*t
-0
-name(&Testing Area - Base of the Block Tower
-@
-value75FranticFactory;Testing Area - Base of the Block Tower
-D*B
-
-nameBy Foyer Shop
 '
-valueFranticFactory;By Foyer Shop
-P*N
-
-nameFoyer - Under Clock
--
-value$"FranticFactory;Foyer - Under Clock
-N*L
-
-nameFoyer - front left
-,
-value#!FranticFactory;Foyer - front left
-L*J
+nameNear the small Boulder Switch
+5
+value,*CrystalCaves;Near the small Boulder Switch
+`*^
+&
+nameBeneath Ice Castle - on land
+4
+value+)CrystalCaves;Beneath Ice Castle - on land
+f*d
+)
+name!Beneath Ice Castle - underwater
+7
+value.,CrystalCaves;Beneath Ice Castle - underwater
+h*f
+*
+name" Water under Blast pillar - right
+8
+value/-CrystalCaves;Water under Blast pillar - right
+f*d
+)
+name!Water under Blast pillar - left
+7
+value.,CrystalCaves;Water under Blast pillar - left
+f*d
+)
+name!Under Bridge to Shop near Igloo
+7
+value.,CrystalCaves;Under Bridge to Shop near Igloo
+^*\
+%
+nameBottom of the Slope - right
+3
+value*(CrystalCaves;Bottom of the Slope - right
+J*H
 
-nameFoyer - back left
-+
-value" FranticFactory;Foyer - back left
+nameMini Monkey Ledge
+)
+value CrystalCaves;Mini Monkey Ledge
 P*N
-
-nameFoyer - front right
+
+nameAcross from Ice Shop
+,
+value#!CrystalCaves;Across from Ice Shop
+V*T
+!
+nameLeft of Mini Bonus Cave
+/
+value&$CrystalCaves;Left of Mini Bonus Cave
+F*D
+
+nameMini Bonus Cave
+'
+valueCrystalCaves;Mini Bonus Cave
+T*R
+ 
+nameLevel Entrance - right
+.
+value%#CrystalCaves;Level Entrance - right
+R*P
+
+nameLevel Entrance - left
 -
-value$"FranticFactory;Foyer - front right
+value$"CrystalCaves;Level Entrance - left
+b*`
+'
+nameIgloo Area - left of entrance
+5
+value,*CrystalCaves;Igloo Area - left of entrance
+r*p
+/
+name'%Igloo Area - Behind Tag Barrel Island
+=
+value42CrystalCaves;Igloo Area - Behind Tag Barrel Island
+j*h
++
+name#!Igloo Area - Behind Lone Platform
+9
+value0.CrystalCaves;Igloo Area - Behind Lone Platform
+d*b
+(
+name Igloo Area - right of entrance
+6
+value-+CrystalCaves;Igloo Area - right of entrance
+j*h
++
+name#!Water Under Shop Near Cabins Area
+9
+value0.CrystalCaves;Water Under Shop Near Cabins Area
+b*`
+'
+nameWater Under Mini Monkey Ledge
+5
+value,*CrystalCaves;Water Under Mini Monkey Ledge
+r*p
+/
+name'%Water Under Mini-Rocket Bridge - left
+=
+value42CrystalCaves;Water Under Mini-Rocket Bridge - left
+v*t
+1
+name)'Water Under Mini-Rocket Bridge - center
+?
+value64CrystalCaves;Water Under Mini-Rocket Bridge - center
 t*r
-/
-name'%Storage Room - Top of Orangstand Pipe
-?
-value64FranticFactory;Storage Room - Top of Orangstand Pipe
-Z*X
-"
-nameLanky Piano Room - right
-2
-value)'FranticFactory;Lanky Piano Room - right
-X*V
-!
-nameLanky Piano Room - left
-1
-value(&FranticFactory;Lanky Piano Room - left
-R*P
-
-nameCrusher Room - start
-.
-value%#FranticFactory;Crusher Room - start
-£ 
-tinyö 2ó 
-Z*X
-"
-nameFactory Lobby - Low Left
-2
-value)'FranticFactory;Factory Lobby - Low Left
-Z*X
-"
-nameFactory Lobby - Top Left
-2
-value)'FranticFactory;Factory Lobby - Top Left
-^*\
-$
-nameFactory Lobby - Top Center
-4
-value+)FranticFactory;Factory Lobby - Top Center
-\*Z
-#
-nameFactory Lobby - Top Right
-3
-value*(FranticFactory;Factory Lobby - Top Right
-\*Z
-#
-nameFactory Lobby - Low Right
-3
-value*(FranticFactory;Factory Lobby - Low Right
-@*>
-
-nameArcade Room
-%
-valueFranticFactory;Arcade Room
-H*F
-
-nameProduction Room
-)
-value FranticFactory;Production Room
-^*\
-$
-nameR&D across from Piano Game
-4
-value+)FranticFactory;R&D across from Piano Game
-@*>
-
-nameBlock Tower
-%
-valueFranticFactory;Block Tower
-B*@
-
-nameStorage Room
-&
-valueFranticFactory;Storage Room
-R*P
-
-nameNext to Hatch - left
-.
-value%#FranticFactory;Next to Hatch - left
-T*R
-
-nameNext to Hatch - right
-/
-value&$FranticFactory;Next to Hatch - right
-Z*X
-"
-nameBottom of the Hatch Pole
-2
-value)'FranticFactory;Bottom of the Hatch Pole
-l*j
-+
-name#!Production Room - Under Conveyors
-;
-value20FranticFactory;Production Room - Under Conveyors
-j*h
-*
-name" Storage Room - Behind Tag Barrel
-:
-value1/FranticFactory;Storage Room - Behind Tag Barrel
-X*V
-!
-nameUnder Left Storage Shop
-1
-value(&FranticFactory;Under Left Storage Shop
-Z*X
-"
-nameUnder Right Storage Shop
-2
-value)'FranticFactory;Under Right Storage Shop
-P*N
-
-nameNext to Number Game
--
-value$"FranticFactory;Next to Number Game
-Z*X
-"
-nameR&D across from Car Race
-2
-value)'FranticFactory;R&D across from Car Race
-j*h
-*
-name" R&D - Next to Tunnel to Car Race
-:
-value1/FranticFactory;R&D - Next to Tunnel to Car Race
-p*n
--
-name%#Testing Area - Under Tunnel to Shop
-=
-value42FranticFactory;Testing Area - Under Tunnel to Shop
-F*D
-
-nameR&D - Dead End
-(
-valueFranticFactory;R&D - Dead End
-Ö*Ç
-7
-name/-R&D - Blind Corner Next to Tunnel to Car Race
-G
-value><FranticFactory;R&D - Blind Corner Next to Tunnel to Car Race
-n*l
-,
-name$"Testing Area - Shop Room Left Wall
-<
-value31FranticFactory;Testing Area - Shop Room Left Wall
-Ä*~
-5
-name-+Testing Area - Air Vent Under Arcade Window
-E
-value<:FranticFactory;Testing Area - Air Vent Under Arcade Window
-|*z
-3
-name+)Testing Area - Under Arcade Window - left
-C
-value:8FranticFactory;Testing Area - Under Arcade Window - left
-j*h
-*
-name" Testing Area - Behind Tag Barrel
-:
-value1/FranticFactory;Testing Area - Behind Tag Barrel
-^*\
-$
-nameR&D - Next to Diddy's Room
-4
-value+)FranticFactory;R&D - Next to Diddy's Room
-b*`
-&
-nameR&D - Tiny's Race Entry Area
-6
-value-+FranticFactory;R&D - Tiny's Race Entry Area
-l*j
-+
-name#!Storage Room - Next to Tag Barrel
-;
-value20FranticFactory;Storage Room - Next to Tag Barrel
-ç*ä
-;
-name31Production Room - in Alcove Next to Tiny's Barrel
-K
-valueB@FranticFactory;Production Room - in Alcove Next to Tiny's Barrel
-z*x
-2
-name*(Production Room - Next to Diddy's Switch
-B
-value97FranticFactory;Production Room - Next to Diddy's Switch
-V*T
- 
-nameAbove Crusher Entrance
 0
-value'%FranticFactory;Above Crusher Entrance
-R*P
-
-nameArcade Room - Corner
-.
-value%#FranticFactory;Arcade Room - Corner
-R*P
-
-nameUnder Arcade Shelves
-.
-value%#FranticFactory;Under Arcade Shelves
-n*l
-,
-name$"Testing Area - Next to Mini Barrel
-<
-value31FranticFactory;Testing Area - Next to Mini Barrel
-v*t
-0
-name(&Testing Area - Base of the Block Tower
-@
-value75FranticFactory;Testing Area - Base of the Block Tower
-D*B
-
-nameBy Foyer Shop
-'
-valueFranticFactory;By Foyer Shop
-P*N
-
-nameFoyer - Under Clock
--
-value$"FranticFactory;Foyer - Under Clock
-N*L
-
-nameFoyer - front left
-,
-value#!FranticFactory;Foyer - front left
-L*J
-
-nameFoyer - back left
-+
-value" FranticFactory;Foyer - back left
-P*N
-
-nameFoyer - front right
--
-value$"FranticFactory;Foyer - front right
-R*P
-
-nameCrusher Room - start
-.
-value%#FranticFactory;Crusher Room - start
-˝
-donkeyÚ2Ô
-Z*X
-"
-nameFactory Lobby - Low Left
-2
-value)'FranticFactory;Factory Lobby - Low Left
-Z*X
-"
-nameFactory Lobby - Top Left
-2
-value)'FranticFactory;Factory Lobby - Top Left
-^*\
-$
-nameFactory Lobby - Top Center
-4
-value+)FranticFactory;Factory Lobby - Top Center
-\*Z
-#
-nameFactory Lobby - Top Right
-3
-value*(FranticFactory;Factory Lobby - Top Right
-\*Z
-#
-nameFactory Lobby - Low Right
-3
-value*(FranticFactory;Factory Lobby - Low Right
-@*>
-
-nameArcade Room
-%
-valueFranticFactory;Arcade Room
-H*F
-
-nameProduction Room
-)
-value FranticFactory;Production Room
-^*\
-$
-nameR&D across from Piano Game
-4
-value+)FranticFactory;R&D across from Piano Game
-@*>
-
-nameBlock Tower
-%
-valueFranticFactory;Block Tower
-B*@
-
-nameStorage Room
-&
-valueFranticFactory;Storage Room
-R*P
-
-nameNext to Hatch - left
-.
-value%#FranticFactory;Next to Hatch - left
-T*R
-
-nameNext to Hatch - right
-/
-value&$FranticFactory;Next to Hatch - right
-Z*X
-"
-nameBottom of the Hatch Pole
-2
-value)'FranticFactory;Bottom of the Hatch Pole
-l*j
-+
-name#!Production Room - Under Conveyors
-;
-value20FranticFactory;Production Room - Under Conveyors
-j*h
-*
-name" Storage Room - Behind Tag Barrel
-:
-value1/FranticFactory;Storage Room - Behind Tag Barrel
-X*V
-!
-nameUnder Left Storage Shop
-1
-value(&FranticFactory;Under Left Storage Shop
-Z*X
-"
-nameUnder Right Storage Shop
-2
-value)'FranticFactory;Under Right Storage Shop
-P*N
-
-nameNext to Number Game
--
-value$"FranticFactory;Next to Number Game
-Z*X
-"
-nameR&D across from Car Race
-2
-value)'FranticFactory;R&D across from Car Race
-j*h
-*
-name" R&D - Next to Tunnel to Car Race
-:
-value1/FranticFactory;R&D - Next to Tunnel to Car Race
-p*n
--
-name%#Testing Area - Under Tunnel to Shop
-=
-value42FranticFactory;Testing Area - Under Tunnel to Shop
-F*D
-
-nameR&D - Dead End
-(
-valueFranticFactory;R&D - Dead End
-Ö*Ç
-7
-name/-R&D - Blind Corner Next to Tunnel to Car Race
-G
-value><FranticFactory;R&D - Blind Corner Next to Tunnel to Car Race
-n*l
-,
-name$"Testing Area - Shop Room Left Wall
-<
-value31FranticFactory;Testing Area - Shop Room Left Wall
-Ä*~
-5
-name-+Testing Area - Air Vent Under Arcade Window
-E
-value<:FranticFactory;Testing Area - Air Vent Under Arcade Window
-|*z
-3
-name+)Testing Area - Under Arcade Window - left
-C
-value:8FranticFactory;Testing Area - Under Arcade Window - left
-j*h
-*
-name" Testing Area - Behind Tag Barrel
-:
-value1/FranticFactory;Testing Area - Behind Tag Barrel
-^*\
-$
-nameR&D - Next to Diddy's Room
-4
-value+)FranticFactory;R&D - Next to Diddy's Room
-l*j
-+
-name#!Storage Room - Next to Tag Barrel
-;
-value20FranticFactory;Storage Room - Next to Tag Barrel
-z*x
-2
-name*(Production Room - Next to Diddy's Switch
-B
-value97FranticFactory;Production Room - Next to Diddy's Switch
-V*T
- 
-nameAbove Crusher Entrance
-0
-value'%FranticFactory;Above Crusher Entrance
-R*P
-
-nameArcade Room - Corner
-.
-value%#FranticFactory;Arcade Room - Corner
-R*P
-
-nameUnder Arcade Shelves
-.
-value%#FranticFactory;Under Arcade Shelves
-n*l
-,
-name$"Testing Area - Next to Mini Barrel
-<
-value31FranticFactory;Testing Area - Next to Mini Barrel
-v*t
-0
-name(&Testing Area - Base of the Block Tower
-@
-value75FranticFactory;Testing Area - Base of the Block Tower
-D*B
-
-nameBy Foyer Shop
-'
-valueFranticFactory;By Foyer Shop
-P*N
-
-nameFoyer - Under Clock
--
-value$"FranticFactory;Foyer - Under Clock
-N*L
-
-nameFoyer - front left
-,
-value#!FranticFactory;Foyer - front left
-L*J
-
-nameFoyer - back left
-+
-value" FranticFactory;Foyer - back left
-P*N
-
-nameFoyer - front right
--
-value$"FranticFactory;Foyer - front right
-R*P
-
-nameCrusher Room - start
-.
-value%#FranticFactory;Crusher Room - start
-J*H
-
-nameIn the power hut
-*
-value!FranticFactory;In the power hut
-î»
-FungiForestÉ»*ˇ«
-Ú'
-chunkyÁ'2‰'
-[*Y
-$
-nameForest Lobby - On High Box
-1
-value(&FungiForest;Forest Lobby - On High Box
-q*o
-/
-name'%Forest Lobby - Near Gorilla Gone Door
-<
-value31FungiForest;Forest Lobby - Near Gorilla Gone Door
-y*w
-3
-name+)Forest Lobby - Opposite Gorilla Gone Door
-@
-value75FungiForest;Forest Lobby - Opposite Gorilla Gone Door
-a*_
-'
-nameForest Lobby - Near B. Locker
-4
-value+)FungiForest;Forest Lobby - Near B. Locker
-_*]
-&
-nameForest Lobby - Near Entrance
-3
-value*(FungiForest;Forest Lobby - Near Entrance
-Q*O
-
-nameBehind Thornvine Barn
-,
-value#!FungiForest;Behind Thornvine Barn
-Q*O
-
-nameBeanstalk Area Alcove
-,
-value#!FungiForest;Beanstalk Area Alcove
-E*C
-
-nameNear Mills Shop
-&
-valueFungiForest;Near Mills Shop
-Q*O
-
-nameTop of Giant Mushroom
-,
-value#!FungiForest;Top of Giant Mushroom
-I*G
-
-nameOwl Area Clearing
-(
-valueFungiForest;Owl Area Clearing
-a*_
-'
-nameOn top of Mill Crusher Output
-4
-value+)FungiForest;On top of Mill Crusher Output
-U*S
-!
-nameMill front side - right
-.
-value%#FungiForest;Mill front side - right
-S*Q
- 
-nameMill right side - left
--
-value$"FungiForest;Mill right side - left
-U*S
-!
-nameMill right side - right
-.
-value%#FungiForest;Mill right side - right
-K*I
-
-nameMill Roof - Sloped
-)
-value FungiForest;Mill Roof - Sloped
-I*G
-
-nameMill Roof - tower
-(
-valueFungiForest;Mill Roof - tower
-a*_
-'
-nameBoxes outside of Rafters Barn
-4
-value+)FungiForest;Boxes outside of Rafters Barn
-]*[
-%
-nameBehind Night Thorns - right
-2
-value)'FungiForest;Behind Night Thorns - right
-[*Y
-$
-nameBehind Night Thorns - left
-1
-value(&FungiForest;Behind Night Thorns - left
-S*Q
- 
-nameOutside Thornvine Barn
--
-value$"FungiForest;Outside Thornvine Barn
-S*Q
- 
-nameNext to Rabbit's House
--
-value$"FungiForest;Next to Rabbit's House
-Ñ*Å
-8
-name0.Owl Area - Near Rocketbarrel Barrel - far left
-E
-value<:FungiForest;Owl Area - Near Rocketbarrel Barrel - far left
-a*_
-'
-nameBeanstalk Area - Left of Shop
-4
-value+)FungiForest;Beanstalk Area - Left of Shop
-u*s
-1
-name)'Beanstalk Area - Behind Beanstalk right
+name(&Water Under Mini-Rocket Bridge - right
 >
-value53FungiForest;Beanstalk Area - Behind Beanstalk right
-*}
-6
-name.,Mushroom Area - Next to Tag Barrel near Shop
-C
-value:8FungiForest;Mushroom Area - Next to Tag Barrel near Shop
-å*â
-<
-name42Mushroom Area - Next to Rocketbarrel Barrel - left
-I
-value@>FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - left
-é*ã
-=
-name53Mushroom Area - Next to Rocketbarrel Barrel - right
-J
-valueA?FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - right
-_*]
-&
-nameMushroom Area - Next to Shop
-3
-value*(FungiForest;Mushroom Area - Next to Shop
-m*k
--
-name%#Center - Next to Pink Tunnel - left
-:
-value1/FungiForest;Center - Next to Pink Tunnel - left
-o*m
-.
-name&$Center - Next to Pink Tunnel - right
-;
-value20FungiForest;Center - Next to Pink Tunnel - right
-O*M
-
-nameNext to Clock - left
-+
-value" FungiForest;Next to Clock - left
-Q*O
-
-nameNext to Clock - right
-,
-value#!FungiForest;Next to Clock - right
-s*q
-0
-name(&Beanstalk Area - Behind Beanstalk left
-=
-value42FungiForest;Beanstalk Area - Behind Beanstalk left
-i*g
-+
-name#!Beanstalk Area - Behind Beanstalk
-8
-value/-FungiForest;Beanstalk Area - Behind Beanstalk
-*}
-6
-name.,Giant Mushroom - All Kong Gun Switch - right
-C
-value:8FungiForest;Giant Mushroom - All Kong Gun Switch - right
-}*{
-5
-name-+Giant Mushroom - All Kong Gun Switch - left
-B
-value97FungiForest;Giant Mushroom - All Kong Gun Switch - left
-}*{
-5
-name-+Giant Mushroom - halfway along the Dead End
-B
-value97FungiForest;Giant Mushroom - halfway along the Dead End
-e*c
-)
-name!Giant Mushroom - Vine Mesh Wall
-6
-value-+FungiForest;Giant Mushroom - Vine Mesh Wall
-O*M
-
-nameChunky's Face Puzzle
-+
-value" FungiForest;Chunky's Face Puzzle
-_*]
-&
-nameMill - back side - Left Wall
-3
-value*(FungiForest;Mill - back side - Left Wall
-A*?
-
-nameLanky's Attic
-$
-valueFungiForest;Lanky's Attic
-o*m
-.
-name&$Mill - front side - Next to entrance
-;
-value20FungiForest;Mill - front side - Next to entrance
-c*a
-(
-name Mill - front side - In the hay
-5
-value,*FungiForest;Mill - front side - In the hay
-{*y
-4
-name,*Mill - front side - Above the switch crate
-A
-value86FungiForest;Mill - front side - Above the switch crate
-a*_
-'
-nameMill - back side - In the hay
-4
-value+)FungiForest;Mill - back side - In the hay
-Ñ*Å
-8
-name0.Mill - back side - Crates near spider entrance
-E
-value<:FungiForest;Mill - back side - Crates near spider entrance
-u*s
-1
-name)'Giant mushroom - Top towards tag barrel
->
-value53FungiForest;Giant mushroom - Top towards tag barrel
-m*k
--
-name%#Top of Giant Mushroom Exterior Exit
-:
-value1/FungiForest;Top of Giant Mushroom Exterior Exit
-c*a
-(
-name Lanky's colored mushrooms room
-5
-value,*FungiForest;Lanky's colored mushrooms room
-W*U
-"
-nameDK's Barn - Second floor
-/
-value&$FungiForest;DK's Barn - Second floor
-Ã(
-diddy¬(2ø(
-[*Y
-$
-nameForest Lobby - On High Box
-1
-value(&FungiForest;Forest Lobby - On High Box
-q*o
-/
-name'%Forest Lobby - Near Gorilla Gone Door
-<
-value31FungiForest;Forest Lobby - Near Gorilla Gone Door
-y*w
-3
-name+)Forest Lobby - Opposite Gorilla Gone Door
-@
-value75FungiForest;Forest Lobby - Opposite Gorilla Gone Door
-a*_
-'
-nameForest Lobby - Near B. Locker
-4
-value+)FungiForest;Forest Lobby - Near B. Locker
-_*]
-&
-nameForest Lobby - Near Entrance
-3
-value*(FungiForest;Forest Lobby - Near Entrance
-Q*O
-
-nameBehind Thornvine Barn
-,
-value#!FungiForest;Behind Thornvine Barn
-Q*O
-
-nameBeanstalk Area Alcove
-,
-value#!FungiForest;Beanstalk Area Alcove
-E*C
-
-nameNear Mills Shop
-&
-valueFungiForest;Near Mills Shop
-Q*O
-
-nameTop of Giant Mushroom
-,
-value#!FungiForest;Top of Giant Mushroom
-I*G
-
-nameOwl Area Clearing
-(
-valueFungiForest;Owl Area Clearing
-a*_
-'
-nameOn top of Mill Crusher Output
-4
-value+)FungiForest;On top of Mill Crusher Output
-U*S
-!
-nameMill front side - right
-.
-value%#FungiForest;Mill front side - right
-S*Q
- 
-nameMill right side - left
--
-value$"FungiForest;Mill right side - left
-U*S
-!
-nameMill right side - right
-.
-value%#FungiForest;Mill right side - right
-K*I
-
-nameMill Roof - Sloped
-)
-value FungiForest;Mill Roof - Sloped
-I*G
-
-nameMill Roof - tower
-(
-valueFungiForest;Mill Roof - tower
-a*_
-'
-nameBoxes outside of Rafters Barn
-4
-value+)FungiForest;Boxes outside of Rafters Barn
-]*[
-%
-nameBehind Night Thorns - right
-2
-value)'FungiForest;Behind Night Thorns - right
-[*Y
-$
-nameBehind Night Thorns - left
-1
-value(&FungiForest;Behind Night Thorns - left
-S*Q
- 
-nameOutside Thornvine Barn
--
-value$"FungiForest;Outside Thornvine Barn
-S*Q
- 
-nameNext to Rabbit's House
--
-value$"FungiForest;Next to Rabbit's House
-Ñ*Å
-8
-name0.Owl Area - Near Rocketbarrel Barrel - far left
-E
-value<:FungiForest;Owl Area - Near Rocketbarrel Barrel - far left
-a*_
-'
-nameBeanstalk Area - Left of Shop
-4
-value+)FungiForest;Beanstalk Area - Left of Shop
-u*s
-1
-name)'Beanstalk Area - Behind Beanstalk right
->
-value53FungiForest;Beanstalk Area - Behind Beanstalk right
-*}
-6
-name.,Mushroom Area - Next to Tag Barrel near Shop
-C
-value:8FungiForest;Mushroom Area - Next to Tag Barrel near Shop
-å*â
-<
-name42Mushroom Area - Next to Rocketbarrel Barrel - left
-I
-value@>FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - left
-é*ã
-=
-name53Mushroom Area - Next to Rocketbarrel Barrel - right
-J
-valueA?FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - right
-_*]
-&
-nameMushroom Area - Next to Shop
-3
-value*(FungiForest;Mushroom Area - Next to Shop
-S*Q
- 
-nameBehind Clocktower Tree
--
-value$"FungiForest;Behind Clocktower Tree
-m*k
--
-name%#Center - Next to Pink Tunnel - left
-:
-value1/FungiForest;Center - Next to Pink Tunnel - left
-o*m
-.
-name&$Center - Next to Pink Tunnel - right
-;
-value20FungiForest;Center - Next to Pink Tunnel - right
-O*M
-
-nameNext to Clock - left
-+
-value" FungiForest;Next to Clock - left
-Q*O
-
-nameNext to Clock - right
-,
-value#!FungiForest;Next to Clock - right
-s*q
-0
-name(&Beanstalk Area - Behind Beanstalk left
-=
-value42FungiForest;Beanstalk Area - Behind Beanstalk left
-i*g
-+
-name#!Beanstalk Area - Behind Beanstalk
-8
-value/-FungiForest;Beanstalk Area - Behind Beanstalk
-*}
-6
-name.,Giant Mushroom - All Kong Gun Switch - right
-C
-value:8FungiForest;Giant Mushroom - All Kong Gun Switch - right
-}*{
-5
-name-+Giant Mushroom - All Kong Gun Switch - left
-B
-value97FungiForest;Giant Mushroom - All Kong Gun Switch - left
-}*{
-5
-name-+Giant Mushroom - halfway along the Dead End
-B
-value97FungiForest;Giant Mushroom - halfway along the Dead End
-e*c
-)
-name!Giant Mushroom - Vine Mesh Wall
-6
-value-+FungiForest;Giant Mushroom - Vine Mesh Wall
-Y*W
-#
-nameWinch Room - on the Winch
-0
-value'%FungiForest;Winch Room - on the Winch
-A*?
-
-nameLanky's Attic
-$
-valueFungiForest;Lanky's Attic
-o*m
-.
-name&$Mill - front side - Next to entrance
-;
-value20FungiForest;Mill - front side - Next to entrance
-c*a
-(
-name Mill - front side - In the hay
-5
-value,*FungiForest;Mill - front side - In the hay
-{*y
-4
-name,*Mill - front side - Above the switch crate
-A
-value86FungiForest;Mill - front side - Above the switch crate
-a*_
-'
-nameMill - back side - In the hay
-4
-value+)FungiForest;Mill - back side - In the hay
-Ñ*Å
-8
-name0.Mill - back side - Crates near spider entrance
-E
-value<:FungiForest;Mill - back side - Crates near spider entrance
-u*s
-1
-name)'Giant mushroom - Top towards tag barrel
->
-value53FungiForest;Giant mushroom - Top towards tag barrel
-m*k
--
-name%#Top of Giant Mushroom Exterior Exit
-:
-value1/FungiForest;Top of Giant Mushroom Exterior Exit
-[*Y
-$
-nameNight door in the owl tree
-1
-value(&FungiForest;Night door in the owl tree
-c*a
-(
-name Lanky's colored mushrooms room
-5
-value,*FungiForest;Lanky's colored mushrooms room
-W*U
-"
-nameDK's Barn - Second floor
-/
-value&$FungiForest;DK's Barn - Second floor
-Ò'
-lankyÁ'2‰'
-[*Y
-$
-nameForest Lobby - On High Box
-1
-value(&FungiForest;Forest Lobby - On High Box
-q*o
-/
-name'%Forest Lobby - Near Gorilla Gone Door
-<
-value31FungiForest;Forest Lobby - Near Gorilla Gone Door
-y*w
-3
-name+)Forest Lobby - Opposite Gorilla Gone Door
-@
-value75FungiForest;Forest Lobby - Opposite Gorilla Gone Door
-a*_
-'
-nameForest Lobby - Near B. Locker
-4
-value+)FungiForest;Forest Lobby - Near B. Locker
-_*]
-&
-nameForest Lobby - Near Entrance
-3
-value*(FungiForest;Forest Lobby - Near Entrance
-Q*O
-
-nameBehind Thornvine Barn
-,
-value#!FungiForest;Behind Thornvine Barn
-Q*O
-
-nameBeanstalk Area Alcove
-,
-value#!FungiForest;Beanstalk Area Alcove
-E*C
-
-nameNear Mills Shop
-&
-valueFungiForest;Near Mills Shop
-Q*O
-
-nameTop of Giant Mushroom
-,
-value#!FungiForest;Top of Giant Mushroom
-I*G
-
-nameOwl Area Clearing
-(
-valueFungiForest;Owl Area Clearing
-a*_
-'
-nameOn top of Mill Crusher Output
-4
-value+)FungiForest;On top of Mill Crusher Output
-U*S
-!
-nameMill front side - right
-.
-value%#FungiForest;Mill front side - right
-S*Q
- 
-nameMill right side - left
--
-value$"FungiForest;Mill right side - left
-U*S
-!
-nameMill right side - right
-.
-value%#FungiForest;Mill right side - right
-K*I
-
-nameMill Roof - Sloped
-)
-value FungiForest;Mill Roof - Sloped
-I*G
-
-nameMill Roof - tower
-(
-valueFungiForest;Mill Roof - tower
-a*_
-'
-nameBoxes outside of Rafters Barn
-4
-value+)FungiForest;Boxes outside of Rafters Barn
-]*[
-%
-nameBehind Night Thorns - right
-2
-value)'FungiForest;Behind Night Thorns - right
-[*Y
-$
-nameBehind Night Thorns - left
-1
-value(&FungiForest;Behind Night Thorns - left
-S*Q
- 
-nameOutside Thornvine Barn
--
-value$"FungiForest;Outside Thornvine Barn
-S*Q
- 
-nameNext to Rabbit's House
--
-value$"FungiForest;Next to Rabbit's House
-Ñ*Å
-8
-name0.Owl Area - Near Rocketbarrel Barrel - far left
-E
-value<:FungiForest;Owl Area - Near Rocketbarrel Barrel - far left
-a*_
-'
-nameBeanstalk Area - Left of Shop
-4
-value+)FungiForest;Beanstalk Area - Left of Shop
-u*s
-1
-name)'Beanstalk Area - Behind Beanstalk right
->
-value53FungiForest;Beanstalk Area - Behind Beanstalk right
-*}
-6
-name.,Mushroom Area - Next to Tag Barrel near Shop
-C
-value:8FungiForest;Mushroom Area - Next to Tag Barrel near Shop
-å*â
-<
-name42Mushroom Area - Next to Rocketbarrel Barrel - left
-I
-value@>FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - left
-é*ã
-=
-name53Mushroom Area - Next to Rocketbarrel Barrel - right
-J
-valueA?FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - right
-_*]
-&
-nameMushroom Area - Next to Shop
-3
-value*(FungiForest;Mushroom Area - Next to Shop
-S*Q
- 
-nameBehind Clocktower Tree
--
-value$"FungiForest;Behind Clocktower Tree
-m*k
--
-name%#Center - Next to Pink Tunnel - left
-:
-value1/FungiForest;Center - Next to Pink Tunnel - left
-o*m
-.
-name&$Center - Next to Pink Tunnel - right
-;
-value20FungiForest;Center - Next to Pink Tunnel - right
-O*M
-
-nameNext to Clock - left
-+
-value" FungiForest;Next to Clock - left
-Q*O
-
-nameNext to Clock - right
-,
-value#!FungiForest;Next to Clock - right
-s*q
-0
-name(&Beanstalk Area - Behind Beanstalk left
-=
-value42FungiForest;Beanstalk Area - Behind Beanstalk left
-i*g
-+
-name#!Beanstalk Area - Behind Beanstalk
-8
-value/-FungiForest;Beanstalk Area - Behind Beanstalk
-*}
-6
-name.,Giant Mushroom - All Kong Gun Switch - right
-C
-value:8FungiForest;Giant Mushroom - All Kong Gun Switch - right
-}*{
-5
-name-+Giant Mushroom - All Kong Gun Switch - left
-B
-value97FungiForest;Giant Mushroom - All Kong Gun Switch - left
-}*{
-5
-name-+Giant Mushroom - halfway along the Dead End
-B
-value97FungiForest;Giant Mushroom - halfway along the Dead End
-e*c
-)
-name!Giant Mushroom - Vine Mesh Wall
-6
-value-+FungiForest;Giant Mushroom - Vine Mesh Wall
-[*Y
-$
-nameLanky's Zinger Bounce Room
-1
-value(&FungiForest;Lanky's Zinger Bounce Room
-A*?
-
-nameLanky's Attic
-$
-valueFungiForest;Lanky's Attic
-o*m
-.
-name&$Mill - front side - Next to entrance
-;
-value20FungiForest;Mill - front side - Next to entrance
-c*a
-(
-name Mill - front side - In the hay
-5
-value,*FungiForest;Mill - front side - In the hay
-{*y
-4
-name,*Mill - front side - Above the switch crate
-A
-value86FungiForest;Mill - front side - Above the switch crate
-a*_
-'
-nameMill - back side - In the hay
-4
-value+)FungiForest;Mill - back side - In the hay
-Ñ*Å
-8
-name0.Mill - back side - Crates near spider entrance
-E
-value<:FungiForest;Mill - back side - Crates near spider entrance
-u*s
-1
-name)'Giant mushroom - Top towards tag barrel
->
-value53FungiForest;Giant mushroom - Top towards tag barrel
-m*k
--
-name%#Top of Giant Mushroom Exterior Exit
-:
-value1/FungiForest;Top of Giant Mushroom Exterior Exit
-c*a
-(
-name Lanky's colored mushrooms room
-5
-value,*FungiForest;Lanky's colored mushrooms room
-W*U
-"
-nameDK's Barn - Second floor
-/
-value&$FungiForest;DK's Barn - Second floor
-ü'
-tinyñ'2ì'
-[*Y
-$
-nameForest Lobby - On High Box
-1
-value(&FungiForest;Forest Lobby - On High Box
-q*o
-/
-name'%Forest Lobby - Near Gorilla Gone Door
-<
-value31FungiForest;Forest Lobby - Near Gorilla Gone Door
-y*w
-3
-name+)Forest Lobby - Opposite Gorilla Gone Door
-@
-value75FungiForest;Forest Lobby - Opposite Gorilla Gone Door
-a*_
-'
-nameForest Lobby - Near B. Locker
-4
-value+)FungiForest;Forest Lobby - Near B. Locker
-_*]
-&
-nameForest Lobby - Near Entrance
-3
-value*(FungiForest;Forest Lobby - Near Entrance
-Q*O
-
-nameBehind Thornvine Barn
-,
-value#!FungiForest;Behind Thornvine Barn
-Q*O
-
-nameBeanstalk Area Alcove
-,
-value#!FungiForest;Beanstalk Area Alcove
-E*C
-
-nameNear Mills Shop
-&
-valueFungiForest;Near Mills Shop
-Q*O
-
-nameTop of Giant Mushroom
-,
-value#!FungiForest;Top of Giant Mushroom
-I*G
-
-nameOwl Area Clearing
-(
-valueFungiForest;Owl Area Clearing
-a*_
-'
-nameOn top of Mill Crusher Output
-4
-value+)FungiForest;On top of Mill Crusher Output
-U*S
-!
-nameMill front side - right
-.
-value%#FungiForest;Mill front side - right
-S*Q
- 
-nameMill right side - left
--
-value$"FungiForest;Mill right side - left
-U*S
-!
-nameMill right side - right
-.
-value%#FungiForest;Mill right side - right
-K*I
-
-nameMill Roof - Sloped
-)
-value FungiForest;Mill Roof - Sloped
-I*G
-
-nameMill Roof - tower
-(
-valueFungiForest;Mill Roof - tower
-a*_
-'
-nameBoxes outside of Rafters Barn
-4
-value+)FungiForest;Boxes outside of Rafters Barn
-]*[
-%
-nameBehind Night Thorns - right
-2
-value)'FungiForest;Behind Night Thorns - right
-[*Y
-$
-nameBehind Night Thorns - left
-1
-value(&FungiForest;Behind Night Thorns - left
-S*Q
- 
-nameOutside Thornvine Barn
--
-value$"FungiForest;Outside Thornvine Barn
-S*Q
- 
-nameNext to Rabbit's House
--
-value$"FungiForest;Next to Rabbit's House
-Ñ*Å
-8
-name0.Owl Area - Near Rocketbarrel Barrel - far left
-E
-value<:FungiForest;Owl Area - Near Rocketbarrel Barrel - far left
-a*_
-'
-nameBeanstalk Area - Left of Shop
-4
-value+)FungiForest;Beanstalk Area - Left of Shop
-u*s
-1
-name)'Beanstalk Area - Behind Beanstalk right
->
-value53FungiForest;Beanstalk Area - Behind Beanstalk right
-*}
-6
-name.,Mushroom Area - Next to Tag Barrel near Shop
-C
-value:8FungiForest;Mushroom Area - Next to Tag Barrel near Shop
-å*â
-<
-name42Mushroom Area - Next to Rocketbarrel Barrel - left
-I
-value@>FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - left
-é*ã
-=
-name53Mushroom Area - Next to Rocketbarrel Barrel - right
-J
-valueA?FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - right
-_*]
-&
-nameMushroom Area - Next to Shop
-3
-value*(FungiForest;Mushroom Area - Next to Shop
-m*k
--
-name%#Center - Next to Pink Tunnel - left
-:
-value1/FungiForest;Center - Next to Pink Tunnel - left
-o*m
-.
-name&$Center - Next to Pink Tunnel - right
-;
-value20FungiForest;Center - Next to Pink Tunnel - right
-O*M
-
-nameNext to Clock - left
-+
-value" FungiForest;Next to Clock - left
-Q*O
-
-nameNext to Clock - right
-,
-value#!FungiForest;Next to Clock - right
-s*q
-0
-name(&Beanstalk Area - Behind Beanstalk left
-=
-value42FungiForest;Beanstalk Area - Behind Beanstalk left
-i*g
-+
-name#!Beanstalk Area - Behind Beanstalk
-8
-value/-FungiForest;Beanstalk Area - Behind Beanstalk
-*}
-6
-name.,Giant Mushroom - All Kong Gun Switch - right
-C
-value:8FungiForest;Giant Mushroom - All Kong Gun Switch - right
-}*{
-5
-name-+Giant Mushroom - All Kong Gun Switch - left
-B
-value97FungiForest;Giant Mushroom - All Kong Gun Switch - left
-}*{
-5
-name-+Giant Mushroom - halfway along the Dead End
-B
-value97FungiForest;Giant Mushroom - halfway along the Dead End
-e*c
-)
-name!Giant Mushroom - Vine Mesh Wall
-6
-value-+FungiForest;Giant Mushroom - Vine Mesh Wall
-_*]
-&
-nameMill - back side - Left Wall
-3
-value*(FungiForest;Mill - back side - Left Wall
-A*?
-
-nameLanky's Attic
-$
-valueFungiForest;Lanky's Attic
-o*m
-.
-name&$Mill - front side - Next to entrance
-;
-value20FungiForest;Mill - front side - Next to entrance
-c*a
-(
-name Mill - front side - In the hay
-5
-value,*FungiForest;Mill - front side - In the hay
-{*y
-4
-name,*Mill - front side - Above the switch crate
-A
-value86FungiForest;Mill - front side - Above the switch crate
-a*_
-'
-nameMill - back side - In the hay
-4
-value+)FungiForest;Mill - back side - In the hay
-Ñ*Å
-8
-name0.Mill - back side - Crates near spider entrance
-E
-value<:FungiForest;Mill - back side - Crates near spider entrance
-u*s
-1
-name)'Giant mushroom - Top towards tag barrel
->
-value53FungiForest;Giant mushroom - Top towards tag barrel
-m*k
--
-name%#Top of Giant Mushroom Exterior Exit
-:
-value1/FungiForest;Top of Giant Mushroom Exterior Exit
-c*a
-(
-name Lanky's colored mushrooms room
-5
-value,*FungiForest;Lanky's colored mushrooms room
-W*U
-"
-nameDK's Barn - Second floor
-/
-value&$FungiForest;DK's Barn - Second floor
-¢(
-donkeyó(2î(
-[*Y
-$
-nameForest Lobby - On High Box
-1
-value(&FungiForest;Forest Lobby - On High Box
-q*o
-/
-name'%Forest Lobby - Near Gorilla Gone Door
-<
-value31FungiForest;Forest Lobby - Near Gorilla Gone Door
-y*w
-3
-name+)Forest Lobby - Opposite Gorilla Gone Door
-@
-value75FungiForest;Forest Lobby - Opposite Gorilla Gone Door
-a*_
-'
-nameForest Lobby - Near B. Locker
-4
-value+)FungiForest;Forest Lobby - Near B. Locker
-_*]
-&
-nameForest Lobby - Near Entrance
-3
-value*(FungiForest;Forest Lobby - Near Entrance
-Q*O
-
-nameBehind Thornvine Barn
-,
-value#!FungiForest;Behind Thornvine Barn
-Q*O
-
-nameBeanstalk Area Alcove
-,
-value#!FungiForest;Beanstalk Area Alcove
-E*C
-
-nameNear Mills Shop
-&
-valueFungiForest;Near Mills Shop
-Q*O
-
-nameTop of Giant Mushroom
-,
-value#!FungiForest;Top of Giant Mushroom
-I*G
-
-nameOwl Area Clearing
-(
-valueFungiForest;Owl Area Clearing
-a*_
-'
-nameOn top of Mill Crusher Output
-4
-value+)FungiForest;On top of Mill Crusher Output
-U*S
-!
-nameMill front side - right
-.
-value%#FungiForest;Mill front side - right
-S*Q
- 
-nameMill right side - left
--
-value$"FungiForest;Mill right side - left
-U*S
-!
-nameMill right side - right
-.
-value%#FungiForest;Mill right side - right
-K*I
-
-nameMill Roof - Sloped
-)
-value FungiForest;Mill Roof - Sloped
-I*G
-
-nameMill Roof - tower
-(
-valueFungiForest;Mill Roof - tower
-a*_
-'
-nameBoxes outside of Rafters Barn
-4
-value+)FungiForest;Boxes outside of Rafters Barn
-]*[
-%
-nameBehind Night Thorns - right
-2
-value)'FungiForest;Behind Night Thorns - right
-[*Y
-$
-nameBehind Night Thorns - left
-1
-value(&FungiForest;Behind Night Thorns - left
-S*Q
- 
-nameOutside Thornvine Barn
--
-value$"FungiForest;Outside Thornvine Barn
-S*Q
- 
-nameNext to Rabbit's House
--
-value$"FungiForest;Next to Rabbit's House
-Ñ*Å
-8
-name0.Owl Area - Near Rocketbarrel Barrel - far left
-E
-value<:FungiForest;Owl Area - Near Rocketbarrel Barrel - far left
-a*_
-'
-nameBeanstalk Area - Left of Shop
-4
-value+)FungiForest;Beanstalk Area - Left of Shop
-u*s
-1
-name)'Beanstalk Area - Behind Beanstalk right
->
-value53FungiForest;Beanstalk Area - Behind Beanstalk right
-*}
-6
-name.,Mushroom Area - Next to Tag Barrel near Shop
-C
-value:8FungiForest;Mushroom Area - Next to Tag Barrel near Shop
-å*â
-<
-name42Mushroom Area - Next to Rocketbarrel Barrel - left
-I
-value@>FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - left
-é*ã
-=
-name53Mushroom Area - Next to Rocketbarrel Barrel - right
-J
-valueA?FungiForest;Mushroom Area - Next to Rocketbarrel Barrel - right
-_*]
-&
-nameMushroom Area - Next to Shop
-3
-value*(FungiForest;Mushroom Area - Next to Shop
-m*k
--
-name%#Center - Next to Pink Tunnel - left
-:
-value1/FungiForest;Center - Next to Pink Tunnel - left
-o*m
-.
-name&$Center - Next to Pink Tunnel - right
-;
-value20FungiForest;Center - Next to Pink Tunnel - right
-O*M
-
-nameNext to Clock - left
-+
-value" FungiForest;Next to Clock - left
-Q*O
-
-nameNext to Clock - right
-,
-value#!FungiForest;Next to Clock - right
-s*q
-0
-name(&Beanstalk Area - Behind Beanstalk left
-=
-value42FungiForest;Beanstalk Area - Behind Beanstalk left
-i*g
-+
-name#!Beanstalk Area - Behind Beanstalk
-8
-value/-FungiForest;Beanstalk Area - Behind Beanstalk
-*}
-6
-name.,Giant Mushroom - All Kong Gun Switch - right
-C
-value:8FungiForest;Giant Mushroom - All Kong Gun Switch - right
-}*{
-5
-name-+Giant Mushroom - All Kong Gun Switch - left
-B
-value97FungiForest;Giant Mushroom - All Kong Gun Switch - left
-}*{
-5
-name-+Giant Mushroom - halfway along the Dead End
-B
-value97FungiForest;Giant Mushroom - halfway along the Dead End
-e*c
-)
-name!Giant Mushroom - Vine Mesh Wall
-6
-value-+FungiForest;Giant Mushroom - Vine Mesh Wall
-e*c
-)
-name!Mill - front side - Levers Area
-6
-value-+FungiForest;Mill - front side - Levers Area
-A*?
-
-nameLanky's Attic
-$
-valueFungiForest;Lanky's Attic
-y*w
-3
-name+)DK's Barn - Between 2 Barrels near Switch
-@
-value75FungiForest;DK's Barn - Between 2 Barrels near Switch
-o*m
-.
-name&$Mill - front side - Next to entrance
-;
-value20FungiForest;Mill - front side - Next to entrance
-c*a
-(
-name Mill - front side - In the hay
-5
-value,*FungiForest;Mill - front side - In the hay
-{*y
-4
-name,*Mill - front side - Above the switch crate
-A
-value86FungiForest;Mill - front side - Above the switch crate
-a*_
-'
-nameMill - back side - In the hay
-4
-value+)FungiForest;Mill - back side - In the hay
-Ñ*Å
-8
-name0.Mill - back side - Crates near spider entrance
-E
-value<:FungiForest;Mill - back side - Crates near spider entrance
-u*s
-1
-name)'Giant mushroom - Top towards tag barrel
->
-value53FungiForest;Giant mushroom - Top towards tag barrel
-m*k
--
-name%#Top of Giant Mushroom Exterior Exit
-:
-value1/FungiForest;Top of Giant Mushroom Exterior Exit
-c*a
-(
-name Lanky's colored mushrooms room
-5
-value,*FungiForest;Lanky's colored mushrooms room
-W*U
-"
-nameDK's Barn - Second floor
-/
-value&$FungiForest;DK's Barn - Second floor
-É›
-
-AngryAztecÛ‹*Ô‹
-¡,
-chunky∂,2≥,
-X*V
-#
-nameAztec Lobby - Pillar Wall
-/
-value&$AngryAztec;Aztec Lobby - Pillar Wall
-X*V
-#
-nameAztec Lobby - Lower Right
-/
-value&$AngryAztec;Aztec Lobby - Lower Right
-^*\
-&
-nameAztec Lobby - Left of Portal
-2
-value)'AngryAztec;Aztec Lobby - Left of Portal
-`*^
-'
-nameAztec Lobby - Right of Portal
-3
-value*(AngryAztec;Aztec Lobby - Right of Portal
-T*R
-!
-nameAztec Lobby - Back Room
--
-value$"AngryAztec;Aztec Lobby - Back Room
-b*`
-(
-name Right of Quicksand Tunnel Shop
-4
-value+)AngryAztec;Right of Quicksand Tunnel Shop
-L*J
-
-nameLeft of Tunnel Shop
-)
-value AngryAztec;Left of Tunnel Shop
-D*B
-
-nameNear Oasis Shop
-%
-valueAngryAztec;Near Oasis Shop
-R*P
- 
-nameNear Vulture Cage Shop
-,
-value#!AngryAztec;Near Vulture Cage Shop
-:*8
-
-name
-Behind 5DT
- 
-valueAngryAztec;Behind 5DT
-J*H
-
-nameOasis Shop - right
-(
-valueAngryAztec;Oasis Shop - right
-V*T
-"
-nameGong Tower Stairs - left
-.
-value%#AngryAztec;Gong Tower Stairs - left
-n*l
-.
-name&$Next to Tag Barrel near Vulture Cage
-:
-value1/AngryAztec;Next to Tag Barrel near Vulture Cage
-R*P
- 
-nameUnder the Vulture Cage
-,
-value#!AngryAztec;Under the Vulture Cage
-V*T
-"
-name5 Door Temple's 6th Door
-.
-value%#AngryAztec;5 Door Temple's 6th Door
-N*L
-
-nameRight of Tunnel Shop
-*
-value!AngryAztec;Right of Tunnel Shop
-V*T
-"
-nameNear Hunky Barrel - left
-.
-value%#AngryAztec;Near Hunky Barrel - left
-X*V
-#
-nameNear Hunky Barrel - right
-/
-value&$AngryAztec;Near Hunky Barrel - right
-R*P
- 
-nameNear Snake Road - left
-,
-value#!AngryAztec;Near Snake Road - left
-T*R
-!
-nameNear Snake Road - right
--
-value$"AngryAztec;Near Snake Road - right
+value53CrystalCaves;Water Under Mini-Rocket Bridge - right
 d*b
-)
-name!5 Door Temple Staircase - front
-5
-value,*AngryAztec;5 Door Temple Staircase - front
-b*`
 (
-name 5 Door Temple Staircase - back
-4
-value+)AngryAztec;5 Door Temple Staircase - back
-R*P
- 
-nameAcross from Vases Room
+name Cabin Area - Near Shop - right
+6
+value-+CrystalCaves;Cabin Area - Near Shop - right
+l*j
 ,
-value#!AngryAztec;Across from Vases Room
-b*`
-(
-name First Tunnel - next to DK Door
-4
-value+)AngryAztec;First Tunnel - next to DK Door
-X*V
-#
-nameFirst Tunnel - Near Oasis
-/
-value&$AngryAztec;First Tunnel - Near Oasis
+name$"Cabin Area - Near Shop - far right
+:
+value1/CrystalCaves;Cabin Area - Near Shop - far right
+L*J
+
+nameOutside Tiny Cabin
+*
+value!CrystalCaves;Outside Tiny Cabin
+R*P
+
+nameNear Cabin Tag Barrel
+-
+value$"CrystalCaves;Near Cabin Tag Barrel
 \*Z
-%
-nameInside Quicksand Bonus Cave
+$
+nameBottom of the Slope - left
+2
+value)'CrystalCaves;Bottom of the Slope - left
+v*t
 1
-value(&AngryAztec;Inside Quicksand Bonus Cave
-`*^
-'
-nameLeft of Quicksand Tunnel Shop
-3
-value*(AngryAztec;Left of Quicksand Tunnel Shop
+name)'Wall between Donkey cabin and waterfall
+?
+value64CrystalCaves;Wall between Donkey cabin and waterfall
+h*f
+*
+name" Donkey cabin - Right of entrance
+8
+value/-CrystalCaves;Donkey cabin - Right of entrance
+X*V
+"
+nameDonkey cabin - Back wall
+0
+value'%CrystalCaves;Donkey cabin - Back wall
+r*p
+/
+name'%Diddy upper cabin - Near right corner
+=
+value42CrystalCaves;Diddy upper cabin - Near right corner
+p*n
+.
+name&$Diddy upper cabin - Far right corner
+<
+value31CrystalCaves;Diddy upper cabin - Far right corner
+l*j
+,
+name$"Diddy upper cabin - Back bookshelf
+:
+value1/CrystalCaves;Diddy upper cabin - Back bookshelf
+X*V
+"
+nameTiny cabin - Near corner
+0
+value'%CrystalCaves;Tiny cabin - Near corner
+V*T
+!
+nameTiny cabin - Far corner
+/
+value&$CrystalCaves;Tiny cabin - Far corner
+\*Z
+$
+nameChunky cabin - Near corner
+2
+value)'CrystalCaves;Chunky cabin - Near corner
+Z*X
+#
+nameChunky cabin - Back shelf
+1
+value(&CrystalCaves;Chunky cabin - Back shelf
 f*d
-*
-name" Next to Tiny Temple - front left
-6
-value-+AngryAztec;Next to Tiny Temple - front left
-d*b
 )
-name!Next to Tiny Temple - back left
-5
-value,*AngryAztec;Next to Tiny Temple - back left
-h*f
-+
-name#!Oasis - Next to Tunnel - far left
+name!Donkey igloo - Under the swords
 7
-value.,AngryAztec;Oasis - Next to Tunnel - far left
-`*^
-'
-nameOasis - Next to Tunnel - left
-3
-value*(AngryAztec;Oasis - Next to Tunnel - left
+value.,CrystalCaves;Donkey igloo - Under the swords
+T*R
+ 
+nameTiny igloo - Back wall
+.
+value%#CrystalCaves;Tiny igloo - Back wall
 \*Z
-%
-nameFar Back Triple Stairs Wall
-1
-value(&AngryAztec;Far Back Triple Stairs Wall
-\*Z
-%
-nameNext to Llama Temple - left
-1
-value(&AngryAztec;Next to Llama Temple - left
+$
+nameNear ice castle tag barrel
+2
+value)'CrystalCaves;Near ice castle tag barrel
 b*`
-(
-name Tiny Temple - Main Room - left
-4
-value+)AngryAztec;Tiny Temple - Main Room - left
-b*`
-(
-name Tiny Temple - Main Room - back
-4
-value+)AngryAztec;Tiny Temple - Main Room - back
-z*x
-4
-name,*Tiny Temple - Across from KONG Room - left
-@
-value75AngryAztec;Tiny Temple - Across from KONG Room - left
-|*z
+'
+nameBehind giant boulder ice wall
 5
-name-+Tiny Temple - Across from KONG Room - right
-A
-value86AngryAztec;Tiny Temple - Across from KONG Room - right
-á*Ñ
-:
-name20Tiny Temple - Next to Opening to Underwater Room
-F
-value=;AngryAztec;Tiny Temple - Next to Opening to Underwater Room
-è*å
->
-name64Tiny Temple - Across from Opening to Underwater Room
-J
-valueA?AngryAztec;Tiny Temple - Across from Opening to Underwater Room
-Z*X
-$
-nameLlama Temple Stairs - left
-0
-value'%AngryAztec;Llama Temple Stairs - left
-\*Z
-%
-nameLlama Temple Stairs - right
-1
-value(&AngryAztec;Llama Temple Stairs - right
-v*t
-2
-name*(Llama Temple - Entrance Staircase - left
->
-value53AngryAztec;Llama Temple - Entrance Staircase - left
-x*v
-3
-name+)Llama Temple - Entrance Staircase - right
-?
-value64AngryAztec;Llama Temple - Entrance Staircase - right
-v*t
-2
-name*(Llama Temple - Across from the Spit Gate
->
-value53AngryAztec;Llama Temple - Across from the Spit Gate
-X*V
-#
-nameChunky 5DT - Intersection
-/
-value&$AngryAztec;Chunky 5DT - Intersection
-R*P
- 
-nameChunky 5DT - Left side
-,
-value#!AngryAztec;Chunky 5DT - Left side
-r*p
-0
-name(&Llama Temple - Down the stairs - right
-<
-value31AngryAztec;Llama Temple - Down the stairs - right
-p*n
-/
-name'%Llama Temple - Down the stairs - left
-;
-value20AngryAztec;Llama Temple - Down the stairs - left
-p*n
-/
-name'%Llama Temple - Near top stairs - left
-;
-value20AngryAztec;Llama Temple - Near top stairs - left
-r*p
-0
-name(&Llama Temple - Near top stairs - right
-<
-value31AngryAztec;Llama Temple - Near top stairs - right
-z*x
-4
-name,*Llama Temple - Center torch below entrance
-@
-value75AngryAztec;Llama Temple - Center torch below entrance
-j*h
-,
-name$"Llama Temple - Next to mini tunnel
-8
-value/-AngryAztec;Llama Temple - Next to mini tunnel
-Ä*~
-7
-name/-Tiny Temple - Little alcove above mini barrel
-C
-value:8AngryAztec;Tiny Temple - Little alcove above mini barrel
-j*h
-,
-name$"Tiny Temple - Next to triangle pad
-8
-value/-AngryAztec;Tiny Temple - Next to triangle pad
-n*l
-.
-name&$Tiny Temple - Vulture room back wall
-:
-value1/AngryAztec;Tiny Temple - Vulture room back wall
-j*h
-,
-name$"Tiny Temple - Tiny room right wall
-8
-value/-AngryAztec;Tiny Temple - Tiny room right wall
-P*N
-
-nameBehind the llama cage
-+
-value" AngryAztec;Behind the llama cage
-Ó.
-diddy‰.2·.
-X*V
-#
-nameAztec Lobby - Pillar Wall
-/
-value&$AngryAztec;Aztec Lobby - Pillar Wall
-X*V
-#
-nameAztec Lobby - Lower Right
-/
-value&$AngryAztec;Aztec Lobby - Lower Right
-^*\
-&
-nameAztec Lobby - Left of Portal
-2
-value)'AngryAztec;Aztec Lobby - Left of Portal
+value,*CrystalCaves;Behind giant boulder ice wall
 `*^
-'
-nameAztec Lobby - Right of Portal
-3
-value*(AngryAztec;Aztec Lobby - Right of Portal
-T*R
-!
-nameAztec Lobby - Back Room
--
-value$"AngryAztec;Aztec Lobby - Back Room
-b*`
-(
-name Right of Quicksand Tunnel Shop
+&
+nameBehind gorilla gone ice wall
 4
-value+)AngryAztec;Right of Quicksand Tunnel Shop
-L*J
-
-nameLeft of Tunnel Shop
-)
-value AngryAztec;Left of Tunnel Shop
-D*B
-
-nameNear Oasis Shop
-%
-valueAngryAztec;Near Oasis Shop
-R*P
- 
-nameNear Vulture Cage Shop
-,
-value#!AngryAztec;Near Vulture Cage Shop
-:*8
-
-name
-Behind 5DT
- 
-valueAngryAztec;Behind 5DT
-J*H
-
-nameOasis Shop - right
-(
-valueAngryAztec;Oasis Shop - right
-V*T
-"
-nameGong Tower Stairs - left
-.
-value%#AngryAztec;Gong Tower Stairs - left
-n*l
-.
-name&$Next to Tag Barrel near Vulture Cage
-:
-value1/AngryAztec;Next to Tag Barrel near Vulture Cage
-R*P
- 
-nameUnder the Vulture Cage
-,
-value#!AngryAztec;Under the Vulture Cage
-V*T
-"
-name5 Door Temple's 6th Door
-.
-value%#AngryAztec;5 Door Temple's 6th Door
-N*L
-
-nameRight of Tunnel Shop
-*
-value!AngryAztec;Right of Tunnel Shop
-V*T
-"
-nameNear Hunky Barrel - left
-.
-value%#AngryAztec;Near Hunky Barrel - left
-X*V
-#
-nameNear Hunky Barrel - right
-/
-value&$AngryAztec;Near Hunky Barrel - right
-R*P
- 
-nameNear Snake Road - left
-,
-value#!AngryAztec;Near Snake Road - left
-T*R
-!
-nameNear Snake Road - right
--
-value$"AngryAztec;Near Snake Road - right
-d*b
-)
-name!5 Door Temple Staircase - front
-5
-value,*AngryAztec;5 Door Temple Staircase - front
-b*`
-(
-name 5 Door Temple Staircase - back
-4
-value+)AngryAztec;5 Door Temple Staircase - back
-R*P
- 
-nameAcross from Vases Room
-,
-value#!AngryAztec;Across from Vases Room
-b*`
-(
-name First Tunnel - next to DK Door
-4
-value+)AngryAztec;First Tunnel - next to DK Door
-X*V
-#
-nameFirst Tunnel - Near Oasis
-/
-value&$AngryAztec;First Tunnel - Near Oasis
-\*Z
-%
-nameInside Quicksand Bonus Cave
-1
-value(&AngryAztec;Inside Quicksand Bonus Cave
+value+)CrystalCaves;Behind gorilla gone ice wall
 `*^
-'
-nameLeft of Quicksand Tunnel Shop
-3
-value*(AngryAztec;Left of Quicksand Tunnel Shop
-F*D
-
-nameAtop Tiny Temple
 &
-valueAngryAztec;Atop Tiny Temple
-f*d
-*
-name" Next to Tiny Temple - front left
-6
-value-+AngryAztec;Next to Tiny Temple - front left
-d*b
-)
-name!Next to Tiny Temple - back left
-5
-value,*AngryAztec;Next to Tiny Temple - back left
-h*f
-+
-name#!Oasis - Next to Tunnel - far left
-7
-value.,AngryAztec;Oasis - Next to Tunnel - far left
-`*^
-'
-nameOasis - Next to Tunnel - left
-3
-value*(AngryAztec;Oasis - Next to Tunnel - left
-\*Z
-%
-nameFar Back Triple Stairs Wall
-1
-value(&AngryAztec;Far Back Triple Stairs Wall
-\*Z
-%
-nameNext to Llama Temple - left
-1
-value(&AngryAztec;Next to Llama Temple - left
-b*`
-(
-name Tiny Temple - Main Room - left
+nameStarting room of beetle race
 4
-value+)AngryAztec;Tiny Temple - Main Room - left
-b*`
-(
-name Tiny Temple - Main Room - back
-4
-value+)AngryAztec;Tiny Temple - Main Room - back
-z*x
-4
-name,*Tiny Temple - Across from KONG Room - left
-@
-value75AngryAztec;Tiny Temple - Across from KONG Room - left
-|*z
-5
-name-+Tiny Temple - Across from KONG Room - right
-A
-value86AngryAztec;Tiny Temple - Across from KONG Room - right
-á*Ñ
-:
-name20Tiny Temple - Next to Opening to Underwater Room
-F
-value=;AngryAztec;Tiny Temple - Next to Opening to Underwater Room
-è*å
->
-name64Tiny Temple - Across from Opening to Underwater Room
-J
-valueA?AngryAztec;Tiny Temple - Across from Opening to Underwater Room
-Z*X
-$
-nameLlama Temple Stairs - left
-0
-value'%AngryAztec;Llama Temple Stairs - left
-\*Z
-%
-nameLlama Temple Stairs - right
-1
-value(&AngryAztec;Llama Temple Stairs - right
-v*t
-2
-name*(Llama Temple - Entrance Staircase - left
->
-value53AngryAztec;Llama Temple - Entrance Staircase - left
-x*v
-3
-name+)Llama Temple - Entrance Staircase - right
-?
-value64AngryAztec;Llama Temple - Entrance Staircase - right
-v*t
-2
-name*(Llama Temple - Across from the Spit Gate
->
-value53AngryAztec;Llama Temple - Across from the Spit Gate
-d*b
-)
-name!Diddy 5DT - Second right branch
-5
-value,*AngryAztec;Diddy 5DT - Second right branch
-r*p
-0
-name(&Llama Temple - Down the stairs - right
-<
-value31AngryAztec;Llama Temple - Down the stairs - right
-p*n
-/
-name'%Llama Temple - Down the stairs - left
-;
-value20AngryAztec;Llama Temple - Down the stairs - left
-p*n
-/
-name'%Llama Temple - Near top stairs - left
-;
-value20AngryAztec;Llama Temple - Near top stairs - left
-r*p
-0
-name(&Llama Temple - Near top stairs - right
-<
-value31AngryAztec;Llama Temple - Near top stairs - right
-z*x
-4
-name,*Llama Temple - Center torch below entrance
-@
-value75AngryAztec;Llama Temple - Center torch below entrance
-j*h
-,
-name$"Llama Temple - Next to mini tunnel
-8
-value/-AngryAztec;Llama Temple - Next to mini tunnel
-l*j
--
-name%#Tiny Temple - Behind the guitar pad
-9
-value0.AngryAztec;Tiny Temple - Behind the guitar pad
-Ä*~
-7
-name/-Tiny Temple - Little alcove above mini barrel
-C
-value:8AngryAztec;Tiny Temple - Little alcove above mini barrel
-j*h
-,
-name$"Tiny Temple - Next to triangle pad
-8
-value/-AngryAztec;Tiny Temple - Next to triangle pad
-n*l
-.
-name&$Tiny Temple - Vulture room back wall
-:
-value1/AngryAztec;Tiny Temple - Vulture room back wall
-j*h
-,
-name$"Tiny Temple - Tiny room right wall
-8
-value/-AngryAztec;Tiny Temple - Tiny room right wall
-j*h
-,
-name$"Tiny Temple - Tiny room - on the K
-8
-value/-AngryAztec;Tiny Temple - Tiny room - on the K
-P*N
-
-nameBehind the llama cage
-+
-value" AngryAztec;Behind the llama cage
-R*P
- 
-nameOn top of llama temple
-,
-value#!AngryAztec;On top of llama temple
-é.
-lankyÑ.2Å.
-X*V
-#
-nameAztec Lobby - Pillar Wall
-/
-value&$AngryAztec;Aztec Lobby - Pillar Wall
-X*V
-#
-nameAztec Lobby - Lower Right
-/
-value&$AngryAztec;Aztec Lobby - Lower Right
-^*\
-&
-nameAztec Lobby - Left of Portal
-2
-value)'AngryAztec;Aztec Lobby - Left of Portal
-`*^
-'
-nameAztec Lobby - Right of Portal
-3
-value*(AngryAztec;Aztec Lobby - Right of Portal
-T*R
-!
-nameAztec Lobby - Back Room
--
-value$"AngryAztec;Aztec Lobby - Back Room
-b*`
-(
-name Right of Quicksand Tunnel Shop
-4
-value+)AngryAztec;Right of Quicksand Tunnel Shop
-L*J
-
-nameLeft of Tunnel Shop
-)
-value AngryAztec;Left of Tunnel Shop
-D*B
-
-nameNear Oasis Shop
-%
-valueAngryAztec;Near Oasis Shop
-R*P
- 
-nameNear Vulture Cage Shop
-,
-value#!AngryAztec;Near Vulture Cage Shop
-:*8
-
-name
-Behind 5DT
- 
-valueAngryAztec;Behind 5DT
-J*H
-
-nameOasis Shop - right
-(
-valueAngryAztec;Oasis Shop - right
-V*T
-"
-nameGong Tower Stairs - left
-.
-value%#AngryAztec;Gong Tower Stairs - left
-n*l
-.
-name&$Next to Tag Barrel near Vulture Cage
-:
-value1/AngryAztec;Next to Tag Barrel near Vulture Cage
-R*P
- 
-nameUnder the Vulture Cage
-,
-value#!AngryAztec;Under the Vulture Cage
-V*T
-"
-name5 Door Temple's 6th Door
-.
-value%#AngryAztec;5 Door Temple's 6th Door
-N*L
-
-nameRight of Tunnel Shop
-*
-value!AngryAztec;Right of Tunnel Shop
-V*T
-"
-nameNear Hunky Barrel - left
-.
-value%#AngryAztec;Near Hunky Barrel - left
-X*V
-#
-nameNear Hunky Barrel - right
-/
-value&$AngryAztec;Near Hunky Barrel - right
-R*P
- 
-nameNear Snake Road - left
-,
-value#!AngryAztec;Near Snake Road - left
-T*R
-!
-nameNear Snake Road - right
--
-value$"AngryAztec;Near Snake Road - right
-d*b
-)
-name!5 Door Temple Staircase - front
-5
-value,*AngryAztec;5 Door Temple Staircase - front
-b*`
-(
-name 5 Door Temple Staircase - back
-4
-value+)AngryAztec;5 Door Temple Staircase - back
-R*P
- 
-nameAcross from Vases Room
-,
-value#!AngryAztec;Across from Vases Room
-b*`
-(
-name First Tunnel - next to DK Door
-4
-value+)AngryAztec;First Tunnel - next to DK Door
-X*V
-#
-nameFirst Tunnel - Near Oasis
-/
-value&$AngryAztec;First Tunnel - Near Oasis
-\*Z
-%
-nameInside Quicksand Bonus Cave
-1
-value(&AngryAztec;Inside Quicksand Bonus Cave
-`*^
-'
-nameLeft of Quicksand Tunnel Shop
-3
-value*(AngryAztec;Left of Quicksand Tunnel Shop
-j*h
-,
-name$"Llama Temple Matching Room - right
-8
-value/-AngryAztec;Llama Temple Matching Room - right
-h*f
-+
-name#!Llama Temple Matching Room - left
-7
-value.,AngryAztec;Llama Temple Matching Room - left
-f*d
-*
-name" Next to Tiny Temple - front left
-6
-value-+AngryAztec;Next to Tiny Temple - front left
-d*b
-)
-name!Next to Tiny Temple - back left
-5
-value,*AngryAztec;Next to Tiny Temple - back left
-h*f
-+
-name#!Oasis - Next to Tunnel - far left
-7
-value.,AngryAztec;Oasis - Next to Tunnel - far left
-`*^
-'
-nameOasis - Next to Tunnel - left
-3
-value*(AngryAztec;Oasis - Next to Tunnel - left
-\*Z
-%
-nameFar Back Triple Stairs Wall
-1
-value(&AngryAztec;Far Back Triple Stairs Wall
-\*Z
-%
-nameNext to Llama Temple - left
-1
-value(&AngryAztec;Next to Llama Temple - left
-b*`
-(
-name Tiny Temple - Main Room - left
-4
-value+)AngryAztec;Tiny Temple - Main Room - left
-b*`
-(
-name Tiny Temple - Main Room - back
-4
-value+)AngryAztec;Tiny Temple - Main Room - back
-z*x
-4
-name,*Tiny Temple - Across from KONG Room - left
-@
-value75AngryAztec;Tiny Temple - Across from KONG Room - left
-|*z
-5
-name-+Tiny Temple - Across from KONG Room - right
-A
-value86AngryAztec;Tiny Temple - Across from KONG Room - right
-á*Ñ
-:
-name20Tiny Temple - Next to Opening to Underwater Room
-F
-value=;AngryAztec;Tiny Temple - Next to Opening to Underwater Room
-è*å
->
-name64Tiny Temple - Across from Opening to Underwater Room
-J
-valueA?AngryAztec;Tiny Temple - Across from Opening to Underwater Room
-Z*X
-$
-nameLlama Temple Stairs - left
-0
-value'%AngryAztec;Llama Temple Stairs - left
-\*Z
-%
-nameLlama Temple Stairs - right
-1
-value(&AngryAztec;Llama Temple Stairs - right
-v*t
-2
-name*(Llama Temple - Entrance Staircase - left
->
-value53AngryAztec;Llama Temple - Entrance Staircase - left
-x*v
-3
-name+)Llama Temple - Entrance Staircase - right
-?
-value64AngryAztec;Llama Temple - Entrance Staircase - right
-v*t
-2
-name*(Llama Temple - Across from the Spit Gate
->
-value53AngryAztec;Llama Temple - Across from the Spit Gate
-P*N
-
-nameLanky 5DT - Left side
-+
-value" AngryAztec;Lanky 5DT - Left side
-R*P
- 
-nameLanky 5DT - Right side
-,
-value#!AngryAztec;Lanky 5DT - Right side
-r*p
-0
-name(&Llama Temple - Down the stairs - right
-<
-value31AngryAztec;Llama Temple - Down the stairs - right
-p*n
-/
-name'%Llama Temple - Down the stairs - left
-;
-value20AngryAztec;Llama Temple - Down the stairs - left
-p*n
-/
-name'%Llama Temple - Near top stairs - left
-;
-value20AngryAztec;Llama Temple - Near top stairs - left
-r*p
-0
-name(&Llama Temple - Near top stairs - right
-<
-value31AngryAztec;Llama Temple - Near top stairs - right
-z*x
-4
-name,*Llama Temple - Center torch below entrance
-@
-value75AngryAztec;Llama Temple - Center torch below entrance
-j*h
-,
-name$"Llama Temple - Next to mini tunnel
-8
-value/-AngryAztec;Llama Temple - Next to mini tunnel
-Ä*~
-7
-name/-Tiny Temple - Little alcove above mini barrel
-C
-value:8AngryAztec;Tiny Temple - Little alcove above mini barrel
-j*h
-,
-name$"Tiny Temple - Next to triangle pad
-8
-value/-AngryAztec;Tiny Temple - Next to triangle pad
-n*l
-.
-name&$Tiny Temple - Vulture room back wall
-:
-value1/AngryAztec;Tiny Temple - Vulture room back wall
-j*h
-,
-name$"Tiny Temple - Tiny room right wall
-8
-value/-AngryAztec;Tiny Temple - Tiny room right wall
-P*N
-
-nameBehind the llama cage
-+
-value" AngryAztec;Behind the llama cage
-ô.
-tinyê.2ç.
-X*V
-#
-nameAztec Lobby - Pillar Wall
-/
-value&$AngryAztec;Aztec Lobby - Pillar Wall
-X*V
-#
-nameAztec Lobby - Lower Right
-/
-value&$AngryAztec;Aztec Lobby - Lower Right
-^*\
-&
-nameAztec Lobby - Left of Portal
-2
-value)'AngryAztec;Aztec Lobby - Left of Portal
-`*^
-'
-nameAztec Lobby - Right of Portal
-3
-value*(AngryAztec;Aztec Lobby - Right of Portal
-T*R
-!
-nameAztec Lobby - Back Room
--
-value$"AngryAztec;Aztec Lobby - Back Room
-b*`
-(
-name Right of Quicksand Tunnel Shop
-4
-value+)AngryAztec;Right of Quicksand Tunnel Shop
-L*J
-
-nameLeft of Tunnel Shop
-)
-value AngryAztec;Left of Tunnel Shop
-D*B
-
-nameNear Oasis Shop
-%
-valueAngryAztec;Near Oasis Shop
-R*P
- 
-nameNear Vulture Cage Shop
-,
-value#!AngryAztec;Near Vulture Cage Shop
-:*8
-
-name
-Behind 5DT
- 
-valueAngryAztec;Behind 5DT
-J*H
-
-nameOasis Shop - right
-(
-valueAngryAztec;Oasis Shop - right
-V*T
-"
-nameGong Tower Stairs - left
-.
-value%#AngryAztec;Gong Tower Stairs - left
-n*l
-.
-name&$Next to Tag Barrel near Vulture Cage
-:
-value1/AngryAztec;Next to Tag Barrel near Vulture Cage
-R*P
- 
-nameUnder the Vulture Cage
-,
-value#!AngryAztec;Under the Vulture Cage
-V*T
-"
-name5 Door Temple's 6th Door
-.
-value%#AngryAztec;5 Door Temple's 6th Door
-N*L
-
-nameRight of Tunnel Shop
-*
-value!AngryAztec;Right of Tunnel Shop
-V*T
-"
-nameNear Hunky Barrel - left
-.
-value%#AngryAztec;Near Hunky Barrel - left
-X*V
-#
-nameNear Hunky Barrel - right
-/
-value&$AngryAztec;Near Hunky Barrel - right
-R*P
- 
-nameNear Snake Road - left
-,
-value#!AngryAztec;Near Snake Road - left
-T*R
-!
-nameNear Snake Road - right
--
-value$"AngryAztec;Near Snake Road - right
-d*b
-)
-name!5 Door Temple Staircase - front
-5
-value,*AngryAztec;5 Door Temple Staircase - front
-b*`
-(
-name 5 Door Temple Staircase - back
-4
-value+)AngryAztec;5 Door Temple Staircase - back
-R*P
- 
-nameAcross from Vases Room
-,
-value#!AngryAztec;Across from Vases Room
-b*`
-(
-name First Tunnel - next to DK Door
-4
-value+)AngryAztec;First Tunnel - next to DK Door
-X*V
-#
-nameFirst Tunnel - Near Oasis
-/
-value&$AngryAztec;First Tunnel - Near Oasis
-\*Z
-%
-nameInside Quicksand Bonus Cave
-1
-value(&AngryAztec;Inside Quicksand Bonus Cave
-`*^
-'
-nameLeft of Quicksand Tunnel Shop
-3
-value*(AngryAztec;Left of Quicksand Tunnel Shop
-f*d
-*
-name" Next to Tiny Temple - front left
-6
-value-+AngryAztec;Next to Tiny Temple - front left
-d*b
-)
-name!Next to Tiny Temple - back left
-5
-value,*AngryAztec;Next to Tiny Temple - back left
-h*f
-+
-name#!Oasis - Next to Tunnel - far left
-7
-value.,AngryAztec;Oasis - Next to Tunnel - far left
-`*^
-'
-nameOasis - Next to Tunnel - left
-3
-value*(AngryAztec;Oasis - Next to Tunnel - left
-\*Z
-%
-nameFar Back Triple Stairs Wall
-1
-value(&AngryAztec;Far Back Triple Stairs Wall
-\*Z
-%
-nameNext to Llama Temple - left
-1
-value(&AngryAztec;Next to Llama Temple - left
-b*`
-(
-name Tiny Temple - Main Room - left
-4
-value+)AngryAztec;Tiny Temple - Main Room - left
-b*`
-(
-name Tiny Temple - Main Room - back
-4
-value+)AngryAztec;Tiny Temple - Main Room - back
-z*x
-4
-name,*Tiny Temple - Across from KONG Room - left
-@
-value75AngryAztec;Tiny Temple - Across from KONG Room - left
-|*z
-5
-name-+Tiny Temple - Across from KONG Room - right
-A
-value86AngryAztec;Tiny Temple - Across from KONG Room - right
-á*Ñ
-:
-name20Tiny Temple - Next to Opening to Underwater Room
-F
-value=;AngryAztec;Tiny Temple - Next to Opening to Underwater Room
-è*å
->
-name64Tiny Temple - Across from Opening to Underwater Room
-J
-valueA?AngryAztec;Tiny Temple - Across from Opening to Underwater Room
-Z*X
-$
-nameLlama Temple Stairs - left
-0
-value'%AngryAztec;Llama Temple Stairs - left
-\*Z
-%
-nameLlama Temple Stairs - right
-1
-value(&AngryAztec;Llama Temple Stairs - right
-v*t
-2
-name*(Llama Temple - Entrance Staircase - left
->
-value53AngryAztec;Llama Temple - Entrance Staircase - left
-x*v
-3
-name+)Llama Temple - Entrance Staircase - right
-?
-value64AngryAztec;Llama Temple - Entrance Staircase - right
-v*t
-2
-name*(Llama Temple - Across from the Spit Gate
->
-value53AngryAztec;Llama Temple - Across from the Spit Gate
-N*L
-
-nameTiny 5DT - Left side
-*
-value!AngryAztec;Tiny 5DT - Left side
-d*b
-)
-name!Tiny 5DT - Second center tunnel
-5
-value,*AngryAztec;Tiny 5DT - Second center tunnel
-r*p
-0
-name(&Llama Temple - Down the stairs - right
-<
-value31AngryAztec;Llama Temple - Down the stairs - right
-p*n
-/
-name'%Llama Temple - Down the stairs - left
-;
-value20AngryAztec;Llama Temple - Down the stairs - left
-p*n
-/
-name'%Llama Temple - Near top stairs - left
-;
-value20AngryAztec;Llama Temple - Near top stairs - left
-r*p
-0
-name(&Llama Temple - Near top stairs - right
-<
-value31AngryAztec;Llama Temple - Near top stairs - right
-z*x
-4
-name,*Llama Temple - Center torch below entrance
-@
-value75AngryAztec;Llama Temple - Center torch below entrance
-j*h
-,
-name$"Llama Temple - Next to mini tunnel
-8
-value/-AngryAztec;Llama Temple - Next to mini tunnel
-Ä*~
-7
-name/-Tiny Temple - Little alcove above mini barrel
-C
-value:8AngryAztec;Tiny Temple - Little alcove above mini barrel
-j*h
-,
-name$"Tiny Temple - Next to triangle pad
-8
-value/-AngryAztec;Tiny Temple - Next to triangle pad
-n*l
-.
-name&$Tiny Temple - Vulture room back wall
-:
-value1/AngryAztec;Tiny Temple - Vulture room back wall
-j*h
-,
-name$"Tiny Temple - Tiny room right wall
-8
-value/-AngryAztec;Tiny Temple - Tiny room right wall
-j*h
-,
-name$"Tiny Temple - Tiny room - on the K
-8
-value/-AngryAztec;Tiny Temple - Tiny room - on the K
-P*N
-
-nameBehind the llama cage
-+
-value" AngryAztec;Behind the llama cage
-d*b
-)
-name!Behind the start of beetle race
-5
-value,*AngryAztec;Behind the start of beetle race
-ä%
-donkeyˇ$2¸$
-X*V
-#
-nameAztec Lobby - Pillar Wall
-/
-value&$AngryAztec;Aztec Lobby - Pillar Wall
-X*V
-#
-nameAztec Lobby - Lower Right
-/
-value&$AngryAztec;Aztec Lobby - Lower Right
-^*\
-&
-nameAztec Lobby - Left of Portal
-2
-value)'AngryAztec;Aztec Lobby - Left of Portal
-`*^
-'
-nameAztec Lobby - Right of Portal
-3
-value*(AngryAztec;Aztec Lobby - Right of Portal
-T*R
-!
-nameAztec Lobby - Back Room
--
-value$"AngryAztec;Aztec Lobby - Back Room
-b*`
-(
-name Right of Quicksand Tunnel Shop
-4
-value+)AngryAztec;Right of Quicksand Tunnel Shop
-L*J
-
-nameLeft of Tunnel Shop
-)
-value AngryAztec;Left of Tunnel Shop
-D*B
-
-nameNear Oasis Shop
-%
-valueAngryAztec;Near Oasis Shop
-R*P
- 
-nameNear Vulture Cage Shop
-,
-value#!AngryAztec;Near Vulture Cage Shop
-:*8
-
-name
-Behind 5DT
- 
-valueAngryAztec;Behind 5DT
-J*H
-
-nameOasis Shop - right
-(
-valueAngryAztec;Oasis Shop - right
-V*T
-"
-nameGong Tower Stairs - left
-.
-value%#AngryAztec;Gong Tower Stairs - left
-n*l
-.
-name&$Next to Tag Barrel near Vulture Cage
-:
-value1/AngryAztec;Next to Tag Barrel near Vulture Cage
-R*P
- 
-nameUnder the Vulture Cage
-,
-value#!AngryAztec;Under the Vulture Cage
-V*T
-"
-name5 Door Temple's 6th Door
-.
-value%#AngryAztec;5 Door Temple's 6th Door
-N*L
-
-nameRight of Tunnel Shop
-*
-value!AngryAztec;Right of Tunnel Shop
-V*T
-"
-nameNear Hunky Barrel - left
-.
-value%#AngryAztec;Near Hunky Barrel - left
-X*V
-#
-nameNear Hunky Barrel - right
-/
-value&$AngryAztec;Near Hunky Barrel - right
-R*P
- 
-nameNear Snake Road - left
-,
-value#!AngryAztec;Near Snake Road - left
-T*R
-!
-nameNear Snake Road - right
--
-value$"AngryAztec;Near Snake Road - right
-d*b
-)
-name!5 Door Temple Staircase - front
-5
-value,*AngryAztec;5 Door Temple Staircase - front
-b*`
-(
-name 5 Door Temple Staircase - back
-4
-value+)AngryAztec;5 Door Temple Staircase - back
-R*P
- 
-nameAcross from Vases Room
-,
-value#!AngryAztec;Across from Vases Room
-b*`
-(
-name First Tunnel - next to DK Door
-4
-value+)AngryAztec;First Tunnel - next to DK Door
-X*V
-#
-nameFirst Tunnel - Near Oasis
-/
-value&$AngryAztec;First Tunnel - Near Oasis
-b*`
-(
-name In the sealed quicksand tunnel
-4
-value+)AngryAztec;In the sealed quicksand tunnel
-\*Z
-%
-nameInside Quicksand Bonus Cave
-1
-value(&AngryAztec;Inside Quicksand Bonus Cave
-`*^
-'
-nameLeft of Quicksand Tunnel Shop
-3
-value*(AngryAztec;Left of Quicksand Tunnel Shop
-f*d
-*
-name" Far Back Triple Stairs Quicksand
-6
-value-+AngryAztec;Far Back Triple Stairs Quicksand
-f*d
-*
-name" Next to Tiny Temple - front left
-6
-value-+AngryAztec;Next to Tiny Temple - front left
-d*b
-)
-name!Next to Tiny Temple - back left
-5
-value,*AngryAztec;Next to Tiny Temple - back left
-h*f
-+
-name#!Oasis - Next to Tunnel - far left
-7
-value.,AngryAztec;Oasis - Next to Tunnel - far left
-`*^
-'
-nameOasis - Next to Tunnel - left
-3
-value*(AngryAztec;Oasis - Next to Tunnel - left
-\*Z
-%
-nameFar Back Triple Stairs Wall
-1
-value(&AngryAztec;Far Back Triple Stairs Wall
-\*Z
-%
-nameNext to Llama Temple - left
-1
-value(&AngryAztec;Next to Llama Temple - left
-Z*X
-$
-nameLlama Temple Stairs - left
-0
-value'%AngryAztec;Llama Temple Stairs - left
-\*Z
-%
-nameLlama Temple Stairs - right
-1
-value(&AngryAztec;Llama Temple Stairs - right
-v*t
-2
-name*(Llama Temple - Entrance Staircase - left
->
-value53AngryAztec;Llama Temple - Entrance Staircase - left
-x*v
-3
-name+)Llama Temple - Entrance Staircase - right
-?
-value64AngryAztec;Llama Temple - Entrance Staircase - right
-v*t
-2
-name*(Llama Temple - Across from the Spit Gate
->
-value53AngryAztec;Llama Temple - Across from the Spit Gate
-d*b
-)
-name!Donkey 5DT - First right branch
-5
-value,*AngryAztec;Donkey 5DT - First right branch
-r*p
-0
-name(&Llama Temple - Down the stairs - right
-<
-value31AngryAztec;Llama Temple - Down the stairs - right
-p*n
-/
-name'%Llama Temple - Down the stairs - left
-;
-value20AngryAztec;Llama Temple - Down the stairs - left
-p*n
-/
-name'%Llama Temple - Near top stairs - left
-;
-value20AngryAztec;Llama Temple - Near top stairs - left
-r*p
-0
-name(&Llama Temple - Near top stairs - right
-<
-value31AngryAztec;Llama Temple - Near top stairs - right
-z*x
-4
-name,*Llama Temple - Center torch below entrance
-@
-value75AngryAztec;Llama Temple - Center torch below entrance
-j*h
-,
-name$"Llama Temple - Next to mini tunnel
-8
-value/-AngryAztec;Llama Temple - Next to mini tunnel
-P*N
-
-nameBehind the llama cage
-+
-value" AngryAztec;Behind the llama cage
-l*j
--
-name%#In the quicksand near 5-door temple
-9
-value0.AngryAztec;In the quicksand near 5-door temple
-∞©
-GloomyGalleonù©*ô©
-Ú$
-chunkyÁ$2‰$
-Y*W
-"
-nameGalleon Lobby - Far Left
-1
-value(&GloomyGalleon;Galleon Lobby - Far Left
-[*Y
-#
-nameGalleon Lobby - Far Right
-2
-value)'GloomyGalleon;Galleon Lobby - Far Right
-_*]
-%
-nameGalleon Lobby - Close Right
-4
-value+)GloomyGalleon;Galleon Lobby - Close Right
-e*c
-(
-name Galleon Lobby - Near DK Portal
-7
-value.,GloomyGalleon;Galleon Lobby - Near DK Portal
-]*[
-$
-nameGalleon Lobby - Close Left
-3
-value*(GloomyGalleon;Galleon Lobby - Close Left
-[*Y
-#
-nameCavern Alcove Past Planks
-2
-value)'GloomyGalleon;Cavern Alcove Past Planks
-;*9
-
-name	Deep Hole
-"
-valueGloomyGalleon;Deep Hole
-=*;
-
-name
-Behind 2DS
-#
-valueGloomyGalleon;Behind 2DS
-Q*O
-
-nameBehind Enguarde Door
--
-value$"GloomyGalleon;Behind Enguarde Door
-5*3
-
-nameCactus
-
-valueGloomyGalleon;Cactus
-i*g
-*
-name" Tunnel to Shipyard - Tiny switch
-9
-value0.GloomyGalleon;Tunnel to Shipyard - Tiny switch
-k*i
-+
-name#!Tunnel to Shipyard - Lanky switch
-:
-value1/GloomyGalleon;Tunnel to Shipyard - Lanky switch
-U*S
- 
-nameTunnel to Punch Chests
-/
-value&$GloomyGalleon;Tunnel to Punch Chests
-K*I
-
-nameEdge of Blast pad
-*
-value!GloomyGalleon;Edge of Blast pad
-U*S
- 
-nameUnder Baboon Blast pad
-/
-value&$GloomyGalleon;Under Baboon Blast pad
-[*Y
-#
-nameUnder RocketBarrel barrel
-2
-value)'GloomyGalleon;Under RocketBarrel barrel
-W*U
-!
-nameNext to Cannonball game
-0
-value'%GloomyGalleon;Next to Cannonball game
-e*c
-(
-name Next to Lighthouse Gate switch
-7
-value.,GloomyGalleon;Next to Lighthouse Gate switch
-g*e
-)
-name!Entrance Tunnel - near entrance
-8
-value/-GloomyGalleon;Entrance Tunnel - near entrance
-a*_
-&
-nameNext to Shipyard Gate switch
-5
-value,*GloomyGalleon;Next to Shipyard Gate switch
-*}
-5
-name-+Above the water next to the floating warp 5
-D
-value;9GloomyGalleon;Above the water next to the floating warp 5
-[*Y
-#
-nameCactus - bottom back left
-2
-value)'GloomyGalleon;Cactus - bottom back left
-]*[
-$
-nameCactus - bottom front left
-3
-value*(GloomyGalleon;Cactus - bottom front left
-]*[
-$
-nameCactus - bottom back right
-3
-value*(GloomyGalleon;Cactus - bottom back right
-_*]
-%
-nameCactus - bottom front right
-4
-value+)GloomyGalleon;Cactus - bottom front right
-I*G
-
-nameDiddy Gold Tower
-)
-value GloomyGalleon;Diddy Gold Tower
-W*U
-!
-nameTreasure Chest Exterior
-0
-value'%GloomyGalleon;Treasure Chest Exterior
-G*E
-
-nameCavern Mast Top
-(
-valueGloomyGalleon;Cavern Mast Top
-[*Y
-#
-namePunch Chests Room - right
-2
-value)'GloomyGalleon;Punch Chests Room - right
-W*U
-!
-namePunch Under Cavern Shop
-0
-value'%GloomyGalleon;Punch Under Cavern Shop
-o*m
--
-name%#Low water alcove in lighthouse area
-<
-value31GloomyGalleon;Low water alcove in lighthouse area
-e*c
-(
-name Behind boxes near Cavern Wreck
-7
-value.,GloomyGalleon;Behind boxes near Cavern Wreck
-Y*W
-"
-nameMechfish Gate - far left
-1
-value(&GloomyGalleon;Mechfish Gate - far left
-Q*O
-
-nameMechfish Gate - left
--
-value$"GloomyGalleon;Mechfish Gate - left
-U*S
- 
-nameMechfish Gate - middle
-/
-value&$GloomyGalleon;Mechfish Gate - middle
-S*Q
-
-nameMechfish Gate - right
-.
-value%#GloomyGalleon;Mechfish Gate - right
-[*Y
-#
-nameMechfish Gate - far right
-2
-value)'GloomyGalleon;Mechfish Gate - far right
-Q*O
-
-nameCannonball Room Exit
--
-value$"GloomyGalleon;Cannonball Room Exit
-O*M
-
-name2DS secret 3rd door
-,
-value#!GloomyGalleon;2DS secret 3rd door
-c*a
-'
-nameNear Mermaid's Palace - right
-6
-value-+GloomyGalleon;Near Mermaid's Palace - right
-a*_
-&
-nameNear Mermaid's Palace - left
-5
-value,*GloomyGalleon;Near Mermaid's Palace - left
-y*w
-2
-name*(Near Mermaid's Palace - Under Tag Barrel
-A
-value86GloomyGalleon;Near Mermaid's Palace - Under Tag Barrel
-e*c
-(
-name Cannonball gate tunnel - right
-7
-value.,GloomyGalleon;Cannonball gate tunnel - right
-c*a
-'
-nameCannonball gate tunnel - left
-6
-value-+GloomyGalleon;Cannonball gate tunnel - left
-[*Y
-#
-nameSeasick ship - start left
-2
-value)'GloomyGalleon;Seasick ship - start left
-]*[
-$
-nameSeasick ship - start right
-3
-value*(GloomyGalleon;Seasick ship - start right
-w*u
-1
-name)'Seasick ship - after cannons front left
-@
-value75GloomyGalleon;Seasick ship - after cannons front left
-y*w
-2
-name*(Seasick ship - after cannons front right
-A
-value86GloomyGalleon;Seasick ship - after cannons front right
-o*m
--
-name%#Seasick ship - after cannons center
-<
-value31GloomyGalleon;Seasick ship - after cannons center
-a*_
-&
-nameChunky 5DS - Against a chest
-5
-value,*GloomyGalleon;Chunky 5DS - Against a chest
-Ë!
-diddyﬁ!2€!
-Y*W
-"
-nameGalleon Lobby - Far Left
-1
-value(&GloomyGalleon;Galleon Lobby - Far Left
-[*Y
-#
-nameGalleon Lobby - Far Right
-2
-value)'GloomyGalleon;Galleon Lobby - Far Right
-_*]
-%
-nameGalleon Lobby - Close Right
-4
-value+)GloomyGalleon;Galleon Lobby - Close Right
-e*c
-(
-name Galleon Lobby - Near DK Portal
-7
-value.,GloomyGalleon;Galleon Lobby - Near DK Portal
-]*[
-$
-nameGalleon Lobby - Close Left
-3
-value*(GloomyGalleon;Galleon Lobby - Close Left
-[*Y
-#
-nameCavern Alcove Past Planks
-2
-value)'GloomyGalleon;Cavern Alcove Past Planks
-;*9
-
-name	Deep Hole
-"
-valueGloomyGalleon;Deep Hole
-=*;
-
-name
-Behind 2DS
-#
-valueGloomyGalleon;Behind 2DS
-Q*O
-
-nameBehind Enguarde Door
--
-value$"GloomyGalleon;Behind Enguarde Door
-5*3
-
-nameCactus
-
-valueGloomyGalleon;Cactus
-i*g
-*
-name" Tunnel to Shipyard - Tiny switch
-9
-value0.GloomyGalleon;Tunnel to Shipyard - Tiny switch
-k*i
-+
-name#!Tunnel to Shipyard - Lanky switch
-:
-value1/GloomyGalleon;Tunnel to Shipyard - Lanky switch
-U*S
- 
-nameTunnel to Punch Chests
-/
-value&$GloomyGalleon;Tunnel to Punch Chests
-K*I
-
-nameEdge of Blast pad
-*
-value!GloomyGalleon;Edge of Blast pad
-U*S
- 
-nameUnder Baboon Blast pad
-/
-value&$GloomyGalleon;Under Baboon Blast pad
-[*Y
-#
-nameUnder RocketBarrel barrel
-2
-value)'GloomyGalleon;Under RocketBarrel barrel
-W*U
-!
-nameNext to Cannonball game
-0
-value'%GloomyGalleon;Next to Cannonball game
-e*c
-(
-name Next to Lighthouse Gate switch
-7
-value.,GloomyGalleon;Next to Lighthouse Gate switch
-g*e
-)
-name!Entrance Tunnel - near entrance
-8
-value/-GloomyGalleon;Entrance Tunnel - near entrance
-a*_
-&
-nameNext to Shipyard Gate switch
-5
-value,*GloomyGalleon;Next to Shipyard Gate switch
-*}
-5
-name-+Above the water next to the floating warp 5
-D
-value;9GloomyGalleon;Above the water next to the floating warp 5
-[*Y
-#
-nameCactus - bottom back left
-2
-value)'GloomyGalleon;Cactus - bottom back left
-]*[
-$
-nameCactus - bottom front left
-3
-value*(GloomyGalleon;Cactus - bottom front left
-]*[
-$
-nameCactus - bottom back right
-3
-value*(GloomyGalleon;Cactus - bottom back right
-_*]
-%
-nameCactus - bottom front right
-4
-value+)GloomyGalleon;Cactus - bottom front right
-O*M
-
-nameOn top of Seal cage
-,
-value#!GloomyGalleon;On top of Seal cage
-I*G
-
-nameDiddy Gold Tower
-)
-value GloomyGalleon;Diddy Gold Tower
-W*U
-!
-nameTreasure Chest Exterior
-0
-value'%GloomyGalleon;Treasure Chest Exterior
-G*E
-
-nameCavern Mast Top
-(
-valueGloomyGalleon;Cavern Mast Top
-[*Y
-#
-namePunch Chests Room - right
-2
-value)'GloomyGalleon;Punch Chests Room - right
-o*m
--
-name%#Low water alcove in lighthouse area
-<
-value31GloomyGalleon;Low water alcove in lighthouse area
-e*c
-(
-name Behind boxes near Cavern Wreck
-7
-value.,GloomyGalleon;Behind boxes near Cavern Wreck
-Y*W
-"
-nameMechfish Gate - far left
-1
-value(&GloomyGalleon;Mechfish Gate - far left
-Q*O
-
-nameMechfish Gate - left
--
-value$"GloomyGalleon;Mechfish Gate - left
-U*S
- 
-nameMechfish Gate - middle
-/
-value&$GloomyGalleon;Mechfish Gate - middle
-S*Q
-
-nameMechfish Gate - right
-.
-value%#GloomyGalleon;Mechfish Gate - right
-[*Y
-#
-nameMechfish Gate - far right
-2
-value)'GloomyGalleon;Mechfish Gate - far right
-Q*O
-
-nameCannonball Room Exit
--
-value$"GloomyGalleon;Cannonball Room Exit
-O*M
-
-name2DS secret 3rd door
-,
-value#!GloomyGalleon;2DS secret 3rd door
-c*a
-'
-nameNear Mermaid's Palace - right
-6
-value-+GloomyGalleon;Near Mermaid's Palace - right
-a*_
-&
-nameNear Mermaid's Palace - left
-5
-value,*GloomyGalleon;Near Mermaid's Palace - left
-y*w
-2
-name*(Near Mermaid's Palace - Under Tag Barrel
-A
-value86GloomyGalleon;Near Mermaid's Palace - Under Tag Barrel
-e*c
-(
-name Cannonball gate tunnel - right
-7
-value.,GloomyGalleon;Cannonball gate tunnel - right
-c*a
-'
-nameCannonball gate tunnel - left
-6
-value-+GloomyGalleon;Cannonball gate tunnel - left
-Q*O
-
-nameMechfish - Left wall
--
-value$"GloomyGalleon;Mechfish - Left wall
-S*Q
-
-nameMechfish - Right wall
-.
-value%#GloomyGalleon;Mechfish - Right wall
-Y*W
-"
-nameOn top of the lighthouse
-1
-value(&GloomyGalleon;On top of the lighthouse
-é 
-lankyÑ 2Å 
-Y*W
-"
-nameGalleon Lobby - Far Left
-1
-value(&GloomyGalleon;Galleon Lobby - Far Left
-[*Y
-#
-nameGalleon Lobby - Far Right
-2
-value)'GloomyGalleon;Galleon Lobby - Far Right
-_*]
-%
-nameGalleon Lobby - Close Right
-4
-value+)GloomyGalleon;Galleon Lobby - Close Right
-e*c
-(
-name Galleon Lobby - Near DK Portal
-7
-value.,GloomyGalleon;Galleon Lobby - Near DK Portal
-]*[
-$
-nameGalleon Lobby - Close Left
-3
-value*(GloomyGalleon;Galleon Lobby - Close Left
-[*Y
-#
-nameCavern Alcove Past Planks
-2
-value)'GloomyGalleon;Cavern Alcove Past Planks
-;*9
-
-name	Deep Hole
-"
-valueGloomyGalleon;Deep Hole
-=*;
-
-name
-Behind 2DS
-#
-valueGloomyGalleon;Behind 2DS
-Q*O
-
-nameBehind Enguarde Door
--
-value$"GloomyGalleon;Behind Enguarde Door
-5*3
-
-nameCactus
-
-valueGloomyGalleon;Cactus
-i*g
-*
-name" Tunnel to Shipyard - Tiny switch
-9
-value0.GloomyGalleon;Tunnel to Shipyard - Tiny switch
-k*i
-+
-name#!Tunnel to Shipyard - Lanky switch
-:
-value1/GloomyGalleon;Tunnel to Shipyard - Lanky switch
-U*S
- 
-nameTunnel to Punch Chests
-/
-value&$GloomyGalleon;Tunnel to Punch Chests
-K*I
-
-nameEdge of Blast pad
-*
-value!GloomyGalleon;Edge of Blast pad
-U*S
- 
-nameUnder Baboon Blast pad
-/
-value&$GloomyGalleon;Under Baboon Blast pad
-[*Y
-#
-nameUnder RocketBarrel barrel
-2
-value)'GloomyGalleon;Under RocketBarrel barrel
-W*U
-!
-nameNext to Cannonball game
-0
-value'%GloomyGalleon;Next to Cannonball game
-e*c
-(
-name Next to Lighthouse Gate switch
-7
-value.,GloomyGalleon;Next to Lighthouse Gate switch
-g*e
-)
-name!Entrance Tunnel - near entrance
-8
-value/-GloomyGalleon;Entrance Tunnel - near entrance
-a*_
-&
-nameNext to Shipyard Gate switch
-5
-value,*GloomyGalleon;Next to Shipyard Gate switch
-*}
-5
-name-+Above the water next to the floating warp 5
-D
-value;9GloomyGalleon;Above the water next to the floating warp 5
-[*Y
-#
-nameCactus - bottom back left
-2
-value)'GloomyGalleon;Cactus - bottom back left
-]*[
-$
-nameCactus - bottom front left
-3
-value*(GloomyGalleon;Cactus - bottom front left
-]*[
-$
-nameCactus - bottom back right
-3
-value*(GloomyGalleon;Cactus - bottom back right
-_*]
-%
-nameCactus - bottom front right
-4
-value+)GloomyGalleon;Cactus - bottom front right
-I*G
-
-nameDiddy Gold Tower
-)
-value GloomyGalleon;Diddy Gold Tower
-W*U
-!
-nameTreasure Chest Exterior
-0
-value'%GloomyGalleon;Treasure Chest Exterior
-G*E
-
-nameCavern Mast Top
-(
-valueGloomyGalleon;Cavern Mast Top
-[*Y
-#
-namePunch Chests Room - right
-2
-value)'GloomyGalleon;Punch Chests Room - right
-o*m
--
-name%#Low water alcove in lighthouse area
-<
-value31GloomyGalleon;Low water alcove in lighthouse area
-e*c
-(
-name Behind boxes near Cavern Wreck
-7
-value.,GloomyGalleon;Behind boxes near Cavern Wreck
-Y*W
-"
-nameMechfish Gate - far left
-1
-value(&GloomyGalleon;Mechfish Gate - far left
-Q*O
-
-nameMechfish Gate - left
--
-value$"GloomyGalleon;Mechfish Gate - left
-U*S
- 
-nameMechfish Gate - middle
-/
-value&$GloomyGalleon;Mechfish Gate - middle
-S*Q
-
-nameMechfish Gate - right
-.
-value%#GloomyGalleon;Mechfish Gate - right
-[*Y
-#
-nameMechfish Gate - far right
-2
-value)'GloomyGalleon;Mechfish Gate - far right
-Q*O
-
-nameCannonball Room Exit
--
-value$"GloomyGalleon;Cannonball Room Exit
-O*M
-
-name2DS secret 3rd door
-,
-value#!GloomyGalleon;2DS secret 3rd door
-c*a
-'
-nameNear Mermaid's Palace - right
-6
-value-+GloomyGalleon;Near Mermaid's Palace - right
-a*_
-&
-nameNear Mermaid's Palace - left
-5
-value,*GloomyGalleon;Near Mermaid's Palace - left
-y*w
-2
-name*(Near Mermaid's Palace - Under Tag Barrel
-A
-value86GloomyGalleon;Near Mermaid's Palace - Under Tag Barrel
-;*9
-
-name	Lanky 5DS
-"
-valueGloomyGalleon;Lanky 5DS
-;*9
-
-name	Lanky 2DS
-"
-valueGloomyGalleon;Lanky 2DS
-e*c
-(
-name Cannonball gate tunnel - right
-7
-value.,GloomyGalleon;Cannonball gate tunnel - right
-c*a
-'
-nameCannonball gate tunnel - left
-6
-value-+GloomyGalleon;Cannonball gate tunnel - left
-ü 
-tinyñ 2ì 
-Y*W
-"
-nameGalleon Lobby - Far Left
-1
-value(&GloomyGalleon;Galleon Lobby - Far Left
-[*Y
-#
-nameGalleon Lobby - Far Right
-2
-value)'GloomyGalleon;Galleon Lobby - Far Right
-_*]
-%
-nameGalleon Lobby - Close Right
-4
-value+)GloomyGalleon;Galleon Lobby - Close Right
-e*c
-(
-name Galleon Lobby - Near DK Portal
-7
-value.,GloomyGalleon;Galleon Lobby - Near DK Portal
-]*[
-$
-nameGalleon Lobby - Close Left
-3
-value*(GloomyGalleon;Galleon Lobby - Close Left
-[*Y
-#
-nameCavern Alcove Past Planks
-2
-value)'GloomyGalleon;Cavern Alcove Past Planks
-;*9
-
-name	Deep Hole
-"
-valueGloomyGalleon;Deep Hole
-=*;
-
-name
-Behind 2DS
-#
-valueGloomyGalleon;Behind 2DS
-Q*O
-
-nameBehind Enguarde Door
--
-value$"GloomyGalleon;Behind Enguarde Door
-5*3
-
-nameCactus
-
-valueGloomyGalleon;Cactus
-i*g
-*
-name" Tunnel to Shipyard - Tiny switch
-9
-value0.GloomyGalleon;Tunnel to Shipyard - Tiny switch
-k*i
-+
-name#!Tunnel to Shipyard - Lanky switch
-:
-value1/GloomyGalleon;Tunnel to Shipyard - Lanky switch
-U*S
- 
-nameTunnel to Punch Chests
-/
-value&$GloomyGalleon;Tunnel to Punch Chests
-K*I
-
-nameEdge of Blast pad
-*
-value!GloomyGalleon;Edge of Blast pad
-U*S
- 
-nameUnder Baboon Blast pad
-/
-value&$GloomyGalleon;Under Baboon Blast pad
-[*Y
-#
-nameUnder RocketBarrel barrel
-2
-value)'GloomyGalleon;Under RocketBarrel barrel
-W*U
-!
-nameNext to Cannonball game
-0
-value'%GloomyGalleon;Next to Cannonball game
-e*c
-(
-name Next to Lighthouse Gate switch
-7
-value.,GloomyGalleon;Next to Lighthouse Gate switch
-g*e
-)
-name!Entrance Tunnel - near entrance
-8
-value/-GloomyGalleon;Entrance Tunnel - near entrance
-a*_
-&
-nameNext to Shipyard Gate switch
-5
-value,*GloomyGalleon;Next to Shipyard Gate switch
-*}
-5
-name-+Above the water next to the floating warp 5
-D
-value;9GloomyGalleon;Above the water next to the floating warp 5
-[*Y
-#
-nameCactus - bottom back left
-2
-value)'GloomyGalleon;Cactus - bottom back left
-]*[
-$
-nameCactus - bottom front left
-3
-value*(GloomyGalleon;Cactus - bottom front left
-]*[
-$
-nameCactus - bottom back right
-3
-value*(GloomyGalleon;Cactus - bottom back right
-_*]
-%
-nameCactus - bottom front right
-4
-value+)GloomyGalleon;Cactus - bottom front right
-I*G
-
-nameDiddy Gold Tower
-)
-value GloomyGalleon;Diddy Gold Tower
-W*U
-!
-nameTreasure Chest Exterior
-0
-value'%GloomyGalleon;Treasure Chest Exterior
-G*E
-
-nameCavern Mast Top
-(
-valueGloomyGalleon;Cavern Mast Top
-[*Y
-#
-namePunch Chests Room - right
-2
-value)'GloomyGalleon;Punch Chests Room - right
-o*m
--
-name%#Low water alcove in lighthouse area
-<
-value31GloomyGalleon;Low water alcove in lighthouse area
-e*c
-(
-name Behind boxes near Cavern Wreck
-7
-value.,GloomyGalleon;Behind boxes near Cavern Wreck
-Y*W
-"
-nameMechfish Gate - far left
-1
-value(&GloomyGalleon;Mechfish Gate - far left
-Q*O
-
-nameMechfish Gate - left
--
-value$"GloomyGalleon;Mechfish Gate - left
-U*S
- 
-nameMechfish Gate - middle
-/
-value&$GloomyGalleon;Mechfish Gate - middle
-S*Q
-
-nameMechfish Gate - right
-.
-value%#GloomyGalleon;Mechfish Gate - right
-[*Y
-#
-nameMechfish Gate - far right
-2
-value)'GloomyGalleon;Mechfish Gate - far right
-Q*O
-
-nameCannonball Room Exit
--
-value$"GloomyGalleon;Cannonball Room Exit
-O*M
-
-name2DS secret 3rd door
-,
-value#!GloomyGalleon;2DS secret 3rd door
-c*a
-'
-nameNear Mermaid's Palace - right
-6
-value-+GloomyGalleon;Near Mermaid's Palace - right
-a*_
-&
-nameNear Mermaid's Palace - left
-5
-value,*GloomyGalleon;Near Mermaid's Palace - left
-y*w
-2
-name*(Near Mermaid's Palace - Under Tag Barrel
-A
-value86GloomyGalleon;Near Mermaid's Palace - Under Tag Barrel
-O*M
-
-nameIn Mermaid's Palace
-,
-value#!GloomyGalleon;In Mermaid's Palace
-9*7
-
-name
-Tiny 5DS
-!
-valueGloomyGalleon;Tiny 5DS
-e*c
-(
-name Cannonball gate tunnel - right
-7
-value.,GloomyGalleon;Cannonball gate tunnel - right
-c*a
-'
-nameCannonball gate tunnel - left
-6
-value-+GloomyGalleon;Cannonball gate tunnel - left
-É"
-donkey¯!2ı!
-Y*W
-"
-nameGalleon Lobby - Far Left
-1
-value(&GloomyGalleon;Galleon Lobby - Far Left
-[*Y
-#
-nameGalleon Lobby - Far Right
-2
-value)'GloomyGalleon;Galleon Lobby - Far Right
-_*]
-%
-nameGalleon Lobby - Close Right
-4
-value+)GloomyGalleon;Galleon Lobby - Close Right
-e*c
-(
-name Galleon Lobby - Near DK Portal
-7
-value.,GloomyGalleon;Galleon Lobby - Near DK Portal
-]*[
-$
-nameGalleon Lobby - Close Left
-3
-value*(GloomyGalleon;Galleon Lobby - Close Left
-[*Y
-#
-nameCavern Alcove Past Planks
-2
-value)'GloomyGalleon;Cavern Alcove Past Planks
-;*9
-
-name	Deep Hole
-"
-valueGloomyGalleon;Deep Hole
-=*;
-
-name
-Behind 2DS
-#
-valueGloomyGalleon;Behind 2DS
-Q*O
-
-nameBehind Enguarde Door
--
-value$"GloomyGalleon;Behind Enguarde Door
-5*3
-
-nameCactus
-
-valueGloomyGalleon;Cactus
-i*g
-*
-name" Tunnel to Shipyard - Tiny switch
-9
-value0.GloomyGalleon;Tunnel to Shipyard - Tiny switch
-k*i
-+
-name#!Tunnel to Shipyard - Lanky switch
-:
-value1/GloomyGalleon;Tunnel to Shipyard - Lanky switch
-U*S
- 
-nameTunnel to Punch Chests
-/
-value&$GloomyGalleon;Tunnel to Punch Chests
-K*I
-
-nameEdge of Blast pad
-*
-value!GloomyGalleon;Edge of Blast pad
-U*S
- 
-nameUnder Baboon Blast pad
-/
-value&$GloomyGalleon;Under Baboon Blast pad
-[*Y
-#
-nameUnder RocketBarrel barrel
-2
-value)'GloomyGalleon;Under RocketBarrel barrel
-W*U
-!
-nameNext to Cannonball game
-0
-value'%GloomyGalleon;Next to Cannonball game
-e*c
-(
-name Next to Lighthouse Gate switch
-7
-value.,GloomyGalleon;Next to Lighthouse Gate switch
-g*e
-)
-name!Entrance Tunnel - near entrance
-8
-value/-GloomyGalleon;Entrance Tunnel - near entrance
-a*_
-&
-nameNext to Shipyard Gate switch
-5
-value,*GloomyGalleon;Next to Shipyard Gate switch
-*}
-5
-name-+Above the water next to the floating warp 5
-D
-value;9GloomyGalleon;Above the water next to the floating warp 5
-[*Y
-#
-nameCactus - bottom back left
-2
-value)'GloomyGalleon;Cactus - bottom back left
-]*[
-$
-nameCactus - bottom front left
-3
-value*(GloomyGalleon;Cactus - bottom front left
-]*[
-$
-nameCactus - bottom back right
-3
-value*(GloomyGalleon;Cactus - bottom back right
-_*]
-%
-nameCactus - bottom front right
-4
-value+)GloomyGalleon;Cactus - bottom front right
-I*G
-
-nameDiddy Gold Tower
-)
-value GloomyGalleon;Diddy Gold Tower
-W*U
-!
-nameTreasure Chest Exterior
-0
-value'%GloomyGalleon;Treasure Chest Exterior
-G*E
-
-nameCavern Mast Top
-(
-valueGloomyGalleon;Cavern Mast Top
-[*Y
-#
-namePunch Chests Room - right
-2
-value)'GloomyGalleon;Punch Chests Room - right
-o*m
--
-name%#Low water alcove in lighthouse area
-<
-value31GloomyGalleon;Low water alcove in lighthouse area
-e*c
-(
-name Behind boxes near Cavern Wreck
-7
-value.,GloomyGalleon;Behind boxes near Cavern Wreck
-Y*W
-"
-nameMechfish Gate - far left
-1
-value(&GloomyGalleon;Mechfish Gate - far left
-Q*O
-
-nameMechfish Gate - left
--
-value$"GloomyGalleon;Mechfish Gate - left
-U*S
- 
-nameMechfish Gate - middle
-/
-value&$GloomyGalleon;Mechfish Gate - middle
-S*Q
-
-nameMechfish Gate - right
-.
-value%#GloomyGalleon;Mechfish Gate - right
-[*Y
-#
-nameMechfish Gate - far right
-2
-value)'GloomyGalleon;Mechfish Gate - far right
-Q*O
-
-nameCannonball Room Exit
--
-value$"GloomyGalleon;Cannonball Room Exit
-O*M
-
-name2DS secret 3rd door
-,
-value#!GloomyGalleon;2DS secret 3rd door
-c*a
-'
-nameNear Mermaid's Palace - right
-6
-value-+GloomyGalleon;Near Mermaid's Palace - right
-a*_
-&
-nameNear Mermaid's Palace - left
-5
-value,*GloomyGalleon;Near Mermaid's Palace - left
-y*w
-2
-name*(Near Mermaid's Palace - Under Tag Barrel
-A
-value86GloomyGalleon;Near Mermaid's Palace - Under Tag Barrel
-[*Y
-#
-nameLighthouse - Up the ledge
-2
-value)'GloomyGalleon;Lighthouse - Up the ledge
-K*I
-
-nameLighthouse - Left
-*
-value!GloomyGalleon;Lighthouse - Left
-K*I
-
-nameLighthouse - Back
-*
-value!GloomyGalleon;Lighthouse - Back
-e*c
-(
-name Cannonball gate tunnel - right
-7
-value.,GloomyGalleon;Cannonball gate tunnel - right
-c*a
-'
-nameCannonball gate tunnel - left
-6
-value-+GloomyGalleon;Cannonball gate tunnel - left
-u*s
-0
-name(&Donkey 5DS - Next to the left cell bed
-?
-value64GloomyGalleon;Donkey 5DS - Next to the left cell bed
-Ù•
-JungleJapes„•*ﬂ•
-ƒ
-chunkyπ2∂
-[*Y
-$
-nameJapes Lobby - Middle Right
-1
-value(&JungleJapes;Japes Lobby - Middle Right
-S*Q
- 
-nameJapes Lobby - Far Left
--
-value$"JungleJapes;Japes Lobby - Far Left
-Y*W
-#
-nameJapes Lobby - Close Right
-0
-value'%JungleJapes;Japes Lobby - Close Right
-U*S
-!
-nameJapes Lobby - Far Right
-.
-value%#JungleJapes;Japes Lobby - Far Right
-W*U
-"
-nameJapes Lobby - Close Left
-/
-value&$JungleJapes;Japes Lobby - Close Left
-I*G
-
-nameFirst Tunnel Cave
-(
-valueJungleJapes;First Tunnel Cave
-K*I
-
-nameNear Painting Room
-)
-value JungleJapes;Near Painting Room
-K*I
-
-nameRambi Boulder Cave
-)
-value JungleJapes;Rambi Boulder Cave
-[*Y
-$
-nameNext to Diddy Cage - right
-1
-value(&JungleJapes;Next to Diddy Cage - right
-k*i
-,
-name$"Alcove Above Stormy Tunnel - right
-9
-value0.JungleJapes;Alcove Above Stormy Tunnel - right
-i*g
-+
-name#!Alcove Above Stormy Tunnel - left
-8
-value/-JungleJapes;Alcove Above Stormy Tunnel - left
-a*_
-'
-nameNext to Minecart Exit - right
-4
-value+)JungleJapes;Next to Minecart Exit - right
-Y*W
-#
-nameAcross From Minecart Exit
-0
-value'%JungleJapes;Across From Minecart Exit
-M*K
-
-nameNext to Hive Tunnel
-*
-value!JungleJapes;Next to Hive Tunnel
-m*k
--
-name%#Hive Area - Next to Hive - far left
-:
-value1/JungleJapes;Hive Area - Next to Hive - far left
-e*c
-)
-name!Hive Area - Next to Hive - left
-6
-value-+JungleJapes;Hive Area - Next to Hive - left
-I*G
-
-nameRambi Pool - left
-(
-valueJungleJapes;Rambi Pool - left
-K*I
-
-nameRambi Pool - right
-)
-value JungleJapes;Rambi Pool - right
-M*K
-
-nameRiver by Tag Barrel
-*
-value!JungleJapes;River by Tag Barrel
-]*[
-%
-nameRiver by Chunky Underground
-2
-value)'JungleJapes;River by Chunky Underground
-Q*O
-
-nameLow Hill Shop - right
-,
-value#!JungleJapes;Low Hill Shop - right
-[*Y
-$
-nameFirst Tunnel Switch - left
-1
-value(&JungleJapes;First Tunnel Switch - left
-]*[
-%
-nameFirst Tunnel Switch - right
-2
-value)'JungleJapes;First Tunnel Switch - right
-W*U
-"
-nameFirst Tunnel - back left
-/
-value&$JungleJapes;First Tunnel - back left
-Y*W
-#
-nameFirst Tunnel - front left
-0
-value'%JungleJapes;First Tunnel - front left
-c*a
-(
-name First Tunnel - Near River Exit
-5
-value,*JungleJapes;First Tunnel - Near River Exit
-m*k
--
-name%#Stormy Tunnel - Near Pit River Side
-:
-value1/JungleJapes;Stormy Tunnel - Near Pit River Side
-[*Y
-$
-nameStormy Tunnel - River Side
-1
-value(&JungleJapes;Stormy Tunnel - River Side
-e*c
-)
-name!Stormy Tunnel Threeway crossing
-6
-value-+JungleJapes;Stormy Tunnel Threeway crossing
-Y*W
-#
-nameStormy Tunnel - Crossroad
-0
-value'%JungleJapes;Stormy Tunnel - Crossroad
-Y*W
-#
-nameStormy Area - front right
-0
-value'%JungleJapes;Stormy Area - front right
-W*U
-"
-nameStormy Area - front left
-/
-value&$JungleJapes;Stormy Area - front left
-Y*W
-#
-nameStormy Area - center left
-0
-value'%JungleJapes;Stormy Area - center left
-[*Y
-$
-nameStormy Area - center right
-1
-value(&JungleJapes;Stormy Area - center right
-U*S
-!
-nameStormy Area - back left
-.
-value%#JungleJapes;Stormy Area - back left
-W*U
-"
-nameStormy Area - back right
-/
-value&$JungleJapes;Stormy Area - back right
-c*a
-(
-name Chunky underground - left wall
-5
-value,*JungleJapes;Chunky underground - left wall
-e*c
-)
-name!Chunky underground - right wall
-6
-value-+JungleJapes;Chunky underground - right wall
-q*o
-/
-name'%Chunky underground - Kasplat platform
-<
-value31JungleJapes;Chunky underground - Kasplat platform
-_*]
-&
-nameNext to the baboon blast pad
-3
-value*(JungleJapes;Next to the baboon blast pad
-O*M
-
-nameEntrance door switch
-+
-value" JungleJapes;Entrance door switch
-S*Q
- 
-nameNext to level entrance
--
-value$"JungleJapes;Next to level entrance
-O*M
-
-nameAgainst the mountain
-+
-value" JungleJapes;Against the mountain
-K*I
-
-nameSlope to Kong Cage
-)
-value JungleJapes;Slope to Kong Cage
-Å%
-diddy˜$2Ù$
-[*Y
-$
-nameJapes Lobby - Middle Right
-1
-value(&JungleJapes;Japes Lobby - Middle Right
-S*Q
- 
-nameJapes Lobby - Far Left
--
-value$"JungleJapes;Japes Lobby - Far Left
-Y*W
-#
-nameJapes Lobby - Close Right
-0
-value'%JungleJapes;Japes Lobby - Close Right
-U*S
-!
-nameJapes Lobby - Far Right
-.
-value%#JungleJapes;Japes Lobby - Far Right
-W*U
-"
-nameJapes Lobby - Close Left
-/
-value&$JungleJapes;Japes Lobby - Close Left
-I*G
-
-nameFirst Tunnel Cave
-(
-valueJungleJapes;First Tunnel Cave
-K*I
-
-nameNear Painting Room
-)
-value JungleJapes;Near Painting Room
-K*I
-
-nameRambi Boulder Cave
-)
-value JungleJapes;Rambi Boulder Cave
-[*Y
-$
-nameNext to Diddy Cage - right
-1
-value(&JungleJapes;Next to Diddy Cage - right
-k*i
-,
-name$"Alcove Above Stormy Tunnel - right
-9
-value0.JungleJapes;Alcove Above Stormy Tunnel - right
-i*g
-+
-name#!Alcove Above Stormy Tunnel - left
-8
-value/-JungleJapes;Alcove Above Stormy Tunnel - left
-a*_
-'
-nameNext to Minecart Exit - right
-4
-value+)JungleJapes;Next to Minecart Exit - right
-Y*W
-#
-nameAcross From Minecart Exit
-0
-value'%JungleJapes;Across From Minecart Exit
-M*K
-
-nameNext to Hive Tunnel
-*
-value!JungleJapes;Next to Hive Tunnel
-m*k
--
-name%#Hive Area - Next to Hive - far left
-:
-value1/JungleJapes;Hive Area - Next to Hive - far left
-e*c
-)
-name!Hive Area - Next to Hive - left
-6
-value-+JungleJapes;Hive Area - Next to Hive - left
-I*G
-
-nameRambi Pool - left
-(
-valueJungleJapes;Rambi Pool - left
-K*I
-
-nameRambi Pool - right
-)
-value JungleJapes;Rambi Pool - right
-M*K
-
-nameRiver by Tag Barrel
-*
-value!JungleJapes;River by Tag Barrel
-]*[
-%
-nameRiver by Chunky Underground
-2
-value)'JungleJapes;River by Chunky Underground
-Q*O
-
-nameLow Hill Shop - right
-,
-value#!JungleJapes;Low Hill Shop - right
-[*Y
-$
-nameFirst Tunnel Switch - left
-1
-value(&JungleJapes;First Tunnel Switch - left
-]*[
-%
-nameFirst Tunnel Switch - right
-2
-value)'JungleJapes;First Tunnel Switch - right
-W*U
-"
-nameFirst Tunnel - back left
-/
-value&$JungleJapes;First Tunnel - back left
-Y*W
-#
-nameFirst Tunnel - front left
-0
-value'%JungleJapes;First Tunnel - front left
-c*a
-(
-name First Tunnel - Near River Exit
-5
-value,*JungleJapes;First Tunnel - Near River Exit
-m*k
--
-name%#Stormy Tunnel - Near Pit River Side
-:
-value1/JungleJapes;Stormy Tunnel - Near Pit River Side
-[*Y
-$
-nameStormy Tunnel - River Side
-1
-value(&JungleJapes;Stormy Tunnel - River Side
-e*c
-)
-name!Stormy Tunnel Threeway crossing
-6
-value-+JungleJapes;Stormy Tunnel Threeway crossing
-Y*W
-#
-nameStormy Tunnel - Crossroad
-0
-value'%JungleJapes;Stormy Tunnel - Crossroad
-Y*W
-#
-nameStormy Area - front right
-0
-value'%JungleJapes;Stormy Area - front right
-W*U
-"
-nameStormy Area - front left
-/
-value&$JungleJapes;Stormy Area - front left
-Y*W
-#
-nameStormy Area - center left
-0
-value'%JungleJapes;Stormy Area - center left
-[*Y
-$
-nameStormy Area - center right
-1
-value(&JungleJapes;Stormy Area - center right
-U*S
-!
-nameStormy Area - back left
-.
-value%#JungleJapes;Stormy Area - back left
-W*U
-"
-nameStormy Area - back right
-/
-value&$JungleJapes;Stormy Area - back right
-{*y
-4
-name,*Diddy Mountain - Next to Conveyor Controls
-A
-value86JungleJapes;Diddy Mountain - Next to Conveyor Controls
-*}
-6
-name.,Diddy Mountain - between River and GB switch
-C
-value:8JungleJapes;Diddy Mountain - between River and GB switch
-à*Ö
-:
-name20Diddy Mountain - between River and Peanut Switch
-G
-value><JungleJapes;Diddy Mountain - between River and Peanut Switch
-w*u
-2
-name*(Diddy Mountain - Next to the slam switch
-?
-value64JungleJapes;Diddy Mountain - Next to the slam switch
-c*a
-(
-name Diddy Mountain - River grate 1
-5
-value,*JungleJapes;Diddy Mountain - River grate 1
-c*a
-(
-name Diddy Mountain - River grate 2
-5
-value,*JungleJapes;Diddy Mountain - River grate 2
-c*a
-(
-name Diddy Mountain - Minecart room
-5
-value,*JungleJapes;Diddy Mountain - Minecart room
-c*a
-(
-name Chunky underground - left wall
-5
-value,*JungleJapes;Chunky underground - left wall
-e*c
-)
-name!Chunky underground - right wall
-6
-value-+JungleJapes;Chunky underground - right wall
-_*]
-&
-nameNext to the baboon blast pad
-3
-value*(JungleJapes;Next to the baboon blast pad
-O*M
-
-nameEntrance door switch
-+
-value" JungleJapes;Entrance door switch
-S*Q
- 
-nameNext to level entrance
--
-value$"JungleJapes;Next to level entrance
-O*M
-
-nameAgainst the mountain
-+
-value" JungleJapes;Against the mountain
-K*I
-
-nameSlope to Kong Cage
-)
-value JungleJapes;Slope to Kong Cage
-∞#
-lanky¶#2£#
-[*Y
-$
-nameJapes Lobby - Middle Right
-1
-value(&JungleJapes;Japes Lobby - Middle Right
-S*Q
- 
-nameJapes Lobby - Far Left
--
-value$"JungleJapes;Japes Lobby - Far Left
-Y*W
-#
-nameJapes Lobby - Close Right
-0
-value'%JungleJapes;Japes Lobby - Close Right
-U*S
-!
-nameJapes Lobby - Far Right
-.
-value%#JungleJapes;Japes Lobby - Far Right
-W*U
-"
-nameJapes Lobby - Close Left
-/
-value&$JungleJapes;Japes Lobby - Close Left
-I*G
-
-nameFirst Tunnel Cave
-(
-valueJungleJapes;First Tunnel Cave
-K*I
-
-nameNear Painting Room
-)
-value JungleJapes;Near Painting Room
-K*I
-
-nameRambi Boulder Cave
-)
-value JungleJapes;Rambi Boulder Cave
-[*Y
-$
-nameNext to Diddy Cage - right
-1
-value(&JungleJapes;Next to Diddy Cage - right
-k*i
-,
-name$"Alcove Above Stormy Tunnel - right
-9
-value0.JungleJapes;Alcove Above Stormy Tunnel - right
-i*g
-+
-name#!Alcove Above Stormy Tunnel - left
-8
-value/-JungleJapes;Alcove Above Stormy Tunnel - left
-a*_
-'
-nameNext to Minecart Exit - right
-4
-value+)JungleJapes;Next to Minecart Exit - right
-Y*W
-#
-nameAcross From Minecart Exit
-0
-value'%JungleJapes;Across From Minecart Exit
-M*K
-
-nameNext to Hive Tunnel
-*
-value!JungleJapes;Next to Hive Tunnel
-m*k
--
-name%#Hive Area - Next to Hive - far left
-:
-value1/JungleJapes;Hive Area - Next to Hive - far left
-e*c
-)
-name!Hive Area - Next to Hive - left
-6
-value-+JungleJapes;Hive Area - Next to Hive - left
-I*G
-
-nameRambi Pool - left
-(
-valueJungleJapes;Rambi Pool - left
-K*I
-
-nameRambi Pool - right
-)
-value JungleJapes;Rambi Pool - right
-i*g
-+
-name#!Top of Lanky Useless Slope - left
-8
-value/-JungleJapes;Top of Lanky Useless Slope - left
-k*i
-,
-name$"Top of Lanky Useless Slope - right
-9
-value0.JungleJapes;Top of Lanky Useless Slope - right
-M*K
-
-nameRiver by Tag Barrel
-*
-value!JungleJapes;River by Tag Barrel
-]*[
-%
-nameRiver by Chunky Underground
-2
-value)'JungleJapes;River by Chunky Underground
-Q*O
-
-nameLow Hill Shop - right
-,
-value#!JungleJapes;Low Hill Shop - right
-O*M
-
-namePainting Hill - left
-+
-value" JungleJapes;Painting Hill - left
-Q*O
-
-namePainting Hill - right
-,
-value#!JungleJapes;Painting Hill - right
-[*Y
-$
-nameFirst Tunnel Switch - left
-1
-value(&JungleJapes;First Tunnel Switch - left
-]*[
-%
-nameFirst Tunnel Switch - right
-2
-value)'JungleJapes;First Tunnel Switch - right
-W*U
-"
-nameFirst Tunnel - back left
-/
-value&$JungleJapes;First Tunnel - back left
-Y*W
-#
-nameFirst Tunnel - front left
-0
-value'%JungleJapes;First Tunnel - front left
-c*a
-(
-name First Tunnel - Near River Exit
-5
-value,*JungleJapes;First Tunnel - Near River Exit
-m*k
--
-name%#Stormy Tunnel - Near Pit River Side
-:
-value1/JungleJapes;Stormy Tunnel - Near Pit River Side
-[*Y
-$
-nameStormy Tunnel - River Side
-1
-value(&JungleJapes;Stormy Tunnel - River Side
-e*c
-)
-name!Stormy Tunnel Threeway crossing
-6
-value-+JungleJapes;Stormy Tunnel Threeway crossing
-Y*W
-#
-nameStormy Tunnel - Crossroad
-0
-value'%JungleJapes;Stormy Tunnel - Crossroad
-Y*W
-#
-nameStormy Area - front right
-0
-value'%JungleJapes;Stormy Area - front right
-W*U
-"
-nameStormy Area - front left
-/
-value&$JungleJapes;Stormy Area - front left
-Y*W
-#
-nameStormy Area - center left
-0
-value'%JungleJapes;Stormy Area - center left
-[*Y
-$
-nameStormy Area - center right
-1
-value(&JungleJapes;Stormy Area - center right
-U*S
-!
-nameStormy Area - back left
-.
-value%#JungleJapes;Stormy Area - back left
-W*U
-"
-nameStormy Area - back right
-/
-value&$JungleJapes;Stormy Area - back right
-o*m
-.
-name&$Painting Room - Next to the Entrance
-;
-value20JungleJapes;Painting Room - Next to the Entrance
-g*e
-*
-name" Painting room - Left of painting
-7
-value.,JungleJapes;Painting room - Left of painting
-i*g
-+
-name#!Painting room - Right of painting
-8
-value/-JungleJapes;Painting room - Right of painting
-c*a
-(
-name Chunky underground - left wall
-5
-value,*JungleJapes;Chunky underground - left wall
-e*c
-)
-name!Chunky underground - right wall
-6
-value-+JungleJapes;Chunky underground - right wall
-O*M
-
-nameEntrance door switch
-+
-value" JungleJapes;Entrance door switch
-S*Q
- 
-nameNext to level entrance
--
-value$"JungleJapes;Next to level entrance
-O*M
-
-nameAgainst the mountain
-+
-value" JungleJapes;Against the mountain
-K*I
-
-nameSlope to Kong Cage
-)
-value JungleJapes;Slope to Kong Cage
-ä
-tinyÅ2˛
-[*Y
-$
-nameJapes Lobby - Middle Right
-1
-value(&JungleJapes;Japes Lobby - Middle Right
-S*Q
- 
-nameJapes Lobby - Far Left
--
-value$"JungleJapes;Japes Lobby - Far Left
-Y*W
-#
-nameJapes Lobby - Close Right
-0
-value'%JungleJapes;Japes Lobby - Close Right
-U*S
-!
-nameJapes Lobby - Far Right
-.
-value%#JungleJapes;Japes Lobby - Far Right
-W*U
-"
-nameJapes Lobby - Close Left
-/
-value&$JungleJapes;Japes Lobby - Close Left
-I*G
-
-nameFirst Tunnel Cave
-(
-valueJungleJapes;First Tunnel Cave
-K*I
-
-nameNear Painting Room
-)
-value JungleJapes;Near Painting Room
-K*I
-
-nameRambi Boulder Cave
-)
-value JungleJapes;Rambi Boulder Cave
-[*Y
-$
-nameNext to Diddy Cage - right
-1
-value(&JungleJapes;Next to Diddy Cage - right
-k*i
-,
-name$"Alcove Above Stormy Tunnel - right
-9
-value0.JungleJapes;Alcove Above Stormy Tunnel - right
-i*g
-+
-name#!Alcove Above Stormy Tunnel - left
-8
-value/-JungleJapes;Alcove Above Stormy Tunnel - left
-a*_
-'
-nameNext to Minecart Exit - right
-4
-value+)JungleJapes;Next to Minecart Exit - right
-Y*W
-#
-nameAcross From Minecart Exit
-0
-value'%JungleJapes;Across From Minecart Exit
-M*K
-
-nameNext to Hive Tunnel
-*
-value!JungleJapes;Next to Hive Tunnel
-m*k
--
-name%#Hive Area - Next to Hive - far left
-:
-value1/JungleJapes;Hive Area - Next to Hive - far left
-e*c
-)
-name!Hive Area - Next to Hive - left
-6
-value-+JungleJapes;Hive Area - Next to Hive - left
-I*G
-
-nameRambi Pool - left
-(
-valueJungleJapes;Rambi Pool - left
-K*I
-
-nameRambi Pool - right
-)
-value JungleJapes;Rambi Pool - right
-M*K
-
-nameRiver by Tag Barrel
-*
-value!JungleJapes;River by Tag Barrel
-]*[
-%
-nameRiver by Chunky Underground
-2
-value)'JungleJapes;River by Chunky Underground
-Q*O
-
-nameLow Hill Shop - right
-,
-value#!JungleJapes;Low Hill Shop - right
-[*Y
-$
-nameFirst Tunnel Switch - left
-1
-value(&JungleJapes;First Tunnel Switch - left
-]*[
-%
-nameFirst Tunnel Switch - right
-2
-value)'JungleJapes;First Tunnel Switch - right
-W*U
-"
-nameFirst Tunnel - back left
-/
-value&$JungleJapes;First Tunnel - back left
-Y*W
-#
-nameFirst Tunnel - front left
-0
-value'%JungleJapes;First Tunnel - front left
-c*a
-(
-name First Tunnel - Near River Exit
-5
-value,*JungleJapes;First Tunnel - Near River Exit
-m*k
--
-name%#Stormy Tunnel - Near Pit River Side
-:
-value1/JungleJapes;Stormy Tunnel - Near Pit River Side
-[*Y
-$
-nameStormy Tunnel - River Side
-1
-value(&JungleJapes;Stormy Tunnel - River Side
-e*c
-)
-name!Stormy Tunnel Threeway crossing
-6
-value-+JungleJapes;Stormy Tunnel Threeway crossing
-Y*W
-#
-nameStormy Tunnel - Crossroad
-0
-value'%JungleJapes;Stormy Tunnel - Crossroad
-Y*W
-#
-nameStormy Area - front right
-0
-value'%JungleJapes;Stormy Area - front right
-W*U
-"
-nameStormy Area - front left
-/
-value&$JungleJapes;Stormy Area - front left
-Y*W
-#
-nameStormy Area - center left
-0
-value'%JungleJapes;Stormy Area - center left
-[*Y
-$
-nameStormy Area - center right
-1
-value(&JungleJapes;Stormy Area - center right
-U*S
-!
-nameStormy Area - back left
-.
-value%#JungleJapes;Stormy Area - back left
-W*U
-"
-nameStormy Area - back right
-/
-value&$JungleJapes;Stormy Area - back right
-K*I
-
-nameHive Room 2 - left
-)
-value JungleJapes;Hive Room 2 - left
-M*K
-
-nameHive Room 2 - right
-*
-value!JungleJapes;Hive Room 2 - right
-c*a
-(
-name Chunky underground - left wall
-5
-value,*JungleJapes;Chunky underground - left wall
-e*c
-)
-name!Chunky underground - right wall
-6
-value-+JungleJapes;Chunky underground - right wall
-O*M
-
-nameEntrance door switch
-+
-value" JungleJapes;Entrance door switch
-S*Q
- 
-nameNext to level entrance
--
-value$"JungleJapes;Next to level entrance
-O*M
-
-nameAgainst the mountain
-+
-value" JungleJapes;Against the mountain
-K*I
-
-nameSlope to Kong Cage
-)
-value JungleJapes;Slope to Kong Cage
-—
-donkey∆2√
-[*Y
-$
-nameJapes Lobby - Middle Right
-1
-value(&JungleJapes;Japes Lobby - Middle Right
-S*Q
- 
-nameJapes Lobby - Far Left
--
-value$"JungleJapes;Japes Lobby - Far Left
-Y*W
-#
-nameJapes Lobby - Close Right
-0
-value'%JungleJapes;Japes Lobby - Close Right
-U*S
-!
-nameJapes Lobby - Far Right
-.
-value%#JungleJapes;Japes Lobby - Far Right
-W*U
-"
-nameJapes Lobby - Close Left
-/
-value&$JungleJapes;Japes Lobby - Close Left
-I*G
-
-nameFirst Tunnel Cave
-(
-valueJungleJapes;First Tunnel Cave
-K*I
-
-nameNear Painting Room
-)
-value JungleJapes;Near Painting Room
-K*I
-
-nameRambi Boulder Cave
-)
-value JungleJapes;Rambi Boulder Cave
-[*Y
-$
-nameNext to Diddy Cage - right
-1
-value(&JungleJapes;Next to Diddy Cage - right
-k*i
-,
-name$"Alcove Above Stormy Tunnel - right
-9
-value0.JungleJapes;Alcove Above Stormy Tunnel - right
-i*g
-+
-name#!Alcove Above Stormy Tunnel - left
-8
-value/-JungleJapes;Alcove Above Stormy Tunnel - left
-a*_
-'
-nameNext to Minecart Exit - right
-4
-value+)JungleJapes;Next to Minecart Exit - right
-Y*W
-#
-nameAcross From Minecart Exit
-0
-value'%JungleJapes;Across From Minecart Exit
-M*K
-
-nameNext to Hive Tunnel
-*
-value!JungleJapes;Next to Hive Tunnel
-m*k
--
-name%#Hive Area - Next to Hive - far left
-:
-value1/JungleJapes;Hive Area - Next to Hive - far left
-e*c
-)
-name!Hive Area - Next to Hive - left
-6
-value-+JungleJapes;Hive Area - Next to Hive - left
-I*G
-
-nameRambi Pool - left
-(
-valueJungleJapes;Rambi Pool - left
-K*I
-
-nameRambi Pool - right
-)
-value JungleJapes;Rambi Pool - right
-M*K
-
-nameRiver by Tag Barrel
-*
-value!JungleJapes;River by Tag Barrel
-]*[
-%
-nameRiver by Chunky Underground
-2
-value)'JungleJapes;River by Chunky Underground
-Q*O
-
-nameLow Hill Shop - right
-,
-value#!JungleJapes;Low Hill Shop - right
-[*Y
-$
-nameFirst Tunnel Switch - left
-1
-value(&JungleJapes;First Tunnel Switch - left
-]*[
-%
-nameFirst Tunnel Switch - right
-2
-value)'JungleJapes;First Tunnel Switch - right
-W*U
-"
-nameFirst Tunnel - back left
-/
-value&$JungleJapes;First Tunnel - back left
-Y*W
-#
-nameFirst Tunnel - front left
-0
-value'%JungleJapes;First Tunnel - front left
-c*a
-(
-name First Tunnel - Near River Exit
-5
-value,*JungleJapes;First Tunnel - Near River Exit
-m*k
--
-name%#Stormy Tunnel - Near Pit River Side
-:
-value1/JungleJapes;Stormy Tunnel - Near Pit River Side
-[*Y
-$
-nameStormy Tunnel - River Side
-1
-value(&JungleJapes;Stormy Tunnel - River Side
-e*c
-)
-name!Stormy Tunnel Threeway crossing
-6
-value-+JungleJapes;Stormy Tunnel Threeway crossing
-Y*W
-#
-nameStormy Tunnel - Crossroad
-0
-value'%JungleJapes;Stormy Tunnel - Crossroad
-Y*W
-#
-nameStormy Area - front right
-0
-value'%JungleJapes;Stormy Area - front right
-W*U
-"
-nameStormy Area - front left
-/
-value&$JungleJapes;Stormy Area - front left
-Y*W
-#
-nameStormy Area - center left
-0
-value'%JungleJapes;Stormy Area - center left
-[*Y
-$
-nameStormy Area - center right
-1
-value(&JungleJapes;Stormy Area - center right
-U*S
-!
-nameStormy Area - back left
-.
-value%#JungleJapes;Stormy Area - back left
-W*U
-"
-nameStormy Area - back right
-/
-value&$JungleJapes;Stormy Area - back right
-c*a
-(
-name Chunky underground - left wall
-5
-value,*JungleJapes;Chunky underground - left wall
-e*c
-)
-name!Chunky underground - right wall
-6
-value-+JungleJapes;Chunky underground - right wall
-_*]
-&
-nameNext to the baboon blast pad
-3
-value*(JungleJapes;Next to the baboon blast pad
-O*M
-
-nameEntrance door switch
-+
-value" JungleJapes;Entrance door switch
-S*Q
- 
-nameNext to level entrance
--
-value$"JungleJapes;Next to level entrance
-O*M
-
-nameAgainst the mountain
-+
-value" JungleJapes;Against the mountain
-K*I
-
-nameSlope to Kong Cage
-)
-value JungleJapes;Slope to Kong Cage
-˘€
-CrownPadÎ€*Á€
-/
-CreepyCastleﬂ/2‹/
-N*L
-+
-name#!Creepy Castle: Greenhouse: Center
-
-valueGreenhouse: Center
-X*V
-0
-name(&Creepy Castle: Top of Castle Near Shop
-"
-valueTop of Castle Near Shop
-P*N
-,
-name$"Creepy Castle: Greenhouse: GB area
-
-valueGreenhouse: GB area
-D*B
-&
-nameCreepy Castle: Near the Tree
-
-valueNear the Tree
-P*N
-,
-name$"Creepy Castle: Next to lowest tree
-
-valueNext to lowest tree
-`*^
-4
-name,*Creepy Castle: Near lower entrance - right
-&
-valueNear lower entrance - right
-Z*X
-1
-name)'Creepy Castle: Lowest ledge near ladder
-#
-valueLowest ledge near ladder
-V*T
-/
-name'%Creepy Castle: Graveyard behind stone
-!
-valueGraveyard behind stone
-h*f
-8
-name0.Creepy Castle: Lowest ledge towards Lone Cliff
-*
-value!Lowest ledge towards Lone Cliff
-P*N
-,
-name$"Creepy Castle: Near the lower door
-
-valueNear the lower door
-J*H
-)
-name!Creepy Castle: Upper Gravestone
-
-valueUpper Gravestone
-\*Z
-2
-name*(Creepy Castle: Near Dungeon Tunnel Steps
-$
-valueNear Dungeon Tunnel Steps
-P*N
-,
-name$"Creepy Castle: Near Dungeon Tunnel
-
-valueNear Dungeon Tunnel
-H*F
-(
-name Creepy Castle: On square stone
-
-valueOn square stone
-V*T
-/
-name'%Creepy Castle: Next to the drawbridge
-!
-valueNext to the drawbridge
-X*V
-0
-name(&Creepy Castle: Near Lower Rocketbarrel
-"
-valueNear Lower Rocketbarrel
-T*R
-.
-name&$Creepy Castle: Near Lower Tag Barrel
- 
-valueNear Lower Tag Barrel
-H*F
-(
-name Creepy Castle: Near Headphones
-
-valueNear Headphones
-R*P
--
-name%#Creepy Castle: Near Drawbridge Exit
-
-valueNear Drawbridge Exit
-J*H
-)
-name!Creepy Castle: Near middle shop
-
-valueNear middle shop
-<*:
-"
-nameCreepy Castle: Near Shed
-
-value	Near Shed
-N*L
-+
-name#!Creepy Castle: Next to Greenhouse
-
-valueNext to Greenhouse
-H*F
-(
-name Creepy Castle: Near Wind Tower
-
-valueNear Wind Tower
-Z*X
-1
-name)'Creepy Castle: Top of Castle near fence
-#
-valueTop of Castle near fence
-D*B
-&
-nameCreepy Castle: Near top shop
-
-valueNear top shop
-D*B
-&
-nameCreepy Castle: On Wind Tower
-
-valueOn Wind Tower
-X*V
-0
-name(&Creepy Castle: Vanilla Overhang Warp 2
-"
-valueVanilla Overhang Warp 2
-N*L
-+
-name#!Creepy Castle: Vanilla Top Warp 5
-
-valueVanilla Top Warp 5
-P*N
-,
-name$"Creepy Castle: Vanilla Moat Warp 1
-
-valueVanilla Moat Warp 1
-P*N
-,
-name$"Creepy Castle: Vanilla Moat Warp 5
-
-valueVanilla Moat Warp 5
-P*N
-,
-name$"Creepy Castle: Vanilla Back Warp 1
-
-valueVanilla Back Warp 1
-P*N
-,
-name$"Creepy Castle: Vanilla Moat Warp 3
-
-valueVanilla Moat Warp 3
-P*N
-,
-name$"Creepy Castle: Vanilla Moat Warp 2
-
-valueVanilla Moat Warp 2
-P*N
-,
-name$"Creepy Castle: Vanilla Moat Warp 4
-
-valueVanilla Moat Warp 4
-P*N
-,
-name$"Creepy Castle: Vanilla Shop Warp 3
-
-valueVanilla Shop Warp 3
-P*N
-,
-name$"Creepy Castle: Vanilla Shed Warp 4
-
-valueVanilla Shed Warp 4
-^*\
-3
-name+)Creepy Castle: Ballroom: Near Left Candle
-%
-valueBallroom: Near Left Candle
-`*^
-4
-name,*Creepy Castle: Ballroom: Near Right Candle
-&
-valueBallroom: Near Right Candle
-P*N
-,
-name$"Creepy Castle: Ballroom: Back Left
-
-valueBallroom: Back Left
-R*P
--
-name%#Creepy Castle: Ballroom: Back Right
-
-valueBallroom: Back Right
-Z*X
-1
-name)'Creepy Castle: Dungeon: Near Diddy Room
-#
-valueDungeon: Near Diddy Room
-R*P
--
-name%#Creepy Castle: Dungeon: Donkey Room
-
-valueDungeon: Donkey Room
-^*\
-3
-name+)Creepy Castle: Dungeon: Behind punch gate
-%
-valueDungeon: Behind punch gate
-P*N
-,
-name$"Creepy Castle: Shed: Near Entrance
-
-valueShed: Near Entrance
-\*Z
-2
-name*(Creepy Castle: Lower cave: Lower Portion
-$
-valueLower cave: Lower Portion
-l*j
-:
-name20Creepy Castle: Lower cave: Also Behind Mausoleum
-,
-value#!Lower cave: Also Behind Mausoleum
-T*R
-.
-name&$Creepy Castle: Lower cave: Near shop
- 
-valueLower cave: Near shop
-b*`
-5
-name-+Creepy Castle: Lower Cave: Behind Mausoleum
-'
-valueLower Cave: Behind Mausoleum
-H*F
-(
-name Creepy Castle: Crypt: entrance
-
-valueCrypt: entrance
-\*Z
-2
-name*(Creepy Castle: Crypt: Near Chunky Coffin
-$
-valueCrypt: Near Chunky Coffin
-Z*X
-1
-name)'Creepy Castle: Crypt: Near Diddy Coffin
-#
-valueCrypt: Near Diddy Coffin
-\*Z
-2
-name*(Creepy Castle: Crypt: Vanilla Far Warp 1
-$
-valueCrypt: Vanilla Far Warp 1
-`*^
-4
-name,*Creepy Castle: Crypt: Vanilla Close Warp 1
-&
-valueCrypt: Vanilla Close Warp 1
-`*^
-4
-name,*Creepy Castle: Crypt: Vanilla Close Warp 2
-&
-valueCrypt: Vanilla Close Warp 2
-`*^
-4
-name,*Creepy Castle: Crypt: Vanilla Close Warp 3
-&
-valueCrypt: Vanilla Close Warp 3
-\*Z
-2
-name*(Creepy Castle: Crypt: Vanilla Far Warp 3
-$
-valueCrypt: Vanilla Far Warp 3
-\*Z
-2
-name*(Creepy Castle: Crypt: Vanilla Far Warp 2
-$
-valueCrypt: Vanilla Far Warp 2
-P*N
-,
-name$"Creepy Castle: Mausoleum: entrance
-
-valueMausoleum: entrance
-X*V
-0
-name(&Creepy Castle: Mausoleum: Lanky Tunnel
-"
-valueMausoleum: Lanky Tunnel
-R*P
--
-name%#Creepy Castle: Upper cave: Near Pit
-
-valueUpper cave: Near Pit
-T*R
-.
-name&$Creepy Castle: Upper cave: Near shop
- 
-valueUpper cave: Near shop
-P*N
-,
-name$"Creepy Castle: Library: Crossroads
-
-valueLibrary: Crossroads
-\*Z
-2
-name*(Creepy Castle: Library: Flying Book Room
-$
-valueLibrary: Flying Book Room
-L*J
-*
-name" Creepy Castle: Museum: Near Race
-
-valueMuseum: Near Race
-R*P
--
-name%#Creepy Castle: Museum: Pillar Front
-
-valueMuseum: Pillar Front
-\*Z
-2
-name*(Creepy Castle: Museum: Pillar Back Right
-$
-valueMuseum: Pillar Back Right
-T*R
-.
-name&$Creepy Castle: Museum: Behind Pillar
- 
-valueMuseum: Behind Pillar
-Z*X
-1
-name)'Creepy Castle: Museum: Pillar Back Left
-#
-valueMuseum: Pillar Back Left
-L*J
-*
-name" Creepy Castle: Museum: Main Room
-
-valueMuseum: Main Room
-V*T
-/
-name'%Creepy Castle: Trash Can: Near Cheese
-!
-valueTrash Can: Near Cheese
-P*N
-,
-name$"Creepy Castle: Tree: Starting Room
-
-valueTree: Starting Room
-ƒ
-FranticFactory±2Æ
-J*H
-*
-name" Frantic Factory: Under R&D Grate
-
-valueUnder R&D Grate
->*<
-$
-nameFrantic Factory: Dark Room
-
-value	Dark Room
-J*H
-*
-name" Frantic Factory: On Foyer Carpet
-
-valueOn Foyer Carpet
-N*L
-,
-name$"Frantic Factory: Near Foyer carpet
-
-valueNear Foyer carpet
-P*N
--
-name%#Frantic Factory: Clock-in room left
-
-valueClock-in room left
-R*P
-.
-name&$Frantic Factory: Clock-in room right
-
-valueClock-in room right
-@*>
-%
-nameFrantic Factory: Near Hatch
-
-value
-Near Hatch
-N*L
-,
-name$"Frantic Factory: Hatch Pole Center
-
-valueHatch Pole Center
-N*L
-,
-name$"Frantic Factory: Hatch Pole Bottom
-
-valueHatch Pole Bottom
-^*\
-4
-name,*Frantic Factory: Tunnel to production room
-$
-valueTunnel to production room
-f*d
-8
-name0.Frantic Factory: Production Room Lower Section
-(
-valueProduction Room Lower Section
-T*R
-/
-name'%Frantic Factory: Under High Conveyors
-
-valueUnder High Conveyors
-`*^
-5
-name-+Frantic Factory: Past Tiny Production Bonus
-%
-valuePast Tiny Production Bonus
-d*b
-7
-name/-Frantic Factory: Vent platform near elevators
-'
-valueVent platform near elevators
-R*P
-.
-name&$Frantic Factory: Storage Room Corner
-
-valueStorage Room Corner
-X*V
-1
-name)'Frantic Factory: Near left storage shop
-!
-valueNear left storage shop
-Z*X
-2
-name*(Frantic Factory: Near Right Storage Shop
-"
-valueNear Right Storage Shop
-L*J
-+
-name#!Frantic Factory: Dark Room Corner
-
-valueDark Room Corner
-N*L
-,
-name$"Frantic Factory: Arcade Room Bench
-
-valueArcade Room Bench
-N*L
-,
-name$"Frantic Factory: Next to DK Arcade
-
-valueNext to DK Arcade
-N*L
-,
-name$"Frantic Factory: Glass Window Shop
-
-valueGlass Window Shop
-`*^
-5
-name-+Frantic Factory: Glass Window Shop (hidden)
-%
-valueGlass Window Shop (hidden)
-H*F
-)
-name!Frantic Factory: Right Corridor
-
-valueRight Corridor
-B*@
-&
-nameFrantic Factory: Number Game
-
-valueNumber Game
-\*Z
-3
-name+)Frantic Factory: Under Block Tower Stairs
-#
-valueUnder Block Tower Stairs
-T*R
-/
-name'%Frantic Factory: Under Testing barrel
-
-valueUnder Testing barrel
-`*^
-5
-name-+Frantic Factory: Testing shop entrance left
-%
-valueTesting shop entrance left
-N*L
-,
-name$"Frantic Factory: Testing shop left
-
-valueTesting shop left
-P*N
--
-name%#Frantic Factory: Testing shop right
-
-valueTesting shop right
-b*`
-6
-name.,Frantic Factory: Testing Shop Entrance Right
-&
-valueTesting Shop Entrance Right
-F*D
-(
-name Frantic Factory: Car Race room
-
-valueCar Race room
-H*F
-)
-name!Frantic Factory: Car Race Lobby
-
-valueCar Race Lobby
-H*F
-)
-name!Frantic Factory: R&D lever room
-
-valueR&D lever room
-X*V
-1
-name)'Frantic Factory: Under second R&D Grate
-!
-valueUnder second R&D Grate
-T*R
-/
-name'%Frantic Factory: Vanilla Foyer Warp 2
-
-valueVanilla Foyer Warp 2
-T*R
-/
-name'%Frantic Factory: Vanilla Foyer Warp 3
-
-valueVanilla Foyer Warp 3
-P*N
--
-name%#Frantic Factory: Vanilla R&D Warp 2
-
-valueVanilla R&D Warp 2
-T*R
-/
-name'%Frantic Factory: Vanilla Snide Warp 3
-
-valueVanilla Snide Warp 3
-R*P
-.
-name&$Frantic Factory: Vanilla High Warp 4
-
-valueVanilla High Warp 4
-P*N
--
-name%#Frantic Factory: Vanilla Low Warp 4
-
-valueVanilla Low Warp 4
-X*V
-1
-name)'Frantic Factory: Vanilla Testing Warp 5
-!
-valueVanilla Testing Warp 5
-T*R
-/
-name'%Frantic Factory: Vanilla Foyer Warp 1
-
-valueVanilla Foyer Warp 1
-X*V
-1
-name)'Frantic Factory: Vanilla Storage Warp 1
-!
-valueVanilla Storage Warp 1
-V*T
-0
-name(&Frantic Factory: Vanilla Arcade Warp 5
- 
-valueVanilla Arcade Warp 5
-`*^
-5
-name-+Frantic Factory: Crusher: Central Safehaven
-%
-valueCrusher: Central Safehaven
-N*L
-,
-name$"Frantic Factory: Power Hut: Corner
-
-valuePower Hut: Corner
-Ì6
-FungiForest›62⁄6
-a*_
-4
-name,*Fungi Forest: Mushroom Exterior Top Ladder
-'
-valueMushroom Exterior Top Ladder
-M*K
-*
-name" Fungi Forest: Front of Beanstalk
-
-valueFront of Beanstalk
-=*;
-"
-nameFungi Forest: Mill Grass
-
-value
-Mill Grass
-;*9
-!
-nameFungi Forest: Near Well
-
-value	Near Well
-K*I
-)
-name!Fungi Forest: Clocktower Stumps
-
-valueClocktower Stumps
-A*?
-$
-nameFungi Forest: Behind Clock
-
-valueBehind Clock
-K*I
-)
-name!Fungi Forest: In front of Clock
-
-valueIn front of Clock
-I*G
-(
-name Fungi Forest: Near Blue Tunnel
-
-valueNear Blue Tunnel
-G*E
-'
-nameFungi Forest: Near Mills shop
-
-valueNear Mills shop
-O*M
-+
-name#!Fungi Forest: Behind rafters barn
-
-valueBehind rafters barn
-Q*O
-,
-name$"Fungi Forest: Left of rafters barn
-
-valueLeft of rafters barn
-K*I
-)
-name!Fungi Forest: Next to Diddy Pad
-
-valueNext to Diddy Pad
-O*M
-+
-name#!Fungi Forest: Behind Rafters Barn
-
-valueBehind Rafters Barn
-Q*O
-,
-name$"Fungi Forest: Near Mill Tag Barrel
-
-valueNear Mill Tag Barrel
-E*C
-&
-nameFungi Forest: Near Well Exit
-
-valueNear Well Exit
-=*;
-"
-nameFungi Forest: Near Winch
-
-value
-Near Winch
-Q*O
-,
-name$"Fungi Forest: Near Mill Punch Door
-
-valueNear Mill Punch Door
-U*S
-.
-name&$Fungi Forest: Next to Crusher Output
-!
-valueNext to Crusher Output
-]*[
-2
-name*(Fungi Forest: En route to Thornvine Barn
-%
-valueEn route to Thornvine Barn
-W*U
-/
-name'%Fungi Forest: Right of Thornvine Barn
-"
-valueRight of Thornvine Barn
-_*]
-3
-name+)Fungi Forest: Far Right of Thornvine Barn
-&
-valueFar Right of Thornvine Barn
-S*Q
--
-name%#Fungi Forest: Behind Thornvine Barn
- 
-valueBehind Thornvine Barn
-]*[
-2
-name*(Fungi Forest: Far Left of Thornvine Barn
-%
-valueFar Left of Thornvine Barn
-O*M
-+
-name#!Fungi Forest: Near Thornvine Barn
-
-valueNear Thornvine Barn
-S*Q
--
-name%#Fungi Forest: Alcove near the apple
- 
-valueAlcove near the apple
-O*M
-+
-name#!Fungi Forest: On the Tomato Field
-
-valueOn the Tomato Field
-O*M
-+
-name#!Fungi Forest: Near beanstalk shop
-
-valueNear beanstalk shop
-a*_
-4
-name,*Fungi Forest: Near Beanstalk Area Entrance
-'
-valueNear Beanstalk Area Entrance
-E*C
-&
-nameFungi Forest: Near Beanstalk
-
-valueNear Beanstalk
-]*[
-2
-name*(Fungi Forest: Near Beanstalk Mini Monkey
-%
-valueNear Beanstalk Mini Monkey
-O*M
-+
-name#!Fungi Forest: Near Giant Mushroom
-
-valueNear Giant Mushroom
-M*K
-*
-name" Fungi Forest: Near Yellow Tunnel
-
-valueNear Yellow Tunnel
-e*c
-6
-name.,Fungi Forest: Near Lower Baboon Blast Ladder
-)
-value Near Lower Baboon Blast Ladder
-K*I
-)
-name!Fungi Forest: Near Baboon Blast
-
-valueNear Baboon Blast
-g*e
-7
-name/-Fungi Forest: Above Upper Baboon Blast Ladder
-*
-value!Above Upper Baboon Blast Ladder
-_*]
-3
-name+)Fungi Forest: Mushroom Exterior Top Floor
-&
-valueMushroom Exterior Top Floor
-C*A
-%
-nameFungi Forest: Behind Rabbit
-
-valueBehind Rabbit
-U*S
-.
-name&$Fungi Forest: Next to Rabbit's house
-!
-valueNext to Rabbit's house
-E*C
-&
-nameFungi Forest: Under Owl Tree
-
-valueUnder Owl Tree
-M*K
-*
-name" Fungi Forest: Under the Owl Tree
-
-valueUnder the Owl Tree
-K*I
-)
-name!Fungi Forest: Owl Tree Clearing
-
-valueOwl Tree Clearing
-S*Q
--
-name%#Fungi Forest: Near Owl Rocketbarrel
- 
-valueNear Owl Rocketbarrel
-_*]
-3
-name+)Fungi Forest: Grass Near Owl Rocketbarrel
-&
-valueGrass Near Owl Rocketbarrel
-G*E
-'
-nameFungi Forest: Top of Owl Tree
-
-valueTop of Owl Tree
-7*5
-
-nameFungi Forest: On Mill
-
-value	On Mill
-Q*O
-,
-name$"Fungi Forest: Vanilla Clock Warp 1
-
-valueVanilla Clock Warp 1
-O*M
-+
-name#!Fungi Forest: Vanilla Mill Warp 1
-
-valueVanilla Mill Warp 1
-Q*O
-,
-name$"Fungi Forest: Vanilla Clock Warp 2
-
-valueVanilla Clock Warp 2
-Y*W
-0
-name(&Fungi Forest: Vanilla Beanstalk Warp 2
-#
-valueVanilla Beanstalk Warp 2
-Q*O
-,
-name$"Fungi Forest: Vanilla Clock Warp 3
-
-valueVanilla Clock Warp 3
-Q*O
-,
-name$"Fungi Forest: Vanilla Clock Warp 4
-
-valueVanilla Clock Warp 4
-W*U
-/
-name'%Fungi Forest: Vanilla Owl Tree Warp 4
-"
-valueVanilla Owl Tree Warp 4
-Q*O
-,
-name$"Fungi Forest: Vanilla Lower Warp 5
-
-valueVanilla Lower Warp 5
-Q*O
-,
-name$"Fungi Forest: Vanilla Upper Warp 5
-
-valueVanilla Upper Warp 5
-W*U
-/
-name'%Fungi Forest: Vanilla Mushroom Warp 3
-"
-valueVanilla Mushroom Warp 3
-Y*W
-0
-name(&Fungi Forest: Anthill: Orange Platform
-#
-valueAnthill: Orange Platform
-c*a
-5
-name-+Fungi Forest: Winch Room: Opposite Entrance
-(
-valueWinch Room: Opposite Entrance
-O*M
-+
-name#!Fungi Forest: Near Thornvine Barn
-
-valueNear Thornvine Barn
-c*a
-5
-name-+Fungi Forest: Thornvine Barn: Near Entrance
-(
-valueThornvine Barn: Near Entrance
-_*]
-3
-name+)Fungi Forest: Thornvine Barn: Near Ladder
-&
-valueThornvine Barn: Near Ladder
-e*c
-6
-name.,Fungi Forest: Thornvine Barn: Next to ladder
-)
-value Thornvine Barn: Next to ladder
-[*Y
-1
-name)'Fungi Forest: Thornvine Barn: Back Left
-$
-valueThornvine Barn: Back Left
-[*Y
-1
-name)'Fungi Forest: Mill Front: Near Conveyor
-$
-valueMill Front: Near Conveyor
-a*_
-4
-name,*Fungi Forest: Mill Front: Near Mini Monkey
-'
-valueMill Front: Near Mini Monkey
-W*U
-/
-name'%Fungi Forest: Mill front: Near levers
-"
-valueMill front: Near levers
-e*c
-6
-name.,Fungi Forest: Mill Back: near Chunky's coins
-)
-value Mill Back: near Chunky's coins
-g*e
-7
-name/-Fungi Forest: Giant Mushroom: Near Tiny Bonus
-*
-value!Giant Mushroom: Near Tiny Bonus
-k*i
-9
-name1/Fungi Forest: Giant Mushroom: Near Gun Switches
-,
-value#!Giant Mushroom: Near Gun Switches
-m*k
-:
-name20Fungi Forest: Giant Mushroom: Near Bottom Cannon
--
-value$"Giant Mushroom: Near Bottom Cannon
-]*[
-2
-name*(Fungi Forest: Giant Mushroom: Near vines
-%
-valueGiant Mushroom: Near vines
-i*g
-8
-name0.Fungi Forest: Giant Mushroom: Next to a cannon
-+
-value" Giant Mushroom: Next to a cannon
-w*u
-?
-name75Fungi Forest: Giant Mushroom: Cannon below night door
-2
-value)'Giant Mushroom: Cannon below night door
-s*q
-=
-name53Fungi Forest: Giant Mushroom: On Top Viney Platform
-0
-value'%Giant Mushroom: On Top Viney Platform
-[*Y
-1
-name)'Fungi Forest: Giant Mushroom: Top Floor
-$
-valueGiant Mushroom: Top Floor
-Q*O
-,
-name$"Fungi Forest: Mill Attic: Near Box
-
-valueMill Attic: Near Box
-o*m
-;
-name31Fungi Forest: Mushroom Zingers: Opposite Entrance
-.
-value%#Mushroom Zingers: Opposite Entrance
-i*g
-8
-name0.Fungi Forest: Mushroom Slam: Opposite Entrance
-+
-value" Mushroom Slam: Opposite Entrance
-Y*W
-0
-name(&Fungi Forest: Face Puzzle: Near Puzzle
-#
-valueFace Puzzle: Near Puzzle
-U*S
-.
-name&$Fungi Forest: Mill Back: Near Thatch
-!
-valueMill Back: Near Thatch
-[*Y
-1
-name)'Fungi Forest: Spider: Opposite Entrance
-$
-valueSpider: Opposite Entrance
-·
-GloomyGalleonœ2Ã
-M*K
-+
-name#!Gloomy Galleon: Under Cavern Shop
-
-valueUnder Cavern Shop
-]*[
-3
-name+)Gloomy Galleon: Lighthouse: Interior Rear
-$
-valueLighthouse: Interior Rear
-Q*O
--
-name%#Gloomy Galleon: Front of cannonball
-
-valueFront of cannonball
-U*S
-/
-name'%Gloomy Galleon: Behind the cannonball
- 
-valueBehind the cannonball
-]*[
-3
-name+)Gloomy Galleon: Next to cannonball cannon
-$
-valueNext to cannonball cannon
-[*Y
-2
-name*(Gloomy Galleon: Entrance tunnel crossing
-#
-valueEntrance tunnel crossing
-S*Q
-.
-name&$Gloomy Galleon: Tunnel to chests far
-
-valueTunnel to chests far
-W*U
-0
-name(&Gloomy Galleon: Tunnel to chests close
-!
-valueTunnel to chests close
-S*Q
-.
-name&$Gloomy Galleon: Chests tunnel alcove
-
-valueChests tunnel alcove
-A*?
-%
-nameGloomy Galleon: Chests room
-
-valueChests room
-U*S
-/
-name'%Gloomy Galleon: Behind Punch GB Chest
- 
-valueBehind Punch GB Chest
-Y*W
-1
-name)'Gloomy Galleon: Behind the cannon wreck
-"
-valueBehind the cannon wreck
-Q*O
--
-name%#Gloomy Galleon: Left of cavern shop
-
-valueLeft of cavern shop
-S*Q
-.
-name&$Gloomy Galleon: Front of cavern shop
-
-valueFront of cavern shop
-O*M
-,
-name$"Gloomy Galleon: Near Bridge Warp 3
-
-valueNear Bridge Warp 3
-U*S
-/
-name'%Gloomy Galleon: Near the Rocketbarrel
- 
-valueNear the Rocketbarrel
-U*S
-/
-name'%Gloomy Galleon: Near the Baboon Blast
- 
-valueNear the Baboon Blast
-]*[
-3
-name+)Gloomy Galleon: Next to Lighthouse ladder
-$
-valueNext to Lighthouse ladder
-[*Y
-2
-name*(Gloomy Galleon: On Rocketbarrel platform
-#
-valueOn Rocketbarrel platform
-M*K
-+
-name#!Gloomy Galleon: Lighthouse Alcove
-
-valueLighthouse Alcove
-E*C
-'
-nameGloomy Galleon: On Gold Tower
-
-valueOn Gold Tower
-Y*W
-1
-name)'Gloomy Galleon: Vanilla Floating Warp 5
-"
-valueVanilla Floating Warp 5
-]*[
-3
-name+)Gloomy Galleon: Vanilla Lighthouse Warp 1
-$
-valueVanilla Lighthouse Warp 1
-U*S
-/
-name'%Gloomy Galleon: Vanilla Alcove Warp 3
- 
-valueVanilla Alcove Warp 3
-]*[
-3
-name+)Gloomy Galleon: Vanilla Lighthouse Warp 5
-$
-valueVanilla Lighthouse Warp 5
-U*S
-/
-name'%Gloomy Galleon: Vanilla Cavern Warp 2
- 
-valueVanilla Cavern Warp 2
-U*S
-/
-name'%Gloomy Galleon: Vanilla Bridge Warp 3
- 
-valueVanilla Bridge Warp 3
-Y*W
-1
-name)'Gloomy Galleon: Vanilla Floating Warp 2
-"
-valueVanilla Floating Warp 2
-]*[
-3
-name+)Gloomy Galleon: Vanilla Gold Tower Warp 4
-$
-valueVanilla Gold Tower Warp 4
-U*S
-/
-name'%Gloomy Galleon: Vanilla Cavern Warp 1
- 
-valueVanilla Cavern Warp 1
-Y*W
-1
-name)'Gloomy Galleon: Vanilla Floating Warp 4
-"
-valueVanilla Floating Warp 4
-c*a
-6
-name.,Gloomy Galleon: Seasick Ship: Left of Cannon
-'
-valueSeasick Ship: Left of Cannon
-W*U
-0
-name(&Gloomy Galleon: Seasick Ship: Entrance
-!
-valueSeasick Ship: Entrance
-e*c
-7
-name/-Gloomy Galleon: Seasick Ship: Right of Cannon
-(
-valueSeasick Ship: Right of Cannon
-g*e
-8
-name0.Gloomy Galleon: Seasick Ship: Back left corner
-)
-value Seasick Ship: Back left corner
-Ñ*Å
-F
-name><Gloomy Galleon: Seasick Ship: Behind the non-alcoholic tower
-7
-value.,Seasick Ship: Behind the non-alcoholic tower
-u*s
-?
-name75Gloomy Galleon: Seasick Ship: Behind Spinning Barrels
-0
-value'%Seasick Ship: Behind Spinning Barrels
-Y*W
-1
-name)'Gloomy Galleon: Lighthouse: Bottom Left
-"
-valueLighthouse: Bottom Left
-W*U
-0
-name(&Gloomy Galleon: Lighthouse: Back Right
-!
-valueLighthouse: Back Right
-Å*
-E
-name=;Gloomy Galleon: Lighthouse: Behind Whomp's Fortress floor 2
-6
-value-+Lighthouse: Behind Whomp's Fortress floor 2
-w*u
-@
-name86Gloomy Galleon: Lighthouse: On top of Whomp's Fortress
-1
-value(&Lighthouse: On top of Whomp's Fortress
- 8
-DKIslesæ82ª8
-W*U
-.
-name&$D.K. Isles: Snide's Room: Under Rock
-#
-valueSnide's Room: Under Rock
-a*_
-3
-name+)D.K. Isles: Fungi Lobby: Gorilla Gone Box
-(
-valueFungi Lobby: Gorilla Gone Box
-U*S
--
-name%#D.K. Isles: Front of Fungi Building
-"
-valueFront of Fungi Building
-I*G
-'
-nameD.K. Isles: On Aztec Building
-
-valueOn Aztec Building
-[*Y
-0
-name(&D.K. Isles: Under Caves Lobby Entrance
-%
-valueUnder Caves Lobby Entrance
-O*M
-*
-name" D.K. Isles: Castle Lobby: Center
-
-valueCastle Lobby: Center
-c*a
-4
-name,*D.K. Isles: Training Grounds: Banana Hoard
-)
-value Training Grounds: Banana Hoard
-a*_
-3
-name+)D.K. Isles: Training Grounds: Rear Tunnel
-(
-valueTraining Grounds: Rear Tunnel
-?*=
-"
-nameD.K. Isles: Prison: Back
-
-valuePrison: Back
-Q*O
-+
-name#!D.K. Isles: Behind Fungi Building
- 
-valueBehind Fungi Building
-Q*O
-+
-name#!D.K. Isles: Fungi floating island
- 
-valueFungi floating island
-K*I
-(
-name D.K. Isles: Waterfall Platform
-
-valueWaterfall Platform
-[*Y
-0
-name(&D.K. Isles: Down Near Caves Lobby Tree
-%
-valueDown Near Caves Lobby Tree
-?*=
-"
-nameD.K. Isles: Near K. Rool
-
-valueNear K. Rool
-I*G
-'
-nameD.K. Isles: Near Fungi Cannon
-
-valueNear Fungi Cannon
-O*M
-*
-name" D.K. Isles: In Fungi cannon rock
-
-valueIn Fungi cannon rock
-W*U
-.
-name&$D.K. Isles: Next to Caves Lobby Tree
-#
-valueNext to Caves Lobby Tree
-C*A
-$
-nameD.K. Isles: Isles Boulders
-
-valueIsles Boulders
-U*S
--
-name%#D.K. Isles: Front of Aztec Building
-"
-valueFront of Aztec Building
-Q*O
-+
-name#!D.K. Isles: Behind Aztec Building
- 
-valueBehind Aztec Building
-C*A
-$
-nameD.K. Isles: Outside Prison
-
-valueOutside Prison
-M*K
-)
-name!D.K. Isles: Near Monkeyport pad
-
-valueNear Monkeyport pad
-I*G
-'
-nameD.K. Isles: Back of Krem Isle
-
-valueBack of Krem Isle
-I*G
-'
-nameD.K. Isles: Under DK Caged GB
-
-valueUnder DK Caged GB
-Y*W
-/
-name'%D.K. Isles: Back of Krem Isle (Lower)
-$
-valueBack of Krem Isle (Lower)
-a*_
-3
-name+)D.K. Isles: Behind Factory Lobby Entrance
-(
-valueBehind Factory Lobby Entrance
-e*c
-5
-name-+D.K. Isles: Right of Factory Lobby Entrance
-*
-value!Right of Factory Lobby Entrance
-[*Y
-0
-name(&D.K. Isles: Behind Helm Lobby Entrance
-%
-valueBehind Helm Lobby Entrance
-Y*W
-/
-name'%D.K. Isles: Left Krem Isle Arm (side)
-$
-valueLeft Krem Isle Arm (side)
-K*I
-(
-name D.K. Isles: Left Krem Isle Arm
-
-valueLeft Krem Isle Arm
-M*K
-)
-name!D.K. Isles: Right Krem Isle Arm
-
-valueRight Krem Isle Arm
-;*9
- 
-nameD.K. Isles: Fairy Isle
-
-value
-Fairy Isle
-I*G
-'
-nameD.K. Isles: Behind Fairy Isle
-
-valueBehind Fairy Isle
-?*=
-"
-nameD.K. Isles: Small Island
-
-valueSmall Island
-M*K
-)
-name!D.K. Isles: Vanilla Ring Warp 1
-
-valueVanilla Ring Warp 1
-U*S
--
-name%#D.K. Isles: Vanilla K. Lumsy Warp 1
-"
-valueVanilla K. Lumsy Warp 1
-M*K
-)
-name!D.K. Isles: Vanilla Ring Warp 2
-
-valueVanilla Ring Warp 2
-O*M
-*
-name" D.K. Isles: Vanilla Upper Warp 2
-
-valueVanilla Upper Warp 2
-W*U
-.
-name&$D.K. Isles: Vanilla Waterfall Warp 3
-#
-valueVanilla Waterfall Warp 3
-M*K
-)
-name!D.K. Isles: Vanilla Ring Warp 5
-
-valueVanilla Ring Warp 5
-M*K
-)
-name!D.K. Isles: Vanilla Ring Warp 3
-
-valueVanilla Ring Warp 3
-M*K
-)
-name!D.K. Isles: Vanilla Ring Warp 4
-
-valueVanilla Ring Warp 4
-M*K
-)
-name!D.K. Isles: Vanilla Krem Warp 4
-
-valueVanilla Krem Warp 4
-Q*O
-+
-name#!D.K. Isles: Vanilla Island Warp 5
- 
-valueVanilla Island Warp 5
-_*]
-2
-name*(D.K. Isles: Japes Lobby: Near Tag Barrel
-'
-valueJapes Lobby: Near Tag Barrel
-W*U
-.
-name&$D.K. Isles: Japes Lobby: Near Portal
-#
-valueJapes Lobby: Near Portal
-[*Y
-0
-name(&D.K. Isles: Aztec Lobby: Front of Door
-%
-valueAztec Lobby: Front of Door
-_*]
-2
-name*(D.K. Isles: Aztec Lobby: back room right
-'
-valueAztec Lobby: back room right
-]*[
-1
-name)'D.K. Isles: Aztec Lobby: back room left
-&
-valueAztec Lobby: back room left
-Y*W
-/
-name'%D.K. Isles: Factory Lobby: Near Lever
-$
-valueFactory Lobby: Near Lever
-_*]
-2
-name*(D.K. Isles: Factory Lobby: High Platform
-'
-valueFactory Lobby: High Platform
-]*[
-1
-name)'D.K. Isles: Factory Lobby: Above Portal
-&
-valueFactory Lobby: Above Portal
-c*a
-4
-name,*D.K. Isles: Galleon Lobby: Right of Portal
-)
-value Galleon Lobby: Right of Portal
-a*_
-3
-name+)D.K. Isles: Galleon Lobby: Left of Portal
-(
-valueGalleon Lobby: Left of Portal
-[*Y
-0
-name(&D.K. Isles: Forest Lobby: On Tag Crate
-%
-valueForest Lobby: On Tag Crate
-_*]
-2
-name*(D.K. Isles: Caves Lobby: Right of Portal
-'
-valueCaves Lobby: Right of Portal
-W*U
-.
-name&$D.K. Isles: Caves Lobby: Diddy ledge
-#
-valueCaves Lobby: Diddy ledge
-Y*W
-/
-name'%D.K. Isles: Caves Lobby: boulder room
-$
-valueCaves Lobby: boulder room
-i*g
-7
-name/-D.K. Isles: Castle Lobby: Behind the entrance
-,
-value#!Castle Lobby: Behind the entrance
-e*c
-5
-name-+D.K. Isles: Castle Lobby: Right of Entrance
-*
-value!Castle Lobby: Right of Entrance
-_*]
-2
-name*(D.K. Isles: Castle Lobby: Left of Portal
-'
-valueCastle Lobby: Left of Portal
-c*a
-4
-name,*D.K. Isles: Helm Lobby: Next to Tag Barrel
-)
-value Helm Lobby: Next to Tag Barrel
-[*Y
-0
-name(&D.K. Isles: Helm Lobby: Bonus Platform
-%
-valueHelm Lobby: Bonus Platform
-[*Y
-0
-name(&D.K. Isles: Helm Lobby: Kasplat island
-%
-valueHelm Lobby: Kasplat island
-c*a
-4
-name,*D.K. Isles: Training Grounds: Far Mountain
-)
-value Training Grounds: Far Mountain
-k*i
-8
-name0.D.K. Isles: Training Grounds: On the rear hill
--
-value$"Training Grounds: On the rear hill
-s*q
-<
-name42D.K. Isles: Training Grounds: On the entrance hill
-1
-value(&Training Grounds: On the entrance hill
-e*c
-5
-name-+D.K. Isles: Training Grounds: Near Mountain
-*
-value!Training Grounds: Near Mountain
-]*[
-1
-name)'D.K. Isles: Training Grounds: Rear Cave
-&
-valueTraining Grounds: Rear Cave
-q*o
-;
-name31D.K. Isles: Training Grounds: Banana Hoard (back)
-0
-value'%Training Grounds: Banana Hoard (back)
-]*[
-1
-name)'D.K. Isles: Training Grounds: Near Pool
-&
-valueTraining Grounds: Near Pool
-E*C
-%
-nameD.K. Isles: Treehouse: back
-
-valueTreehouse: back
-i*g
-7
-name/-D.K. Isles: Banana Fairy Room: Right of Queen
-,
-value#!Banana Fairy Room: Right of Queen
-e*c
-5
-name-+D.K. Isles: Banana Fairy Room: Behind Queen
-*
-value!Banana Fairy Room: Behind Queen
-q*o
-;
-name31D.K. Isles: Banana Fairy Room: Behind Fairy Chair
-0
-value'%Banana Fairy Room: Behind Fairy Chair
-g*e
-6
-name.,D.K. Isles: Banana Fairy Room: Rareware room
-+
-value" Banana Fairy Room: Rareware room
-s*q
-<
-name42D.K. Isles: Banana Fairy Room: Rareware Room right
-1
-value(&Banana Fairy Room: Rareware Room right
-a*_
-3
-name+)D.K. Isles: Snide's Room: Next to Snide's
-(
-valueSnide's Room: Next to Snide's
-K*I
-(
-name D.K. Isles: Prison: Back Right
-
-valuePrison: Back Right
-I*G
-'
-nameD.K. Isles: Prison: Near Left
-
-valuePrison: Near Left
-S*Q
-,
-name$"D.K. Isles: Prison: Under K. Lumsy
-!
-valuePrison: Under K. Lumsy
-¯&
-CrystalCavesÁ&2‰&
-R*P
--
-name%#Crystal Caves: Rotating Cabin: Wall
-
-valueRotating Cabin: Wall
-@*>
-$
-nameCrystal Caves: Giant Kosha
-
-valueGiant Kosha
-P*N
-,
-name$"Crystal Caves: In Monkeyport igloo
-
-valueIn Monkeyport igloo
-N*L
-+
-name#!Crystal Caves: In breakable igloo
-
-valueIn breakable igloo
-H*F
-(
-name Crystal Caves: On igloo Pillar
-
-valueOn igloo Pillar
-`*^
-4
-name,*Crystal Caves: Under tag barrel near igloo
-&
-valueUnder tag barrel near igloo
-V*T
-/
-name'%Crystal Caves: In the Mini Bonus Cave
-!
-valueIn the Mini Bonus Cave
-Z*X
-1
-name)'Crystal Caves: Near ice wall to boulder
-#
-valueNear ice wall to boulder
-T*R
-.
-name&$Crystal Caves: Path to Giant boulder
- 
-valuePath to Giant boulder
-T*R
-.
-name&$Crystal Caves: In Giant Boulder Room
- 
-valueIn Giant Boulder Room
-N*L
-+
-name#!Crystal Caves: In front of Cranky
-
-valueIn front of Cranky
-\*Z
-2
-name*(Crystal Caves: Below Ice Castle (yellow)
-$
-valueBelow Ice Castle (yellow)
-X*V
-0
-name(&Crystal Caves: Below Ice castle (blue)
-"
-valueBelow Ice castle (blue)
-T*R
-.
-name&$Crystal Caves: Ice Castle Tag barrel
- 
-valueIce Castle Tag barrel
-N*L
-+
-name#!Crystal Caves: Next to Ice Castle
-
-valueNext to Ice Castle
-D*B
-&
-nameCrystal Caves: On Ice Castle
-
-valueOn Ice Castle
-N*L
-+
-name#!Crystal Caves: Near Small Boulder
-
-valueNear Small Boulder
-T*R
-.
-name&$Crystal Caves: Near ice wall to shop
- 
-valueNear ice wall to shop
-F*D
-'
-nameCrystal Caves: Near cave shop
-
-valueNear cave shop
-P*N
-,
-name$"Crystal Caves: Under Small Boulder
-
-valueUnder Small Boulder
-^*\
-3
-name+)Crystal Caves: Near ice wall to Gone room
-%
-valueNear ice wall to Gone room
-V*T
-/
-name'%Crystal Caves: Near Gorilla Gone Room
-!
-valueNear Gorilla Gone Room
-R*P
--
-name%#Crystal Caves: In Gorilla Gone Room
-
-valueIn Gorilla Gone Room
-N*L
-+
-name#!Crystal Caves: Near Kasplat Spire
-
-valueNear Kasplat Spire
-P*N
-,
-name$"Crystal Caves: Near Waterfall Shop
-
-valueNear Waterfall Shop
-\*Z
-2
-name*(Crystal Caves: Under Bridge Rocketbarrel
-$
-valueUnder Bridge Rocketbarrel
-R*P
--
-name%#Crystal Caves: Mini Monkeyport cave
-
-valueMini Monkeyport cave
-H*F
-(
-name Crystal Caves: Near headphones
-
-valueNear headphones
-J*H
-)
-name!Crystal Caves: Headphones ledge
-
-valueHeadphones ledge
-P*N
-,
-name$"Crystal Caves: Next to Lanky cabin
-
-valueNext to Lanky cabin
-V*T
-/
-name'%Crystal Caves: Left of rotating cabin
-!
-valueLeft of rotating cabin
-V*T
-/
-name'%Crystal Caves: Next to rotating cabin
-!
-valueNext to rotating cabin
-X*V
-0
-name(&Crystal Caves: Right of rotating cabin
-"
-valueRight of rotating cabin
-N*L
-+
-name#!Crystal Caves: Cabins Center Rise
-
-valueCabins Center Rise
-Z*X
-1
-name)'Crystal Caves: Near cabins Rocketbarrel
-#
-valueNear cabins Rocketbarrel
-H*F
-(
-name Crystal Caves: Near Tiny cabin
-
-valueNear Tiny cabin
-V*T
-/
-name'%Crystal Caves: Near cabins Tag barrel
-!
-valueNear cabins Tag barrel
-V*T
-/
-name'%Crystal Caves: Near Diddy Upper cabin
-!
-valueNear Diddy Upper cabin
-`*^
-4
-name,*Crystal Caves: Near Diddy upper Cabin door
-&
-valueNear Diddy upper Cabin door
-R*P
--
-name%#Crystal Caves: Vanilla Close Warp 1
-
-valueVanilla Close Warp 1
-R*P
--
-name%#Crystal Caves: Vanilla Close Warp 2
-
-valueVanilla Close Warp 2
-R*P
--
-name%#Crystal Caves: Vanilla Igloo Warp 1
-
-valueVanilla Igloo Warp 1
-T*R
-.
-name&$Crystal Caves: Vanilla Cabins Warp 2
- 
-valueVanilla Cabins Warp 2
-T*R
-.
-name&$Crystal Caves: Vanilla Pillar Warp 5
- 
-valueVanilla Pillar Warp 5
-T*R
-.
-name&$Crystal Caves: Vanilla Hidden Warp 3
- 
-valueVanilla Hidden Warp 3
-R*P
--
-name%#Crystal Caves: Vanilla Igloo Warp 3
-
-valueVanilla Igloo Warp 3
-T*R
-.
-name&$Crystal Caves: Vanilla Hidden Warp 4
- 
-valueVanilla Hidden Warp 4
-R*P
--
-name%#Crystal Caves: Vanilla Spire Warp 4
-
-valueVanilla Spire Warp 4
-R*P
--
-name%#Crystal Caves: Vanilla Cabin Warp 5
-
-valueVanilla Cabin Warp 5
-T*R
-.
-name&$Crystal Caves: DK igloo: Behind Maze
- 
-valueDK igloo: Behind Maze
-^*\
-3
-name+)Crystal Caves: Lanky igloo: High Platform
-%
-valueLanky igloo: High Platform
-d*b
-6
-name.,Crystal Caves: Tiny igloo: Opposite Entrance
-(
-valueTiny igloo: Opposite Entrance
-P*N
-,
-name$"Crystal Caves: Lanky cabin: Carpet
-
-valueLanky cabin: Carpet
-Z*X
-1
-name)'Crystal Caves: Diddy Upper cabin: Right
-#
-valueDiddy Upper cabin: Right
-`*^
-4
-name,*Crystal Caves: DK cabin: Opposite Entrance
-&
-valueDK cabin: Opposite Entrance
-^*\
-3
-name+)Crystal Caves: Ice Castle: Left of puzzle
-%
-valueIce Castle: Left of puzzle
-`*^
-4
-name,*Crystal Caves: Ice Castle: Right of puzzle
-&
-valueIce Castle: Right of puzzle
-R*P
--
-name%#Crystal Caves: Tiny Cabin: Interior
-
-valueTiny Cabin: Interior
-ì
-HideoutHelmÉ2Ä
-k*i
-9
-name1/Hideout Helm: Metal grate by Mini Monkey barrel
-,
-value#!Metal grate by Mini Monkey barrel
-_*]
-3
-name+)Hideout Helm: Mini Monkey room right side
-&
-valueMini Monkey room right side
-q*o
-<
-name42Hideout Helm: Pineapple switch room in ammo alcove
-/
-value&$Pineapple switch room in ammo alcove
-c*a
-5
-name-+Hideout Helm: First room left of Tag barrel
-(
-valueFirst room left of Tag barrel
-Q*O
-,
-name$"Hideout Helm: Top of Blast-o-Matic
-
-valueTop of Blast-o-Matic
-i*g
-8
-name0.Hideout Helm: Blast-o-Matic platform left side
-+
-value" Blast-o-Matic platform left side
-k*i
-9
-name1/Hideout Helm: Blast-o-Matic platform right side
-,
-value#!Blast-o-Matic platform right side
-M*K
-*
-name" Hideout Helm: Under K. Rool door
-
-valueUnder K. Rool door
-U*S
-.
-name&$Hideout Helm: Just past K. Rool door
-!
-valueJust past K. Rool door
-e*c
-6
-name.,Hideout Helm: Navigation room near terminals
-)
-value Navigation room near terminals
-i*g
-8
-name0.Hideout Helm: Navigation room near left window
-+
-value" Navigation room near left window
-k*i
-9
-name1/Hideout Helm: Navigation room near right window
-,
-value#!Navigation room near right window
-a*_
-4
-name,*Hideout Helm: K. Rool room near kong faces
-'
-valueK. Rool room near kong faces
-e*c
-6
-name.,Hideout Helm: K. Rool room in front of chair
-)
-value K. Rool room in front of chair
-“,
-
-AngryAztec√,2¿,
-Z*X
-0
-name(&Angry Aztec: Tiny Temple: Vulture Room
-$
-valueTiny Temple: Vulture Room
-2*0
-
-nameAngry Aztec: Oasis
-
-valueOasis
-<*:
-!
-nameAngry Aztec: Chunky 5DT
-
-value
-Chunky 5DT
-h*f
-7
-name/-Angry Aztec: Tiny Temple: Main room back left
-+
-value" Tiny Temple: Main room back left
-h*f
-7
-name/-Angry Aztec: Tiny Temple: Starting Room (Low)
-+
-value" Tiny Temple: Starting Room (Low)
-j*h
-8
-name0.Angry Aztec: Tiny Temple: Starting Room (High)
-,
-value#!Tiny Temple: Starting Room (High)
-^*\
-2
-name*(Angry Aztec: Tiny Temple: Kong Free Room
-&
-valueTiny Temple: Kong Free Room
-d*b
-5
-name-+Angry Aztec: Tiny Temple: Next to Kong cage
-)
-value Tiny Temple: Next to Kong cage
-d*b
-5
-name-+Angry Aztec: Entrance tunnel - near DK door
-)
-value Entrance tunnel - near DK door
-R*P
-,
-name$"Angry Aztec: Quicksand Bridge Room
- 
-valueQuicksand Bridge Room
-F*D
-&
-nameAngry Aztec: Near Oasis Sand
-
-valueNear Oasis Sand
-L*J
-)
-name!Angry Aztec: Behind Tiny Temple
-
-valueBehind Tiny Temple
-\*Z
-1
-name)'Angry Aztec: Next to Tiny Temple - left
-%
-valueNext to Tiny Temple - left
-^*\
-2
-name*(Angry Aztec: Next to Tiny Temple - right
-&
-valueNext to Tiny Temple - right
-D*B
-%
-nameAngry Aztec: On Tiny Temple
-
-valueOn Tiny Temple
-F*D
-&
-nameAngry Aztec: Near Oasis Shop
-
-valueNear Oasis Shop
-J*H
-(
-name Angry Aztec: Behind Llama Cage
-
-valueBehind Llama Cage
-X*V
-/
-name'%Angry Aztec: Near Hunky Chunky Barrel
-#
-valueNear Hunky Chunky Barrel
-L*J
-)
-name!Angry Aztec: Left of Hunky Cage
-
-valueLeft of Hunky Cage
-N*L
-*
-name" Angry Aztec: Right of Hunky Cage
-
-valueRight of Hunky Cage
-J*H
-(
-name Angry Aztec: Behind Hunky Cage
-
-valueBehind Hunky Cage
-X*V
-/
-name'%Angry Aztec: Near Llama Temple (Left)
-#
-valueNear Llama Temple (Left)
-Z*X
-0
-name(&Angry Aztec: Near Llama Temple (Right)
-$
-valueNear Llama Temple (Right)
-P*N
-+
-name#!Angry Aztec: Next to Llama Temple
-
-valueNext to Llama Temple
-T*R
--
-name%#Angry Aztec: On Llama Temple - back
-!
-valueOn Llama Temple - back
-F*D
-&
-nameAngry Aztec: On Llama Temple
-
-valueOn Llama Temple
-\*Z
-1
-name)'Angry Aztec: Near Quicksand Tunnel Shop
-%
-valueNear Quicksand Tunnel Shop
-H*F
-'
-nameAngry Aztec: On 5-Door Temple
-
-valueOn 5-Door Temple
-R*P
-,
-name$"Angry Aztec: Near Strong Kong Warp
- 
-valueNear Strong Kong Warp
-J*H
-(
-name Angry Aztec: Near Vulture Cage
-
-valueNear Vulture Cage
-L*J
-)
-name!Angry Aztec: Under Vulture Cage
-
-valueUnder Vulture Cage
-Z*X
-0
-name(&Angry Aztec: Next to Vulture cage shop
-$
-valueNext to Vulture cage shop
-J*H
-(
-name Angry Aztec: Behind Gong tower
-
-valueBehind Gong tower
-L*J
-)
-name!Angry Aztec: Left of Gong tower
-
-valueLeft of Gong tower
-F*D
-&
-nameAngry Aztec: Near Gong Tower
-
-valueNear Gong Tower
-V*T
-.
-name&$Angry Aztec: Sealed Quicksand Tunnel
-"
-valueSealed Quicksand Tunnel
-R*P
-,
-name$"Angry Aztec: Vanilla Tunnel Warp 1
- 
-valueVanilla Tunnel Warp 1
-P*N
-+
-name#!Angry Aztec: Vanilla Oasis Warp 2
-
-valueVanilla Oasis Warp 2
-P*N
-+
-name#!Angry Aztec: Vanilla Totem Warp 2
-
-valueVanilla Totem Warp 2
-P*N
-+
-name#!Angry Aztec: Vanilla Totem Warp 5
-
-valueVanilla Totem Warp 5
-P*N
-+
-name#!Angry Aztec: Vanilla Totem Warp 3
-
-valueVanilla Totem Warp 3
-P*N
-+
-name#!Angry Aztec: Vanilla Oasis Warp 1
-
-valueVanilla Oasis Warp 1
-P*N
-+
-name#!Angry Aztec: Vanilla Totem Warp 4
-
-valueVanilla Totem Warp 4
-R*P
-,
-name$"Angry Aztec: Vanilla Tunnel Warp 3
- 
-valueVanilla Tunnel Warp 3
-P*N
-+
-name#!Angry Aztec: Vanilla Funky Warp 4
-
-valueVanilla Funky Warp 4
-R*P
-,
-name$"Angry Aztec: Vanilla Tunnel Warp 5
- 
-valueVanilla Tunnel Warp 5
-P*N
-+
-name#!Angry Aztec: Donkey 5DT: Dead End
-
-valueDonkey 5DT: Dead End
-N*L
-*
-name" Angry Aztec: Diddy 5DT: Dead End
-
-valueDiddy 5DT: Dead End
-N*L
-*
-name" Angry Aztec: Lanky 5DT: Dead End
-
-valueLanky 5DT: Dead End
-R*P
-,
-name$"Angry Aztec: Lanky 5DT: Right side
- 
-valueLanky 5DT: Right side
-L*J
-)
-name!Angry Aztec: Tiny 5DT: Dead End
-
-valueTiny 5DT: Dead End
-P*N
-+
-name#!Angry Aztec: Tiny 5DT: Right side
-
-valueTiny 5DT: Right side
-T*R
--
-name%#Angry Aztec: Chunky 5DT: Right side
-!
-valueChunky 5DT: Right side
-R*P
-,
-name$"Angry Aztec: Chunky 5DT: Left side
- 
-valueChunky 5DT: Left side
-Z*X
-0
-name(&Angry Aztec: Llama Temple: Llama Right
-$
-valueLlama Temple: Llama Right
-T*R
--
-name%#Angry Aztec: Llama Temple: Entrance
-!
-valueLlama Temple: Entrance
-j*h
-8
-name0.Angry Aztec: Llama Temple: Next to Llama Right
-,
-value#!Llama Temple: Next to Llama Right
-h*f
-7
-name/-Angry Aztec: Llama Temple: Next to Llama Left
-+
-value" Llama Temple: Next to Llama Left
-X*V
-/
-name'%Angry Aztec: Llama Temple: Llama Left
-#
-valueLlama Temple: Llama Left
-^*\
-2
-name*(Angry Aztec: Llama Temple: Matching Room
-&
-valueLlama Temple: Matching Room
-l*j
-9
-name1/Angry Aztec: Llama Temple: Vanilla Close Warp 1
--
-value$"Llama Temple: Vanilla Close Warp 1
-h*f
-7
-name/-Angry Aztec: Llama Temple: Vanilla Far Warp 1
-+
-value" Llama Temple: Vanilla Far Warp 1
-j*h
-8
-name0.Angry Aztec: Llama Temple: Vanilla Lava Warp 2
-,
-value#!Llama Temple: Vanilla Lava Warp 2
-l*j
-9
-name1/Angry Aztec: Llama Temple: Vanilla Close Warp 2
--
-value$"Llama Temple: Vanilla Close Warp 2
-V*T
-.
-name&$Angry Aztec: Llama Temple: DK Switch
-"
-valueLlama Temple: DK Switch
-V*T
-.
-name&$Angry Aztec: Llama Temple: Lava Room
-"
-valueLlama Temple: Lava Room
-£!
-JungleJapesì!2ê!
-M*K
-*
-name" Jungle Japes: Near Low Hill Shop
-
-valueNear Low Hill Shop
-I*G
-(
-name Jungle Japes: On Painting Hill
-
-valueOn Painting Hill
-U*S
-.
-name&$Jungle Japes: Next to level entrance
-!
-valueNext to level entrance
-W*U
-/
-name'%Jungle Japes: On Tree (Starting Area)
-"
-valueOn Tree (Starting Area)
-c*a
-5
-name-+Jungle Japes: Next to first tunnel entrance
-(
-valueNext to first tunnel entrance
-K*I
-)
-name!Jungle Japes: First Tunnel Cave
-
-valueFirst Tunnel Cave
-Q*O
-,
-name$"Jungle Japes: In First Tunnel Cave
-
-valueIn First Tunnel Cave
-[*Y
-1
-name)'Jungle Japes: First tunnel - later half
-$
-valueFirst tunnel - later half
-C*A
-%
-nameJungle Japes: Painting Hill
-
-valuePainting Hill
-_*]
-3
-name+)Jungle Japes: Hive area near Hunky barrel
-&
-valueHive area near Hunky barrel
-=*;
-"
-nameJungle Japes: Near Stump
-
-value
-Near Stump
-9*7
- 
-nameJungle Japes: Near Log
-
-value
-Near Log
-K*I
-)
-name!Jungle Japes: Near the Vine Pit
-
-valueNear the Vine Pit
-9*7
- 
-nameJungle Japes: Vine Pit
-
-value
-Vine Pit
-a*_
-4
-name,*Jungle Japes: Useless Lanky Slope - Middle
-'
-valueUseless Lanky Slope - Middle
-]*[
-2
-name*(Jungle Japes: Useless Lanky Slope - Left
-%
-valueUseless Lanky Slope - Left
-U*S
-.
-name&$Jungle Japes: Stormy Tunnel Crossing
-!
-valueStormy Tunnel Crossing
-=*;
-"
-nameJungle Japes: Rambi Pool
-
-value
-Rambi Pool
-I*G
-(
-name Jungle Japes: Behind Lanky Hut
-
-valueBehind Lanky Hut
-C*A
-%
-nameJungle Japes: Behind DK Hut
-
-valueBehind DK Hut
-E*C
-&
-nameJungle Japes: Left of DK hut
-
-valueLeft of DK hut
-O*M
-+
-name#!Jungle Japes: Near the Rambi cage
-
-valueNear the Rambi cage
-M*K
-*
-name" Jungle Japes: Behind Stormy Shop
-
-valueBehind Stormy Shop
-G*E
-'
-nameJungle Japes: Minecart Alcove
-
-valueMinecart Alcove
-K*I
-)
-name!Jungle Japes: Near highest shop
-
-valueNear highest shop
-W*U
-/
-name'%Jungle Japes: Behind Diddy's Mountain
-"
-valueBehind Diddy's Mountain
-E*C
-&
-nameJungle Japes: Near Kong Cage
-
-valueNear Kong Cage
-G*E
-'
-nameJungle Japes: Near the cannon
-
-valueNear the cannon
-O*M
-+
-name#!Jungle Japes: Behind the Mountain
-
-valueBehind the Mountain
-Q*O
-,
-name$"Jungle Japes: Near Cannon Platform
-
-valueNear Cannon Platform
-[*Y
-1
-name)'Jungle Japes: In Troff 'n' Scoff Alcove
-$
-valueIn Troff 'n' Scoff Alcove
-?*=
-#
-nameJungle Japes: Lower River
-
-valueLower River
-O*M
-+
-name#!Jungle Japes: Vanilla Near Warp 1
-
-valueVanilla Near Warp 1
-O*M
-+
-name#!Jungle Japes: Vanilla Hive Warp 5
-
-valueVanilla Hive Warp 5
-O*M
-+
-name#!Jungle Japes: Vanilla Near Warp 2
-
-valueVanilla Near Warp 2
-W*U
-/
-name'%Jungle Japes: Vanilla Painting Warp 3
-"
-valueVanilla Painting Warp 3
-M*K
-*
-name" Jungle Japes: Vanilla Far Warp 1
-
-valueVanilla Far Warp 1
-Q*O
-,
-name$"Jungle Japes: Vanilla Blast Warp 3
-
-valueVanilla Blast Warp 3
-W*U
-/
-name'%Jungle Japes: Vanilla Mountain Warp 2
-"
-valueVanilla Mountain Warp 2
-S*Q
--
-name%#Jungle Japes: Vanilla Tunnel Warp 4
- 
-valueVanilla Tunnel Warp 4
-W*U
-/
-name'%Jungle Japes: Vanilla Mountain Warp 5
-"
-valueVanilla Mountain Warp 5
-S*Q
--
-name%#Jungle Japes: Vanilla Stormy Warp 4
- 
-valueVanilla Stormy Warp 4
-M*K
-*
-name" Jungle Japes: Behind the boulder
-
-valueBehind the boulder
-]*[
-2
-name*(Jungle Japes: Underground: Behind Cannon
-%
-valueUnderground: Behind Cannon
-W*U
-/
-name'%Jungle Japes: Underground: Near Vines
-"
-valueUnderground: Near Vines
-i*g
-8
-name0.Jungle Japes: Mountain: Near Entrance (Ground)
-+
-value" Mountain: Near Entrance (Ground)
-e*c
-6
-name.,Jungle Japes: Mountain: Near Entrance (High)
-)
-value Mountain: Near Entrance (High)
-O*M
-+
-name#!Jungle Japes: Mountain: On Barrel
-
-valueMountain: On Barrel
-_*]
-3
-name+)Jungle Japes: Mountain: Near HiLo Machine
-&
-valueMountain: Near HiLo Machine
-G*E
-'
-nameJungle Japes: Hive: Main Room
-
-valueHive: Main Room
-E*C
-&
-nameJungle Japes: Hive: 1st Room
-
-valueHive: 1st Room
-E*C
-&
-nameJungle Japes: Hive: 3rd Room
-
-valueHive: 3rd Room
+value+)CrystalCaves;Starting room of beetle race
 ø¯
 	TnsPortal∞¯*¨¯
 Æ(
@@ -18643,456 +17876,234 @@ F*D
 nameBehind the shed
 '
 valueCreepyCastle;Behind the shed
-ñ(
-CrystalCavesÖ(2Ç(
-J*H
-
-nameOn Rotating Cabin
-)
-value CrystalCaves;On Rotating Cabin
-L*J
-
-nameIce Cave Near Shop
-*
-value!CrystalCaves;Ice Cave Near Shop
-L*J
-
-nameGiant Boulder Room
-*
-value!CrystalCaves;Giant Boulder Room
-D*B
-
-nameOn Lanky Cabin
-&
-valueCrystalCaves;On Lanky Cabin
-<*:
+Œ 
+GloomyGalleonº 2π 
+[*Y
+#
+nameCavern Alcove Past Planks
+2
+value)'GloomyGalleon;Cavern Alcove Past Planks
+;*9
+
+name	Deep Hole
+"
+valueGloomyGalleon;Deep Hole
+=*;
 
 name
-Near Igloo
-"
-valueCrystalCaves;Near Igloo
-N*L
-
-nameOutside Lanky Cabin
-+
-value" CrystalCaves;Outside Lanky Cabin
-P*N
-
-nameOutside Chunky Cabin
-,
-value#!CrystalCaves;Outside Chunky Cabin
-Z*X
+Behind 2DS
 #
-nameOutside Diddy Lower Cabin
-1
-value(&CrystalCaves;Outside Diddy Lower Cabin
-Z*X
-#
-nameOutside Diddy Upper Cabin
-1
-value(&CrystalCaves;Outside Diddy Upper Cabin
-j*h
-+
-name#!Under the Waterfall (Cabins Area)
-9
-value0.CrystalCaves;Under the Waterfall (Cabins Area)
-^*\
-%
-nameBetween DK and Diddy Igloos
-3
-value*(CrystalCaves;Between DK and Diddy Igloos
-b*`
-'
-nameBetween Diddy and Tiny Igloos
-5
-value,*CrystalCaves;Between Diddy and Tiny Igloos
-d*b
-(
-name Between Tiny and Chunky Igloos
-6
-value-+CrystalCaves;Between Tiny and Chunky Igloos
-f*d
-)
-name!Between Chunky and Lanky Igloos
-7
-value.,CrystalCaves;Between Chunky and Lanky Igloos
-^*\
-%
-nameBetween Lanky and DK Igloos
-3
-value*(CrystalCaves;Between Lanky and DK Igloos
-V*T
-!
-nameBeneath Igloo bongo pad
-/
-value&$CrystalCaves;Beneath Igloo bongo pad
-X*V
-"
-nameBeneath Igloo guitar pad
-0
-value'%CrystalCaves;Beneath Igloo guitar pad
-^*\
-%
-nameBeneath Igloo saxophone pad
-3
-value*(CrystalCaves;Beneath Igloo saxophone pad
-\*Z
-$
-nameBeneath Igloo triangle pad
-2
-value)'CrystalCaves;Beneath Igloo triangle pad
-\*Z
-$
-nameBeneath Igloo trombone pad
-2
-value)'CrystalCaves;Beneath Igloo trombone pad
-`*^
-&
-nameBeneath Ice Castle - on land
-4
-value+)CrystalCaves;Beneath Ice Castle - on land
-f*d
-)
-name!Beneath Ice Castle - underwater
-7
-value.,CrystalCaves;Beneath Ice Castle - underwater
-h*f
-*
-name" Water under Blast pillar - right
-8
-value/-CrystalCaves;Water under Blast pillar - right
-f*d
-)
-name!Water under Blast pillar - left
-7
-value.,CrystalCaves;Water under Blast pillar - left
-f*d
-)
-name!Under Bridge to Shop near Igloo
-7
-value.,CrystalCaves;Under Bridge to Shop near Igloo
-^*\
-%
-nameBottom of the Slope - right
-3
-value*(CrystalCaves;Bottom of the Slope - right
-P*N
+valueGloomyGalleon;Behind 2DS
+Q*O
 
-nameAcross from Ice Shop
-,
-value#!CrystalCaves;Across from Ice Shop
-T*R
- 
-nameLevel Entrance - right
-.
-value%#CrystalCaves;Level Entrance - right
-R*P
-
-nameLevel Entrance - left
+nameBehind Enguarde Door
 -
-value$"CrystalCaves;Level Entrance - left
-b*`
-'
-nameIgloo Area - left of entrance
-5
-value,*CrystalCaves;Igloo Area - left of entrance
-r*p
-/
-name'%Igloo Area - Behind Tag Barrel Island
-=
-value42CrystalCaves;Igloo Area - Behind Tag Barrel Island
-j*h
-+
-name#!Igloo Area - Behind Lone Platform
+value$"GloomyGalleon;Behind Enguarde Door
+5*3
+
+nameCactus
+
+valueGloomyGalleon;Cactus
+i*g
+*
+name" Tunnel to Shipyard - Tiny switch
 9
-value0.CrystalCaves;Igloo Area - Behind Lone Platform
-d*b
-(
-name Igloo Area - right of entrance
-6
-value-+CrystalCaves;Igloo Area - right of entrance
-j*h
+value0.GloomyGalleon;Tunnel to Shipyard - Tiny switch
+k*i
 +
-name#!Water Under Shop Near Cabins Area
-9
-value0.CrystalCaves;Water Under Shop Near Cabins Area
-b*`
-'
-nameWater Under Mini Monkey Ledge
-5
-value,*CrystalCaves;Water Under Mini Monkey Ledge
-r*p
-/
-name'%Water Under Mini-Rocket Bridge - left
-=
-value42CrystalCaves;Water Under Mini-Rocket Bridge - left
-v*t
-1
-name)'Water Under Mini-Rocket Bridge - center
-?
-value64CrystalCaves;Water Under Mini-Rocket Bridge - center
-t*r
-0
-name(&Water Under Mini-Rocket Bridge - right
->
-value53CrystalCaves;Water Under Mini-Rocket Bridge - right
-d*b
-(
-name Cabin Area - Near Shop - right
-6
-value-+CrystalCaves;Cabin Area - Near Shop - right
-l*j
-,
-name$"Cabin Area - Near Shop - far right
+name#!Tunnel to Shipyard - Lanky switch
 :
-value1/CrystalCaves;Cabin Area - Near Shop - far right
-L*J
-
-nameOutside Tiny Cabin
-*
-value!CrystalCaves;Outside Tiny Cabin
-R*P
-
-nameNear Cabin Tag Barrel
--
-value$"CrystalCaves;Near Cabin Tag Barrel
-v*t
-1
-name)'Wall between Donkey cabin and waterfall
-?
-value64CrystalCaves;Wall between Donkey cabin and waterfall
-h*f
-*
-name" Donkey cabin - Right of entrance
-8
-value/-CrystalCaves;Donkey cabin - Right of entrance
-X*V
-"
-nameDonkey cabin - Back wall
-0
-value'%CrystalCaves;Donkey cabin - Back wall
-r*p
-/
-name'%Diddy upper cabin - Near right corner
-=
-value42CrystalCaves;Diddy upper cabin - Near right corner
-p*n
-.
-name&$Diddy upper cabin - Far right corner
-<
-value31CrystalCaves;Diddy upper cabin - Far right corner
-X*V
-"
-nameTiny cabin - Near corner
-0
-value'%CrystalCaves;Tiny cabin - Near corner
-f*d
-)
-name!Donkey igloo - Under the swords
-7
-value.,CrystalCaves;Donkey igloo - Under the swords
-T*R
+value1/GloomyGalleon;Tunnel to Shipyard - Lanky switch
+U*S
  
-nameTiny igloo - Back wall
-.
-value%#CrystalCaves;Tiny igloo - Back wall
-\*Z
-$
-nameNear ice castle tag barrel
+nameTunnel to Punch Chests
+/
+value&$GloomyGalleon;Tunnel to Punch Chests
+U*S
+ 
+nameUnder Baboon Blast pad
+/
+value&$GloomyGalleon;Under Baboon Blast pad
+[*Y
+#
+nameUnder RocketBarrel barrel
 2
-value)'CrystalCaves;Near ice castle tag barrel
-b*`
-'
-nameBehind giant boulder ice wall
-5
-value,*CrystalCaves;Behind giant boulder ice wall
-`*^
+value)'GloomyGalleon;Under RocketBarrel barrel
+W*U
+!
+nameNext to Cannonball game
+0
+value'%GloomyGalleon;Next to Cannonball game
+e*c
+(
+name Next to Lighthouse Gate switch
+7
+value.,GloomyGalleon;Next to Lighthouse Gate switch
+g*e
+)
+name!Entrance Tunnel - near entrance
+8
+value/-GloomyGalleon;Entrance Tunnel - near entrance
+a*_
 &
-nameBehind gorilla gone ice wall
-4
-value+)CrystalCaves;Behind gorilla gone ice wall
-Å
-FranticFactoryÓ2Î
-@*>
-
-nameArcade Room
+nameNext to Shipyard Gate switch
+5
+value,*GloomyGalleon;Next to Shipyard Gate switch
+[*Y
+#
+nameCactus - bottom back left
+2
+value)'GloomyGalleon;Cactus - bottom back left
+]*[
+$
+nameCactus - bottom front left
+3
+value*(GloomyGalleon;Cactus - bottom front left
+]*[
+$
+nameCactus - bottom back right
+3
+value*(GloomyGalleon;Cactus - bottom back right
+_*]
 %
-valueFranticFactory;Arcade Room
-H*F
+nameCactus - bottom front right
+4
+value+)GloomyGalleon;Cactus - bottom front right
+G*E
 
-nameProduction Room
-)
-value FranticFactory;Production Room
-^*\
-$
-nameR&D across from Piano Game
-4
-value+)FranticFactory;R&D across from Piano Game
-@*>
-
-nameBlock Tower
-%
-valueFranticFactory;Block Tower
-B*@
-
-nameStorage Room
-&
-valueFranticFactory;Storage Room
-R*P
-
-nameNext to Hatch - left
-.
-value%#FranticFactory;Next to Hatch - left
-T*R
-
-nameNext to Hatch - right
-/
-value&$FranticFactory;Next to Hatch - right
-Z*X
-"
-nameBottom of the Hatch Pole
-2
-value)'FranticFactory;Bottom of the Hatch Pole
-l*j
-+
-name#!Production Room - Under Conveyors
-;
-value20FranticFactory;Production Room - Under Conveyors
-Z*X
-"
-nameAbove Storage Spring Pad
-2
-value)'FranticFactory;Above Storage Spring Pad
-j*h
-*
-name" Storage Room - Behind Tag Barrel
-:
-value1/FranticFactory;Storage Room - Behind Tag Barrel
-X*V
-!
-nameUnder Left Storage Shop
-1
-value(&FranticFactory;Under Left Storage Shop
-Z*X
-"
-nameUnder Right Storage Shop
-2
-value)'FranticFactory;Under Right Storage Shop
-P*N
-
-nameNext to Number Game
--
-value$"FranticFactory;Next to Number Game
-Z*X
-"
-nameR&D across from Car Race
-2
-value)'FranticFactory;R&D across from Car Race
-j*h
-*
-name" R&D - Next to Tunnel to Car Race
-:
-value1/FranticFactory;R&D - Next to Tunnel to Car Race
-p*n
--
-name%#Testing Area - Under Tunnel to Shop
-=
-value42FranticFactory;Testing Area - Under Tunnel to Shop
-F*D
-
-nameR&D - Dead End
+nameCavern Mast Top
 (
-valueFranticFactory;R&D - Dead End
-Ä*~
-5
-name-+Testing Area - Air Vent Under Arcade Window
-E
-value<:FranticFactory;Testing Area - Air Vent Under Arcade Window
-|*z
-3
-name+)Testing Area - Under Arcade Window - left
-C
-value:8FranticFactory;Testing Area - Under Arcade Window - left
-j*h
-*
-name" Testing Area - Behind Tag Barrel
-:
-value1/FranticFactory;Testing Area - Behind Tag Barrel
-^*\
-$
-nameR&D - Next to Diddy's Room
-4
-value+)FranticFactory;R&D - Next to Diddy's Room
-l*j
-+
-name#!Storage Room - Next to Tag Barrel
-;
-value20FranticFactory;Storage Room - Next to Tag Barrel
-z*x
-2
-name*(Production Room - Next to Diddy's Switch
-B
-value97FranticFactory;Production Room - Next to Diddy's Switch
-V*T
- 
-nameAbove Crusher Entrance
-0
-value'%FranticFactory;Above Crusher Entrance
-R*P
-
-nameArcade Room - Corner
-.
-value%#FranticFactory;Arcade Room - Corner
-R*P
-
-nameUnder Arcade Shelves
-.
-value%#FranticFactory;Under Arcade Shelves
-n*l
-,
-name$"Testing Area - Next to Mini Barrel
-<
-value31FranticFactory;Testing Area - Next to Mini Barrel
-v*t
-0
-name(&Testing Area - Base of the Block Tower
-@
-value75FranticFactory;Testing Area - Base of the Block Tower
-D*B
-
-nameBy Foyer Shop
-'
-valueFranticFactory;By Foyer Shop
-N*L
-
-nameFoyer - front left
-,
-value#!FranticFactory;Foyer - front left
-L*J
-
-nameFoyer - back left
-+
-value" FranticFactory;Foyer - back left
-P*N
-
-nameFoyer - front right
--
-value$"FranticFactory;Foyer - front right
-<*:
-
-name	Dark Room
+valueGloomyGalleon;Cavern Mast Top
+[*Y
 #
-valueFranticFactory;Dark Room
-R*P
+namePunch Chests Room - right
+2
+value)'GloomyGalleon;Punch Chests Room - right
+W*U
+!
+namePunch Under Cavern Shop
+0
+value'%GloomyGalleon;Punch Under Cavern Shop
+o*m
+-
+name%#Low water alcove in lighthouse area
+<
+value31GloomyGalleon;Low water alcove in lighthouse area
+e*c
+(
+name Behind boxes near Cavern Wreck
+7
+value.,GloomyGalleon;Behind boxes near Cavern Wreck
+Y*W
+"
+nameMechfish Gate - far left
+1
+value(&GloomyGalleon;Mechfish Gate - far left
+Q*O
 
-nameCrusher Room - start
-.
-value%#FranticFactory;Crusher Room - start
-J*H
-
-nameIn the power hut
+nameMechfish Gate - left
+-
+value$"GloomyGalleon;Mechfish Gate - left
+U*S
+ 
+nameMechfish Gate - middle
+/
+value&$GloomyGalleon;Mechfish Gate - middle
+Q*O
+
+nameCannonball Room Exit
+-
+value$"GloomyGalleon;Cannonball Room Exit
+O*M
+
+name2DS secret 3rd door
+,
+value#!GloomyGalleon;2DS secret 3rd door
+c*a
+'
+nameNear Mermaid's Palace - right
+6
+value-+GloomyGalleon;Near Mermaid's Palace - right
+a*_
+&
+nameNear Mermaid's Palace - left
+5
+value,*GloomyGalleon;Near Mermaid's Palace - left
+[*Y
+#
+nameLighthouse - Up the ledge
+2
+value)'GloomyGalleon;Lighthouse - Up the ledge
+K*I
+
+nameLighthouse - Left
 *
-value!FranticFactory;In the power hut
+value!GloomyGalleon;Lighthouse - Left
+K*I
+
+nameLighthouse - Back
+*
+value!GloomyGalleon;Lighthouse - Back
+;*9
+
+name	Lanky 2DS
+"
+valueGloomyGalleon;Lanky 2DS
+e*c
+(
+name Cannonball gate tunnel - right
+7
+value.,GloomyGalleon;Cannonball gate tunnel - right
+c*a
+'
+nameCannonball gate tunnel - left
+6
+value-+GloomyGalleon;Cannonball gate tunnel - left
+[*Y
+#
+nameSeasick ship - start left
+2
+value)'GloomyGalleon;Seasick ship - start left
+]*[
+$
+nameSeasick ship - start right
+3
+value*(GloomyGalleon;Seasick ship - start right
+w*u
+1
+name)'Seasick ship - after cannons front left
+@
+value75GloomyGalleon;Seasick ship - after cannons front left
+y*w
+2
+name*(Seasick ship - after cannons front right
+A
+value86GloomyGalleon;Seasick ship - after cannons front right
+o*m
+-
+name%#Seasick ship - after cannons center
+<
+value31GloomyGalleon;Seasick ship - after cannons center
+Q*O
+
+nameMechfish - Left wall
+-
+value$"GloomyGalleon;Mechfish - Left wall
+S*Q
+
+nameMechfish - Right wall
+.
+value%#GloomyGalleon;Mechfish - Right wall
+a*_
+&
+nameChunky 5DS - Against a chest
+5
+value,*GloomyGalleon;Chunky 5DS - Against a chest
+u*s
+0
+name(&Donkey 5DS - Next to the left cell bed
+?
+value64GloomyGalleon;Donkey 5DS - Next to the left cell bed
 Ç!
 FungiForestÚ 2Ô 
 Q*O
@@ -19300,6 +18311,188 @@ W*U
 nameDK's Barn - Second floor
 /
 value&$FungiForest;DK's Barn - Second floor
+Å
+FranticFactoryÓ2Î
+@*>
+
+nameArcade Room
+%
+valueFranticFactory;Arcade Room
+H*F
+
+nameProduction Room
+)
+value FranticFactory;Production Room
+^*\
+$
+nameR&D across from Piano Game
+4
+value+)FranticFactory;R&D across from Piano Game
+@*>
+
+nameBlock Tower
+%
+valueFranticFactory;Block Tower
+B*@
+
+nameStorage Room
+&
+valueFranticFactory;Storage Room
+R*P
+
+nameNext to Hatch - left
+.
+value%#FranticFactory;Next to Hatch - left
+T*R
+
+nameNext to Hatch - right
+/
+value&$FranticFactory;Next to Hatch - right
+Z*X
+"
+nameBottom of the Hatch Pole
+2
+value)'FranticFactory;Bottom of the Hatch Pole
+l*j
++
+name#!Production Room - Under Conveyors
+;
+value20FranticFactory;Production Room - Under Conveyors
+Z*X
+"
+nameAbove Storage Spring Pad
+2
+value)'FranticFactory;Above Storage Spring Pad
+j*h
+*
+name" Storage Room - Behind Tag Barrel
+:
+value1/FranticFactory;Storage Room - Behind Tag Barrel
+X*V
+!
+nameUnder Left Storage Shop
+1
+value(&FranticFactory;Under Left Storage Shop
+Z*X
+"
+nameUnder Right Storage Shop
+2
+value)'FranticFactory;Under Right Storage Shop
+P*N
+
+nameNext to Number Game
+-
+value$"FranticFactory;Next to Number Game
+Z*X
+"
+nameR&D across from Car Race
+2
+value)'FranticFactory;R&D across from Car Race
+j*h
+*
+name" R&D - Next to Tunnel to Car Race
+:
+value1/FranticFactory;R&D - Next to Tunnel to Car Race
+p*n
+-
+name%#Testing Area - Under Tunnel to Shop
+=
+value42FranticFactory;Testing Area - Under Tunnel to Shop
+F*D
+
+nameR&D - Dead End
+(
+valueFranticFactory;R&D - Dead End
+Ä*~
+5
+name-+Testing Area - Air Vent Under Arcade Window
+E
+value<:FranticFactory;Testing Area - Air Vent Under Arcade Window
+|*z
+3
+name+)Testing Area - Under Arcade Window - left
+C
+value:8FranticFactory;Testing Area - Under Arcade Window - left
+j*h
+*
+name" Testing Area - Behind Tag Barrel
+:
+value1/FranticFactory;Testing Area - Behind Tag Barrel
+^*\
+$
+nameR&D - Next to Diddy's Room
+4
+value+)FranticFactory;R&D - Next to Diddy's Room
+l*j
++
+name#!Storage Room - Next to Tag Barrel
+;
+value20FranticFactory;Storage Room - Next to Tag Barrel
+z*x
+2
+name*(Production Room - Next to Diddy's Switch
+B
+value97FranticFactory;Production Room - Next to Diddy's Switch
+V*T
+ 
+nameAbove Crusher Entrance
+0
+value'%FranticFactory;Above Crusher Entrance
+R*P
+
+nameArcade Room - Corner
+.
+value%#FranticFactory;Arcade Room - Corner
+R*P
+
+nameUnder Arcade Shelves
+.
+value%#FranticFactory;Under Arcade Shelves
+n*l
+,
+name$"Testing Area - Next to Mini Barrel
+<
+value31FranticFactory;Testing Area - Next to Mini Barrel
+v*t
+0
+name(&Testing Area - Base of the Block Tower
+@
+value75FranticFactory;Testing Area - Base of the Block Tower
+D*B
+
+nameBy Foyer Shop
+'
+valueFranticFactory;By Foyer Shop
+N*L
+
+nameFoyer - front left
+,
+value#!FranticFactory;Foyer - front left
+L*J
+
+nameFoyer - back left
++
+value" FranticFactory;Foyer - back left
+P*N
+
+nameFoyer - front right
+-
+value$"FranticFactory;Foyer - front right
+<*:
+
+name	Dark Room
+#
+valueFranticFactory;Dark Room
+R*P
+
+nameCrusher Room - start
+.
+value%#FranticFactory;Crusher Room - start
+J*H
+
+nameIn the power hut
+*
+value!FranticFactory;In the power hut
 ◊.
 
 AngryAztec».2≈.
@@ -19604,234 +18797,6 @@ P*N
 nameBehind the llama cage
 +
 value" AngryAztec;Behind the llama cage
-Œ 
-GloomyGalleonº 2π 
-[*Y
-#
-nameCavern Alcove Past Planks
-2
-value)'GloomyGalleon;Cavern Alcove Past Planks
-;*9
-
-name	Deep Hole
-"
-valueGloomyGalleon;Deep Hole
-=*;
-
-name
-Behind 2DS
-#
-valueGloomyGalleon;Behind 2DS
-Q*O
-
-nameBehind Enguarde Door
--
-value$"GloomyGalleon;Behind Enguarde Door
-5*3
-
-nameCactus
-
-valueGloomyGalleon;Cactus
-i*g
-*
-name" Tunnel to Shipyard - Tiny switch
-9
-value0.GloomyGalleon;Tunnel to Shipyard - Tiny switch
-k*i
-+
-name#!Tunnel to Shipyard - Lanky switch
-:
-value1/GloomyGalleon;Tunnel to Shipyard - Lanky switch
-U*S
- 
-nameTunnel to Punch Chests
-/
-value&$GloomyGalleon;Tunnel to Punch Chests
-U*S
- 
-nameUnder Baboon Blast pad
-/
-value&$GloomyGalleon;Under Baboon Blast pad
-[*Y
-#
-nameUnder RocketBarrel barrel
-2
-value)'GloomyGalleon;Under RocketBarrel barrel
-W*U
-!
-nameNext to Cannonball game
-0
-value'%GloomyGalleon;Next to Cannonball game
-e*c
-(
-name Next to Lighthouse Gate switch
-7
-value.,GloomyGalleon;Next to Lighthouse Gate switch
-g*e
-)
-name!Entrance Tunnel - near entrance
-8
-value/-GloomyGalleon;Entrance Tunnel - near entrance
-a*_
-&
-nameNext to Shipyard Gate switch
-5
-value,*GloomyGalleon;Next to Shipyard Gate switch
-[*Y
-#
-nameCactus - bottom back left
-2
-value)'GloomyGalleon;Cactus - bottom back left
-]*[
-$
-nameCactus - bottom front left
-3
-value*(GloomyGalleon;Cactus - bottom front left
-]*[
-$
-nameCactus - bottom back right
-3
-value*(GloomyGalleon;Cactus - bottom back right
-_*]
-%
-nameCactus - bottom front right
-4
-value+)GloomyGalleon;Cactus - bottom front right
-G*E
-
-nameCavern Mast Top
-(
-valueGloomyGalleon;Cavern Mast Top
-[*Y
-#
-namePunch Chests Room - right
-2
-value)'GloomyGalleon;Punch Chests Room - right
-W*U
-!
-namePunch Under Cavern Shop
-0
-value'%GloomyGalleon;Punch Under Cavern Shop
-o*m
--
-name%#Low water alcove in lighthouse area
-<
-value31GloomyGalleon;Low water alcove in lighthouse area
-e*c
-(
-name Behind boxes near Cavern Wreck
-7
-value.,GloomyGalleon;Behind boxes near Cavern Wreck
-Y*W
-"
-nameMechfish Gate - far left
-1
-value(&GloomyGalleon;Mechfish Gate - far left
-Q*O
-
-nameMechfish Gate - left
--
-value$"GloomyGalleon;Mechfish Gate - left
-U*S
- 
-nameMechfish Gate - middle
-/
-value&$GloomyGalleon;Mechfish Gate - middle
-Q*O
-
-nameCannonball Room Exit
--
-value$"GloomyGalleon;Cannonball Room Exit
-O*M
-
-name2DS secret 3rd door
-,
-value#!GloomyGalleon;2DS secret 3rd door
-c*a
-'
-nameNear Mermaid's Palace - right
-6
-value-+GloomyGalleon;Near Mermaid's Palace - right
-a*_
-&
-nameNear Mermaid's Palace - left
-5
-value,*GloomyGalleon;Near Mermaid's Palace - left
-[*Y
-#
-nameLighthouse - Up the ledge
-2
-value)'GloomyGalleon;Lighthouse - Up the ledge
-K*I
-
-nameLighthouse - Left
-*
-value!GloomyGalleon;Lighthouse - Left
-K*I
-
-nameLighthouse - Back
-*
-value!GloomyGalleon;Lighthouse - Back
-;*9
-
-name	Lanky 2DS
-"
-valueGloomyGalleon;Lanky 2DS
-e*c
-(
-name Cannonball gate tunnel - right
-7
-value.,GloomyGalleon;Cannonball gate tunnel - right
-c*a
-'
-nameCannonball gate tunnel - left
-6
-value-+GloomyGalleon;Cannonball gate tunnel - left
-[*Y
-#
-nameSeasick ship - start left
-2
-value)'GloomyGalleon;Seasick ship - start left
-]*[
-$
-nameSeasick ship - start right
-3
-value*(GloomyGalleon;Seasick ship - start right
-w*u
-1
-name)'Seasick ship - after cannons front left
-@
-value75GloomyGalleon;Seasick ship - after cannons front left
-y*w
-2
-name*(Seasick ship - after cannons front right
-A
-value86GloomyGalleon;Seasick ship - after cannons front right
-o*m
--
-name%#Seasick ship - after cannons center
-<
-value31GloomyGalleon;Seasick ship - after cannons center
-Q*O
-
-nameMechfish - Left wall
--
-value$"GloomyGalleon;Mechfish - Left wall
-S*Q
-
-nameMechfish - Right wall
-.
-value%#GloomyGalleon;Mechfish - Right wall
-a*_
-&
-nameChunky 5DS - Against a chest
-5
-value,*GloomyGalleon;Chunky 5DS - Against a chest
-u*s
-0
-name(&Donkey 5DS - Next to the left cell bed
-?
-value64GloomyGalleon;Donkey 5DS - Next to the left cell bed
 ´
 JungleJapesõ2ò
 I*G
@@ -20034,6 +18999,1041 @@ K*I
 nameSlope to Kong Cage
 )
 value JungleJapes;Slope to Kong Cage
+ñ(
+CrystalCavesÖ(2Ç(
+J*H
+
+nameOn Rotating Cabin
+)
+value CrystalCaves;On Rotating Cabin
+L*J
+
+nameIce Cave Near Shop
+*
+value!CrystalCaves;Ice Cave Near Shop
+L*J
+
+nameGiant Boulder Room
+*
+value!CrystalCaves;Giant Boulder Room
+D*B
+
+nameOn Lanky Cabin
+&
+valueCrystalCaves;On Lanky Cabin
+<*:
+
+name
+Near Igloo
+"
+valueCrystalCaves;Near Igloo
+N*L
+
+nameOutside Lanky Cabin
++
+value" CrystalCaves;Outside Lanky Cabin
+P*N
+
+nameOutside Chunky Cabin
+,
+value#!CrystalCaves;Outside Chunky Cabin
+Z*X
+#
+nameOutside Diddy Lower Cabin
+1
+value(&CrystalCaves;Outside Diddy Lower Cabin
+Z*X
+#
+nameOutside Diddy Upper Cabin
+1
+value(&CrystalCaves;Outside Diddy Upper Cabin
+j*h
++
+name#!Under the Waterfall (Cabins Area)
+9
+value0.CrystalCaves;Under the Waterfall (Cabins Area)
+^*\
+%
+nameBetween DK and Diddy Igloos
+3
+value*(CrystalCaves;Between DK and Diddy Igloos
+b*`
+'
+nameBetween Diddy and Tiny Igloos
+5
+value,*CrystalCaves;Between Diddy and Tiny Igloos
+d*b
+(
+name Between Tiny and Chunky Igloos
+6
+value-+CrystalCaves;Between Tiny and Chunky Igloos
+f*d
+)
+name!Between Chunky and Lanky Igloos
+7
+value.,CrystalCaves;Between Chunky and Lanky Igloos
+^*\
+%
+nameBetween Lanky and DK Igloos
+3
+value*(CrystalCaves;Between Lanky and DK Igloos
+V*T
+!
+nameBeneath Igloo bongo pad
+/
+value&$CrystalCaves;Beneath Igloo bongo pad
+X*V
+"
+nameBeneath Igloo guitar pad
+0
+value'%CrystalCaves;Beneath Igloo guitar pad
+^*\
+%
+nameBeneath Igloo saxophone pad
+3
+value*(CrystalCaves;Beneath Igloo saxophone pad
+\*Z
+$
+nameBeneath Igloo triangle pad
+2
+value)'CrystalCaves;Beneath Igloo triangle pad
+\*Z
+$
+nameBeneath Igloo trombone pad
+2
+value)'CrystalCaves;Beneath Igloo trombone pad
+`*^
+&
+nameBeneath Ice Castle - on land
+4
+value+)CrystalCaves;Beneath Ice Castle - on land
+f*d
+)
+name!Beneath Ice Castle - underwater
+7
+value.,CrystalCaves;Beneath Ice Castle - underwater
+h*f
+*
+name" Water under Blast pillar - right
+8
+value/-CrystalCaves;Water under Blast pillar - right
+f*d
+)
+name!Water under Blast pillar - left
+7
+value.,CrystalCaves;Water under Blast pillar - left
+f*d
+)
+name!Under Bridge to Shop near Igloo
+7
+value.,CrystalCaves;Under Bridge to Shop near Igloo
+^*\
+%
+nameBottom of the Slope - right
+3
+value*(CrystalCaves;Bottom of the Slope - right
+P*N
+
+nameAcross from Ice Shop
+,
+value#!CrystalCaves;Across from Ice Shop
+T*R
+ 
+nameLevel Entrance - right
+.
+value%#CrystalCaves;Level Entrance - right
+R*P
+
+nameLevel Entrance - left
+-
+value$"CrystalCaves;Level Entrance - left
+b*`
+'
+nameIgloo Area - left of entrance
+5
+value,*CrystalCaves;Igloo Area - left of entrance
+r*p
+/
+name'%Igloo Area - Behind Tag Barrel Island
+=
+value42CrystalCaves;Igloo Area - Behind Tag Barrel Island
+j*h
++
+name#!Igloo Area - Behind Lone Platform
+9
+value0.CrystalCaves;Igloo Area - Behind Lone Platform
+d*b
+(
+name Igloo Area - right of entrance
+6
+value-+CrystalCaves;Igloo Area - right of entrance
+j*h
++
+name#!Water Under Shop Near Cabins Area
+9
+value0.CrystalCaves;Water Under Shop Near Cabins Area
+b*`
+'
+nameWater Under Mini Monkey Ledge
+5
+value,*CrystalCaves;Water Under Mini Monkey Ledge
+r*p
+/
+name'%Water Under Mini-Rocket Bridge - left
+=
+value42CrystalCaves;Water Under Mini-Rocket Bridge - left
+v*t
+1
+name)'Water Under Mini-Rocket Bridge - center
+?
+value64CrystalCaves;Water Under Mini-Rocket Bridge - center
+t*r
+0
+name(&Water Under Mini-Rocket Bridge - right
+>
+value53CrystalCaves;Water Under Mini-Rocket Bridge - right
+d*b
+(
+name Cabin Area - Near Shop - right
+6
+value-+CrystalCaves;Cabin Area - Near Shop - right
+l*j
+,
+name$"Cabin Area - Near Shop - far right
+:
+value1/CrystalCaves;Cabin Area - Near Shop - far right
+L*J
+
+nameOutside Tiny Cabin
+*
+value!CrystalCaves;Outside Tiny Cabin
+R*P
+
+nameNear Cabin Tag Barrel
+-
+value$"CrystalCaves;Near Cabin Tag Barrel
+v*t
+1
+name)'Wall between Donkey cabin and waterfall
+?
+value64CrystalCaves;Wall between Donkey cabin and waterfall
+h*f
+*
+name" Donkey cabin - Right of entrance
+8
+value/-CrystalCaves;Donkey cabin - Right of entrance
+X*V
+"
+nameDonkey cabin - Back wall
+0
+value'%CrystalCaves;Donkey cabin - Back wall
+r*p
+/
+name'%Diddy upper cabin - Near right corner
+=
+value42CrystalCaves;Diddy upper cabin - Near right corner
+p*n
+.
+name&$Diddy upper cabin - Far right corner
+<
+value31CrystalCaves;Diddy upper cabin - Far right corner
+X*V
+"
+nameTiny cabin - Near corner
+0
+value'%CrystalCaves;Tiny cabin - Near corner
+f*d
+)
+name!Donkey igloo - Under the swords
+7
+value.,CrystalCaves;Donkey igloo - Under the swords
+T*R
+ 
+nameTiny igloo - Back wall
+.
+value%#CrystalCaves;Tiny igloo - Back wall
+\*Z
+$
+nameNear ice castle tag barrel
+2
+value)'CrystalCaves;Near ice castle tag barrel
+b*`
+'
+nameBehind giant boulder ice wall
+5
+value,*CrystalCaves;Behind giant boulder ice wall
+`*^
+&
+nameBehind gorilla gone ice wall
+4
+value+)CrystalCaves;Behind gorilla gone ice wall
+˘e
+FairyÔe*Ïe
+ﬁ
+
+CreepyCastleÕ
+2 
+
+Y*W
+*
+name" Creepy Castle: Tree Sniping Room
+)
+value CreepyCastle;Tree Sniping Room
+Q*O
+&
+nameCreepy Castle: Near Car Race
+%
+valueCreepyCastle;Near Car Race
+A*?
+
+nameCreepy Castle: Start
+
+valueCreepyCastle;Start
+K*I
+#
+nameCreepy Castle: Above Tree
+"
+valueCreepyCastle;Above Tree
+K*I
+#
+nameCreepy Castle: Above Moat
+"
+valueCreepyCastle;Above Moat
+Y*W
+*
+name" Creepy Castle: Near Library Exit
+)
+value CreepyCastle;Near Library Exit
+[*Y
++
+name#!Creepy Castle: Above Highest Shop
+*
+value!CreepyCastle;Above Highest Shop
+U*S
+(
+name Creepy Castle: Near Wind Tower
+'
+valueCreepyCastle;Near Wind Tower
+Q*O
+&
+nameCreepy Castle: Ballroom High
+%
+valueCreepyCastle;Ballroom High
+Q*O
+&
+nameCreepy Castle: Lanky Dungeon
+%
+valueCreepyCastle;Lanky Dungeon
+S*Q
+'
+nameCreepy Castle: Donkey Dungeon
+&
+valueCreepyCastle;Donkey Dungeon
+g*e
+1
+name)'Creepy Castle: Above Mausoleum Entrance
+0
+value'%CreepyCastle;Above Mausoleum Entrance
+U*S
+(
+name Creepy Castle: Lower Cave Shop
+'
+valueCreepyCastle;Lower Cave Shop
+_*]
+-
+name%#Creepy Castle: Above Crypt Entrance
+,
+value#!CreepyCastle;Above Crypt Entrance
+K*I
+#
+nameCreepy Castle: Wind Tower
+"
+valueCreepyCastle;Wind Tower
+E*C
+ 
+nameCreepy Castle: Library
+
+valueCreepyCastle;Library
+ª
+HideoutHelm´2®
+Q*O
+&
+nameHideout Helm: Key 8 Room (1)
+%
+valueHideoutHelm;Key 8 Room (1)
+Q*O
+&
+nameHideout Helm: Key 8 Room (2)
+%
+valueHideoutHelm;Key 8 Room (2)
+_*]
+-
+name%#Hideout Helm: Pineapple Switch Room
+,
+value#!HideoutHelm;Pineapple Switch Room
+e*c
+0
+name(&Hideout Helm: Under Chunky Room Stairs
+/
+value&$HideoutHelm;Under Chunky Room Stairs
+c*a
+/
+name'%Hideout Helm: Above the Blast-o-Matic
+.
+value%#HideoutHelm;Above the Blast-o-Matic
+S*Q
+'
+nameHideout Helm: Navigation Room
+&
+valueHideoutHelm;Navigation Room
+æ
+GloomyGalleon¨2©
+U*S
+(
+name Gloomy Galleon: In Punch Chest
+'
+valueGloomyGalleon;In Punch Chest
+g*e
+1
+name)'Gloomy Galleon: Inside Tiny 5-Door Ship
+0
+value'%GloomyGalleon;Inside Tiny 5-Door Ship
+Y*W
+*
+name" Gloomy Galleon: Tiny Slam Switch
+)
+value GloomyGalleon;Tiny Slam Switch
+_*]
+-
+name%#Gloomy Galleon: Tunnel Intersection
+,
+value#!GloomyGalleon;Tunnel Intersection
+O*M
+%
+nameGloomy Galleon: Cavern Mast
+$
+valueGloomyGalleon;Cavern Mast
+Y*W
+*
+name" Gloomy Galleon: Tunnel to Chests
+)
+value GloomyGalleon;Tunnel to Chests
+g*e
+1
+name)'Gloomy Galleon: Towards the 2-Door Ship
+0
+value'%GloomyGalleon;Towards the 2-Door Ship
+c*a
+/
+name'%Gloomy Galleon: Towards the Seal Race
+.
+value%#GloomyGalleon;Towards the Seal Race
+S*Q
+'
+nameGloomy Galleon: Around Cactus
+&
+valueGloomyGalleon;Around Cactus
+[*Y
++
+name#!Gloomy Galleon: Around Lighthouse
+*
+value!GloomyGalleon;Around Lighthouse
+Q*O
+&
+nameGloomy Galleon: Seasick Ship
+%
+valueGloomyGalleon;Seasick Ship
+[*Y
++
+name#!Gloomy Galleon: Top of Lighthouse
+*
+value!GloomyGalleon;Top of Lighthouse
+U*S
+(
+name Gloomy Galleon: Mermaid Window
+'
+valueGloomyGalleon;Mermaid Window
+_*]
+-
+name%#Gloomy Galleon: Lanky's 5-Door Ship
+,
+value#!GloomyGalleon;Lanky's 5-Door Ship
+]*[
+,
+name$"Gloomy Galleon: Tiny's 2-Door Ship
++
+value" GloomyGalleon;Tiny's 2-Door Ship
+K*I
+#
+nameGloomy Galleon: Submarine
+"
+valueGloomyGalleon;Submarine
+k*i
+3
+name+)Gloomy Galleon: Inside the Treasure Chest
+2
+value)'GloomyGalleon;Inside the Treasure Chest
+ﬂ
+DKIsles”2–
+G*E
+"
+nameD.K. Isles: Small Island
+
+valueDKIsles;Small Island
+M*K
+%
+nameD.K. Isles: Upper Krem Isle
+"
+valueDKIsles;Upper Krem Isle
+I*G
+#
+nameD.K. Isles: Factory Lobby
+ 
+valueDKIsles;Factory Lobby
+E*C
+!
+nameD.K. Isles: Fungi Lobby
+
+valueDKIsles;Fungi Lobby
+C*A
+ 
+nameD.K. Isles: Aztec Roof
+
+valueDKIsles;Aztec Roof
+Y*W
++
+name#!D.K. Isles: Behind Fungi Building
+(
+valueDKIsles;Behind Fungi Building
+a*_
+/
+name'%D.K. Isles: Above Banana Fairy Island
+,
+value#!DKIsles;Above Banana Fairy Island
+M*K
+%
+nameD.K. Isles: Lower Krem Isle
+"
+valueDKIsles;Lower Krem Isle
+O*M
+&
+nameD.K. Isles: Above the Prison
+#
+valueDKIsles;Above the Prison
+Y*W
++
+name#!D.K. Isles: Near Lobby 3 Entrance
+(
+valueDKIsles;Near Lobby 3 Entrance
+_*]
+.
+name&$D.K. Isles: Inside Banana Fairy Isle
++
+value" DKIsles;Inside Banana Fairy Isle
+E*C
+!
+nameD.K. Isles: Aztec Lobby
+
+valueDKIsles;Aztec Lobby
+G*E
+"
+nameD.K. Isles: Castle Lobby
+
+valueDKIsles;Castle Lobby
+E*C
+!
+nameD.K. Isles: Caves Lobby
+
+valueDKIsles;Caves Lobby
+G*E
+"
+nameD.K. Isles: Snide's Room
+
+valueDKIsles;Snide's Room
+a*_
+/
+name'%D.K. Isles: Training Grounds Entrance
+,
+value#!DKIsles;Training Grounds Entrance
+o*m
+6
+name.,D.K. Isles: Training Grounds Hidden Mountain
+3
+value*(DKIsles;Training Grounds Hidden Mountain
+Q*O
+'
+nameD.K. Isles: Treehouse Windows
+$
+valueDKIsles;Treehouse Windows
+µ
+CrystalCaves§2°
+]*[
+,
+name$"Crystal Caves: Diddy Candles Cabin
++
+value" CrystalCaves;Diddy Candles Cabin
+K*I
+#
+nameCrystal Caves: Tiny Igloo
+"
+valueCrystalCaves;Tiny Igloo
+M*K
+$
+nameCrystal Caves: Level Start
+#
+valueCrystalCaves;Level Start
+Y*W
+*
+name" Crystal Caves: Gorilla Gone Cave
+)
+value CrystalCaves;Gorilla Gone Cave
+W*U
+)
+name!Crystal Caves: Above Ice Castle
+(
+valueCrystalCaves;Above Ice Castle
+[*Y
++
+name#!Crystal Caves: Near Small Boulder
+*
+value!CrystalCaves;Near Small Boulder
+Y*W
+*
+name" Crystal Caves: Bananaport Pillar
+)
+value CrystalCaves;Bananaport Pillar
+[*Y
++
+name#!Crystal Caves: Giant Boulder Cave
+*
+value!CrystalCaves;Giant Boulder Cave
+U*S
+(
+name Crystal Caves: Mini Bonus Cave
+'
+valueCrystalCaves;Mini Bonus Cave
+M*K
+$
+nameCrystal Caves: Above Igloo
+#
+valueCrystalCaves;Above Igloo
+_*]
+-
+name%#Crystal Caves: Near Bonus Waterfall
+,
+value#!CrystalCaves;Near Bonus Waterfall
+U*S
+(
+name Crystal Caves: Monkeyport Cave
+'
+valueCrystalCaves;Monkeyport Cave
+U*S
+(
+name Crystal Caves: Near the Cabins
+'
+valueCrystalCaves;Near the Cabins
+W*U
+)
+name!Crystal Caves: Near Lanky Cabin
+(
+valueCrystalCaves;Near Lanky Cabin
+c*a
+/
+name'%Crystal Caves: Under Waterfall Bridge
+.
+value%#CrystalCaves;Under Waterfall Bridge
+W*U
+)
+name!Crystal Caves: Tomato Game Room
+(
+valueCrystalCaves;Tomato Game Room
+O*M
+%
+nameCrystal Caves: Chunky Igloo
+$
+valueCrystalCaves;Chunky Igloo
+M*K
+$
+nameCrystal Caves: Diddy Igloo
+#
+valueCrystalCaves;Diddy Igloo
+O*M
+%
+nameCrystal Caves: Donkey Igloo
+$
+valueCrystalCaves;Donkey Igloo
+M*K
+$
+nameCrystal Caves: Lanky Cabin
+#
+valueCrystalCaves;Lanky Cabin
+O*M
+%
+nameCrystal Caves: Chunky Cabin
+$
+valueCrystalCaves;Chunky Cabin
+π
+FungiForest©2¶
+Q*O
+&
+nameFungi Forest: Thornvine Barn
+%
+valueFungiForest;Thornvine Barn
+M*K
+$
+nameFungi Forest: Dark Rafters
+#
+valueFungiForest;Dark Rafters
+W*U
+)
+name!Fungi Forest: Above Blue Tunnel
+(
+valueFungiForest;Above Blue Tunnel
+S*Q
+'
+nameFungi Forest: Above the Clock
+&
+valueFungiForest;Above the Clock
+Q*O
+&
+nameFungi Forest: Above the Well
+%
+valueFungiForest;Above the Well
+_*]
+-
+name%#Fungi Forest: Near Baboon Blast Pad
+,
+value#!FungiForest;Near Baboon Blast Pad
+i*g
+2
+name*(Fungi Forest: Near Battle Arena Platform
+1
+value(&FungiForest;Near Battle Arena Platform
+_*]
+-
+name%#Fungi Forest: Top of Giant Mushroom
+,
+value#!FungiForest;Top of Giant Mushroom
+S*Q
+'
+nameFungi Forest: Owl Tree Tunnel
+&
+valueFungiForest;Owl Tree Tunnel
+W*U
+)
+name!Fungi Forest: Above Rabbit Race
+(
+valueFungiForest;Above Rabbit Race
+a*_
+.
+name&$Fungi Forest: Owl Tree Area Clearing
+-
+value$"FungiForest;Owl Tree Area Clearing
+I*G
+"
+nameFungi Forest: Above Mill
+!
+valueFungiForest;Above Mill
+K*I
+#
+nameFungi Forest: Barn Alcove
+"
+valueFungiForest;Barn Alcove
+m*k
+4
+name,*Fungi Forest: Above path to Thornvine Barn
+3
+value*(FungiForest;Above path to Thornvine Barn
+C*A
+
+nameFungi Forest: Anthill
+
+valueFungiForest;Anthill
+I*G
+"
+nameFungi Forest: Winch Room
+!
+valueFungiForest;Winch Room
+S*Q
+'
+nameFungi Forest: Front Mill Room
+&
+valueFungiForest;Front Mill Room
+o*m
+5
+name-+Fungi Forest: Giant Mushroom Interior (Low)
+4
+value+)FungiForest;Giant Mushroom Interior (Low)
+q*o
+6
+name.,Fungi Forest: Giant Mushroom Interior (High)
+5
+value,*FungiForest;Giant Mushroom Interior (High)
+I*G
+"
+nameFungi Forest: Mill Attic
+!
+valueFungiForest;Mill Attic
+Q*O
+&
+nameFungi Forest: Back Mill Room
+%
+valueFungiForest;Back Mill Room
+U*S
+(
+name Fungi Forest: Spider Boss Room
+'
+valueFungiForest;Spider Boss Room
+ö
+FranticFactoryá2Ñ
+Q*O
+&
+nameFrantic Factory: Number Game
+%
+valueFranticFactory;Number Game
+S*Q
+'
+nameFrantic Factory: Testing Shop
+&
+valueFranticFactory;Testing Shop
+K*I
+#
+nameFrantic Factory: Entrance
+"
+valueFranticFactory;Entrance
+O*M
+%
+nameFrantic Factory: Hatch Pole
+$
+valueFranticFactory;Hatch Pole
+e*c
+0
+name(&Frantic Factory: Lower Production Room
+/
+value&$FranticFactory;Lower Production Room
+g*e
+1
+name)'Frantic Factory: Middle Production Room
+0
+value'%FranticFactory;Middle Production Room
+e*c
+0
+name(&Frantic Factory: Upper Production Room
+/
+value&$FranticFactory;Upper Production Room
+S*Q
+'
+nameFrantic Factory: Storage Room
+&
+valueFranticFactory;Storage Room
+U*S
+(
+name Frantic Factory: Storage Shops
+'
+valueFranticFactory;Storage Shops
+U*S
+(
+name Frantic Factory: Arcade Tunnel
+'
+valueFranticFactory;Arcade Tunnel
+Q*O
+&
+nameFrantic Factory: Arcade Room
+%
+valueFranticFactory;Arcade Room
+]*[
+,
+name$"Frantic Factory: Upper Block Tower
++
+value" FranticFactory;Upper Block Tower
+c*a
+/
+name'%Frantic Factory: Near Dartboard Boxes
+.
+value%#FranticFactory;Near Dartboard Boxes
+K*I
+#
+nameFrantic Factory: R&D Pole
+"
+valueFranticFactory;R&D Pole
+]*[
+,
+name$"Frantic Factory: Car Race Entryway
++
+value" FranticFactory;Car Race Entryway
+[*Y
++
+name#!Frantic Factory: Toy Monster Room
+*
+value!FranticFactory;Toy Monster Room
+W*U
+)
+name!Frantic Factory: Diddy R&D Room
+(
+valueFranticFactory;Diddy R&D Room
+e*c
+0
+name(&Frantic Factory: Chute to Storage Room
+/
+value&$FranticFactory;Chute to Storage Room
+M*K
+$
+nameFrantic Factory: Dark Room
+#
+valueFranticFactory;Dark Room
+S*Q
+'
+nameFrantic Factory: Crusher Room
+&
+valueFranticFactory;Crusher Room
+·
+
+
+AngryAztec“
+2œ
+
+W*U
+)
+name!Angry Aztec: Tiny 5-Door Temple
+(
+valueAngryAztec;Tiny 5-Door Temple
+K*I
+#
+nameAngry Aztec: Llama Temple
+"
+valueAngryAztec;Llama Temple
+E*C
+ 
+nameAngry Aztec: Vase Room
+
+valueAngryAztec;Vase Room
+=*;
+
+nameAngry Aztec: Oasis
+
+valueAngryAztec;Oasis
+W*U
+)
+name!Angry Aztec: Behind Tiny Temple
+(
+valueAngryAztec;Behind Tiny Temple
+Q*O
+&
+nameAngry Aztec: Near Snake Road
+%
+valueAngryAztec;Near Snake Road
+G*E
+!
+nameAngry Aztec: Hunky Cage
+ 
+valueAngryAztec;Hunky Cage
+K*I
+#
+nameAngry Aztec: Around Totem
+"
+valueAngryAztec;Around Totem
+G*E
+!
+nameAngry Aztec: Gong Tower
+ 
+valueAngryAztec;Gong Tower
+G*E
+!
+nameAngry Aztec: Donkey 5DT
+ 
+valueAngryAztec;Donkey 5DT
+G*E
+!
+nameAngry Aztec: Chunky 5DT
+ 
+valueAngryAztec;Chunky 5DT
+E*C
+ 
+nameAngry Aztec: Diddy 5DT
+
+valueAngryAztec;Diddy 5DT
+E*C
+ 
+nameAngry Aztec: Lanky 5DT
+
+valueAngryAztec;Lanky 5DT
+]*[
+,
+name$"Angry Aztec: Start of Llama Temple
++
+value" AngryAztec;Start of Llama Temple
+W*U
+)
+name!Angry Aztec: Matching Game Room
+(
+valueAngryAztec;Matching Game Room
+U*S
+(
+name Angry Aztec: Tiny Temple Start
+'
+valueAngryAztec;Tiny Temple Start
+g*e
+1
+name)'Angry Aztec: Tiny Temple Kong Cage Room
+0
+value'%AngryAztec;Tiny Temple Kong Cage Room
+≤
+JungleJapes¢2ü
+S*Q
+'
+nameJungle Japes: Rambi Door Pool
+&
+valueJungleJapes;Rambi Door Pool
+O*M
+%
+nameJungle Japes: Painting Room
+$
+valueJungleJapes;Painting Room
+Q*O
+&
+nameJungle Japes: Near Kong Cage
+%
+valueJungleJapes;Near Kong Cage
+O*M
+%
+nameJungle Japes: Near Mountain
+$
+valueJungleJapes;Near Mountain
+i*g
+2
+name*(Jungle Japes: Above Underground Entrance
+1
+value(&JungleJapes;Above Underground Entrance
+G*E
+!
+nameJungle Japes: Hive Area
+ 
+valueJungleJapes;Hive Area
+I*G
+"
+nameJungle Japes: Storm Area
+!
+valueJungleJapes;Storm Area
+K*I
+#
+nameJungle Japes: Inside Hive
+"
+valueJungleJapes;Inside Hive
+[*Y
++
+name#!Jungle Japes: Underground Pathway
+*
+value!JungleJapes;Underground Pathway
+_*]
+-
+name%#Jungle Japes: Underground Vine Area
+,
+value#!JungleJapes;Underground Vine Area
+I*G
+"
+nameJungle Japes: Mine Entry
+!
+valueJungleJapes;Mine Entry
 œê
 
 MelonCrateøê2ªê
@@ -22819,840 +22819,5193 @@ DiveBarrelö
 DK Arcade 50mArcade50ö
 DK Arcade 75mArcade75ö
 DK Arcade 100m	Arcade100ö&
-Jetpac Rocket BuildingJetpacRocket¢‡î
-≈H
-CreepyCastle¥H*±H
-
-nameCreepy Castle
-ïH
-	locationsáH*ÑH
-Ÿ$
-EnemiesÕ$2 $
-S*Q
-'
-nameCastle Enemy: Near Bridge (0)
-&
-valueCastleMainEnemy_NearBridge0
-S*Q
-'
-nameCastle Enemy: Near Bridge (1)
-&
-valueCastleMainEnemy_NearBridge1
-]*[
-,
-name$"Castle Enemy: Wooden Extrusion (0)
-+
-value" CastleMainEnemy_WoodenExtrusion0
-]*[
-,
-name$"Castle Enemy: Wooden Extrusion (1)
-+
-value" CastleMainEnemy_WoodenExtrusion1
-J*H
-!
-nameCastle Enemy: Near Shed
-#
-valueCastleMainEnemy_NearShed
-P*N
-$
-nameCastle Enemy: Near Library
-&
-valueCastleMainEnemy_NearLibrary
-L*J
-"
-nameCastle Enemy: Near Tower
-$
-valueCastleMainEnemy_NearTower
-P*N
-$
-nameCastle Enemy: Museum Steps
-&
-valueCastleMainEnemy_MuseumSteps
-Q*O
-%
-nameCastle Enemy: Near Low Cave
-&
-valueCastleMainEnemy_NearLowCave
-\*Z
-+
-name#!Castle Enemy: Path To Low Kasplat
-+
-value" CastleMainEnemy_PathToLowKasplat
-F*D
-
-nameCastle Enemy: Low TnS
-!
-valueCastleMainEnemy_LowTnS
-U*S
-'
-nameCastle Enemy: Path To Dungeon
-(
-valueCastleMainEnemy_PathToDungeon
-V*T
-'
-nameCastle Enemy: Near Headphones
-)
-value CastleMainEnemy_NearHeadphones
-P*N
-&
-nameCastle Ballroom Enemy: Start
-$
-valueCastleBallroomEnemy_Start
-U*S
-)
-name!Castle Dungeon Enemy: Face Room
-&
-valueCastleDungeonEnemy_FaceRoom
-W*U
-*
-name" Castle Dungeon Enemy: Chair Room
-'
-valueCastleDungeonEnemy_ChairRoom
-f*d
-2
-name*(Castle Dungeon Enemy: Outside Lanky Room
-.
-value%#CastleDungeonEnemy_OutsideLankyRoom
-Z*X
--
-name%#Castle Lower Cave Enemy: Near Crypt
-'
-valueCastleLowCaveEnemy_NearCrypt
-\*Z
-.
-name&$Castle Lower Cave Enemy: Stair Right
-(
-valueCastleLowCaveEnemy_StairRight
-Z*X
--
-name%#Castle Lower Cave Enemy: Stair Left
-'
-valueCastleLowCaveEnemy_StairLeft
-b*`
-1
-name)'Castle Lower Cave Enemy: Near Mausoleum
-+
-value" CastleLowCaveEnemy_NearMausoleum
-Z*X
--
-name%#Castle Lower Cave Enemy: Near Funky
-'
-valueCastleLowCaveEnemy_NearFunky
-V*T
-+
-name#!Castle Lower Cave Enemy: Near Tag
-%
-valueCastleLowCaveEnemy_NearTag
-\*Z
-.
-name&$Castle Crypt Enemy: Diddy Coffin (0)
-(
-valueCastleCryptEnemy_DiddyCoffin0
-\*Z
-.
-name&$Castle Crypt Enemy: Diddy Coffin (1)
-(
-valueCastleCryptEnemy_DiddyCoffin1
-\*Z
-.
-name&$Castle Crypt Enemy: Diddy Coffin (2)
-(
-valueCastleCryptEnemy_DiddyCoffin2
-\*Z
-.
-name&$Castle Crypt Enemy: Diddy Coffin (3)
-(
-valueCastleCryptEnemy_DiddyCoffin3
-^*\
-/
-name'%Castle Crypt Enemy: Chunky Coffin (0)
-)
-value CastleCryptEnemy_ChunkyCoffin0
-^*\
-/
-name'%Castle Crypt Enemy: Chunky Coffin (1)
-)
-value CastleCryptEnemy_ChunkyCoffin1
-^*\
-/
-name'%Castle Crypt Enemy: Chunky Coffin (2)
-)
-value CastleCryptEnemy_ChunkyCoffin2
-^*\
-/
-name'%Castle Crypt Enemy: Chunky Coffin (3)
-)
-value CastleCryptEnemy_ChunkyCoffin3
+Jetpac Rocket BuildingJetpacRocket¢åî
+¿*
+	Minigames≤**Ø*
+ó*
+levelså**â*
+°
+CreepyCastleê*ç
+Ò
+	locations„2‡
 [*Y
-,
-name$"Castle Crypt Enemy: Minecart Entry
-)
-value CastleCryptEnemy_MinecartEntry
-H*F
-"
-nameCastle Crypt Enemy: Fork
- 
-valueCastleCryptEnemy_Fork
-S*Q
-(
-name Castle Crypt Enemy: Near Diddy
-%
-valueCastleCryptEnemy_NearDiddy
-U*S
-)
-name!Castle Crypt Enemy: Near Chunky
-&
-valueCastleCryptEnemy_NearChunky
-Y*W
-+
-name#!Castle Mausoleum Enemy: Tiny Path
-(
-valueCastleMausoleumEnemy_TinyPath
-`*^
-0
-name(&Castle Mausoleum Enemy: Lanky Path (0)
-*
-value!CastleMausoleumEnemy_LankyPath0
-`*^
-0
-name(&Castle Mausoleum Enemy: Lanky Path (1)
-*
-value!CastleMausoleumEnemy_LankyPath1
-`*^
-/
-name'%Castle Upper Cave Enemy: Near Dungeon
-+
-value" CastleUpperCaveEnemy_NearDungeon
-X*V
-+
-name#!Castle Upper Cave Enemy: Near Pit
-'
-valueCastleUpperCaveEnemy_NearPit
-b*`
-0
-name(&Castle Upper Cave Enemy: Near Entrance
-,
-value#!CastleUpperCaveEnemy_NearEntrance
-Z*X
--
-name%#Castle Library Enemy: Fork Left (0)
-'
-valueCastleLibraryEnemy_ForkLeft0
-Z*X
--
-name%#Castle Library Enemy: Fork Left (1)
-'
-valueCastleLibraryEnemy_ForkLeft1
-Y*W
-+
-name#!Castle Library Enemy: Fork Center
-(
-valueCastleLibraryEnemy_ForkCenter
-W*U
-*
-name" Castle Library Enemy: Fork Right
-'
-valueCastleLibraryEnemy_ForkRight
-Z*X
--
-name%#Castle Museum Enemy: Main Floor (0)
-'
-valueCastleMuseumEnemy_MainFloor0
-Z*X
--
-name%#Castle Museum Enemy: Main Floor (1)
-'
-valueCastleMuseumEnemy_MainFloor1
-Z*X
--
-name%#Castle Museum Enemy: Main Floor (2)
-'
-valueCastleMuseumEnemy_MainFloor2
-Z*X
--
-name%#Castle Museum Enemy: Main Floor (3)
-'
-valueCastleMuseumEnemy_MainFloor3
-L*J
-$
-nameCastle Museum Enemy: Start
-"
-valueCastleMuseumEnemy_Start
-V*T
-+
-name#!Castle Tree Enemy: Start Room (0)
-%
-valueCastleTreeEnemy_StartRoom0
-V*T
-+
-name#!Castle Tree Enemy: Start Room (1)
-%
-valueCastleTreeEnemy_StartRoom1
-Ñ
-	All Kongsˆ2Û
-P*N
-*
-name" Castle Fairy (Tree Sniping Room)
- 
-valueCastleBananaFairyTree
-P*N
-&
-nameCastle Fairy (Near Car Race)
-$
-valueCastleBananaFairyBallroom
-T*R
-2
-name*(Castle Battle Arena (Greenhouse: Center)
-
-valueCastleBattleArena
-8*6
-
-nameCastle Boss Defeated
-
-value	CastleKey
-V*T
-/
-name'%Castle Dirt (Top of Castle Near Shop)
-!
-valueRainbowCoin_Location11
-[*Y
-5
-name-+Castle Crate (Lower Cave: Behind Mausoleum)
- 
-valueMelonCrate_Location12
-G*E
-!
-nameCastle Boulder (Museum)
- 
-valueHoldableBoulderMuseum
-?*=
-
-nameCastle Box (Shed)
-
-valueBreakableCastleShed
-€
-Chunky–2Õ
-?*=
-
-nameCastle Chunky Medal
-
-valueCastleChunkyMedal
-L*J
-+
-name#!Castle Chunky Tree Sniping Barrel
-
-valueCastleChunkyTree
-=*;
-
-nameCastle Chunky Shed
-
-valueCastleChunkyShed
-A*?
-
-nameCastle Chunky Museum
-
-valueCastleChunkyMuseum
-?*=
-
-nameCastle Chunky Crypt
-
-valueCastleChunkyCrypt
-U*S
-.
-name&$Castle Kasplat: Near Upper Cave Shop
-!
-valueCastleKasplatNearCandy
-B*@
-'
-nameCastle Chunky Balloon: Museum
-
-value
-Balloon093
-G*E
-,
-name$"Castle Chunky Balloon: Dungeon (1)
-
-value
-Balloon096
-G*E
-,
-name$"Castle Chunky Balloon: Dungeon (2)
-
-value
-Balloon098
-@*>
-%
-nameCastle Chunky Balloon: Tree
-
-value
-Balloon100
-@*>
-%
-nameCastle Chunky Balloon: Shed
-
-value
-Balloon101
-H*F
-"
-nameCastle Chunky Half-Medal
- 
-valueCastleChunkyHalfMedal
-˜
-DiddyÌ2Í
-=*;
-
-nameCastle Diddy Medal
-
-valueCastleDiddyMedal
-J*H
+
+kongDiddy
 #
 nameCastle Diddy Above Castle
 !
 valueCastleDiddyAboveCastle
-C*A
+^*\
+
+kongChunky
++
+name#!Castle Chunky Tree Sniping Barrel
+
+valueCastleChunkyTree
+T*R
+
+kongDiddy
 
 nameCastle Diddy Ballroom
 
 valueCastleDiddyBallroom
 N*L
-+
-name#!Castle Kasplat: Lower Cave Center
-
-valueCastleKasplatCrypt
-=*;
-
-nameCastle Diddy Crypt
-
-valueCastleDiddyCrypt
-A*?
-
-nameCastle Diddy Dungeon
-
-valueCastleDiddyDungeon
-D*B
-)
-name!Castle Diddy Balloon: Beside W1
-
-value
-Balloon082
-J*H
-/
-name'%Castle Diddy Balloon: Inside Ballroom
-
-value
-Balloon083
-L*J
-1
-name)'Castle Diddy Balloon: Inside the Coffin
-
-value
-Balloon090
-M*K
-2
-name*(Castle Diddy Balloon: Dungeon Chain Room
-
-value
-Balloon094
-O*M
-4
-name,*Castle Diddy Balloon: Above Crypt Entrance
-
-value
-Balloon102
-F*D
-!
-nameCastle Diddy Half-Medal
-
-valueCastleDiddyHalfMedal
-û
-Lankyî2ë
-=*;
-
-nameCastle Lanky Medal
-
-valueCastleLankyMedal
-Y*W
-4
-name,*Castle Kasplat: Near Rocketbarrel Overhang
-
-valueCastleKasplatHalfway
-=*;
+
+kongLanky
 
 nameCastle Lanky Tower
 
 valueCastleLankyTower
-G*E
-!
-nameCastle Lanky Greenhouse
- 
-valueCastleLankyGreenhouse
-E*C
- 
-nameCastle Lanky Mausoleum
-
-valueCastleLankyMausoleum
-A*?
-
-nameCastle Lanky Dungeon
+Q*O
+
+kongChunky
 
-valueCastleLankyDungeon
-E*C
-*
-name" Castle Lanky Balloon: Wind Tower
-
-value
-Balloon088
-D*B
-)
-name!Castle Lanky Balloon: Mausoleum
-
-value
-Balloon089
-F*D
-+
-name#!Castle Lanky Balloon: Dungeon (1)
-
-value
-Balloon095
-F*D
-+
-name#!Castle Lanky Balloon: Dungeon (2)
-
-value
-Balloon097
-F*D
-!
-nameCastle Lanky Half-Medal
-
-valueCastleLankyHalfMedal
-ã
-TinyÇ2ˇ
-;*9
-
-nameCastle Tiny Medal
-
-valueCastleTinyMedal
-T*R
-,
-name$"Castle Kasplat: On a lone platform
-"
-valueCastleKasplatLowerLedge
-@*>
-
-nameCastle Tiny Car Race
+nameCastle Chunky Crypt
 
-valueCastleTinyCarRace
-B*@
-
-nameCastle Tiny Trash Can
-
-valueCastleTinyTrashCan
-C*A
-
-nameCastle Tiny Mausoleum
-
-valueCastleTinyMausoleum
-D*B
+valueCastleChunkyCrypt
+T*R
+
+kongTiny
  
 nameCastle Tiny Over Chasm
 
 valueCastleTinyOverChasm
-M*K
-2
-name*(Castle Tiny Balloon: Behind Museum Glass
-
-value
-Balloon092
-D*B
-)
-name!Castle Tiny Balloon: Near Funky
-
-value
-Balloon103
-D*B
- 
-nameCastle Tiny Half-Medal
-
-valueCastleTinyHalfMedal
-ó
-Donkeyå2â
-?*=
-
-nameCastle Donkey Medal
-
-valueCastleDonkeyMedal
-E*C
-$
-nameCastle Donkey Tree Sniping
-
-valueCastleDonkeyTree
-K*I
-)
-name!Castle Kasplat: Inside the Tree
-
-valueCastleKasplatTree
-C*A
-
-nameCastle Donkey Library
-
-valueCastleDonkeyLibrary
-F*D
- 
-nameCastle Donkey Minecart
- 
-valueCastleDonkeyMinecarts
-C*A
-
-nameCastle Donkey Dungeon
-
-valueCastleDonkeyDungeon
-T*R
-9
-name1/Castle Donkey Balloon: Beside Minecart Entrance
-
-value
-Balloon091
-@*>
-%
-nameCastle Donkey Balloon: Tree
-
-value
-Balloon099
-H*F
-"
-nameCastle Donkey Half-Medal
- 
-valueCastleDonkeyHalfMedal
-ì
-Hintsâ*Ü
+R*P
 
-nameHints
-Ú
-levelsÁ*‰
-ç
-CreepyCastle¸*˘
+kongLanky
+
+nameCastle Lanky Dungeon
+
+valueCastleLankyDungeon
 
 nameCreepy Castle
-›
-	locationsœ2Ã
-B*@
-!
-nameCastle Donkey Hint Door
-
-valueCastleDonkeyDoor
-@*>
- 
-nameCastle Diddy Hint Door
-
-valueCastleDiddyDoor
-@*>
- 
-nameCastle Lanky Hint Door
-
-valueCastleLankyDoor
->*<
-
-nameCastle Tiny Hint Door
-
-valueCastleTinyDoor
-B*@
-!
-nameCastle Chunky Hint Door
-
-valueCastleChunkyDoor
-É
-CrystalCavesÚ*Ô
+Ì
+HideoutHelm›*⁄
+ø
+	locations±2Æ
+E*C
+
+kongDonkey
 
-nameCrystal Caves
-”
-	locations≈2¬
-@*>
- 
-nameCaves Donkey Hint Door
-
-valueCavesDonkeyDoor
->*<
-
-nameCaves Diddy Hint Door
-
-valueCavesDiddyDoor
->*<
-
-nameCaves Lanky Hint Door
-
-valueCavesLankyDoor
-<*:
-
-nameCaves Tiny Hint Door
-
-valueCavesTinyDoor
-@*>
- 
-nameCaves Chunky Hint Door
-
-valueCavesChunkyDoor
-õ
-FranticFactoryà*Ö
-
-nameFrantic Factory
-Á
-	locationsŸ2÷
-D*B
-"
-nameFactory Donkey Hint Door
-
-valueFactoryDonkeyDoor
-B*@
-!
-nameFactory Diddy Hint Door
-
-valueFactoryDiddyDoor
-B*@
-!
-nameFactory Lanky Hint Door
-
-valueFactoryLankyDoor
-@*>
- 
-nameFactory Tiny Hint Door
-
-valueFactoryTinyDoor
-D*B
-"
-nameFactory Chunky Hint Door
-
-valueFactoryChunkyDoor
-ã
-FungiForest˚*¯
+nameHelm Donkey 1
 
-nameFungi Forest
-›
-	locationsœ2Ã
+valueHelmDonkey1
+E*C
+
+kongDonkey
+
+nameHelm Donkey 2
+
+valueHelmDonkey2
 B*@
-!
-nameForest Donkey Hint Door
-
-valueForestDonkeyDoor
-@*>
- 
-nameForest Diddy Hint Door
-
-valueForestDiddyDoor
-@*>
- 
-nameForest Lanky Hint Door
-
-valueForestLankyDoor
->*<
-
-nameForest Tiny Hint Door
-
-valueForestTinyDoor
-B*@
-!
-nameForest Chunky Hint Door
-
-valueForestChunkyDoor
-ˇ
-
-AngryAztec*Ì
+
+kongDiddy
+
+nameHelm Diddy 1
 
-nameAngry Aztec
-”
-	locations≈2¬
-@*>
+value
+HelmDiddy1
+B*@
+
+kongDiddy
+
+nameHelm Diddy 2
+
+value
+HelmDiddy2
+B*@
+
+kongLanky
+
+nameHelm Lanky 1
+
+value
+HelmLanky1
+B*@
+
+kongLanky
+
+nameHelm Lanky 2
+
+value
+HelmLanky2
+?*=
+
+kongTiny
+
+nameHelm Tiny 1
+
+value	HelmTiny1
+?*=
+
+kongTiny
+
+nameHelm Tiny 2
+
+value	HelmTiny2
+E*C
+
+kongChunky
+
+nameHelm Chunky 1
+
+valueHelmChunky1
+E*C
+
+kongChunky
+
+nameHelm Chunky 2
+
+valueHelmChunky2
+
+nameHideout Helm
+ÿ
+GloomyGalleon∆*√
+¶
+	locationsò2ï
+`*^
+
+kongDiddy
+)
+name!Galleon Diddy Gold Tower Barrel
  
-nameAztec Donkey Hint Door
-
-valueAztecDonkeyDoor
->*<
-
-nameAztec Diddy Hint Door
-
-valueAztecDiddyDoor
->*<
-
-nameAztec Lanky Hint Door
-
-valueAztecLankyDoor
-<*:
-
-nameAztec Tiny Hint Door
-
-valueAztecTinyDoor
-@*>
+valueGalleonDiddyGoldTower
+`*^
+
+kongLanky
+)
+name!Galleon Lanky Gold Tower Barrel
  
-nameAztec Chunky Hint Door
-
-valueAztecChunkyDoor
-ô
-GloomyGalleoná*Ñ
+valueGalleonLankyGoldTower
+\*Z
+
+kongTiny
+'
+nameGalleon Tiny Submarine Barrel
+
+valueGalleonTinySubmarine
+W*U
+
+kongTiny
+"
+nameGalleon Tiny 2 Door Ship
+
+valueGalleonTiny2DoorShip
+]*[
+
+kongDonkey
+$
+nameGalleon Donkey 5 Door Ship
+!
+valueGalleonDonkey5DoorShip
+Z*X
+
+kongDiddy
+#
+nameGalleon Diddy 5 Door Ship
+ 
+valueGalleonDiddy5DoorShip
+]*[
+
+kongChunky
+$
+nameGalleon Chunky 5 Door Ship
+!
+valueGalleonChunky5DoorShip
 
 nameGloomy Galleon
-Á
-	locationsŸ2÷
-D*B
-"
-nameGalleon Donkey Hint Door
-
-valueGalleonDonkeyDoor
-B*@
+∂
+CrystalCaves•*¢
+Ü
+	locations¯2ı
+\*Z
+
+kongDonkey
+#
+nameCaves Donkey Baboon Blast
 !
-nameGalleon Diddy Hint Door
-
-valueGalleonDiddyDoor
-B*@
-!
-nameGalleon Lanky Hint Door
-
-valueGalleonLankyDoor
-@*>
- 
-nameGalleon Tiny Hint Door
-
-valueGalleonTinyDoor
-D*B
+valueCavesDonkeyBaboonBlast
+]*[
+
+kongDiddy
+$
+nameCaves Diddy Jetpack Barrel
 "
-nameGalleon Chunky Hint Door
-
-valueGalleonChunkyDoor
-Å
-JungleJapesÒ*Ó
-
-nameJungle Japes
-”
-	locations≈2¬
-@*>
- 
-nameJapes Donkey Hint Door
-
-valueJapesDonkeyDoor
->*<
-
-nameJapes Diddy Hint Door
-
-valueJapesDiddyDoor
->*<
-
-nameJapes Lanky Hint Door
-
-valueJapesLankyDoor
-<*:
+valueCavesDiddyJetpackBarrel
+Y*W
+
+kongTiny
+%
+nameCaves Tiny Mini Cave Barrel
 
-nameJapes Tiny Hint Door
-
-valueJapesTinyDoor
-@*>
+valueCavesTinyCaveBarrel
+[*Y
+
+kongChunky
+#
+nameCaves Chunky 5 Door Cabin
  
-nameJapes Chunky Hint Door
-
-valueJapesChunkyDoor
-í2
-FranticFactoryˇ1*¸1
+valueCavesChunky5DoorCabin
+
+nameCrystal Caves
+ì
+DKIslesá*Ñ
+Î
+	locations›2⁄
+[*Y
+
+kongTiny
+'
+nameIsles Tiny Aztec Lobby Barrel
+
+valueIslesTinyAztecLobby
+a*_
+
+kongDiddy
+*
+name" Isles Diddy Snides Spring Barrel
+ 
+valueIslesDiddySnidesLobby
+U*S
+
+kongDiddy
+#
+nameIsles Diddy Summit Barrel
+
+valueIslesDiddySummit
+`*^
+
+kongLanky
+)
+name!Isles Lanky Castle Lobby Barrel
+ 
+valueIslesLankyCastleLobby
+_*]
+
+kongChunky
+(
+name Isles Chunky Helm Lobby Barrel
+
+valueIslesChunkyHelmLobby
+
+name
+D.K. Isles
+ä
+FungiForest˙*˜
+‹
+	locationsŒ2À
+g*e
+
+kongDiddy
+-
+name%#Forest Diddy Top of Mushroom Barrel
+#
+valueForestDiddyTopofMushroom
+^*\
+
+kongTiny
+%
+nameForest Tiny Mushroom Barrel
+#
+valueForestTinyMushroomBarrel
+^*\
+
+kongDonkey
+$
+nameForest Donkey Baboon Blast
+"
+valueForestDonkeyBaboonBlast
+i*g
+
+kongLanky
+,
+name$"Forest Lanky Colored Mushroom Slam
+&
+valueForestLankyColoredMushrooms
+S*Q
+
+kongDiddy
+
+nameForest Diddy Owl Race
+
+valueForestDiddyOwlRace
+`*^
+
+kongDonkey
+-
+name%#Forest Donkey Thornvine Barn Barrel
+
+valueForestDonkeyBarn
+
+nameFungi Forest
+ø
+FranticFactory¨*©
+ã
+	locations˝2˙
+[*Y
+
+kongDiddy
+#
+nameFactory Diddy Block Tower
+!
+valueFactoryDiddyBlockTower
+j*h
+
+kongLanky
++
+name#!Factory Lanky Testing Room Barrel
+(
+valueFactoryLankyTestingRoomBarrel
+i*g
+
+kongDiddy
++
+name#!Factory Diddy Storage Room Barrel
+'
+valueFactoryDiddyChunkyRoomBarrel
+a*_
+
+kongChunky
+)
+name!Factory Chunky Barrel by Arcade
+ 
+valueFactoryChunkybyArcade
+a*_
+
+kongTiny
+'
+nameFactory Tiny Production Twirl
+$
+valueFactoryTinyProductionRoom
 
 nameFrantic Factory
+∂
+
+AngryAztecß*§
+ä
+	locations¸2˘
+p*n
+
+kongDonkey
+5
+name-+Aztec Donkey Sealed Quicksand Tunnel Barrel
+#
+valueAztecDonkeyQuicksandCave
+b*`
+
+kongChunky
+)
+name!Aztec Chunky Giant Caged Barrel
+!
+valueAztecChunkyCagedBarrel
+Z*X
+
+kongLanky
+#
+nameAztec Lanky 5 Door Temple
+ 
+valueAztecLanky5DoorTemple
+]*[
+
+kongChunky
+$
+nameAztec Chunky 5 Door Temple
+!
+valueAztecChunky5DoorTemple
+f*d
+
+kongLanky
+)
+name!Aztec Lanky Llama Temple Barrel
+&
+valueAztecLankyLlamaTempleBarrel
+
+nameAngry Aztec
+¿
+JungleJapes∞*≠
+í
+	locationsÑ2Å
+\*Z
+
+kongLanky
+'
+nameJapes Lanky Grape Gate Barrel
+
+valueJapesLankyGrapeGate
+c*a
+
+kongTiny
+(
+name Japes Tiny Feather Gate Barrel
+%
+valueJapesTinyFeatherGateBarrel
+g*e
+
+kongChunky
+)
+name!Japes Chunky Giant Bonus Barrel
+&
+valueJapesChunkyGiantBonusBarrel
+S*Q
+
+kongLanky
+"
+nameJapes Lanky Slope Barrel
+
+valueJapesLankySlope
+
+nameJungle Japes
+
+name	Minigames
+Œ
+HideoutHelmæ*ª
+†
+	locationsí*è
+ß
+Enemiesõ2ò
+D*B
+
+nameHelm Enemy: Start (0)
+
+valueHelmMainEnemy_Start0
+D*B
+
+nameHelm Enemy: Start (1)
+
+valueHelmMainEnemy_Start1
+=*;
+
+nameHelm Enemy: Hill
+
+valueHelmMainEnemy_Hill
+O*M
+%
+nameHelm Enemy: Switch Room (0)
+$
+valueHelmMainEnemy_SwitchRoom0
+O*M
+%
+nameHelm Enemy: Switch Room (1)
+$
+valueHelmMainEnemy_SwitchRoom1
+K*I
+#
+nameHelm Enemy: Mini Room (0)
+"
+valueHelmMainEnemy_MiniRoom0
+K*I
+#
+nameHelm Enemy: Mini Room (1)
+"
+valueHelmMainEnemy_MiniRoom1
+K*I
+#
+nameHelm Enemy: Mini Room (2)
+"
+valueHelmMainEnemy_MiniRoom2
+K*I
+#
+nameHelm Enemy: Mini Room (3)
+"
+valueHelmMainEnemy_MiniRoom3
+A*?
+
+nameHelm Enemy: DKRoom
+
+valueHelmMainEnemy_DKRoom
+O*M
+%
+nameHelm Enemy: Chunky Room (0)
+$
+valueHelmMainEnemy_ChunkyRoom0
+O*M
+%
+nameHelm Enemy: Chunky Room (1)
+$
+valueHelmMainEnemy_ChunkyRoom1
+F*D
+
+nameHelm Enemy: Tiny Room
+!
+valueHelmMainEnemy_TinyRoom
+M*K
+$
+nameHelm Enemy: Lanky Room (0)
+#
+valueHelmMainEnemy_LankyRoom0
+M*K
+$
+nameHelm Enemy: Lanky Room (1)
+#
+valueHelmMainEnemy_LankyRoom1
+M*K
+$
+nameHelm Enemy: Diddy Room (0)
+#
+valueHelmMainEnemy_DiddyRoom0
+M*K
+$
+nameHelm Enemy: Diddy Room (1)
+#
+valueHelmMainEnemy_DiddyRoom1
+F*D
+
+nameHelm Enemy: Nav Right
+!
+valueHelmMainEnemy_NavRight
+D*B
+
+nameHelm Enemy: Nav Left
+ 
+valueHelmMainEnemy_NavLeft
+∑
+Medals¨2©
+;*9
+
+nameHelm Donkey Medal
+
+valueHelmDonkeyMedal
+;*9
+
+nameHelm Chunky Medal
+
+valueHelmChunkyMedal
+7*5
+
+nameHelm Tiny Medal
+
+valueHelmTinyMedal
+9*7
+
+nameHelm Lanky Medal
+
+valueHelmLankyMedal
+9*7
+
+nameHelm Diddy Medal
+
+valueHelmDiddyMedal
+®
+	All Kongsö2ó
+R*P
+2
+name*(Helm Battle Arena (Top of Blast-o-Matic)
+
+valueHelmBattleArena
+F*D
+%
+nameHelm Fairy (Key 8 Room (1))
+
+valueHelmBananaFairy1
+F*D
+%
+nameHelm Fairy (Key 8 Room (2))
+
+valueHelmBananaFairy2
+1*/
+
+nameThe End of Helm
+
+value	HelmKey
+
+nameHideout Helm
+◊4
+GloomyGalleon≈4*¬4
+•4
+	locationsó4*î4
+ª
+Tiny≤2Ø
+=*;
+
+nameGalleon Tiny Medal
+
+valueGalleonTinyMedal
+K*I
+%
+nameGalleon Kasplat: Past Vines
+ 
+valueGalleonKasplatNearLab
+G*E
+%
+nameGalleon Tiny Mermaid Reward
+
+valueGalleonTinyPearls
+L*J
+'
+nameGalleon Tiny Submarine Barrel
+
+valueGalleonTinySubmarine
+G*E
+"
+nameGalleon Tiny 2 Door Ship
+
+valueGalleonTiny2DoorShip
+G*E
+"
+nameGalleon Tiny 5 Door Ship
+
+valueGalleonTiny5DoorShip
+D*B
+&
+nameTreasure Chest Far Left Clam
+
+valueGalleonPearl0
+B*@
+$
+nameTreasure Chest Center Clam
+
+valueGalleonPearl1
+E*C
+'
+nameTreasure Chest Far Right Clam
+
+valueGalleonPearl2
+G*E
+)
+name!Treasure Chest Close Right Clam
+
+valueGalleonPearl3
+F*D
+(
+name Treasure Chest Close Left Clam
+
+valueGalleonPearl4
+@*>
+%
+nameGalleon Tiny Balloon: KEVIN
+
+value
+Balloon040
+E*C
+*
+name" Galleon Tiny Balloon: By Snide's
+
+value
+Balloon051
+E*C
+*
+name" Galleon Tiny Balloon: Gold Tower
+
+value
+Balloon052
+F*D
+!
+nameGalleon Tiny Half-Medal
+
+valueGalleonTinyHalfMedal
+Í
+Chunkyﬂ2‹
+A*?
+
+nameGalleon Chunky Medal
+
+valueGalleonChunkyMedal
+A*?
+
+nameGalleon Chunky Chest
+
+valueGalleonChunkyChest
+L*J
+$
+nameGalleon Chunky Cannon Game
+"
+valueGalleonChunkyCannonGame
+E*C
+ 
+nameGalleon Chunky Seasick
+
+valueGalleonChunkySeasick
+O*M
+)
+name!Galleon Kasplat: Musical Cactus
+ 
+valueGalleonKasplatNearSub
+K*I
+$
+nameGalleon Chunky 5 Door Ship
+!
+valueGalleonChunky5DoorShip
+C*A
+(
+name Galleon Chunky Balloon: Cactus
+
+value
+Balloon043
+H*F
+-
+name%#Galleon Chunky Balloon: Cannon Game
+
+value
+Balloon048
+F*D
++
+name#!Galleon Chunky Balloon: Above 2DS
+
+value
+Balloon049
+J*H
+#
+nameGalleon Chunky Half-Medal
+!
+valueGalleonChunkyHalfMedal
+“
+Enemies∆2√
+S*Q
+'
+nameGalleon Enemy: Chest Room (0)
+&
+valueGalleonMainEnemy_ChestRoom0
+S*Q
+'
+nameGalleon Enemy: Chest Room (1)
+&
+valueGalleonMainEnemy_ChestRoom1
+Y*W
+)
+name!Galleon Enemy: Near Vine Cannon
+*
+value!GalleonMainEnemy_NearVineCannon
+T*R
+&
+nameGalleon Enemy: Cranky Cannon
+(
+valueGalleonMainEnemy_CrankyCannon
+T*R
+&
+nameGalleon Enemy: Peanut Tunnel
+(
+valueGalleonMainEnemy_PeanutTunnel
+V*T
+'
+nameGalleon Enemy: Coconut Tunnel
+)
+value GalleonMainEnemy_CoconutTunnel
+[*Y
+-
+name%#Galleon Lighthouse Enemy: Enemy (0)
+(
+valueGalleonLighthouseEnemy_Enemy0
+[*Y
+-
+name%#Galleon Lighthouse Enemy: Enemy (1)
+(
+valueGalleonLighthouseEnemy_Enemy1
+è
+LankyÖ2Ç
+?*=
+
+nameGalleon Lanky Medal
+
+valueGalleonLankyMedal
+Q*O
++
+name#!Galleon Kasplat: Cannon Game Room
+ 
+valueGalleonKasplatCannons
+P*N
+&
+nameGalleon Lanky Enguarde Chest
+$
+valueGalleonLankyEnguardeChest
+O*M
+)
+name!Galleon Lanky Gold Tower Barrel
+ 
+valueGalleonLankyGoldTower
+I*G
+#
+nameGalleon Lanky 2 Door Ship
+ 
+valueGalleonLanky2DoorShip
+I*G
+#
+nameGalleon Lanky 5 Door Ship
+ 
+valueGalleonLanky5DoorShip
+P*N
+5
+name-+Galleon Lanky Balloon: Underneath Crown (1)
+
+value
+Balloon041
+P*N
+5
+name-+Galleon Lanky Balloon: Underneath Crown (2)
+
+value
+Balloon042
+E*C
+*
+name" Galleon Lanky Balloon: Above 5DS
+
+value
+Balloon050
+H*F
+"
+nameGalleon Lanky Half-Medal
+ 
+valueGalleonLankyHalfMedal
+ò
+Donkeyç2ä
+A*?
+
+nameGalleon Donkey Medal
+
+valueGalleonDonkeyMedal
+K*I
+#
+nameGalleon Donkey Lighthouse
+"
+valueGalleonDonkeyLighthouse
+O*M
+&
+nameGalleon Donkey Free the Seal
+#
+valueGalleonDonkeyFreetheSeal
+H*F
+"
+nameGalleon Donkey Seal Race
+ 
+valueGalleonDonkeySealRace
+S*Q
++
+name#!Galleon Kasplat: Diddy Gold Tower
+"
+valueGalleonKasplatGoldTower
+K*I
+$
+nameGalleon Donkey 5 Door Ship
+!
+valueGalleonDonkey5DoorShip
+O*M
+4
+name,*Galleon Donkey Balloon: Outside lighthouse
+
+value
+Balloon045
+N*L
+3
+name+)Galleon Donkey Balloon: Near the 3 Chests
+
+value
+Balloon046
+N*L
+3
+name+)Galleon Donkey Balloon: Inside Lighthouse
+
+value
+Balloon064
+J*H
+#
+nameGalleon Donkey Half-Medal
+!
+valueGalleonDonkeyHalfMedal
+¸
+DiddyÚ2Ô
+?*=
+
+nameGalleon Diddy Medal
+
+valueGalleonDiddyMedal
+P*N
+)
+name!Galleon Diddy Top of Lighthouse
+!
+valueGalleonDiddyShipSwitch
+Y*W
+,
+name$"Galleon Kasplat: Lighthouse Alcove
+'
+valueGalleonKasplatLighthouseArea
+O*M
+)
+name!Galleon Diddy Gold Tower Barrel
+ 
+valueGalleonDiddyGoldTower
+F*D
+ 
+nameGalleon Diddy Mechfish
+ 
+valueGalleonDiddyMechafish
+I*G
+#
+nameGalleon Diddy 5 Door Ship
+ 
+valueGalleonDiddy5DoorShip
+B*@
+'
+nameGalleon Diddy Balloon: Cactus
+
+value
+Balloon039
+E*C
+*
+name" Galleon Diddy Balloon: Seal Cage
+
+value
+Balloon044
+F*D
++
+name#!Galleon Diddy Balloon: Gold Tower
+
+value
+Balloon047
+H*F
+"
+nameGalleon Diddy Half-Medal
+ 
+valueGalleonDiddyHalfMedal
+Â
+	All Kongs◊2‘
+U*S
+2
+name*(Galleon Battle Arena (Under Cavern Shop)
+
+valueGalleonBattleArena
+S*Q
+(
+name Galleon Fairy (In Punch Chest)
+%
+valueGalleonBananaFairybyCranky
+[*Y
+/
+name'%Galleon Fairy (In Tiny's 5-Door Ship)
+&
+valueGalleonBananaFairy5DoorShip
+:*8
+
+nameGalleon Boss Defeated
+
+value
+GalleonKey
+Y*W
+2
+name*(Galleon Dirt (Lighthouse: Interior Rear)
+!
+valueRainbowCoin_Location09
+K*I
+%
+nameGalleon Crate (Near Cactus)
+ 
+valueMelonCrate_Location05
+T*R
+$
+nameGalleon Chest (Headphones)
+*
+value!BreakableGalleonHeadphonesChest
+Z*X
+1
+name)'Galleon Chest (High platform near Hole)
+#
+valueBreakableGalleonHighHole
+f*d
+<
+name42Galleon Chest (High platform near Enguarde Alcove)
+$
+valueBreakableGalleonHighKevin
+g*e
+>
+name64Galleon Chest (Middle platform near Enguarde Alcove)
+#
+valueBreakableGalleonMidKevin
+[*Y
+3
+name+)Galleon Chest (Middle platform near Hole)
+"
+valueBreakableGalleonMidHole
+]*[
+.
+name&$Galleon Chest (Close near Submarine)
+)
+value BreakableGalleonCloseSubmarine
+Y*W
+0
+name(&Galleon Chest (Close near 2 Door Ship)
+#
+valueBreakableGalleonClose2DS
+R*P
+&
+nameGalleon Chest (Under Tunnel)
+&
+valueBreakableGalleonUnderTunnel
+`*^
+2
+name*(Galleon Chest (Under Diddy 5DS Entrance)
+(
+valueBreakableGalleonUnderDiddy5DS
+U*S
+(
+name Galleon Chest (Near Mech Fish)
+'
+valueBreakableGalleonNearMechFish
+Q*O
+&
+nameGalleon Chest (2DS: Nearest)
+%
+valueBreakableGalleon2DSNearest
+K*I
+#
+nameGalleon Chest (2DS: Near)
+"
+valueBreakableGalleon2DSNear
+I*G
+"
+nameGalleon Chest (2DS: Far)
+!
+valueBreakableGalleon2DSFar
+S*Q
+'
+nameGalleon Chest (2DS: Furthest)
+&
+valueBreakableGalleon2DSFurthest
+
+nameGloomy Galleon
+ˆ)
+CrystalCavesÂ)*‚)
+∆)
+	locations∏)*µ)
+ò
+Tinyè2å
+9*7
+
+nameCaves Tiny Medal
+
+valueCavesTinyMedal
+I*G
+%
+nameCaves Tiny Mini Cave Barrel
+
+valueCavesTinyCaveBarrel
+N*L
+%
+nameCaves Tiny Monkeyport Igloo
+#
+valueCavesTinyMonkeyportIgloo
+R*P
+,
+name$"Caves Kasplat: Cabins Central Rise
+ 
+valueCavesKasplatNearCandy
+E*C
+!
+nameCaves Tiny 5 Door Igloo
+
+valueCavesTiny5DoorIgloo
+E*C
+!
+nameCaves Tiny 5 Door Cabin
+
+valueCavesTiny5DoorCabin
+F*D
++
+name#!Caves Tiny Balloon: By Cabin Shop
+
+value
+Balloon072
+J*H
+/
+name'%Caves Tiny Balloon: By Hidden Kasplat
+
+value
+Balloon077
+<*:
+!
+nameCaves Tiny Balloon: 5DI
+
+value
+Balloon079
+<*:
+!
+nameCaves Tiny Balloon: 5DC
+
+value
+Balloon084
+B*@
+
+nameCaves Tiny Half-Medal
+
+valueCavesTinyHalfMedal
+‚
+Chunky◊2‘
+=*;
+
+nameCaves Chunky Medal
+
+valueCavesChunkyMedal
+J*H
+#
+nameCaves Chunky Gorilla Gone
+!
+valueCavesChunkyGorillaGone
+T*R
+(
+name Caves Chunky Transparent Igloo
+&
+valueCavesChunkyTransparentIgloo
+G*E
+%
+nameCaves Kasplat: On the Igloo
+
+valueCavesKasplatOn5DI
+I*G
+#
+nameCaves Chunky 5 Door Igloo
+ 
+valueCavesChunky5DoorIgloo
+I*G
+#
+nameCaves Chunky 5 Door Cabin
+ 
+valueCavesChunky5DoorCabin
+C*A
+(
+name Caves Chunky Balloon: By Snide
+
+value
+Balloon071
+E*C
+*
+name" Caves Chunky Balloon: Bonus Room
+
+value
+Balloon076
+>*<
+#
+nameCaves Chunky Balloon: 5DI
+
+value
+Balloon085
+F*D
+!
+nameCaves Chunky Half-Medal
+
+valueCavesChunkyHalfMedal
+Ã
+Enemies¿2Ω
+A*?
+
+nameCaves Enemy: Start
+
+valueCavesMainEnemy_Start
+S*Q
+&
+nameCaves Enemy: Near Ice Castle
+'
+valueCavesMainEnemy_NearIceCastle
+L*J
+"
+nameCaves Enemy: Outside 5DC
+$
+valueCavesMainEnemy_Outside5DC
+P*N
+$
+nameCaves Enemy: 1DC Waterfall
+&
+valueCavesMainEnemy_1DCWaterfall
+J*H
+!
+nameCaves Enemy: Near Funky
+#
+valueCavesMainEnemy_NearFunky
+J*H
+!
+nameCaves Enemy: Near Snide
+#
+valueCavesMainEnemy_NearSnide
+S*Q
+&
+nameCaves Enemy: Near Bonus Room
+'
+valueCavesMainEnemy_NearBonusRoom
+R*P
+%
+nameCaves Enemy: 1DC Headphones
+'
+valueCavesMainEnemy_1DCHeadphones
+O*M
+)
+name!Caves Donkey Igloo Enemy: Right
+ 
+valueCaves5DIDKEnemy_Right
+M*K
+(
+name Caves Donkey Igloo Enemy: Left
+
+valueCaves5DIDKEnemy_Left
+V*T
++
+name#!Caves Tiny Igloo Enemy: Big Enemy
+%
+valueCaves5DITinyEnemy_BigEnemy
+J*H
+'
+nameCaves Lanky Cabin Enemy: Near
+
+valueCaves1DCEnemy_Near
+„
+LankyŸ2÷
+;*9
+
+nameCaves Lanky Medal
+
+valueCavesLankyMedal
+L*J
+)
+name!Caves Kasplat: On Warp 5 Pillar
+
+valueCavesKasplatPillar
+F*D
+!
+nameCaves Lanky Beetle Race
+
+valueCavesLankyBeetleRace
+P*N
+/
+name'%Caves Lanky Ice Castle Slam Challenge
+
+valueCavesLankyCastle
+G*E
+"
+nameCaves Lanky 5 Door Igloo
+
+valueCavesLanky5DoorIgloo
+G*E
+"
+nameCaves Lanky Sprint Cabin
+
+valueCavesLanky1DoorCabin
+C*A
+(
+name Caves Lanky Balloon: Waterfall
+
+value
+Balloon073
+=*;
+"
+nameCaves Lanky Balloon: 5DI
+
+value
+Balloon080
+S*Q
+8
+name0.Caves Lanky Balloon: Inside Tile Flip Minigame
+
+value
+Balloon086
+D*B
+ 
+nameCaves Lanky Half-Medal
+
+valueCavesLankyHalfMedal
+Ì
+Donkey‚2ﬂ
+=*;
+
+nameCaves Donkey Medal
+
+valueCavesDonkeyMedal
+J*H
+#
+nameCaves Donkey Baboon Blast
+!
+valueCavesDonkeyBaboonBlast
+L*J
+(
+name Caves Kasplat: Near Ice Castle
+
+valueCavesKasplatNearLab
+I*G
+#
+nameCaves Donkey 5 Door Igloo
+ 
+valueCavesDonkey5DoorIgloo
+N*L
+%
+nameCaves Donkey Rotating Cabin
+#
+valueCavesDonkeyRotatingCabin
+I*G
+#
+nameCaves Donkey 5 Door Cabin
+ 
+valueCavesDonkey5DoorCabin
+L*J
+1
+name)'Caves Donkey Balloon: Entrance Ice Wall
+
+value
+Balloon074
+H*F
+-
+name%#Caves Donkey Balloon: Giant Boulder
+
+value
+Balloon078
+>*<
+#
+nameCaves Donkey Balloon: 5DI
+
+value
+Balloon081
+F*D
+!
+nameCaves Donkey Half-Medal
+
+valueCavesDonkeyHalfMedal
+Ì
+Diddy„2‡
+;*9
+
+nameCaves Diddy Medal
+
+valueCavesDiddyMedal
+L*J
+$
+nameCaves Diddy Jetpack Barrel
+"
+valueCavesDiddyJetpackBarrel
+Q*O
++
+name#!Caves Kasplat: Mini Room by Funky
+ 
+valueCavesKasplatNearFunky
+G*E
+"
+nameCaves Diddy 5 Door Igloo
+
+valueCavesDiddy5DoorIgloo
+R*P
+(
+name Caves Diddy 5 Door Cabin Lower
+$
+valueCavesDiddy5DoorCabinLower
+R*P
+(
+name Caves Diddy 5 Door Cabin Upper
+$
+valueCavesDiddy5DoorCabinUpper
+C*A
+(
+name Caves Diddy Balloon: Around W4
+
+value
+Balloon070
+E*C
+*
+name" Caves Diddy Balloon: Outside 5DC
+
+value
+Balloon075
+=*;
+"
+nameCaves Diddy Balloon: 5DI
+
+value
+Balloon087
+D*B
+ 
+nameCaves Diddy Half-Medal
+
+valueCavesDiddyHalfMedal
+ù
+	All Kongsè2å
+H*F
+"
+nameCaves Fairy (Tiny Igloo)
+ 
+valueCavesBananaFairyIgloo
+T*R
+3
+name+)Caves Battle Arena (Rotating Cabin: Wall)
+
+valueCavesBattleArena
+Q*O
++
+name#!Caves Fairy (Diddy Candles Cabin)
+ 
+valueCavesBananaFairyCabin
+6*4
+
+nameCaves Boss Defeated
+
+value
+CavesKey
+I*G
+"
+nameCaves Dirt (Giant Kosha)
+!
+valueRainbowCoin_Location10
+I*G
+
+nameCaves Boulder (Small)
+$
+valueHoldableBoulderCavesSmall
+I*G
+
+nameCaves Boulder (Large)
+$
+valueHoldableBoulderCavesLarge
+
+nameCrystal Caves
+—.
+DKIsles≈.*¬.
+©.
+	locationsõ.*ò.
+ú
+Tinyì2ê
+9*7
+
+nameIsles Tiny Medal
+
+valueIslesTinyMedal
+F*D
+!
+nameIsles Tiny Feather Cage
+
+valueIslesTinyCagedBanana
+I*G
+"
+nameIsles Tiny Saxophone Pad
+!
+valueIslesTinyInstrumentPad
+D*B
+!
+nameThe Banana Fairy's Gift
+
+valueCameraAndShockwave
+E*C
+&
+nameReturning the Banana Fairies
+
+valueRarewareBanana
+K*I
+'
+nameIsles Tiny Aztec Lobby Barrel
+
+valueIslesTinyAztecLobby
+S*Q
+*
+name" Isles Kasplat: Factory Lobby Box
+#
+valueIslesKasplatFactoryLobby
+M*K
+'
+nameIsles Tiny Galleon Lobby Swim
+ 
+valueIslesTinyGalleonLobby
+B*@
+
+nameIsles Tiny Half-Medal
+
+valueIslesTinyHalfMedal
+ö
+Chunkyè2å
+=*;
+
+nameIsles Chunky Medal
+
+valueIslesChunkyMedal
+L*J
+%
+nameIsles Chunky Pineapple Cage
+!
+valueIslesChunkyCagedBanana
+L*J
+#
+nameIsles Chunky Triangle Pad
+#
+valueIslesChunkyInstrumentPad
+G*E
+"
+nameIsles Chunky Pound the X
+
+valueIslesChunkyPoundtheX
+O*M
+&
+nameIsles Kasplat: Galleon Lobby
+#
+valueIslesKasplatGalleonLobby
+M*K
+(
+name Isles Chunky Helm Lobby Barrel
+
+valueIslesChunkyHelmLobby
+F*D
+!
+nameIsles Chunky Half-Medal
+
+valueIslesChunkyHalfMedal
+Å
+Enemiesı
+2Ú
+
+S*Q
+,
+name$"Isles Japes Lobby Enemy: Enemy (0)
+!
+valueJapesLobbyEnemy_Enemy0
+S*Q
+,
+name$"Isles Japes Lobby Enemy: Enemy (1)
+!
+valueJapesLobbyEnemy_Enemy1
+W*U
+.
+name&$Isles Factory Lobby Enemy: Enemy (0)
+#
+valueFactoryLobbyEnemy_Enemy0
+N*L
+(
+name Isles Castle Lobby Enemy: Left
+ 
+valueCastleLobbyEnemy_Left
+W*U
+-
+name%#Isles Castle Lobby Enemy: Far Right
+$
+valueCastleLobbyEnemy_FarRight
+Y*W
+.
+name&$Isles Castle Lobby Enemy: Near Right
+%
+valueCastleLobbyEnemy_NearRight
+W*U
+)
+name!Isles Enemy: Pineapple Cage (0)
+(
+valueIslesMainEnemy_PineappleCage0
+S*Q
+'
+nameIsles Enemy: Fungi Cannon (0)
+&
+valueIslesMainEnemy_FungiCannon0
+R*P
+%
+nameIsles Enemy: Japes Entrance
+'
+valueIslesMainEnemy_JapesEntrance
+R*P
+%
+nameIsles Enemy: Monkeyport Pad
+'
+valueIslesMainEnemy_MonkeyportPad
+Y*W
+)
+name!Isles Enemy: Upper Factory Path
+*
+value!IslesMainEnemy_UpperFactoryPath
+J*H
+!
+nameIsles Enemy: Near Aztec
+#
+valueIslesMainEnemy_NearAztec
+S*Q
+'
+nameIsles Enemy: Fungi Cannon (1)
+&
+valueIslesMainEnemy_FungiCannon1
+W*U
+)
+name!Isles Enemy: Pineapple Cage (1)
+(
+valueIslesMainEnemy_PineappleCage1
+^*\
+-
+name%#Isles Enemy: Lower Factory Path (0)
++
+value" IslesMainEnemy_LowerFactoryPath0
+^*\
+-
+name%#Isles Enemy: Lower Factory Path (1)
++
+value" IslesMainEnemy_LowerFactoryPath1
+õ
+Lankyë2é
+;*9
+
+nameIsles Lanky Medal
+
+valueIslesLankyMedal
+F*D
+ 
+nameIsles Lanky Grape Cage
+ 
+valueIslesLankyCagedBanana
+M*K
+!
+nameIsles Lanky Sprint Cage
+&
+valueIslesLankyPrisonOrangsprint
+N*L
+&
+nameIsles Lanky Japes Instrument
+"
+valueIslesLankyInstrumentPad
+Q*O
+*
+name" Isles Kasplat: Caves Lobby Punch
+!
+valueIslesKasplatCavesLobby
+O*M
+)
+name!Isles Lanky Castle Lobby Barrel
+ 
+valueIslesLankyCastleLobby
+D*B
+ 
+nameIsles Lanky Half-Medal
+
+valueIslesLankyHalfMedal
+¡
+Donkey∂2≥
+=*;
+
+nameIsles Donkey Medal
+
+valueIslesDonkeyMedal
+J*H
+#
+nameIsles Donkey Coconut Cage
+!
+valueIslesDonkeyCagedBanana
+J*H
+!
+nameIsles Donkey Bongos Pad
+#
+valueIslesDonkeyInstrumentPad
+G*E
+!
+nameIsles Donkey Caves Lava
+ 
+valueIslesDonkeyLavaBanana
+I*G
+#
+nameIsles Kasplat: Helm Lobby
+ 
+valueIslesKasplatHelmLobby
+F*D
+!
+nameIsles Donkey Half-Medal
+
+valueIslesDonkeyHalfMedal
+ä
+DiddyÄ2˝
+;*9
+
+nameIsles Diddy Medal
+
+valueIslesDiddyMedal
+P*N
+*
+name" Isles Diddy Snides Spring Barrel
+ 
+valueIslesDiddySnidesLobby
+G*E
+!
+nameIsles Diddy Peanut Cage
+ 
+valueIslesDiddyCagedBanana
+D*B
+#
+nameIsles Diddy Summit Barrel
+
+valueIslesDiddySummit
+H*F
+ 
+nameIsles Diddy Guitar Pad
+"
+valueIslesDiddyInstrumentPad
+M*K
+%
+nameIsles Kasplat: Castle Lobby
+"
+valueIslesKasplatCastleLobby
+D*B
+ 
+nameIsles Diddy Half-Medal
+
+valueIslesDiddyHalfMedal
+Ê
+	All Kongsÿ2’
+<*:
+
+namePre-Given Time (0)
+
+valueTimeLocationDay
+>*<
+
+namePre-Given Time (1)
+
+valueTimeLocationNight
+N*L
+)
+name!Isles Japes Lobby Entrance Item
+
+valueIslesDonkeyJapesRock
+K*I
+$
+nameIsles Fairy (Small Island)
+!
+valueIslesBananaFairyIsland
+V*T
+'
+nameIsles Fairy (Upper Krem Isle)
+)
+value IslesBananaFairyCrocodisleIsle
+[*Y
+9
+name1/Isles Battle Arena 1 (Snide's Room: Under Rock)
+
+valueIslesBattleArena1
+R*P
+%
+nameIsles Fairy (Factory Lobby)
+'
+valueIslesBananaFairyFactoryLobby
+`*^
+>
+name64Isles Battle Arena 2 (Fungi Lobby: Gorilla Gone Box)
+
+valueIslesBattleArena2
+O*M
+#
+nameIsles Fairy (Fungi Lobby)
+&
+valueIslesBananaFairyForestLobby
+U*S
+.
+name&$Isles Dirt (Front of Fungi Building)
+!
+valueRainbowCoin_Location03
+X*V
+1
+name)'Isles Dirt (Under Caves Lobby Entrance)
+!
+valueRainbowCoin_Location04
+O*M
+(
+name Isles Dirt (On Aztec Building)
+!
+valueRainbowCoin_Location05
+J*H
+#
+nameIsles Dirt (Prison: Back)
+!
+valueRainbowCoin_Location12
+[*Y
+4
+name,*Isles Dirt (Training Grounds: Rear Tunnel)
+!
+valueRainbowCoin_Location13
+\*Z
+5
+name-+Isles Dirt (Training Grounds: Banana Hoard)
+!
+valueRainbowCoin_Location14
+R*P
++
+name#!Isles Dirt (Castle Lobby: Center)
+!
+valueRainbowCoin_Location15
+T*R
+&
+nameIsles Boulder (Near Level 2)
+(
+valueHoldableBoulderIslesNearAztec
+T*R
+&
+nameIsles Boulder (Near Level 6)
+(
+valueHoldableBoulderIslesNearCaves
+O*M
+%
+nameIsles Boulder (Japes Lobby)
+$
+valueHoldableBoulderJapesLobby
+Q*O
+&
+nameIsles Boulder (Castle Lobby)
+%
+valueHoldableBoulderCastleLobby
+O*M
+%
+nameIsles Boulder (Caves Lobby)
+$
+valueHoldableBoulderCavesLobby
+
+name
+D.K. Isles
+ıî
+	LocationsÊî*‚î
+
+nameCustom Locations
+¬î
+
+categories≤î*Æî
+Í
+	DirtPatch‹*Ÿ
+©
+	locationsõ2ò
+•*¢
+/
+vanilla_valueJungleJapes;On Painting Hill
+(
+location_idplando_patch_0_location
+
+nameDirt Patch 1
+-
+	reward_id plando_patch_0_location_reward
+ô*ñ
+#
+vanilla_valueAngryAztec;Oasis
+(
+location_idplando_patch_1_location
+
+nameDirt Patch 2
+-
+	reward_id plando_patch_1_location_reward
+û*õ
+(
+vanilla_valueAngryAztec;Chunky 5DT
+(
+location_idplando_patch_2_location
+
+nameDirt Patch 3
+-
+	reward_id plando_patch_2_location_reward
+°*û
++
+vanilla_valueFranticFactory;Dark Room
+(
+location_idplando_patch_3_location
+
+nameDirt Patch 4
+-
+	reward_id plando_patch_3_location_reward
+∞*≠
+:
+vanilla_value)'GloomyGalleon;Lighthouse: Interior Rear
+(
+location_idplando_patch_4_location
+
+nameDirt Patch 5
+-
+	reward_id plando_patch_4_location_reward
+ß*§
+1
+vanilla_value FungiForest;Front of Beanstalk
+(
+location_idplando_patch_5_location
+
+nameDirt Patch 6
+-
+	reward_id plando_patch_5_location_reward
+ü*ú
+)
+vanilla_valueFungiForest;Mill Grass
+(
+location_idplando_patch_6_location
+
+nameDirt Patch 7
+-
+	reward_id plando_patch_6_location_reward
+°*û
++
+vanilla_valueCrystalCaves;Giant Kosha
+(
+location_idplando_patch_7_location
+
+nameDirt Patch 8
+-
+	reward_id plando_patch_7_location_reward
+≠*™
+7
+vanilla_value&$CreepyCastle;Top of Castle Near Shop
+(
+location_idplando_patch_8_location
+
+nameDirt Patch 9
+-
+	reward_id plando_patch_8_location_reward
+©*¶
+2
+vanilla_value!DKIsles;Front of Fungi Building
+(
+location_idplando_patch_9_location
+
+nameDirt Patch 10
+-
+	reward_id plando_patch_9_location_reward
+•*¢
+,
+vanilla_valueDKIsles;On Aztec Building
+)
+location_idplando_patch_10_location
+
+nameDirt Patch 11
+.
+	reward_id!plando_patch_10_location_reward
+Æ*´
+5
+vanilla_value$"DKIsles;Under Caves Lobby Entrance
+)
+location_idplando_patch_11_location
+
+nameDirt Patch 12
+.
+	reward_id!plando_patch_11_location_reward
+®*•
+/
+vanilla_valueDKIsles;Castle Lobby: Center
+)
+location_idplando_patch_12_location
+
+nameDirt Patch 13
+.
+	reward_id!plando_patch_12_location_reward
+≤*Ø
+9
+vanilla_value(&DKIsles;Training Grounds: Banana Hoard
+)
+location_idplando_patch_13_location
+
+nameDirt Patch 14
+.
+	reward_id!plando_patch_13_location_reward
+±*Æ
+8
+vanilla_value'%DKIsles;Training Grounds: Rear Tunnel
+)
+location_idplando_patch_14_location
+
+nameDirt Patch 15
+.
+	reward_id!plando_patch_14_location_reward
+†*ù
+'
+vanilla_valueDKIsles;Prison: Back
+)
+location_idplando_patch_15_location
+
+nameDirt Patch 16
+.
+	reward_id!plando_patch_15_location_reward
+
+nameDirt Patches
+
+singularpatch
+ü
+CrownPadí*è
+ÿ
+	locations 2«
+À*»
+%
+vanilla_valueNear Low Hill Shop
+1
+location_id" plando_JapesBattleArena_location
+
+levelJungleJapes
+
+nameJapes Battle Arena
+6
+	reward_id)'plando_JapesBattleArena_location_reward
+—*Œ
+,
+vanilla_valueTiny Temple: Vulture Room
+1
+location_id" plando_AztecBattleArena_location
+
+level
+AngryAztec
+
+nameAztec Battle Arena
+6
+	reward_id)'plando_AztecBattleArena_location_reward
+’*“
+&
+vanilla_valueUnder R&D Grate (1)
+3
+location_id$"plando_FactoryBattleArena_location
+
+levelFranticFactory
+
+nameFactory Battle Arena
+8
+	reward_id+)plando_FactoryBattleArena_location_reward
+“*œ
+$
+vanilla_valueUnder Cavern Shop
+3
+location_id$"plando_GalleonBattleArena_location
+
+levelGloomyGalleon
+
+nameGalleon Battle Arena
+8
+	reward_id+)plando_GalleonBattleArena_location_reward
+ÿ*’
+/
+vanilla_valueMushroom Exterior Top Ladder
+2
+location_id#!plando_ForestBattleArena_location
+
+levelFungiForest
+
+nameForest Battle Arena
+7
+	reward_id*(plando_ForestBattleArena_location_reward
+Œ*À
+'
+vanilla_valueRotating Cabin: Wall
+1
+location_id" plando_CavesBattleArena_location
+
+levelCrystalCaves
+
+nameCaves Battle Arena
+6
+	reward_id)'plando_CavesBattleArena_location_reward
+œ*Ã
+%
+vanilla_valueGreenhouse: Center
+2
+location_id#!plando_CastleBattleArena_location
+
+levelCreepyCastle
+
+nameCastle Battle Arena
+7
+	reward_id*(plando_CastleBattleArena_location_reward
+—*Œ
++
+vanilla_valueSnide's Room: Under Rock
+2
+location_id#!plando_IslesBattleArena1_location
+
+level	DKIsles
+
+nameIsles Battle Arena 1
+7
+	reward_id*(plando_IslesBattleArena1_location_reward
+÷*”
+0
+vanilla_valueFungi Lobby: Gorilla Gone Box
+2
+location_id#!plando_IslesBattleArena2_location
+
+level	DKIsles
+
+nameIsles Battle Arena 2
+7
+	reward_id*(plando_IslesBattleArena2_location_reward
+ *«
+'
+vanilla_valueTop of Blast-o-Matic
+0
+location_id!plando_HelmBattleArena_location
+
+levelHideoutHelm
+
+nameHelm Battle Arena
+5
+	reward_id(&plando_HelmBattleArena_location_reward
+
+nameBattle Crown Arenas
+
+singulararena
+˛O
+KasplatÚO*ÔO
+¡O
+	locations≥O2∞O
+˚*¯
+3
+vanilla_value" Japes Kasplat: Hive Tunnel Lower
+8
+location_id)'plando_JapesDonkeyKasplatRando_location
+
+kongdonkey
+
+levelJungleJapes
+
+nameJapes Donkey Kasplat
+=
+	reward_id0.plando_JapesDonkeyKasplatRando_location_reward
+ˇ*¸
+;
+vanilla_value*(Japes Kasplat: Tunnel Near Painting Room
+7
+location_id(&plando_JapesDiddyKasplatRando_location
+
+kongdiddy
+
+levelJungleJapes
+
+nameJapes Diddy Kasplat
+<
+	reward_id/-plando_JapesDiddyKasplatRando_location_reward
+˙*˜
+6
+vanilla_value%#Japes Kasplat: By Lanky Slope Bonus
+7
+location_id(&plando_JapesLankyKasplatRando_location
+
+konglanky
+
+levelJungleJapes
+
+nameJapes Lanky Kasplat
+<
+	reward_id/-plando_JapesLankyKasplatRando_location_reward
+Û*
+3
+vanilla_value" Japes Kasplat: Hive Tunnel Upper
+6
+location_id'%plando_JapesTinyKasplatRando_location
+
+kongtiny
+
+levelJungleJapes
+
+nameJapes Tiny Kasplat
+;
+	reward_id.,plando_JapesTinyKasplatRando_location_reward
+ı*Ú
+-
+vanilla_valueJapes Kasplat: Underground
+8
+location_id)'plando_JapesChunkyKasplatRando_location
+
+kongchunky
+
+levelJungleJapes
+
+nameJapes Chunky Kasplat
+=
+	reward_id0.plando_JapesChunkyKasplatRando_location_reward
+˝*˙
+6
+vanilla_value%#Aztec Kasplat: Behind DK Stone Door
+8
+location_id)'plando_AztecDonkeyKasplatRando_location
+
+kongdonkey
+
+level
+AngryAztec
+
+nameAztec Donkey Kasplat
+=
+	reward_id0.plando_AztecDonkeyKasplatRando_location_reward
+Û*
+0
+vanilla_valueAztec Kasplat: On Tiny Temple
+7
+location_id(&plando_AztecDiddyKasplatRando_location
+
+kongdiddy
+
+level
+AngryAztec
+
+nameAztec Diddy Kasplat
+<
+	reward_id/-plando_AztecDiddyKasplatRando_location_reward
+ˆ*Û
+3
+vanilla_value" Aztec Kasplat: Llama Temple Lava
+7
+location_id(&plando_AztecLankyKasplatRando_location
+
+konglanky
+
+level
+AngryAztec
+
+nameAztec Lanky Kasplat
+<
+	reward_id/-plando_AztecLankyKasplatRando_location_reward
+Ù*Ò
+5
+vanilla_value$"Aztec Kasplat: Hunky Chunky Barrel
+6
+location_id'%plando_AztecTinyKasplatRando_location
+
+kongtiny
+
+level
+AngryAztec
+
+nameAztec Tiny Kasplat
+;
+	reward_id.,plando_AztecTinyKasplatRando_location_reward
+˝*˙
+6
+vanilla_value%#Aztec Kasplat: Chunky 5-Door Temple
+8
+location_id)'plando_AztecChunkyKasplatRando_location
+
+kongchunky
+
+level
+AngryAztec
+
+nameAztec Chunky Kasplat
+=
+	reward_id0.plando_AztecChunkyKasplatRando_location_reward
+ä*á
+9
+vanilla_value(&Factory Kasplat: Upper Production Pipe
+:
+location_id+)plando_FactoryDonkeyKasplatRando_location
+
+kongdonkey
+
+levelFranticFactory
+ 
+nameFactory Donkey Kasplat
+?
+	reward_id20plando_FactoryDonkeyKasplatRando_location_reward
+É*Ä
+6
+vanilla_value%#Factory Kasplat: Base of Production
+9
+location_id*(plando_FactoryDiddyKasplatRando_location
+
+kongdiddy
+
+levelFranticFactory
+
+nameFactory Diddy Kasplat
+>
+	reward_id1/plando_FactoryDiddyKasplatRando_location_reward
+Ù*Ò
+'
+vanilla_valueFactory Kasplat: R&D
+9
+location_id*(plando_FactoryLankyKasplatRando_location
+
+konglanky
+
+levelFranticFactory
+
+nameFactory Lanky Kasplat
+>
+	reward_id1/plando_FactoryLankyKasplatRando_location_reward
+˚*¯
+2
+vanilla_value!Factory Kasplat: Pole to Arcade
+8
+location_id)'plando_FactoryTinyKasplatRando_location
+
+kongtiny
+
+levelFranticFactory
+
+nameFactory Tiny Kasplat
+=
+	reward_id0.plando_FactoryTinyKasplatRando_location_reward
+Ä*˝
+/
+vanilla_valueFactory Kasplat: Block Tower
+:
+location_id+)plando_FactoryChunkyKasplatRando_location
+
+kongchunky
+
+levelFranticFactory
+ 
+nameFactory Chunky Kasplat
+?
+	reward_id20plando_FactoryChunkyKasplatRando_location_reward
+Ñ*Å
+4
+vanilla_value#!Galleon Kasplat: Diddy Gold Tower
+:
+location_id+)plando_GalleonDonkeyKasplatRando_location
+
+kongdonkey
+
+levelGloomyGalleon
+ 
+nameGalleon Donkey Kasplat
+?
+	reward_id20plando_GalleonDonkeyKasplatRando_location_reward
+Å*˛
+5
+vanilla_value$"Galleon Kasplat: Lighthouse Alcove
+9
+location_id*(plando_GalleonDiddyKasplatRando_location
+
+kongdiddy
+
+levelGloomyGalleon
+
+nameGalleon Diddy Kasplat
+>
+	reward_id1/plando_GalleonDiddyKasplatRando_location_reward
+Ä*˝
+4
+vanilla_value#!Galleon Kasplat: Cannon Game Room
+9
+location_id*(plando_GalleonLankyKasplatRando_location
+
+konglanky
+
+levelGloomyGalleon
+
+nameGalleon Lanky Kasplat
+>
+	reward_id1/plando_GalleonLankyKasplatRando_location_reward
+ˆ*Û
+.
+vanilla_valueGalleon Kasplat: Past Vines
+8
+location_id)'plando_GalleonTinyKasplatRando_location
+
+kongtiny
+
+levelGloomyGalleon
+
+nameGalleon Tiny Kasplat
+=
+	reward_id0.plando_GalleonTinyKasplatRando_location_reward
+Ç*ˇ
+2
+vanilla_value!Galleon Kasplat: Musical Cactus
+:
+location_id+)plando_GalleonChunkyKasplatRando_location
+
+kongchunky
+
+levelGloomyGalleon
+ 
+nameGalleon Chunky Kasplat
+?
+	reward_id20plando_GalleonChunkyKasplatRando_location_reward
+É*Ä
+8
+vanilla_value'%Forest Kasplat: Behind Thornvine Barn
+9
+location_id*(plando_ForestDonkeyKasplatRando_location
+
+kongdonkey
+
+levelFungiForest
+
+nameForest Donkey Kasplat
+>
+	reward_id1/plando_ForestDonkeyKasplatRando_location_reward
+ˇ*¸
+8
+vanilla_value'%Forest Kasplat: Inside Giant Mushroom
+8
+location_id)'plando_ForestDiddyKasplatRando_location
+
+kongdiddy
+
+levelFungiForest
+
+nameForest Diddy Kasplat
+=
+	reward_id0.plando_ForestDiddyKasplatRando_location_reward
+¯*ı
+1
+vanilla_value Forest Kasplat: Under Owl Tree
+8
+location_id)'plando_ForestLankyKasplatRando_location
+
+konglanky
+
+levelFungiForest
+
+nameForest Lanky Kasplat
+=
+	reward_id0.plando_ForestLankyKasplatRando_location_reward
+É*Ä
+@
+vanilla_value/-Forest Kasplat: Mushroom Exterior Lower Floor
+7
+location_id(&plando_ForestTinyKasplatRando_location
+
+kongtiny
+
+levelFungiForest
+
+nameForest Tiny Kasplat
+<
+	reward_id/-plando_ForestTinyKasplatRando_location_reward
+ä*á
+?
+vanilla_value.,Forest Kasplat: Mushroom Exterior Night Door
+9
+location_id*(plando_ForestChunkyKasplatRando_location
+
+kongchunky
+
+levelFungiForest
+
+nameForest Chunky Kasplat
+>
+	reward_id1/plando_ForestChunkyKasplatRando_location_reward
+˙*˜
+1
+vanilla_value Caves Kasplat: Near Ice Castle
+8
+location_id)'plando_CavesDonkeyKasplatRando_location
+
+kongdonkey
+
+levelCrystalCaves
+
+nameCaves Donkey Kasplat
+=
+	reward_id0.plando_CavesDonkeyKasplatRando_location_reward
+˘*ˆ
+4
+vanilla_value#!Caves Kasplat: Mini Room by Funky
+7
+location_id(&plando_CavesDiddyKasplatRando_location
+
+kongdiddy
+
+levelCrystalCaves
+
+nameCaves Diddy Kasplat
+<
+	reward_id/-plando_CavesDiddyKasplatRando_location_reward
+˜*Ù
+2
+vanilla_value!Caves Kasplat: On Warp 5 Pillar
+7
+location_id(&plando_CavesLankyKasplatRando_location
+
+konglanky
+
+levelCrystalCaves
+
+nameCaves Lanky Kasplat
+<
+	reward_id/-plando_CavesLankyKasplatRando_location_reward
+ˆ*Û
+5
+vanilla_value$"Caves Kasplat: Cabins Central Rise
+6
+location_id'%plando_CavesTinyKasplatRando_location
+
+kongtiny
+
+levelCrystalCaves
+
+nameCaves Tiny Kasplat
+;
+	reward_id.,plando_CavesTinyKasplatRando_location_reward
+˜*Ù
+.
+vanilla_valueCaves Kasplat: On the Igloo
+8
+location_id)'plando_CavesChunkyKasplatRando_location
+
+kongchunky
+
+levelCrystalCaves
+
+nameCaves Chunky Kasplat
+=
+	reward_id0.plando_CavesChunkyKasplatRando_location_reward
+˛*˚
+2
+vanilla_value!Castle Kasplat: Inside the Tree
+9
+location_id*(plando_CastleDonkeyKasplatRando_location
+
+kongdonkey
+
+levelCreepyCastle
+
+nameCastle Donkey Kasplat
+>
+	reward_id1/plando_CastleDonkeyKasplatRando_location_reward
+¸*˘
+4
+vanilla_value#!Castle Kasplat: Lower Cave Center
+8
+location_id)'plando_CastleDiddyKasplatRando_location
+
+kongdiddy
+
+levelCreepyCastle
+
+nameCastle Diddy Kasplat
+=
+	reward_id0.plando_CastleDiddyKasplatRando_location_reward
+Ö*Ç
+=
+vanilla_value,*Castle Kasplat: Near Rocketbarrel Overhang
+8
+location_id)'plando_CastleLankyKasplatRando_location
+
+konglanky
+
+levelCreepyCastle
+
+nameCastle Lanky Kasplat
+=
+	reward_id0.plando_CastleLankyKasplatRando_location_reward
+˘*ˆ
+5
+vanilla_value$"Castle Kasplat: On a lone platform
+7
+location_id(&plando_CastleTinyKasplatRando_location
+
+kongtiny
+
+levelCreepyCastle
+
+nameCastle Tiny Kasplat
+<
+	reward_id/-plando_CastleTinyKasplatRando_location_reward
+É*Ä
+7
+vanilla_value&$Castle Kasplat: Near Upper Cave Shop
+9
+location_id*(plando_CastleChunkyKasplatRando_location
+
+kongchunky
+
+levelCreepyCastle
+
+nameCastle Chunky Kasplat
+>
+	reward_id1/plando_CastleChunkyKasplatRando_location_reward
+*Ì
+,
+vanilla_valueIsles Kasplat: Helm Lobby
+8
+location_id)'plando_IslesDonkeyKasplatRando_location
+
+kongdonkey
+
+level	DKIsles
+
+nameIsles Donkey Kasplat
+=
+	reward_id0.plando_IslesDonkeyKasplatRando_location_reward
+Ó*Î
+.
+vanilla_valueIsles Kasplat: Castle Lobby
+7
+location_id(&plando_IslesDiddyKasplatRando_location
+
+kongdiddy
+
+level	DKIsles
+
+nameIsles Diddy Kasplat
+<
+	reward_id/-plando_IslesDiddyKasplatRando_location_reward
+Û*
+3
+vanilla_value" Isles Kasplat: Caves Lobby Punch
+7
+location_id(&plando_IslesLankyKasplatRando_location
+
+konglanky
+
+level	DKIsles
+
+nameIsles Lanky Kasplat
+<
+	reward_id/-plando_IslesLankyKasplatRando_location_reward
+Ô*Ï
+3
+vanilla_value" Isles Kasplat: Factory Lobby Box
+6
+location_id'%plando_IslesTinyKasplatRando_location
+
+kongtiny
+
+level	DKIsles
+
+nameIsles Tiny Kasplat
+;
+	reward_id.,plando_IslesTinyKasplatRando_location_reward
+Û*
+/
+vanilla_valueIsles Kasplat: Galleon Lobby
+8
+location_id)'plando_IslesChunkyKasplatRando_location
+
+kongchunky
+
+level	DKIsles
+
+nameIsles Chunky Kasplat
+=
+	reward_id0.plando_IslesChunkyKasplatRando_location_reward
+
+name
+Kasplats
+
+singular	kasplat
+Œ6
+WrinklyDooræ6*ª6
+É6
+	locationsı52Ú5
+¿*Ω
+9
+vanilla_value(&JungleJapes;Japes Lobby - Middle Right
+4
+location_id%#plando_JapesDonkeyDoor_wrinkly_door
+
+kongdonkey
+
+levelJungleJapes
+ 
+nameJapes Donkey Hint Door
+π*∂
+5
+vanilla_value$"JungleJapes;Japes Lobby - Far Left
+3
+location_id$"plando_JapesDiddyDoor_wrinkly_door
+
+kongdiddy
+
+levelJungleJapes
+
+nameJapes Diddy Hint Door
+º*π
+8
+vanilla_value'%JungleJapes;Japes Lobby - Close Right
+3
+location_id$"plando_JapesLankyDoor_wrinkly_door
+
+konglanky
+
+levelJungleJapes
+
+nameJapes Lanky Hint Door
+∑*¥
+6
+vanilla_value%#JungleJapes;Japes Lobby - Far Right
+2
+location_id#!plando_JapesTinyDoor_wrinkly_door
+
+kongtiny
+
+levelJungleJapes
+
+nameJapes Tiny Hint Door
+æ*ª
+7
+vanilla_value&$JungleJapes;Japes Lobby - Close Left
+4
+location_id%#plando_JapesChunkyDoor_wrinkly_door
+
+kongchunky
+
+levelJungleJapes
+ 
+nameJapes Chunky Hint Door
+Ω*∫
+7
+vanilla_value&$AngryAztec;Aztec Lobby - Pillar Wall
+4
+location_id%#plando_AztecDonkeyDoor_wrinkly_door
+
+kongdonkey
+
+level
+AngryAztec
+ 
+nameAztec Donkey Hint Door
+∫*∑
+7
+vanilla_value&$AngryAztec;Aztec Lobby - Lower Right
+3
+location_id$"plando_AztecDiddyDoor_wrinkly_door
+
+kongdiddy
+
+level
+AngryAztec
+
+nameAztec Diddy Hint Door
+Ω*∫
+:
+vanilla_value)'AngryAztec;Aztec Lobby - Left of Portal
+3
+location_id$"plando_AztecLankyDoor_wrinkly_door
+
+konglanky
+
+level
+AngryAztec
+
+nameAztec Lanky Hint Door
+ª*∏
+;
+vanilla_value*(AngryAztec;Aztec Lobby - Right of Portal
+2
+location_id#!plando_AztecTinyDoor_wrinkly_door
+
+kongtiny
+
+level
+AngryAztec
+
+nameAztec Tiny Hint Door
+ª*∏
+5
+vanilla_value$"AngryAztec;Aztec Lobby - Back Room
+4
+location_id%#plando_AztecChunkyDoor_wrinkly_door
+
+kongchunky
+
+level
+AngryAztec
+ 
+nameAztec Chunky Hint Door
+»*≈
+:
+vanilla_value)'FranticFactory;Factory Lobby - Low Left
+6
+location_id'%plando_FactoryDonkeyDoor_wrinkly_door
+
+kongdonkey
+
+levelFranticFactory
+"
+nameFactory Donkey Hint Door
+≈*¬
+:
+vanilla_value)'FranticFactory;Factory Lobby - Top Left
+5
+location_id&$plando_FactoryDiddyDoor_wrinkly_door
+
+kongdiddy
+
+levelFranticFactory
+!
+nameFactory Diddy Hint Door
+«*ƒ
+<
+vanilla_value+)FranticFactory;Factory Lobby - Top Center
+5
+location_id&$plando_FactoryLankyDoor_wrinkly_door
+
+konglanky
+
+levelFranticFactory
+!
+nameFactory Lanky Hint Door
+√*¿
+;
+vanilla_value*(FranticFactory;Factory Lobby - Top Right
+4
+location_id%#plando_FactoryTinyDoor_wrinkly_door
+
+kongtiny
+
+levelFranticFactory
+ 
+nameFactory Tiny Hint Door
+…*∆
+;
+vanilla_value*(FranticFactory;Factory Lobby - Low Right
+6
+location_id'%plando_FactoryChunkyDoor_wrinkly_door
+
+kongchunky
+
+levelFranticFactory
+"
+nameFactory Chunky Hint Door
+∆*√
+9
+vanilla_value(&GloomyGalleon;Galleon Lobby - Far Left
+6
+location_id'%plando_GalleonDonkeyDoor_wrinkly_door
+
+kongdonkey
+
+levelGloomyGalleon
+"
+nameGalleon Donkey Hint Door
+ƒ*¡
+:
+vanilla_value)'GloomyGalleon;Galleon Lobby - Far Right
+5
+location_id&$plando_GalleonDiddyDoor_wrinkly_door
+
+kongdiddy
+
+levelGloomyGalleon
+!
+nameGalleon Diddy Hint Door
+∆*√
+<
+vanilla_value+)GloomyGalleon;Galleon Lobby - Close Right
+5
+location_id&$plando_GalleonLankyDoor_wrinkly_door
+
+konglanky
+
+levelGloomyGalleon
+!
+nameGalleon Lanky Hint Door
+∆*√
+?
+vanilla_value.,GloomyGalleon;Galleon Lobby - Near DK Portal
+4
+location_id%#plando_GalleonTinyDoor_wrinkly_door
+
+kongtiny
+
+levelGloomyGalleon
+ 
+nameGalleon Tiny Hint Door
+»*≈
+;
+vanilla_value*(GloomyGalleon;Galleon Lobby - Close Left
+6
+location_id'%plando_GalleonChunkyDoor_wrinkly_door
+
+kongchunky
+
+levelGloomyGalleon
+"
+nameGalleon Chunky Hint Door
+¬*ø
+9
+vanilla_value(&FungiForest;Forest Lobby - On High Box
+5
+location_id&$plando_ForestDonkeyDoor_wrinkly_door
+
+kongdonkey
+
+levelFungiForest
+!
+nameForest Donkey Hint Door
+ *«
+D
+vanilla_value31FungiForest;Forest Lobby - Near Gorilla Gone Door
+4
+location_id%#plando_ForestDiddyDoor_wrinkly_door
+
+kongdiddy
+
+levelFungiForest
+ 
+nameForest Diddy Hint Door
+Œ*À
+H
+vanilla_value75FungiForest;Forest Lobby - Opposite Gorilla Gone Door
+4
+location_id%#plando_ForestLankyDoor_wrinkly_door
+
+konglanky
+
+levelFungiForest
+ 
+nameForest Lanky Hint Door
+ø*º
+<
+vanilla_value+)FungiForest;Forest Lobby - Near B. Locker
+3
+location_id$"plando_ForestTinyDoor_wrinkly_door
+
+kongtiny
+
+levelFungiForest
+
+nameForest Tiny Hint Door
+ƒ*¡
+;
+vanilla_value*(FungiForest;Forest Lobby - Near Entrance
+5
+location_id&$plando_ForestChunkyDoor_wrinkly_door
+
+kongchunky
+
+levelFungiForest
+!
+nameForest Chunky Hint Door
+æ*ª
+6
+vanilla_value%#CrystalCaves;Caves Lobby - Far Left
+4
+location_id%#plando_CavesDonkeyDoor_wrinkly_door
+
+kongdonkey
+
+levelCrystalCaves
+ 
+nameCaves Donkey Hint Door
+º*π
+7
+vanilla_value&$CrystalCaves;Caves Lobby - Top Ledge
+3
+location_id$"plando_CavesDiddyDoor_wrinkly_door
+
+kongdiddy
+
+levelCrystalCaves
+
+nameCaves Diddy Hint Door
+º*π
+7
+vanilla_value&$CrystalCaves;Caves Lobby - Near Left
+3
+location_id$"plando_CavesLankyDoor_wrinkly_door
+
+konglanky
+
+levelCrystalCaves
+
+nameCaves Lanky Hint Door
+π*∂
+7
+vanilla_value&$CrystalCaves;Caves Lobby - Far Right
+2
+location_id#!plando_CavesTinyDoor_wrinkly_door
+
+kongtiny
+
+levelCrystalCaves
+
+nameCaves Tiny Hint Door
+¿*Ω
+8
+vanilla_value'%CrystalCaves;Caves Lobby - Near Right
+4
+location_id%#plando_CavesChunkyDoor_wrinkly_door
+
+kongchunky
+
+levelCrystalCaves
+ 
+nameCaves Chunky Hint Door
+À*»
+A
+vanilla_value0.CreepyCastle;Castle Lobby - Central Pillar (1)
+5
+location_id&$plando_CastleDonkeyDoor_wrinkly_door
+
+kongdonkey
+
+levelCreepyCastle
+!
+nameCastle Donkey Hint Door
+»*≈
+A
+vanilla_value0.CreepyCastle;Castle Lobby - Central Pillar (2)
+4
+location_id%#plando_CastleDiddyDoor_wrinkly_door
+
+kongdiddy
+
+levelCreepyCastle
+ 
+nameCastle Diddy Hint Door
+»*≈
+A
+vanilla_value0.CreepyCastle;Castle Lobby - Central Pillar (3)
+4
+location_id%#plando_CastleLankyDoor_wrinkly_door
+
+konglanky
+
+levelCreepyCastle
+ 
+nameCastle Lanky Hint Door
+≈*¬
+A
+vanilla_value0.CreepyCastle;Castle Lobby - Central Pillar (4)
+3
+location_id$"plando_CastleTinyDoor_wrinkly_door
+
+kongtiny
+
+levelCreepyCastle
+
+nameCastle Tiny Hint Door
+À*»
+A
+vanilla_value0.CreepyCastle;Castle Lobby - Central Pillar (5)
+5
+location_id&$plando_CastleChunkyDoor_wrinkly_door
+
+kongchunky
+
+levelCreepyCastle
+!
+nameCastle Chunky Hint Door
+
+nameWrinkly Doors
+
+singularwrinkly_door
+¡4
+	TnsPortal≥4*∞4
+3
+	locations‚32ﬂ3
+π*∂
+0
+vanilla_valueJungleJapes;First Tunnel Cave
+0
+location_id!plando_JungleJapes_0_tns_portal
+
+levelJungleJapes
+#
+nameJungle Japes TnS Portal 1
+
+none_possible  
+ú*ô
+
+vanilla_value 
+0
+location_id!plando_JungleJapes_1_tns_portal
+
+levelJungleJapes
+#
+nameJungle Japes TnS Portal 2
+
+none_possible  
+∫*∑
+1
+vanilla_value JungleJapes;Rambi Boulder Cave
+0
+location_id!plando_JungleJapes_2_tns_portal
+
+levelJungleJapes
+#
+nameJungle Japes TnS Portal 3
+
+none_possible  
+†*ù
+
+vanilla_valuenone
+0
+location_id!plando_JungleJapes_3_tns_portal
+
+levelJungleJapes
+#
+nameJungle Japes TnS Portal 4
+
+none_possible 
+†*ù
+
+vanilla_valuenone
+0
+location_id!plando_JungleJapes_4_tns_portal
+
+levelJungleJapes
+#
+nameJungle Japes TnS Portal 5
+
+none_possible 
+¬*ø
+<
+vanilla_value+)AngryAztec;Right of Quicksand Tunnel Shop
+/
+location_id plando_AngryAztec_0_tns_portal
+
+level
+AngryAztec
+"
+nameAngry Aztec TnS Portal 1
+
+none_possible  
+∑*¥
+1
+vanilla_value AngryAztec;Left of Tunnel Shop
+/
+location_id plando_AngryAztec_1_tns_portal
+
+level
+AngryAztec
+"
+nameAngry Aztec TnS Portal 2
+
+none_possible  
+≥*∞
+-
+vanilla_valueAngryAztec;Near Oasis Shop
+/
+location_id plando_AngryAztec_2_tns_portal
+
+level
+AngryAztec
+"
+nameAngry Aztec TnS Portal 3
+
+none_possible  
+∫*∑
+4
+vanilla_value#!AngryAztec;Near Vulture Cage Shop
+/
+location_id plando_AngryAztec_3_tns_portal
+
+level
+AngryAztec
+"
+nameAngry Aztec TnS Portal 4
+
+none_possible 
+Æ*´
+(
+vanilla_valueAngryAztec;Behind 5DT
+/
+location_id plando_AngryAztec_4_tns_portal
+
+level
+AngryAztec
+"
+nameAngry Aztec TnS Portal 5
+
+none_possible 
+ø*º
+-
+vanilla_valueFranticFactory;Arcade Room
+3
+location_id$"plando_FranticFactory_0_tns_portal
+
+levelFranticFactory
+&
+nameFrantic Factory TnS Portal 1
+
+none_possible  
+√*¿
+1
+vanilla_value FranticFactory;Production Room
+3
+location_id$"plando_FranticFactory_1_tns_portal
+
+levelFranticFactory
+&
+nameFrantic Factory TnS Portal 2
+
+none_possible  
+Œ*À
+<
+vanilla_value+)FranticFactory;R&D across from Piano Game
+3
+location_id$"plando_FranticFactory_2_tns_portal
+
+levelFranticFactory
+&
+nameFrantic Factory TnS Portal 3
+
+none_possible  
+ø*º
+-
+vanilla_valueFranticFactory;Block Tower
+3
+location_id$"plando_FranticFactory_3_tns_portal
+
+levelFranticFactory
+&
+nameFrantic Factory TnS Portal 4
+
+none_possible 
+¿*Ω
+.
+vanilla_valueFranticFactory;Storage Room
+3
+location_id$"plando_FranticFactory_4_tns_portal
+
+levelFranticFactory
+&
+nameFrantic Factory TnS Portal 5
+
+none_possible 
+…*∆
+:
+vanilla_value)'GloomyGalleon;Cavern Alcove Past Planks
+2
+location_id#!plando_GloomyGalleon_0_tns_portal
+
+levelGloomyGalleon
+%
+nameGloomy Galleon TnS Portal 1
+
+none_possible  
+π*∂
+*
+vanilla_valueGloomyGalleon;Deep Hole
+2
+location_id#!plando_GloomyGalleon_1_tns_portal
+
+levelGloomyGalleon
+%
+nameGloomy Galleon TnS Portal 2
+
+none_possible  
+∫*∑
++
+vanilla_valueGloomyGalleon;Behind 2DS
+2
+location_id#!plando_GloomyGalleon_2_tns_portal
+
+levelGloomyGalleon
+%
+nameGloomy Galleon TnS Portal 3
+
+none_possible  
+ƒ*¡
+5
+vanilla_value$"GloomyGalleon;Behind Enguarde Door
+2
+location_id#!plando_GloomyGalleon_3_tns_portal
+
+levelGloomyGalleon
+%
+nameGloomy Galleon TnS Portal 4
+
+none_possible 
+∂*≥
+'
+vanilla_valueGloomyGalleon;Cactus
+2
+location_id#!plando_GloomyGalleon_4_tns_portal
+
+levelGloomyGalleon
+%
+nameGloomy Galleon TnS Portal 5
+
+none_possible 
+Ω*∫
+4
+vanilla_value#!FungiForest;Behind Thornvine Barn
+0
+location_id!plando_FungiForest_0_tns_portal
+
+levelFungiForest
+#
+nameFungi Forest TnS Portal 1
+
+none_possible  
+Ω*∫
+4
+vanilla_value#!FungiForest;Beanstalk Area Alcove
+0
+location_id!plando_FungiForest_1_tns_portal
+
+levelFungiForest
+#
+nameFungi Forest TnS Portal 2
+
+none_possible  
+∑*¥
+.
+vanilla_valueFungiForest;Near Mills Shop
+0
+location_id!plando_FungiForest_2_tns_portal
+
+levelFungiForest
+#
+nameFungi Forest TnS Portal 3
+
+none_possible  
+Ω*∫
+4
+vanilla_value#!FungiForest;Top of Giant Mushroom
+0
+location_id!plando_FungiForest_3_tns_portal
+
+levelFungiForest
+#
+nameFungi Forest TnS Portal 4
+
+none_possible 
+π*∂
+0
+vanilla_valueFungiForest;Owl Area Clearing
+0
+location_id!plando_FungiForest_4_tns_portal
+
+levelFungiForest
+#
+nameFungi Forest TnS Portal 5
+
+none_possible 
+Ω*∫
+1
+vanilla_value CrystalCaves;On Rotating Cabin
+1
+location_id" plando_CrystalCaves_0_tns_portal
+
+levelCrystalCaves
+$
+nameCrystal Caves TnS Portal 1
+
+none_possible  
+æ*ª
+2
+vanilla_value!CrystalCaves;Ice Cave Near Shop
+1
+location_id" plando_CrystalCaves_1_tns_portal
+
+levelCrystalCaves
+$
+nameCrystal Caves TnS Portal 2
+
+none_possible  
+æ*ª
+2
+vanilla_value!CrystalCaves;Giant Boulder Room
+1
+location_id" plando_CrystalCaves_2_tns_portal
+
+levelCrystalCaves
+$
+nameCrystal Caves TnS Portal 3
+
+none_possible  
+∫*∑
+.
+vanilla_valueCrystalCaves;On Lanky Cabin
+1
+location_id" plando_CrystalCaves_3_tns_portal
+
+levelCrystalCaves
+$
+nameCrystal Caves TnS Portal 4
+
+none_possible 
+∂*≥
+*
+vanilla_valueCrystalCaves;Near Igloo
+1
+location_id" plando_CrystalCaves_4_tns_portal
+
+levelCrystalCaves
+$
+nameCrystal Caves TnS Portal 5
+
+none_possible 
+ª*∏
+/
+vanilla_valueCreepyCastle;Near Greenhouse
+1
+location_id" plando_CreepyCastle_0_tns_portal
+
+levelCreepyCastle
+$
+nameCreepy Castle TnS Portal 1
+
+none_possible  
+¡*æ
+5
+vanilla_value$"CreepyCastle;Rocketbarrel Overhang
+1
+location_id" plando_CreepyCastle_1_tns_portal
+
+levelCreepyCastle
+$
+nameCreepy Castle TnS Portal 2
+
+none_possible  
+¬*ø
+6
+vanilla_value%#CreepyCastle;Lowest ledge near tree
+1
+location_id" plando_CreepyCastle_2_tns_portal
+
+levelCreepyCastle
+$
+nameCreepy Castle TnS Portal 3
+
+none_possible  
+¿*Ω
+4
+vanilla_value#!CreepyCastle;Near Lower Cave Shop
+1
+location_id" plando_CreepyCastle_3_tns_portal
+
+levelCreepyCastle
+$
+nameCreepy Castle TnS Portal 4
+
+none_possible 
+¿*Ω
+4
+vanilla_value#!CreepyCastle;Near Upper Cave Shop
+1
+location_id" plando_CreepyCastle_4_tns_portal
+
+levelCreepyCastle
+$
+nameCreepy Castle TnS Portal 5
+
+none_possible 
+!
+nameTroff 'n' Scoff Portals
+
+singular
+tns_portal
+©
+
+MelonCrateö*ó
+Á
+	locationsŸ2÷
+ß*§
+0
+vanilla_valueJungleJapes;In the Rambi Cave
+(
+location_idplando_crate_0_location
+
+nameMelon Crate 1
+-
+	reward_id plando_crate_0_location_reward
+©*¶
+2
+vanilla_value!JungleJapes;Behind the Mountain
+(
+location_idplando_crate_1_location
+
+nameMelon Crate 2
+-
+	reward_id plando_crate_1_location_reward
+§*°
+-
+vanilla_valueAngryAztec;On Llama Temple
+(
+location_idplando_crate_2_location
+
+nameMelon Crate 3
+-
+	reward_id plando_crate_2_location_reward
+§*°
+-
+vanilla_valueAngryAztec;Near Gong Tower
+(
+location_idplando_crate_3_location
+
+nameMelon Crate 4
+-
+	reward_id plando_crate_3_location_reward
+´*®
+4
+vanilla_value#!AngryAztec;Llama Temple: Entrance
+(
+location_idplando_crate_4_location
+
+nameMelon Crate 5
+-
+	reward_id plando_crate_4_location_reward
+∞*≠
+9
+vanilla_value(&FranticFactory;Near Right Storage Shop
+(
+location_idplando_crate_5_location
+
+nameMelon Crate 6
+-
+	reward_id plando_crate_5_location_reward
+¥*±
+=
+vanilla_value,*FranticFactory;Testing Shop Entrance Right
+(
+location_idplando_crate_6_location
+
+nameMelon Crate 7
+-
+	reward_id plando_crate_6_location_reward
+£*†
+,
+vanilla_valueGloomyGalleon;Near Cactus
+(
+location_idplando_crate_7_location
+
+nameMelon Crate 8
+-
+	reward_id plando_crate_7_location_reward
+©*¶
+2
+vanilla_value!FungiForest;Behind Rafters Barn
+(
+location_idplando_crate_8_location
+
+nameMelon Crate 9
+-
+	reward_id plando_crate_8_location_reward
+®*•
+0
+vanilla_valueFungiForest;Owl Tree Clearing
+(
+location_idplando_crate_9_location
+
+nameMelon Crate 10
+-
+	reward_id plando_crate_9_location_reward
+¨*©
+2
+vanilla_value!FungiForest;Near Thornvine Barn
+)
+location_idplando_crate_10_location
+
+nameMelon Crate 11
+.
+	reward_id!plando_crate_10_location_reward
+≤*Ø
+8
+vanilla_value'%FungiForest;Thornvine Barn: Back Left
+)
+location_idplando_crate_11_location
+
+nameMelon Crate 12
+.
+	reward_id!plando_crate_11_location_reward
+∂*≥
+<
+vanilla_value+)CreepyCastle;Lower Cave: Behind Mausoleum
+)
+location_idplando_crate_12_location
+
+nameMelon Crate 13
+.
+	reward_id!plando_crate_12_location_reward
+
+nameMelon Crates
+
+singularcrate
+⁄
+Fairy–*Õ
+õ
+	locationsç2ä
+ƒ*¡
+.
+vanilla_valueJungleJapes;Rambi Door Pool
+(
+location_idplando_fairy_0_location
+
+levelJungleJapes
+
+nameJungle Japes Fairy 1
+-
+	reward_id plando_fairy_0_location_reward
+¬*ø
+,
+vanilla_valueJungleJapes;Painting Room
+(
+location_idplando_fairy_1_location
+
+levelJungleJapes
+
+nameJungle Japes Fairy 2
+-
+	reward_id plando_fairy_1_location_reward
+ƒ*¡
+0
+vanilla_valueAngryAztec;Tiny 5-Door Temple
+(
+location_idplando_fairy_2_location
+
+level
+AngryAztec
+
+nameAngry Aztec Fairy 1
+-
+	reward_id plando_fairy_2_location_reward
+æ*ª
+*
+vanilla_valueAngryAztec;Llama Temple
+(
+location_idplando_fairy_3_location
+
+level
+AngryAztec
+
+nameAngry Aztec Fairy 2
+-
+	reward_id plando_fairy_3_location_reward
+…*∆
+-
+vanilla_valueFranticFactory;Number Game
+(
+location_idplando_fairy_4_location
+
+levelFranticFactory
+!
+nameFrantic Factory Fairy 1
+-
+	reward_id plando_fairy_4_location_reward
+ *«
+.
+vanilla_valueFranticFactory;Testing Shop
+(
+location_idplando_fairy_5_location
+
+levelFranticFactory
+!
+nameFrantic Factory Fairy 2
+-
+	reward_id plando_fairy_5_location_reward
+…*∆
+/
+vanilla_valueGloomyGalleon;In Punch Chest
+(
+location_idplando_fairy_6_location
+
+levelGloomyGalleon
+ 
+nameGloomy Galleon Fairy 1
+-
+	reward_id plando_fairy_6_location_reward
+“*œ
+8
+vanilla_value'%GloomyGalleon;Inside Tiny 5-Door Ship
+(
+location_idplando_fairy_7_location
+
+levelGloomyGalleon
+ 
+nameGloomy Galleon Fairy 2
+-
+	reward_id plando_fairy_7_location_reward
+√*¿
+-
+vanilla_valueFungiForest;Thornvine Barn
+(
+location_idplando_fairy_8_location
+
+levelFungiForest
+
+nameFungi Forest Fairy 1
+-
+	reward_id plando_fairy_8_location_reward
+¡*æ
++
+vanilla_valueFungiForest;Dark Rafters
+(
+location_idplando_fairy_9_location
+
+levelFungiForest
+
+nameFungi Forest Fairy 2
+-
+	reward_id plando_fairy_9_location_reward
+Õ* 
+3
+vanilla_value" CrystalCaves;Diddy Candles Cabin
+)
+location_idplando_fairy_10_location
+
+levelCrystalCaves
+
+nameCrystal Caves Fairy 1
+.
+	reward_id!plando_fairy_10_location_reward
+ƒ*¡
+*
+vanilla_valueCrystalCaves;Tiny Igloo
+)
+location_idplando_fairy_11_location
+
+levelCrystalCaves
+
+nameCrystal Caves Fairy 2
+.
+	reward_id!plando_fairy_11_location_reward
+À*»
+1
+vanilla_value CreepyCastle;Tree Sniping Room
+)
+location_idplando_fairy_12_location
+
+levelCreepyCastle
+
+nameCreepy Castle Fairy 1
+.
+	reward_id!plando_fairy_12_location_reward
+«*ƒ
+-
+vanilla_valueCreepyCastle;Near Car Race
+)
+location_idplando_fairy_13_location
+
+levelCreepyCastle
+
+nameCreepy Castle Fairy 2
+.
+	reward_id!plando_fairy_13_location_reward
+π*∂
+'
+vanilla_valueDKIsles;Small Island
+)
+location_idplando_fairy_14_location
+
+level	DKIsles
+
+nameD.K. Isles Fairy 1
+.
+	reward_id!plando_fairy_14_location_reward
+º*π
+*
+vanilla_valueDKIsles;Upper Krem Isle
+)
+location_idplando_fairy_15_location
+
+level	DKIsles
+
+nameD.K. Isles Fairy 2
+.
+	reward_id!plando_fairy_15_location_reward
+∫*∑
+(
+vanilla_valueDKIsles;Factory Lobby
+)
+location_idplando_fairy_16_location
+
+level	DKIsles
+
+nameD.K. Isles Fairy 3
+.
+	reward_id!plando_fairy_16_location_reward
+∏*µ
+&
+vanilla_valueDKIsles;Fungi Lobby
+)
+location_idplando_fairy_17_location
+
+level	DKIsles
+
+nameD.K. Isles Fairy 4
+.
+	reward_id!plando_fairy_17_location_reward
+≈*¬
+-
+vanilla_valueHideoutHelm;Key 8 Room (1)
+)
+location_idplando_fairy_18_location
+
+levelHideoutHelm
+
+nameHideout Helm Fairy 1
+.
+	reward_id!plando_fairy_18_location_reward
+≈*¬
+-
+vanilla_valueHideoutHelm;Key 8 Room (2)
+)
+location_idplando_fairy_19_location
+
+levelHideoutHelm
+
+nameHideout Helm Fairy 2
+.
+	reward_id!plando_fairy_19_location_reward
+
+nameBanana Fairies
+
+singularfairy
+Ù?
+ShopsÍ?*Á?
+”?
+levels»?*≈?
+Œ	
+CreepyCastleΩ	*∫	
+û	
+	locationsê	2ç	
+C*A
+
+nameCastle Cranky Shared
+
+valueSuperDuperSimianSlam
+9*7
+
+nameCastle Funky Shared
+
+valueSniperSight
+;*9
+
+nameCastle Candy Shared
+
+valueMusicUpgrade2
+A*?
+
+nameCastle Cranky Donkey
+
+valueDonkeyCastlePotion
+?*=
+
+nameCastle Cranky Diddy
+
+valueDiddyCastlePotion
+?*=
+
+nameCastle Cranky Lanky
+
+valueLankyCastlePotion
+=*;
+
+nameCastle Cranky Tiny
+
+valueTinyCastlePotion
+A*?
+
+nameCastle Cranky Chunky
+
+valueChunkyCastlePotion
+=*;
+
+nameCastle Funky Donkey
+
+valueDonkeyCastleGun
+;*9
+
+nameCastle Funky Diddy
+
+valueDiddyCastleGun
+;*9
+
+nameCastle Funky Lanky
+
+valueLankyCastleGun
+9*7
+
+nameCastle Funky Tiny
+
+valueTinyCastleGun
+=*;
+
+nameCastle Funky Chunky
+
+valueChunkyCastleGun
+D*B
+
+nameCastle Candy Donkey
+!
+valueDonkeyCastleInstrument
+B*@
+
+nameCastle Candy Diddy
+ 
+valueDiddyCastleInstrument
+B*@
+
+nameCastle Candy Lanky
+ 
+valueLankyCastleInstrument
+@*>
+
+nameCastle Candy Tiny
+
+valueTinyCastleInstrument
+D*B
+
+nameCastle Candy Chunky
+!
+valueChunkyCastleInstrument
+
+nameCreepy Castle
+ı	
+GloomyGalleon„	*‡	
+√	
+	locationsµ	2≤	
+<*:
+
+nameGalleon Candy Shared
+
+valueMusicUpgrade1
+C*A
+
+nameGalleon Cranky Shared
+
+valueSharedGalleonPotion
+C*A
+
+nameGalleon Cranky Donkey
+
+valueDonkeyGalleonPotion
+A*?
+
+nameGalleon Cranky Diddy
+
+valueDiddyGalleonPotion
+A*?
+
+nameGalleon Cranky Lanky
+
+valueLankyGalleonPotion
+?*=
+
+nameGalleon Cranky Tiny
+
+valueTinyGalleonPotion
+C*A
+
+nameGalleon Cranky Chunky
+
+valueChunkyGalleonPotion
+?*=
+
+nameGalleon Funky Shared
+
+valueSharedGalleonGun
+?*=
+
+nameGalleon Funky Donkey
+
+valueDonkeyGalleonGun
+=*;
+
+nameGalleon Funky Diddy
+
+valueDiddyGalleonGun
+=*;
+
+nameGalleon Funky Lanky
+
+valueLankyGalleonGun
+;*9
+
+nameGalleon Funky Tiny
+
+valueTinyGalleonGun
+?*=
+
+nameGalleon Funky Chunky
+
+valueChunkyGalleonGun
+F*D
+
+nameGalleon Candy Donkey
+"
+valueDonkeyGalleonInstrument
+D*B
+
+nameGalleon Candy Diddy
+!
+valueDiddyGalleonInstrument
+D*B
+
+nameGalleon Candy Lanky
+!
+valueLankyGalleonInstrument
+B*@
+
+nameGalleon Candy Tiny
+ 
+valueTinyGalleonInstrument
+F*D
+
+nameGalleon Candy Chunky
+"
+valueChunkyGalleonInstrument
+
+nameGloomy Galleon
+ö	
+CrystalCavesâ	*Ü	
+Í
+	locations‹2Ÿ
+=*;
+
+nameCaves Cranky Lanky
+
+valueOrangstandSprint
+6*4
+
+nameCaves Cranky Tiny
+
+value
+Monkeyport
+9*7
+
+nameCaves Cranky Chunky
+
+valueGorillaGone
+6*4
+
+nameCaves Funky Shared
+
+value	AmmoBelt2
+7*5
+
+nameCaves Candy Shared
+
+value
+ThirdMelon
+?*=
+
+nameCaves Cranky Shared
+
+valueSharedCavesPotion
+?*=
+
+nameCaves Cranky Donkey
+
+valueDonkeyCavesPotion
+=*;
+
+nameCaves Cranky Diddy
+
+valueDiddyCavesPotion
+;*9
+
+nameCaves Funky Donkey
+
+valueDonkeyCavesGun
+9*7
+
+nameCaves Funky Diddy
+
+valueDiddyCavesGun
+9*7
+
+nameCaves Funky Lanky
+
+valueLankyCavesGun
+7*5
+
+nameCaves Funky Tiny
+
+valueTinyCavesGun
+;*9
+
+nameCaves Funky Chunky
+
+valueChunkyCavesGun
+B*@
+
+nameCaves Candy Donkey
+ 
+valueDonkeyCavesInstrument
+@*>
+
+nameCaves Candy Diddy
+
+valueDiddyCavesInstrument
+@*>
+
+nameCaves Candy Lanky
+
+valueLankyCavesInstrument
+>*<
+
+nameCaves Candy Tiny
+
+valueTinyCavesInstrument
+B*@
+
+nameCaves Candy Chunky
+ 
+valueChunkyCavesInstrument
+
+nameCrystal Caves
+ﬂ
+DKIsles”*–
+∑
+	locations©2¶
+8*6
+
+nameIsles Cranky Shared
+
+value
+SimianSlam
+-*+
+
+nameJetpac
+
+valueRarewareCoin
+?*=
+
+nameIsles Cranky Donkey
+
+valueDonkeyIslesPotion
+=*;
+
+nameIsles Cranky Diddy
+
+valueDiddyIslesPotion
+=*;
+
+nameIsles Cranky Lanky
+
+valueLankyIslesPotion
+;*9
+
+nameIsles Cranky Tiny
+
+valueTinyIslesPotion
+?*=
+
+nameIsles Cranky Chunky
+
+valueChunkyIslesPotion
+
+name
+D.K. Isles
+≥
+FungiForest£*†
+Ö
+	locations˜2Ù
+>*<
+
+nameForest Cranky Shared
+
+valueSuperSimianSlam
+8*6
+
+nameForest Funky Shared
+
+value
+HomingAmmo
+A*?
+
+nameForest Cranky Donkey
+
+valueDonkeyForestPotion
+?*=
+
+nameForest Cranky Diddy
+
+valueDiddyForestPotion
+?*=
+
+nameForest Cranky Lanky
+
+valueLankyForestPotion
+=*;
+
+nameForest Cranky Tiny
+
+valueTinyForestPotion
+A*?
+
+nameForest Cranky Chunky
+
+valueChunkyForestPotion
+=*;
+
+nameForest Funky Donkey
+
+valueDonkeyForestGun
+;*9
+
+nameForest Funky Diddy
+
+valueDiddyForestGun
+;*9
+
+nameForest Funky Lanky
+
+valueLankyForestGun
+9*7
+
+nameForest Funky Tiny
+
+valueTinyForestGun
+=*;
+
+nameForest Funky Chunky
+
+valueChunkyForestGun
+
+nameFungi Forest
+‹	
+FranticFactory…	*∆	
+®	
+	locationsö	2ó	
+;*9
+
+nameFactory Cranky Donkey
+
+valueGorillaGrab
+;*9
+
+nameFactory Cranky Diddy
+
+valueSimianSpring
+<*:
+
+nameFactory Cranky Lanky
+
+valueBaboonBalloon
+;*9
+
+nameFactory Cranky Tiny
+
+valuePonyTailTwirl
+<*:
+
+nameFactory Cranky Chunky
+
+valuePrimatePunch
+8*6
+
+nameFactory Funky Shared
+
+value	AmmoBelt1
+C*A
+
+nameFactory Cranky Shared
+
+valueSharedFactoryPotion
+?*=
+
+nameFactory Funky Donkey
+
+valueDonkeyFactoryGun
+=*;
+
+nameFactory Funky Diddy
+
+valueDiddyFactoryGun
+=*;
+
+nameFactory Funky Lanky
+
+valueLankyFactoryGun
+;*9
+
+nameFactory Funky Tiny
+
+valueTinyFactoryGun
+?*=
+
+nameFactory Funky Chunky
+
+valueChunkyFactoryGun
+F*D
+
+nameFactory Candy Shared
+"
+valueSharedFactoryInstrument
+F*D
+
+nameFactory Candy Donkey
+"
+valueDonkeyFactoryInstrument
+D*B
+
+nameFactory Candy Diddy
+!
+valueDiddyFactoryInstrument
+D*B
+
+nameFactory Candy Lanky
+!
+valueLankyFactoryInstrument
+B*@
+
+nameFactory Candy Tiny
+ 
+valueTinyFactoryInstrument
+F*D
+
+nameFactory Candy Chunky
+"
+valueChunkyFactoryInstrument
+
+nameFrantic Factory
+Î
+
+AngryAztec‹*Ÿ
+ø
+	locations±2Æ
+8*6
+
+nameAztec Cranky Donkey
+
+value
+StrongKong
+>*<
+
+nameAztec Cranky Diddy
+
+valueRocketbarrelBoost
+3*1
+
+nameAztec Candy Donkey
+
+valueBongos
+2*0
+
+nameAztec Candy Diddy
+
+valueGuitar
+4*2
+
+nameAztec Candy Lanky
+
+value
+Trombone
+4*2
+
+nameAztec Candy Tiny
+
+value	Saxophone
+5*3
+
+nameAztec Candy Chunky
+
+value
+Triangle
+?*=
+
+nameAztec Cranky Shared
+
+valueSharedAztecPotion
+=*;
+
+nameAztec Cranky Lanky
+
+valueLankyAztecPotion
+;*9
+
+nameAztec Cranky Tiny
+
+valueTinyAztecPotion
+?*=
+
+nameAztec Cranky Chunky
+
+valueChunkyAztecPotion
+;*9
+
+nameAztec Funky Shared
+
+valueSharedAztecGun
+;*9
+
+nameAztec Funky Donkey
+
+valueDonkeyAztecGun
+9*7
+
+nameAztec Funky Diddy
+
+valueDiddyAztecGun
+9*7
+
+nameAztec Funky Lanky
+
+valueLankyAztecGun
+7*5
+
+nameAztec Funky Tiny
+
+valueTinyAztecGun
+;*9
+
+nameAztec Funky Chunky
+
+valueChunkyAztecGun
+B*@
+
+nameAztec Candy Shared
+ 
+valueSharedAztecInstrument
+
+nameAngry Aztec
+˜
+JungleJapesÁ*‰
+…
+	locationsª2∏
+9*7
+
+nameJapes Cranky Donkey
+
+valueBaboonBlast
+9*7
+
+nameJapes Cranky Diddy
+
+valueChimpyCharge
+7*5
+
+nameJapes Cranky Lanky
+
+value
+Orangstand
+6*4
+
+nameJapes Cranky Tiny
+
+value
+MiniMonkey
+9*7
+
+nameJapes Cranky Chunky
+
+valueHunkyChunky
+7*5
+
+nameJapes Funky Donkey
+
+value
+CoconutGun
+5*3
+
+nameJapes Funky Diddy
+
+value	PeanutGun
+4*2
+
+nameJapes Funky Lanky
+
+value
+GrapeGun
+5*3
+
+nameJapes Funky Tiny
+
+value
+FeatherGun
+9*7
+
+nameJapes Funky Chunky
+
+valuePineappleGun
+?*=
+
+nameJapes Cranky Shared
+
+valueSharedJapesPotion
+;*9
+
+nameJapes Funky Shared
+
+valueSharedJapesGun
+
+nameJungle Japes
+
+nameShops
+‘M
+FungiForestƒM*¡M
+¶M
+	locationsòM*ïM
+í
+Tinyâ2Ü
+;*9
+
+nameForest Tiny Medal
+
+valueForestTinyMedal
+N*L
+%
+nameForest Tiny Mushroom Barrel
+#
+valueForestTinyMushroomBarrel
+j*h
+7
+name/-Forest Kasplat: Mushroom Exterior Lower Floor
+-
+value$"ForestKasplatLowerMushroomExterior
+F*D
+$
+nameForest Tiny Anthill Banana
+
+valueForestTinyAnthill
+F*D
+!
+nameForest Tiny Spider Boss
+
+valueForestTinySpiderBoss
+N*L
+*
+name" Forest Tiny Top of the Beanstalk
+
+valueForestTinyBeanstalk
+A*?
+&
+nameForest Second Anthill Reward
+
+value
+ForestBean
+Q*O
+6
+name.,Forest Tiny Balloon: Lower Mushroom Exterior
+
+value
+Balloon060
+O*M
+4
+name,*Forest Tiny Balloon: Behind Thornvine Barn
+
+value
+Balloon063
+D*B
+ 
+nameForest Tiny Half-Medal
+
+valueForestTinyHalfMedal
+≈
+Chunky∫2∑
+?*=
+
+nameForest Chunky Medal
+
+valueForestChunkyMedal
+F*D
+ 
+nameForest Chunky Minecart
+ 
+valueForestChunkyMinecarts
+i*g
+6
+name.,Forest Kasplat: Mushroom Exterior Night Door
+-
+value$"ForestKasplatUpperMushroomExterior
+J*H
+#
+nameForest Chunky Face Puzzle
+!
+valueForestChunkyFacePuzzle
+E*C
+$
+nameForest Chunky Keg Crushing
+
+valueForestChunkyKegs
+F*D
+$
+nameForest Chunky Apple Rescue
+
+valueForestChunkyApple
+S*Q
+8
+name0.Forest Chunky Balloon: Upper Mushroom Exterior
+
+value
+Balloon062
+G*E
+,
+name$"Forest Chunky Balloon: Face Puzzle
+
+value
+Balloon069
+H*F
+"
+nameForest Chunky Half-Medal
+ 
+valueForestChunkyHalfMedal
+◊&
+EnemiesÀ&2»&
+S*Q
+'
+nameForest Enemy: Hollow Tree (0)
+&
+valueForestMainEnemy_HollowTree0
+S*Q
+'
+nameForest Enemy: Hollow Tree (1)
+&
+valueForestMainEnemy_HollowTree1
+_*]
+,
+name$"Forest Enemy: Hollow Tree Entrance
+-
+value$"ForestMainEnemy_HollowTreeEntrance
+\*Z
+,
+name$"Forest Enemy: Tree Melon Crate (0)
+*
+value!ForestMainEnemy_TreeMelonCrate0
+\*Z
+,
+name$"Forest Enemy: Tree Melon Crate (1)
+*
+value!ForestMainEnemy_TreeMelonCrate1
+\*Z
+,
+name$"Forest Enemy: Tree Melon Crate (2)
+*
+value!ForestMainEnemy_TreeMelonCrate2
+Y*W
+*
+name" Forest Enemy: Apple Gauntlet (0)
+)
+value ForestMainEnemy_AppleGauntlet0
+Y*W
+*
+name" Forest Enemy: Apple Gauntlet (1)
+)
+value ForestMainEnemy_AppleGauntlet1
+Y*W
+*
+name" Forest Enemy: Apple Gauntlet (2)
+)
+value ForestMainEnemy_AppleGauntlet2
+Y*W
+*
+name" Forest Enemy: Apple Gauntlet (3)
+)
+value ForestMainEnemy_AppleGauntlet3
+Y*W
+*
+name" Forest Enemy: Near Beanstalk (0)
+)
+value ForestMainEnemy_NearBeanstalk0
+Y*W
+*
+name" Forest Enemy: Near Beanstalk (1)
+)
+value ForestMainEnemy_NearBeanstalk1
+P*N
+$
+nameForest Enemy: Green Tunnel
+&
+valueForestMainEnemy_GreenTunnel
+T*R
+'
+nameForest Enemy: Near Low Warp 5
+'
+valueForestMainEnemy_NearLowWarp5
+k*i
+3
+name+)Forest Enemy: Near Pink Tunnel Bounce Tag
+2
+value)'ForestMainEnemy_NearPinkTunnelBounceTag
+k*i
+8
+name0.Forest Enemy: Near Giant Mushroom Rocketbarrel
+-
+value$"ForestMainEnemy_NearGMRocketbarrel
+m*k
+4
+name,*Forest Enemy: Between Yellow Tunnel And RB
+3
+value*(ForestMainEnemy_BetweenYellowTunnelAndRB
+N*L
+#
+nameForest Enemy: Near Cranky
+%
+valueForestMainEnemy_NearCranky
+h*f
+7
+name/-Forest Enemy: Near Pink Tunnel Giant Mushroom
++
+value" ForestMainEnemy_NearPinkTunnelGM
+Y*W
+/
+name'%Forest Enemy: Giant Mushroom Rear Tag
+$
+valueForestMainEnemy_GMRearTag
+W*U
+(
+name Forest Enemy: Near Face Puzzle
+)
+value ForestMainEnemy_NearFacePuzzle
+L*J
+"
+nameForest Enemy: Near Crown
+$
+valueForestMainEnemy_NearCrown
+V*T
+(
+name Forest Enemy: Near High Warp 5
+(
+valueForestMainEnemy_NearHighWarp5
+U*S
+'
+nameForest Enemy: Top Of Mushroom
+(
+valueForestMainEnemy_TopOfMushroom
+[*Y
+*
+name" Forest Enemy: Near Apple Dropoff
++
+value" ForestMainEnemy_NearAppleDropoff
+R*P
+%
+nameForest Enemy: Near DKPortal
+'
+valueForestMainEnemy_NearDKPortal
+Q*O
+%
+nameForest Enemy: Near Well Tag
+&
+valueForestMainEnemy_NearWellTag
+W*U
+)
+name!Forest Enemy: Yellow Tunnel (0)
+(
+valueForestMainEnemy_YellowTunnel0
+W*U
+)
+name!Forest Enemy: Yellow Tunnel (1)
+(
+valueForestMainEnemy_YellowTunnel1
+W*U
+)
+name!Forest Enemy: Yellow Tunnel (2)
+(
+valueForestMainEnemy_YellowTunnel2
+W*U
+)
+name!Forest Enemy: Yellow Tunnel (3)
+(
+valueForestMainEnemy_YellowTunnel3
+L*J
+"
+nameForest Enemy: Near Snide
+$
+valueForestMainEnemy_NearSnide
+`*^
+4
+name,*Forest Enemy: Near the hidden Rainbow Coin
+&
+valueForestMainEnemy_NearIsoCoin
+N*L
+#
+nameForest Enemy: Near BBlast
+%
+valueForestMainEnemy_NearBBlast
+U*S
+'
+nameForest Enemy: Near Dark Attic
+(
+valueForestMainEnemy_NearDarkAttic
+S*Q
+&
+nameForest Enemy: Near Well Exit
+'
+valueForestMainEnemy_NearWellExit
+W*U
+(
+name Forest Enemy: Near Blue Tunnel
+)
+value ForestMainEnemy_NearBlueTunnel
+P*N
+%
+nameForest Enemy: Thornvine (0)
+%
+valueForestMainEnemy_Thornvine0
+P*N
+%
+nameForest Enemy: Thornvine (1)
+%
+valueForestMainEnemy_Thornvine1
+P*N
+%
+nameForest Enemy: Thornvine (2)
+%
+valueForestMainEnemy_Thornvine2
+\*Z
+*
+name" Forest Enemy: Thornvine Entrance
+,
+value#!ForestMainEnemy_ThornvineEntrance
+Y*W
+,
+name$"Forest Anthill Enemy: Gauntlet (0)
+'
+valueForestAnthillEnemy_Gauntlet0
+Y*W
+,
+name$"Forest Anthill Enemy: Gauntlet (1)
+'
+valueForestAnthillEnemy_Gauntlet1
+Y*W
+,
+name$"Forest Anthill Enemy: Gauntlet (2)
+'
+valueForestAnthillEnemy_Gauntlet2
+Y*W
+,
+name$"Forest Anthill Enemy: Gauntlet (3)
+'
+valueForestAnthillEnemy_Gauntlet3
+O*M
+(
+name Forest Winch Room Enemy: Enemy
+!
+valueForestWinchEnemy_Enemy
+W*U
+,
+name$"Forest Thornvine Barn Enemy: Enemy
+%
+valueForestThornBarnEnemy_Enemy
+S*Q
+(
+name Forest Mill Front Enemy: Enemy
+%
+valueForestMillFrontEnemy_Enemy
+Q*O
+'
+nameForest Mill Back Enemy: Enemy
+$
+valueForestMillRearEnemy_Enemy
+d*b
+7
+name/-Forest Giant Mushroom Enemy: Above Night Door
+'
+valueForestGMEnemy_AboveNightDoor
+S*Q
+/
+name'%Forest Giant Mushroom Enemy: Path (0)
+
+valueForestGMEnemy_Path0
+S*Q
+/
+name'%Forest Giant Mushroom Enemy: Path (1)
+
+valueForestGMEnemy_Path1
+[*Y
+4
+name,*Forest Lanky Zingers Room Enemy: Enemy (0)
+!
+valueForestLeapEnemy_Enemy0
+[*Y
+4
+name,*Forest Lanky Zingers Room Enemy: Enemy (1)
+!
+valueForestLeapEnemy_Enemy1
+Z*X
+.
+name&$Forest Chunky Face Room Enemy: Enemy
+&
+valueForestFacePuzzleEnemy_Enemy
+¿
+Lanky∂2≥
+=*;
+
+nameForest Lanky Medal
+
+valueForestLankyMedal
+G*E
+$
+nameForest Lanky Zinger Bounce
+
+valueForestLankyZingers
+X*V
+,
+name$"Forest Lanky Colored Mushroom Slam
+&
+valueForestLankyColoredMushrooms
+H*F
+"
+nameForest Lanky Rabbit Race
+ 
+valueForestLankyRabbitRace
+M*K
+(
+name Forest Kasplat: Under Owl Tree
+
+valueForestKasplatOwlTree
+F*D
+%
+nameForest Lanky Attic Shooting
+
+valueForestLankyAttic
+R*P
+7
+name/-Forest Lanky Balloon: Upper Mushroom Interior
+
+value
+Balloon067
+R*P
+7
+name/-Forest Lanky Balloon: Lower Mushroom Interior
+
+value
+Balloon068
+F*D
+!
+nameForest Lanky Half-Medal
+
+valueForestLankyHalfMedal
+√
+Donkey∏2µ
+?*=
+
+nameForest Donkey Medal
+
+valueForestDonkeyMedal
+L*J
+$
+nameForest Donkey Baboon Blast
+"
+valueForestDonkeyBaboonBlast
+T*R
+(
+name Forest Donkey Mushroom Cannons
+&
+valueForestDonkeyMushroomCannons
+D*B
+#
+nameForest Donkey Mill Levers
+
+valueForestDonkeyMill
+U*S
+/
+name'%Forest Kasplat: Behind Thornvine Barn
+ 
+valueForestKasplatNearBarn
+N*L
+-
+name%#Forest Donkey Thornvine Barn Barrel
+
+valueForestDonkeyBarn
+R*P
+7
+name/-Forest Donkey Balloon: Behind Dark Attic Barn
+
+value
+Balloon061
+C*A
+(
+name Forest Donkey Balloon: In Mill
+
+value
+Balloon066
+H*F
+"
+nameForest Donkey Half-Medal
+ 
+valueForestDonkeyHalfMedal
+≠
+Diddy£2†
+=*;
+
+nameForest Diddy Medal
+
+valueForestDiddyMedal
+V*T
+-
+name%#Forest Diddy Top of Mushroom Barrel
+#
+valueForestDiddyTopofMushroom
+[*Y
+/
+name'%Forest Kasplat: Inside Giant Mushroom
+&
+valueForestKasplatInsideMushroom
+B*@
+
+nameForest Diddy Owl Race
+
+valueForestDiddyOwlRace
+H*F
+!
+nameForest Diddy Winch Cage
+!
+valueForestDiddyCagedBanana
+F*D
+#
+nameForest Diddy Dark Rafters
+
+valueForestDiddyRafters
+E*C
+*
+name" Forest Diddy Balloon: By Snide's
+
+value
+Balloon059
+E*C
+*
+name" Forest Diddy Balloon: Winch Room
+
+value
+Balloon065
+F*D
+!
+nameForest Diddy Half-Medal
+
+valueForestDiddyHalfMedal
+¢
+
+	All Kongsî
+2ë
+
+^*\
+<
+name42Forest Battle Arena (Mushroom Exterior Top Ladder)
+
+valueForestBattleArena
+N*L
+%
+nameForest Fairy (Dark Rafters)
+#
+valueForestBananaFairyRafters
+S*Q
+'
+nameForest Fairy (Thornvine Barn)
+&
+valueForestBananaFairyThornvines
+8*6
+
+nameForest Boss Defeated
+
+value	ForestKey
+I*G
+"
+nameForest Dirt (Mill Grass)
+!
+valueRainbowCoin_Location07
+Q*O
+*
+name" Forest Dirt (Front of Beanstalk)
+!
+valueRainbowCoin_Location08
+P*N
+*
+name" Forest Crate (Owl Tree Clearing)
+ 
+valueMelonCrate_Location08
+R*P
+,
+name$"Forest Crate (Near Thornvine Barn)
+ 
+valueMelonCrate_Location09
+R*P
+,
+name$"Forest Crate (Behind Rafters Barn)
+ 
+valueMelonCrate_Location10
+X*V
+2
+name*(Forest Crate (Thornvine Barn: Back Left)
+ 
+valueMelonCrate_Location11
+P*N
+'
+nameForest Keg (Mill Front: Near)
+#
+valueHoldableKegMillFrontNear
+N*L
+&
+nameForest Keg (Mill Front: Far)
+"
+valueHoldableKegMillFrontFar
+D*B
+ 
+nameForest Keg (Mill Back)
+
+valueHoldableKegMillRear
+N*L
+%
+nameForest Box (Thornvine Barn)
+#
+valueBreakableForestThornvine
+J*H
+!
+nameForest Box (Mill Front)
+#
+valueBreakableForestMillFront
+Z*X
+*
+name" Forest Box (Mill Rear: Triangle)
+*
+value!BreakableForestMillRearTriangle
+
+nameFungi Forest
+í2
+FranticFactoryˇ1*¸1
 ﬁ1
 	locations–1*Õ1
+Í
+Tiny·2ﬁ
+=*;
+
+nameFactory Tiny Medal
+
+valueFactoryTinyMedal
+E*C
+ 
+nameFactory Tiny Dartboard
+
+valueFactoryTinyDartboard
+B*@
+
+nameFactory Tiny Car Race
+
+valueFactoryTinyCarRace
+I*G
+%
+nameFactory Tiny Mini by Arcade
+
+valueFactoryTinybyArcade
+O*M
+)
+name!Factory Kasplat: Pole to Arcade
+ 
+valueFactoryKasplatStorage
+Q*O
+'
+nameFactory Tiny Production Twirl
+$
+valueFactoryTinyProductionRoom
+C*A
+(
+name Factory Tiny Balloon: By Snide
+
+value
+Balloon028
+J*H
+/
+name'%Factory Tiny Balloon: Production Room
+
+value
+Balloon035
+J*H
+/
+name'%Factory Tiny Balloon: By Testing Shop
+
+value
+Balloon036
+F*D
+!
+nameFactory Tiny Half-Medal
+
+valueFactoryTinyHalfMedal
+˝
+ChunkyÚ2Ô
+A*?
+
+nameFactory Chunky Medal
+
+valueFactoryChunkyMedal
+K*I
+&
+nameFactory Kasplat: Block Tower
+
+valueFactoryKasplatBlocks
+G*E
+$
+nameFactory Chunky Toy Monster
+
+valueFactoryChunkyRandD
+H*F
+"
+nameFactory Chunky Dark Room
+ 
+valueFactoryChunkyDarkRoom
+O*M
+)
+name!Factory Chunky Barrel by Arcade
+ 
+valueFactoryChunkybyArcade
+U*S
+)
+name!Factory Chunky Production Timer
+&
+valueFactoryChunkyProductionRoom
+B*@
+'
+nameFactory Chunky Balloon: Hatch
+
+value
+Balloon025
+H*F
+-
+name%#Factory Chunky Balloon: Above Snide
+
+value
+Balloon026
+H*F
+-
+name%#Factory Chunky Balloon: Toy monster
+
+value
+Balloon038
+J*H
+#
+nameFactory Chunky Half-Medal
+!
+valueFactoryChunkyHalfMedal
 ñ
 Enemiesä2á
 W*U
@@ -23750,164 +28103,6 @@ Q*O
 nameFactory Enemy: Dark Room (1)
 %
 valueFactoryMainEnemy_DarkRoom1
-‡
-	All Kongs“2œ
-R*P
-%
-nameFactory Fairy (Number Game)
-'
-valueFactoryBananaFairybyCounting
-P*N
-&
-nameFactory Fairy (Testing Shop)
-$
-valueFactoryBananaFairybyFunky
-S*Q
-0
-name(&Factory Battle Arena (Under R&D Grate)
-
-valueFactoryBattleArena
-I*G
-"
-nameFactory Free Chunky Item
-!
-valueFactoryLankyFreeChunky
-:*8
-
-nameFactory Boss Defeated
-
-value
-FactoryKey
-I*G
-"
-nameFactory Dirt (Dark Room)
-!
-valueRainbowCoin_Location02
-[*Y
-5
-name-+Factory Crate (Testing Shop Entrance Right)
- 
-valueMelonCrate_Location03
-W*U
-1
-name)'Factory Crate (Near Right Storage Shop)
- 
-valueMelonCrate_Location04
-J*H
-!
-nameFactory Box (Dark Room)
-#
-valueBreakableFactoryDarkRoom
-˝
-ChunkyÚ2Ô
-A*?
-
-nameFactory Chunky Medal
-
-valueFactoryChunkyMedal
-K*I
-&
-nameFactory Kasplat: Block Tower
-
-valueFactoryKasplatBlocks
-G*E
-$
-nameFactory Chunky Toy Monster
-
-valueFactoryChunkyRandD
-H*F
-"
-nameFactory Chunky Dark Room
- 
-valueFactoryChunkyDarkRoom
-O*M
-)
-name!Factory Chunky Barrel by Arcade
- 
-valueFactoryChunkybyArcade
-U*S
-)
-name!Factory Chunky Production Timer
-&
-valueFactoryChunkyProductionRoom
-B*@
-'
-nameFactory Chunky Balloon: Hatch
-
-value
-Balloon025
-H*F
--
-name%#Factory Chunky Balloon: Above Snide
-
-value
-Balloon026
-H*F
--
-name%#Factory Chunky Balloon: Toy monster
-
-value
-Balloon038
-J*H
-#
-nameFactory Chunky Half-Medal
-!
-valueFactoryChunkyHalfMedal
-ö
-Diddyê2ç
-?*=
-
-nameFactory Diddy Medal
-
-valueFactoryDiddyMedal
-J*H
-#
-nameFactory Diddy Block Tower
-!
-valueFactoryDiddyBlockTower
-H*F
-&
-nameFactory Diddy Charge Enemies
-
-valueFactoryDiddyRandD
-X*V
-+
-name#!Factory Diddy Storage Room Barrel
-'
-valueFactoryDiddyChunkyRoomBarrel
-\*Z
--
-name%#Factory Kasplat: Base of Production
-)
-value FactoryKasplatProductionBottom
-T*R
-)
-name!Factory Diddy Production Spring
-%
-valueFactoryDiddyProductionRoom
-H*F
--
-name%#Factory Diddy Balloon: R&D Room (1)
-
-value
-Balloon029
-H*F
--
-name%#Factory Diddy Balloon: R&D Room (2)
-
-value
-Balloon030
-H*F
--
-name%#Factory Diddy Balloon: R&D Room (3)
-
-value
-Balloon034
-H*F
-"
-nameFactory Diddy Half-Medal
- 
-valueFactoryDiddyHalfMedal
 Û
 LankyÈ2Ê
 ?*=
@@ -23964,61 +28159,6 @@ H*F
 nameFactory Lanky Half-Medal
  
 valueFactoryLankyHalfMedal
-Í
-Tiny·2ﬁ
-=*;
-
-nameFactory Tiny Medal
-
-valueFactoryTinyMedal
-E*C
- 
-nameFactory Tiny Dartboard
-
-valueFactoryTinyDartboard
-B*@
-
-nameFactory Tiny Car Race
-
-valueFactoryTinyCarRace
-I*G
-%
-nameFactory Tiny Mini by Arcade
-
-valueFactoryTinybyArcade
-O*M
-)
-name!Factory Kasplat: Pole to Arcade
- 
-valueFactoryKasplatStorage
-Q*O
-'
-nameFactory Tiny Production Twirl
-$
-valueFactoryTinyProductionRoom
-C*A
-(
-name Factory Tiny Balloon: By Snide
-
-value
-Balloon028
-J*H
-/
-name'%Factory Tiny Balloon: Production Room
-
-value
-Balloon035
-J*H
-/
-name'%Factory Tiny Balloon: By Testing Shop
-
-value
-Balloon036
-F*D
-!
-nameFactory Tiny Half-Medal
-
-valueFactoryTinyHalfMedal
 Œ
 Donkey√2¿
 A*?
@@ -24079,13 +28219,450 @@ J*H
 nameFactory Donkey Half-Medal
 !
 valueFactoryDonkeyHalfMedal
+ö
+Diddyê2ç
+?*=
+
+nameFactory Diddy Medal
+
+valueFactoryDiddyMedal
+J*H
+#
+nameFactory Diddy Block Tower
+!
+valueFactoryDiddyBlockTower
+H*F
+&
+nameFactory Diddy Charge Enemies
+
+valueFactoryDiddyRandD
+X*V
++
+name#!Factory Diddy Storage Room Barrel
+'
+valueFactoryDiddyChunkyRoomBarrel
+\*Z
+-
+name%#Factory Kasplat: Base of Production
+)
+value FactoryKasplatProductionBottom
+T*R
+)
+name!Factory Diddy Production Spring
+%
+valueFactoryDiddyProductionRoom
+H*F
+-
+name%#Factory Diddy Balloon: R&D Room (1)
+
+value
+Balloon029
+H*F
+-
+name%#Factory Diddy Balloon: R&D Room (2)
+
+value
+Balloon030
+H*F
+-
+name%#Factory Diddy Balloon: R&D Room (3)
+
+value
+Balloon034
+H*F
+"
+nameFactory Diddy Half-Medal
+ 
+valueFactoryDiddyHalfMedal
+‡
+	All Kongs“2œ
+R*P
+%
+nameFactory Fairy (Number Game)
+'
+valueFactoryBananaFairybyCounting
+P*N
+&
+nameFactory Fairy (Testing Shop)
+$
+valueFactoryBananaFairybyFunky
+S*Q
+0
+name(&Factory Battle Arena (Under R&D Grate)
+
+valueFactoryBattleArena
+I*G
+"
+nameFactory Free Chunky Item
+!
+valueFactoryLankyFreeChunky
+:*8
+
+nameFactory Boss Defeated
+
+value
+FactoryKey
+I*G
+"
+nameFactory Dirt (Dark Room)
+!
+valueRainbowCoin_Location02
+[*Y
+5
+name-+Factory Crate (Testing Shop Entrance Right)
+ 
+valueMelonCrate_Location03
+W*U
+1
+name)'Factory Crate (Near Right Storage Shop)
+ 
+valueMelonCrate_Location04
+J*H
+!
+nameFactory Box (Dark Room)
+#
+valueBreakableFactoryDarkRoom
+
+nameFrantic Factory
+ì
+Hintsâ*Ü
+Ú
+levelsÁ*‰
+ç
+CreepyCastle¸*˘
+›
+	locationsœ2Ã
+B*@
+!
+nameCastle Donkey Hint Door
+
+valueCastleDonkeyDoor
+@*>
+ 
+nameCastle Diddy Hint Door
+
+valueCastleDiddyDoor
+@*>
+ 
+nameCastle Lanky Hint Door
+
+valueCastleLankyDoor
+>*<
+
+nameCastle Tiny Hint Door
+
+valueCastleTinyDoor
+B*@
+!
+nameCastle Chunky Hint Door
+
+valueCastleChunkyDoor
+
+nameCreepy Castle
+ô
+GloomyGalleoná*Ñ
+Á
+	locationsŸ2÷
+D*B
+"
+nameGalleon Donkey Hint Door
+
+valueGalleonDonkeyDoor
+B*@
+!
+nameGalleon Diddy Hint Door
+
+valueGalleonDiddyDoor
+B*@
+!
+nameGalleon Lanky Hint Door
+
+valueGalleonLankyDoor
+@*>
+ 
+nameGalleon Tiny Hint Door
+
+valueGalleonTinyDoor
+D*B
+"
+nameGalleon Chunky Hint Door
+
+valueGalleonChunkyDoor
+
+nameGloomy Galleon
+ã
+FungiForest˚*¯
+›
+	locationsœ2Ã
+B*@
+!
+nameForest Donkey Hint Door
+
+valueForestDonkeyDoor
+@*>
+ 
+nameForest Diddy Hint Door
+
+valueForestDiddyDoor
+@*>
+ 
+nameForest Lanky Hint Door
+
+valueForestLankyDoor
+>*<
+
+nameForest Tiny Hint Door
+
+valueForestTinyDoor
+B*@
+!
+nameForest Chunky Hint Door
+
+valueForestChunkyDoor
+
+nameFungi Forest
+õ
+FranticFactoryà*Ö
+Á
+	locationsŸ2÷
+D*B
+"
+nameFactory Donkey Hint Door
+
+valueFactoryDonkeyDoor
+B*@
+!
+nameFactory Diddy Hint Door
+
+valueFactoryDiddyDoor
+B*@
+!
+nameFactory Lanky Hint Door
+
+valueFactoryLankyDoor
+@*>
+ 
+nameFactory Tiny Hint Door
+
+valueFactoryTinyDoor
+D*B
+"
+nameFactory Chunky Hint Door
+
+valueFactoryChunkyDoor
+
+nameFrantic Factory
+ˇ
+
+AngryAztec*Ì
+”
+	locations≈2¬
+@*>
+ 
+nameAztec Donkey Hint Door
+
+valueAztecDonkeyDoor
+>*<
+
+nameAztec Diddy Hint Door
+
+valueAztecDiddyDoor
+>*<
+
+nameAztec Lanky Hint Door
+
+valueAztecLankyDoor
+<*:
+
+nameAztec Tiny Hint Door
+
+valueAztecTinyDoor
+@*>
+ 
+nameAztec Chunky Hint Door
+
+valueAztecChunkyDoor
+
+nameAngry Aztec
+Å
+JungleJapesÒ*Ó
+”
+	locations≈2¬
+@*>
+ 
+nameJapes Donkey Hint Door
+
+valueJapesDonkeyDoor
+>*<
+
+nameJapes Diddy Hint Door
+
+valueJapesDiddyDoor
+>*<
+
+nameJapes Lanky Hint Door
+
+valueJapesLankyDoor
+<*:
+
+nameJapes Tiny Hint Door
+
+valueJapesTinyDoor
+@*>
+ 
+nameJapes Chunky Hint Door
+
+valueJapesChunkyDoor
+
+nameJungle Japes
+É
+CrystalCavesÚ*Ô
+”
+	locations≈2¬
+@*>
+ 
+nameCaves Donkey Hint Door
+
+valueCavesDonkeyDoor
+>*<
+
+nameCaves Diddy Hint Door
+
+valueCavesDiddyDoor
+>*<
+
+nameCaves Lanky Hint Door
+
+valueCavesLankyDoor
+<*:
+
+nameCaves Tiny Hint Door
+
+valueCavesTinyDoor
+@*>
+ 
+nameCaves Chunky Hint Door
+
+valueCavesChunkyDoor
+
+nameCrystal Caves
+
+nameHints
 ≈Z
 
 AngryAztec∂Z*≥Z
-
-nameAngry Aztec
 ôZ
 	locationsãZ*àZ
+á
+Tiny˛2˚
+9*7
+
+nameAztec Tiny Medal
+
+valueAztecTinyMedal
+H*F
+"
+nameAztec Tiny Klaptrap Room
+ 
+valueAztecTinyKlaptrapRoom
+P*N
+,
+name$"Aztec Kasplat: Hunky Chunky Barrel
+
+valueAztecKasplatNearLab
+G*E
+"
+nameAztec Tiny 5 Door Temple
+
+valueAztecTiny5DoorTemple
+D*B
+ 
+nameAztec Tiny Beetle Race
+
+valueAztecTinyBeetleRace
+U*S
+0
+name(&Aztec Tiny Llama Temple Lava Pedestals
+
+valueAztecTinyLlamaTemple
+R*P
+7
+name/-Aztec Tiny Balloon: Tiny Temple Kong Room (2)
+
+value
+Balloon015
+R*P
+7
+name/-Aztec Tiny Balloon: Tiny Temple Kong Room (1)
+
+value
+Balloon016
+P*N
+5
+name-+Aztec Tiny Balloon: Llama Temple above lava
+
+value
+Balloon018
+B*@
+
+nameAztec Tiny Half-Medal
+
+valueAztecTinyHalfMedal
+Â
+Chunky⁄2◊
+=*;
+
+nameAztec Chunky Medal
+
+valueAztecChunkyMedal
+=*;
+
+nameAztec Chunky Vases
+
+valueAztecChunkyVases
+L*J
+$
+nameAztec Chunky Klaptrap Room
+"
+valueAztecChunkyKlaptrapRoom
+P*N
+)
+name!Aztec Chunky Giant Caged Barrel
+!
+valueAztecChunkyCagedBarrel
+K*I
+$
+nameAztec Chunky 5 Door Temple
+!
+valueAztecChunky5DoorTemple
+S*Q
+-
+name%#Aztec Kasplat: Chunky 5-Door Temple
+ 
+valueAztecKasplatChunky5DT
+E*C
+*
+name" Aztec Chunky Balloon: By Vulture
+
+value
+Balloon017
+B*@
+'
+nameAztec Chunky Balloon: 5DT (1)
+
+value
+Balloon023
+B*@
+'
+nameAztec Chunky Balloon: 5DT (2)
+
+value
+Balloon024
+F*D
+!
+nameAztec Chunky Half-Medal
+
+valueAztecChunkyHalfMedal
 Ö3
 Enemies˘22ˆ2
 M*K
@@ -24443,6 +29020,172 @@ e*c
 name(&Aztec Tiny Temple Enemy: Kong Room (4)
 %
 valueAztecTempleEnemy_KongRoom4
+á
+Lanky˝2˙
+;*9
+
+nameAztec Lanky Medal
+
+valueAztecLankyMedal
+H*F
+&
+nameAztec Lanky Vulture Shooting
+
+valueAztecLankyVulture
+I*G
+#
+nameAztec Lanky 5 Door Temple
+ 
+valueAztecLanky5DoorTemple
+U*S
+)
+name!Aztec Lanky Llama Temple Barrel
+&
+valueAztecLankyLlamaTempleBarrel
+J*H
+#
+nameAztec Lanky Matching Game
+!
+valueAztecLankyMatchingGame
+R*P
+*
+name" Aztec Kasplat: Llama Temple Lava
+"
+valueAztecKasplatLlamaTemple
+T*R
+9
+name1/Aztec Lanky Balloon: Llama Temple Kong Room (1)
+
+value
+Balloon019
+T*R
+9
+name1/Aztec Lanky Balloon: Llama Temple Kong Room (2)
+
+value
+Balloon020
+=*;
+"
+nameAztec Lanky Balloon: 5DT
+
+value
+Balloon022
+D*B
+ 
+nameAztec Lanky Half-Medal
+
+valueAztecLankyHalfMedal
+ê
+DonkeyÖ2Ç
+=*;
+
+nameAztec Donkey Medal
+
+valueAztecDonkeyMedal
+L*J
+'
+nameAztec Donkey Free Llama Blast
+
+valueAztecDonkeyFreeLlama
+U*S
+-
+name%#Aztec Kasplat: Behind DK Stone Door
+"
+valueAztecKasplatSandyBridge
+^*\
+5
+name-+Aztec Donkey Sealed Quicksand Tunnel Barrel
+#
+valueAztecDonkeyQuicksandCave
+K*I
+$
+nameAztec Donkey 5 Door Temple
+!
+valueAztecDonkey5DoorTemple
+:*8
+ 
+nameAztec Cage: Lanky Kong
+
+value	LankyKong
+I*G
+.
+name&$Aztec Donkey Balloon: Snake Road (1)
+
+value
+Balloon054
+U*S
+:
+name20Aztec Donkey Balloon: Llama Temple Exterior Rear
+
+value
+Balloon056
+I*G
+.
+name&$Aztec Donkey Balloon: Snake Road (2)
+
+value
+Balloon057
+F*D
+!
+nameAztec Donkey Half-Medal
+
+valueAztecDonkeyHalfMedal
+≈
+Diddyª2∏
+;*9
+
+nameAztec Diddy Medal
+
+valueAztecDiddyMedal
+P*N
+'
+nameAztec Kasplat: On Tiny Temple
+#
+valueAztecKasplatOnTinyTemple
+8*6
+
+nameAztec Cage: Tiny Kong
+
+value
+TinyKong
+B*@
+
+nameAztec Diddy Ram Gongs
+
+valueAztecDiddyRamGongs
+H*F
+"
+nameAztec Diddy Vulture Race
+ 
+valueAztecDiddyVultureRace
+I*G
+#
+nameAztec Diddy 5 Door Temple
+ 
+valueAztecDiddy5DoorTemple
+=*;
+"
+nameAztec Diddy Balloon: 5DT
+
+value
+Balloon021
+H*F
+-
+name%#Aztec Diddy Balloon: By Tiny Temple
+
+value
+Balloon055
+E*C
+*
+name" Aztec Diddy Balloon: Rear Tunnel
+
+value
+Balloon058
+D*B
+ 
+nameAztec Diddy Half-Medal
+
+valueAztecDiddyHalfMedal
 ¶	
 	All Kongsò	2ï	
 A*?
@@ -24526,5365 +29269,122 @@ D*B
 nameAztec Vase (Plus)
 
 valueHoldableVasePlus
-Â
-Chunky⁄2◊
-=*;
-
-nameAztec Chunky Medal
-
-valueAztecChunkyMedal
-=*;
-
-nameAztec Chunky Vases
-
-valueAztecChunkyVases
-L*J
-$
-nameAztec Chunky Klaptrap Room
-"
-valueAztecChunkyKlaptrapRoom
-P*N
-)
-name!Aztec Chunky Giant Caged Barrel
-!
-valueAztecChunkyCagedBarrel
-K*I
-$
-nameAztec Chunky 5 Door Temple
-!
-valueAztecChunky5DoorTemple
-S*Q
--
-name%#Aztec Kasplat: Chunky 5-Door Temple
- 
-valueAztecKasplatChunky5DT
-E*C
-*
-name" Aztec Chunky Balloon: By Vulture
-
-value
-Balloon017
-B*@
-'
-nameAztec Chunky Balloon: 5DT (1)
-
-value
-Balloon023
-B*@
-'
-nameAztec Chunky Balloon: 5DT (2)
-
-value
-Balloon024
-F*D
-!
-nameAztec Chunky Half-Medal
-
-valueAztecChunkyHalfMedal
-≈
-Diddyª2∏
-;*9
-
-nameAztec Diddy Medal
-
-valueAztecDiddyMedal
-P*N
-'
-nameAztec Kasplat: On Tiny Temple
-#
-valueAztecKasplatOnTinyTemple
-8*6
-
-nameAztec Cage: Tiny Kong
-
-value
-TinyKong
-B*@
-
-nameAztec Diddy Ram Gongs
-
-valueAztecDiddyRamGongs
-H*F
-"
-nameAztec Diddy Vulture Race
- 
-valueAztecDiddyVultureRace
-I*G
-#
-nameAztec Diddy 5 Door Temple
- 
-valueAztecDiddy5DoorTemple
-=*;
-"
-nameAztec Diddy Balloon: 5DT
-
-value
-Balloon021
-H*F
--
-name%#Aztec Diddy Balloon: By Tiny Temple
-
-value
-Balloon055
-E*C
-*
-name" Aztec Diddy Balloon: Rear Tunnel
-
-value
-Balloon058
-D*B
- 
-nameAztec Diddy Half-Medal
-
-valueAztecDiddyHalfMedal
-á
-Lanky˝2˙
-;*9
-
-nameAztec Lanky Medal
-
-valueAztecLankyMedal
-H*F
-&
-nameAztec Lanky Vulture Shooting
-
-valueAztecLankyVulture
-I*G
-#
-nameAztec Lanky 5 Door Temple
- 
-valueAztecLanky5DoorTemple
-U*S
-)
-name!Aztec Lanky Llama Temple Barrel
-&
-valueAztecLankyLlamaTempleBarrel
-J*H
-#
-nameAztec Lanky Matching Game
-!
-valueAztecLankyMatchingGame
-R*P
-*
-name" Aztec Kasplat: Llama Temple Lava
-"
-valueAztecKasplatLlamaTemple
-T*R
-9
-name1/Aztec Lanky Balloon: Llama Temple Kong Room (1)
-
-value
-Balloon019
-T*R
-9
-name1/Aztec Lanky Balloon: Llama Temple Kong Room (2)
-
-value
-Balloon020
-=*;
-"
-nameAztec Lanky Balloon: 5DT
-
-value
-Balloon022
-D*B
- 
-nameAztec Lanky Half-Medal
-
-valueAztecLankyHalfMedal
-á
-Tiny˛2˚
-9*7
-
-nameAztec Tiny Medal
-
-valueAztecTinyMedal
-H*F
-"
-nameAztec Tiny Klaptrap Room
- 
-valueAztecTinyKlaptrapRoom
-P*N
-,
-name$"Aztec Kasplat: Hunky Chunky Barrel
-
-valueAztecKasplatNearLab
-G*E
-"
-nameAztec Tiny 5 Door Temple
-
-valueAztecTiny5DoorTemple
-D*B
- 
-nameAztec Tiny Beetle Race
-
-valueAztecTinyBeetleRace
-U*S
-0
-name(&Aztec Tiny Llama Temple Lava Pedestals
-
-valueAztecTinyLlamaTemple
-R*P
-7
-name/-Aztec Tiny Balloon: Tiny Temple Kong Room (2)
-
-value
-Balloon015
-R*P
-7
-name/-Aztec Tiny Balloon: Tiny Temple Kong Room (1)
-
-value
-Balloon016
-P*N
-5
-name-+Aztec Tiny Balloon: Llama Temple above lava
-
-value
-Balloon018
-B*@
-
-nameAztec Tiny Half-Medal
-
-valueAztecTinyHalfMedal
-ê
-DonkeyÖ2Ç
-=*;
-
-nameAztec Donkey Medal
-
-valueAztecDonkeyMedal
-L*J
-'
-nameAztec Donkey Free Llama Blast
-
-valueAztecDonkeyFreeLlama
-U*S
--
-name%#Aztec Kasplat: Behind DK Stone Door
-"
-valueAztecKasplatSandyBridge
-^*\
-5
-name-+Aztec Donkey Sealed Quicksand Tunnel Barrel
-#
-valueAztecDonkeyQuicksandCave
-K*I
-$
-nameAztec Donkey 5 Door Temple
-!
-valueAztecDonkey5DoorTemple
-:*8
- 
-nameAztec Cage: Lanky Kong
-
-value	LankyKong
-I*G
-.
-name&$Aztec Donkey Balloon: Snake Road (1)
-
-value
-Balloon054
-U*S
-:
-name20Aztec Donkey Balloon: Llama Temple Exterior Rear
-
-value
-Balloon056
-I*G
-.
-name&$Aztec Donkey Balloon: Snake Road (2)
-
-value
-Balloon057
-F*D
-!
-nameAztec Donkey Half-Medal
-
-valueAztecDonkeyHalfMedal
-ıî
-	LocationsÊî*‚î
-
-nameCustom Locations
-¬î
-
-categories≤î*Æî
-©
-
-MelonCrateö*ó
-
-singularcrate
-Á
-	locationsŸ2÷
-ß*§
--
-	reward_id plando_crate_0_location_reward
-
-nameMelon Crate 1
-(
-location_idplando_crate_0_location
-0
-vanilla_valueJungleJapes;In the Rambi Cave
-©*¶
--
-	reward_id plando_crate_1_location_reward
-
-nameMelon Crate 2
-(
-location_idplando_crate_1_location
-2
-vanilla_value!JungleJapes;Behind the Mountain
-§*°
--
-	reward_id plando_crate_2_location_reward
-
-nameMelon Crate 3
-(
-location_idplando_crate_2_location
--
-vanilla_valueAngryAztec;On Llama Temple
-§*°
--
-	reward_id plando_crate_3_location_reward
-
-nameMelon Crate 4
-(
-location_idplando_crate_3_location
--
-vanilla_valueAngryAztec;Near Gong Tower
-´*®
--
-	reward_id plando_crate_4_location_reward
-
-nameMelon Crate 5
-(
-location_idplando_crate_4_location
-4
-vanilla_value#!AngryAztec;Llama Temple: Entrance
-∞*≠
--
-	reward_id plando_crate_5_location_reward
-
-nameMelon Crate 6
-(
-location_idplando_crate_5_location
-9
-vanilla_value(&FranticFactory;Near Right Storage Shop
-¥*±
--
-	reward_id plando_crate_6_location_reward
-
-nameMelon Crate 7
-(
-location_idplando_crate_6_location
-=
-vanilla_value,*FranticFactory;Testing Shop Entrance Right
-£*†
--
-	reward_id plando_crate_7_location_reward
-
-nameMelon Crate 8
-(
-location_idplando_crate_7_location
-,
-vanilla_valueGloomyGalleon;Near Cactus
-©*¶
--
-	reward_id plando_crate_8_location_reward
-
-nameMelon Crate 9
-(
-location_idplando_crate_8_location
-2
-vanilla_value!FungiForest;Behind Rafters Barn
-®*•
--
-	reward_id plando_crate_9_location_reward
-
-nameMelon Crate 10
-(
-location_idplando_crate_9_location
-0
-vanilla_valueFungiForest;Owl Tree Clearing
-¨*©
-.
-	reward_id!plando_crate_10_location_reward
-
-nameMelon Crate 11
-)
-location_idplando_crate_10_location
-2
-vanilla_value!FungiForest;Near Thornvine Barn
-≤*Ø
-.
-	reward_id!plando_crate_11_location_reward
-
-nameMelon Crate 12
-)
-location_idplando_crate_11_location
-8
-vanilla_value'%FungiForest;Thornvine Barn: Back Left
-∂*≥
-.
-	reward_id!plando_crate_12_location_reward
-
-nameMelon Crate 13
-)
-location_idplando_crate_12_location
-<
-vanilla_value+)CreepyCastle;Lower Cave: Behind Mausoleum
-
-nameMelon Crates
-˛O
-KasplatÚO*ÔO
-
-singular	kasplat
-¡O
-	locations≥O2∞O
-˚*¯
-=
-	reward_id0.plando_JapesDonkeyKasplatRando_location_reward
-
-nameJapes Donkey Kasplat
-8
-location_id)'plando_JapesDonkeyKasplatRando_location
-
-levelJungleJapes
-
-kongdonkey
-3
-vanilla_value" Japes Kasplat: Hive Tunnel Lower
-ˇ*¸
-<
-	reward_id/-plando_JapesDiddyKasplatRando_location_reward
-
-nameJapes Diddy Kasplat
-7
-location_id(&plando_JapesDiddyKasplatRando_location
-
-levelJungleJapes
-
-kongdiddy
-;
-vanilla_value*(Japes Kasplat: Tunnel Near Painting Room
-˙*˜
-<
-	reward_id/-plando_JapesLankyKasplatRando_location_reward
-
-nameJapes Lanky Kasplat
-7
-location_id(&plando_JapesLankyKasplatRando_location
-
-levelJungleJapes
-
-konglanky
-6
-vanilla_value%#Japes Kasplat: By Lanky Slope Bonus
-Û*
-;
-	reward_id.,plando_JapesTinyKasplatRando_location_reward
-
-nameJapes Tiny Kasplat
-6
-location_id'%plando_JapesTinyKasplatRando_location
-
-levelJungleJapes
-
-kongtiny
-3
-vanilla_value" Japes Kasplat: Hive Tunnel Upper
-ı*Ú
-=
-	reward_id0.plando_JapesChunkyKasplatRando_location_reward
-
-nameJapes Chunky Kasplat
-8
-location_id)'plando_JapesChunkyKasplatRando_location
-
-levelJungleJapes
-
-kongchunky
--
-vanilla_valueJapes Kasplat: Underground
-˝*˙
-=
-	reward_id0.plando_AztecDonkeyKasplatRando_location_reward
-
-nameAztec Donkey Kasplat
-8
-location_id)'plando_AztecDonkeyKasplatRando_location
-
-level
-AngryAztec
-
-kongdonkey
-6
-vanilla_value%#Aztec Kasplat: Behind DK Stone Door
-Û*
-<
-	reward_id/-plando_AztecDiddyKasplatRando_location_reward
-
-nameAztec Diddy Kasplat
-7
-location_id(&plando_AztecDiddyKasplatRando_location
-
-level
-AngryAztec
-
-kongdiddy
-0
-vanilla_valueAztec Kasplat: On Tiny Temple
-ˆ*Û
-<
-	reward_id/-plando_AztecLankyKasplatRando_location_reward
-
-nameAztec Lanky Kasplat
-7
-location_id(&plando_AztecLankyKasplatRando_location
-
-level
-AngryAztec
-
-konglanky
-3
-vanilla_value" Aztec Kasplat: Llama Temple Lava
-Ù*Ò
-;
-	reward_id.,plando_AztecTinyKasplatRando_location_reward
-
-nameAztec Tiny Kasplat
-6
-location_id'%plando_AztecTinyKasplatRando_location
-
-level
-AngryAztec
-
-kongtiny
-5
-vanilla_value$"Aztec Kasplat: Hunky Chunky Barrel
-˝*˙
-=
-	reward_id0.plando_AztecChunkyKasplatRando_location_reward
-
-nameAztec Chunky Kasplat
-8
-location_id)'plando_AztecChunkyKasplatRando_location
-
-level
-AngryAztec
-
-kongchunky
-6
-vanilla_value%#Aztec Kasplat: Chunky 5-Door Temple
-ä*á
-?
-	reward_id20plando_FactoryDonkeyKasplatRando_location_reward
- 
-nameFactory Donkey Kasplat
-:
-location_id+)plando_FactoryDonkeyKasplatRando_location
-
-levelFranticFactory
-
-kongdonkey
-9
-vanilla_value(&Factory Kasplat: Upper Production Pipe
-É*Ä
->
-	reward_id1/plando_FactoryDiddyKasplatRando_location_reward
-
-nameFactory Diddy Kasplat
-9
-location_id*(plando_FactoryDiddyKasplatRando_location
-
-levelFranticFactory
-
-kongdiddy
-6
-vanilla_value%#Factory Kasplat: Base of Production
-Ù*Ò
->
-	reward_id1/plando_FactoryLankyKasplatRando_location_reward
-
-nameFactory Lanky Kasplat
-9
-location_id*(plando_FactoryLankyKasplatRando_location
-
-levelFranticFactory
-
-konglanky
-'
-vanilla_valueFactory Kasplat: R&D
-˚*¯
-=
-	reward_id0.plando_FactoryTinyKasplatRando_location_reward
-
-nameFactory Tiny Kasplat
-8
-location_id)'plando_FactoryTinyKasplatRando_location
-
-levelFranticFactory
-
-kongtiny
-2
-vanilla_value!Factory Kasplat: Pole to Arcade
-Ä*˝
-?
-	reward_id20plando_FactoryChunkyKasplatRando_location_reward
- 
-nameFactory Chunky Kasplat
-:
-location_id+)plando_FactoryChunkyKasplatRando_location
-
-levelFranticFactory
-
-kongchunky
-/
-vanilla_valueFactory Kasplat: Block Tower
-Ñ*Å
-?
-	reward_id20plando_GalleonDonkeyKasplatRando_location_reward
- 
-nameGalleon Donkey Kasplat
-:
-location_id+)plando_GalleonDonkeyKasplatRando_location
-
-levelGloomyGalleon
-
-kongdonkey
-4
-vanilla_value#!Galleon Kasplat: Diddy Gold Tower
-Å*˛
->
-	reward_id1/plando_GalleonDiddyKasplatRando_location_reward
-
-nameGalleon Diddy Kasplat
-9
-location_id*(plando_GalleonDiddyKasplatRando_location
-
-levelGloomyGalleon
-
-kongdiddy
-5
-vanilla_value$"Galleon Kasplat: Lighthouse Alcove
-Ä*˝
->
-	reward_id1/plando_GalleonLankyKasplatRando_location_reward
-
-nameGalleon Lanky Kasplat
-9
-location_id*(plando_GalleonLankyKasplatRando_location
-
-levelGloomyGalleon
-
-konglanky
-4
-vanilla_value#!Galleon Kasplat: Cannon Game Room
-ˆ*Û
-=
-	reward_id0.plando_GalleonTinyKasplatRando_location_reward
-
-nameGalleon Tiny Kasplat
-8
-location_id)'plando_GalleonTinyKasplatRando_location
-
-levelGloomyGalleon
-
-kongtiny
-.
-vanilla_valueGalleon Kasplat: Past Vines
-Ç*ˇ
-?
-	reward_id20plando_GalleonChunkyKasplatRando_location_reward
- 
-nameGalleon Chunky Kasplat
-:
-location_id+)plando_GalleonChunkyKasplatRando_location
-
-levelGloomyGalleon
-
-kongchunky
-2
-vanilla_value!Galleon Kasplat: Musical Cactus
-É*Ä
->
-	reward_id1/plando_ForestDonkeyKasplatRando_location_reward
-
-nameForest Donkey Kasplat
-9
-location_id*(plando_ForestDonkeyKasplatRando_location
-
-levelFungiForest
-
-kongdonkey
-8
-vanilla_value'%Forest Kasplat: Behind Thornvine Barn
-ˇ*¸
-=
-	reward_id0.plando_ForestDiddyKasplatRando_location_reward
-
-nameForest Diddy Kasplat
-8
-location_id)'plando_ForestDiddyKasplatRando_location
-
-levelFungiForest
-
-kongdiddy
-8
-vanilla_value'%Forest Kasplat: Inside Giant Mushroom
-¯*ı
-=
-	reward_id0.plando_ForestLankyKasplatRando_location_reward
-
-nameForest Lanky Kasplat
-8
-location_id)'plando_ForestLankyKasplatRando_location
-
-levelFungiForest
-
-konglanky
-1
-vanilla_value Forest Kasplat: Under Owl Tree
-É*Ä
-<
-	reward_id/-plando_ForestTinyKasplatRando_location_reward
-
-nameForest Tiny Kasplat
-7
-location_id(&plando_ForestTinyKasplatRando_location
-
-levelFungiForest
-
-kongtiny
-@
-vanilla_value/-Forest Kasplat: Mushroom Exterior Lower Floor
-ä*á
->
-	reward_id1/plando_ForestChunkyKasplatRando_location_reward
-
-nameForest Chunky Kasplat
-9
-location_id*(plando_ForestChunkyKasplatRando_location
-
-levelFungiForest
-
-kongchunky
-?
-vanilla_value.,Forest Kasplat: Mushroom Exterior Night Door
-˙*˜
-=
-	reward_id0.plando_CavesDonkeyKasplatRando_location_reward
-
-nameCaves Donkey Kasplat
-8
-location_id)'plando_CavesDonkeyKasplatRando_location
-
-levelCrystalCaves
-
-kongdonkey
-1
-vanilla_value Caves Kasplat: Near Ice Castle
-˘*ˆ
-<
-	reward_id/-plando_CavesDiddyKasplatRando_location_reward
-
-nameCaves Diddy Kasplat
-7
-location_id(&plando_CavesDiddyKasplatRando_location
-
-levelCrystalCaves
-
-kongdiddy
-4
-vanilla_value#!Caves Kasplat: Mini Room by Funky
-˜*Ù
-<
-	reward_id/-plando_CavesLankyKasplatRando_location_reward
-
-nameCaves Lanky Kasplat
-7
-location_id(&plando_CavesLankyKasplatRando_location
-
-levelCrystalCaves
-
-konglanky
-2
-vanilla_value!Caves Kasplat: On Warp 5 Pillar
-ˆ*Û
-;
-	reward_id.,plando_CavesTinyKasplatRando_location_reward
-
-nameCaves Tiny Kasplat
-6
-location_id'%plando_CavesTinyKasplatRando_location
-
-levelCrystalCaves
-
-kongtiny
-5
-vanilla_value$"Caves Kasplat: Cabins Central Rise
-˜*Ù
-=
-	reward_id0.plando_CavesChunkyKasplatRando_location_reward
-
-nameCaves Chunky Kasplat
-8
-location_id)'plando_CavesChunkyKasplatRando_location
-
-levelCrystalCaves
-
-kongchunky
-.
-vanilla_valueCaves Kasplat: On the Igloo
-˛*˚
->
-	reward_id1/plando_CastleDonkeyKasplatRando_location_reward
-
-nameCastle Donkey Kasplat
-9
-location_id*(plando_CastleDonkeyKasplatRando_location
-
-levelCreepyCastle
-
-kongdonkey
-2
-vanilla_value!Castle Kasplat: Inside the Tree
-¸*˘
-=
-	reward_id0.plando_CastleDiddyKasplatRando_location_reward
-
-nameCastle Diddy Kasplat
-8
-location_id)'plando_CastleDiddyKasplatRando_location
-
-levelCreepyCastle
-
-kongdiddy
-4
-vanilla_value#!Castle Kasplat: Lower Cave Center
-Ö*Ç
-=
-	reward_id0.plando_CastleLankyKasplatRando_location_reward
-
-nameCastle Lanky Kasplat
-8
-location_id)'plando_CastleLankyKasplatRando_location
-
-levelCreepyCastle
-
-konglanky
-=
-vanilla_value,*Castle Kasplat: Near Rocketbarrel Overhang
-˘*ˆ
-<
-	reward_id/-plando_CastleTinyKasplatRando_location_reward
-
-nameCastle Tiny Kasplat
-7
-location_id(&plando_CastleTinyKasplatRando_location
-
-levelCreepyCastle
-
-kongtiny
-5
-vanilla_value$"Castle Kasplat: On a lone platform
-É*Ä
->
-	reward_id1/plando_CastleChunkyKasplatRando_location_reward
-
-nameCastle Chunky Kasplat
-9
-location_id*(plando_CastleChunkyKasplatRando_location
-
-levelCreepyCastle
-
-kongchunky
-7
-vanilla_value&$Castle Kasplat: Near Upper Cave Shop
-*Ì
-=
-	reward_id0.plando_IslesDonkeyKasplatRando_location_reward
-
-nameIsles Donkey Kasplat
-8
-location_id)'plando_IslesDonkeyKasplatRando_location
-
-level	DKIsles
-
-kongdonkey
-,
-vanilla_valueIsles Kasplat: Helm Lobby
-Ó*Î
-<
-	reward_id/-plando_IslesDiddyKasplatRando_location_reward
-
-nameIsles Diddy Kasplat
-7
-location_id(&plando_IslesDiddyKasplatRando_location
-
-level	DKIsles
-
-kongdiddy
-.
-vanilla_valueIsles Kasplat: Castle Lobby
-Û*
-<
-	reward_id/-plando_IslesLankyKasplatRando_location_reward
-
-nameIsles Lanky Kasplat
-7
-location_id(&plando_IslesLankyKasplatRando_location
-
-level	DKIsles
-
-konglanky
-3
-vanilla_value" Isles Kasplat: Caves Lobby Punch
-Ô*Ï
-;
-	reward_id.,plando_IslesTinyKasplatRando_location_reward
-
-nameIsles Tiny Kasplat
-6
-location_id'%plando_IslesTinyKasplatRando_location
-
-level	DKIsles
-
-kongtiny
-3
-vanilla_value" Isles Kasplat: Factory Lobby Box
-Û*
-=
-	reward_id0.plando_IslesChunkyKasplatRando_location_reward
-
-nameIsles Chunky Kasplat
-8
-location_id)'plando_IslesChunkyKasplatRando_location
-
-level	DKIsles
-
-kongchunky
-/
-vanilla_valueIsles Kasplat: Galleon Lobby
-
-name
-Kasplats
-Í
-	DirtPatch‹*Ÿ
-
-singularpatch
-©
-	locationsõ2ò
-•*¢
--
-	reward_id plando_patch_0_location_reward
-
-nameDirt Patch 1
-(
-location_idplando_patch_0_location
-/
-vanilla_valueJungleJapes;On Painting Hill
-ô*ñ
--
-	reward_id plando_patch_1_location_reward
-
-nameDirt Patch 2
-(
-location_idplando_patch_1_location
-#
-vanilla_valueAngryAztec;Oasis
-û*õ
--
-	reward_id plando_patch_2_location_reward
-
-nameDirt Patch 3
-(
-location_idplando_patch_2_location
-(
-vanilla_valueAngryAztec;Chunky 5DT
-°*û
--
-	reward_id plando_patch_3_location_reward
-
-nameDirt Patch 4
-(
-location_idplando_patch_3_location
-+
-vanilla_valueFranticFactory;Dark Room
-∞*≠
--
-	reward_id plando_patch_4_location_reward
-
-nameDirt Patch 5
-(
-location_idplando_patch_4_location
-:
-vanilla_value)'GloomyGalleon;Lighthouse: Interior Rear
-ß*§
--
-	reward_id plando_patch_5_location_reward
-
-nameDirt Patch 6
-(
-location_idplando_patch_5_location
-1
-vanilla_value FungiForest;Front of Beanstalk
-ü*ú
--
-	reward_id plando_patch_6_location_reward
-
-nameDirt Patch 7
-(
-location_idplando_patch_6_location
-)
-vanilla_valueFungiForest;Mill Grass
-°*û
--
-	reward_id plando_patch_7_location_reward
-
-nameDirt Patch 8
-(
-location_idplando_patch_7_location
-+
-vanilla_valueCrystalCaves;Giant Kosha
-≠*™
--
-	reward_id plando_patch_8_location_reward
-
-nameDirt Patch 9
-(
-location_idplando_patch_8_location
-7
-vanilla_value&$CreepyCastle;Top of Castle Near Shop
-©*¶
--
-	reward_id plando_patch_9_location_reward
-
-nameDirt Patch 10
-(
-location_idplando_patch_9_location
-2
-vanilla_value!DKIsles;Front of Fungi Building
-•*¢
-.
-	reward_id!plando_patch_10_location_reward
-
-nameDirt Patch 11
-)
-location_idplando_patch_10_location
-,
-vanilla_valueDKIsles;On Aztec Building
-Æ*´
-.
-	reward_id!plando_patch_11_location_reward
-
-nameDirt Patch 12
-)
-location_idplando_patch_11_location
-5
-vanilla_value$"DKIsles;Under Caves Lobby Entrance
-®*•
-.
-	reward_id!plando_patch_12_location_reward
-
-nameDirt Patch 13
-)
-location_idplando_patch_12_location
-/
-vanilla_valueDKIsles;Castle Lobby: Center
-≤*Ø
-.
-	reward_id!plando_patch_13_location_reward
-
-nameDirt Patch 14
-)
-location_idplando_patch_13_location
-9
-vanilla_value(&DKIsles;Training Grounds: Banana Hoard
-±*Æ
-.
-	reward_id!plando_patch_14_location_reward
-
-nameDirt Patch 15
-)
-location_idplando_patch_14_location
-8
-vanilla_value'%DKIsles;Training Grounds: Rear Tunnel
-†*ù
-.
-	reward_id!plando_patch_15_location_reward
-
-nameDirt Patch 16
-)
-location_idplando_patch_15_location
-'
-vanilla_valueDKIsles;Prison: Back
-
-nameDirt Patches
-Œ6
-WrinklyDooræ6*ª6
-
-singularwrinkly_door
-É6
-	locationsı52Ú5
-¿*Ω
- 
-nameJapes Donkey Hint Door
-9
-vanilla_value(&JungleJapes;Japes Lobby - Middle Right
-
-levelJungleJapes
-
-kongdonkey
-4
-location_id%#plando_JapesDonkeyDoor_wrinkly_door
-π*∂
-
-nameJapes Diddy Hint Door
-5
-vanilla_value$"JungleJapes;Japes Lobby - Far Left
-
-levelJungleJapes
-
-kongdiddy
-3
-location_id$"plando_JapesDiddyDoor_wrinkly_door
-º*π
-
-nameJapes Lanky Hint Door
-8
-vanilla_value'%JungleJapes;Japes Lobby - Close Right
-
-levelJungleJapes
-
-konglanky
-3
-location_id$"plando_JapesLankyDoor_wrinkly_door
-∑*¥
-
-nameJapes Tiny Hint Door
-6
-vanilla_value%#JungleJapes;Japes Lobby - Far Right
-
-levelJungleJapes
-
-kongtiny
-2
-location_id#!plando_JapesTinyDoor_wrinkly_door
-æ*ª
- 
-nameJapes Chunky Hint Door
-7
-vanilla_value&$JungleJapes;Japes Lobby - Close Left
-
-levelJungleJapes
-
-kongchunky
-4
-location_id%#plando_JapesChunkyDoor_wrinkly_door
-Ω*∫
- 
-nameAztec Donkey Hint Door
-7
-vanilla_value&$AngryAztec;Aztec Lobby - Pillar Wall
-
-level
-AngryAztec
-
-kongdonkey
-4
-location_id%#plando_AztecDonkeyDoor_wrinkly_door
-∫*∑
-
-nameAztec Diddy Hint Door
-7
-vanilla_value&$AngryAztec;Aztec Lobby - Lower Right
-
-level
-AngryAztec
-
-kongdiddy
-3
-location_id$"plando_AztecDiddyDoor_wrinkly_door
-Ω*∫
-
-nameAztec Lanky Hint Door
-:
-vanilla_value)'AngryAztec;Aztec Lobby - Left of Portal
-
-level
-AngryAztec
-
-konglanky
-3
-location_id$"plando_AztecLankyDoor_wrinkly_door
-ª*∏
-
-nameAztec Tiny Hint Door
-;
-vanilla_value*(AngryAztec;Aztec Lobby - Right of Portal
-
-level
-AngryAztec
-
-kongtiny
-2
-location_id#!plando_AztecTinyDoor_wrinkly_door
-ª*∏
- 
-nameAztec Chunky Hint Door
-5
-vanilla_value$"AngryAztec;Aztec Lobby - Back Room
-
-level
-AngryAztec
-
-kongchunky
-4
-location_id%#plando_AztecChunkyDoor_wrinkly_door
-»*≈
-"
-nameFactory Donkey Hint Door
-:
-vanilla_value)'FranticFactory;Factory Lobby - Low Left
-
-levelFranticFactory
-
-kongdonkey
-6
-location_id'%plando_FactoryDonkeyDoor_wrinkly_door
-≈*¬
-!
-nameFactory Diddy Hint Door
-:
-vanilla_value)'FranticFactory;Factory Lobby - Top Left
-
-levelFranticFactory
-
-kongdiddy
-5
-location_id&$plando_FactoryDiddyDoor_wrinkly_door
-«*ƒ
-!
-nameFactory Lanky Hint Door
-<
-vanilla_value+)FranticFactory;Factory Lobby - Top Center
-
-levelFranticFactory
-
-konglanky
-5
-location_id&$plando_FactoryLankyDoor_wrinkly_door
-√*¿
- 
-nameFactory Tiny Hint Door
-;
-vanilla_value*(FranticFactory;Factory Lobby - Top Right
-
-levelFranticFactory
-
-kongtiny
-4
-location_id%#plando_FactoryTinyDoor_wrinkly_door
-…*∆
-"
-nameFactory Chunky Hint Door
-;
-vanilla_value*(FranticFactory;Factory Lobby - Low Right
-
-levelFranticFactory
-
-kongchunky
-6
-location_id'%plando_FactoryChunkyDoor_wrinkly_door
-∆*√
-"
-nameGalleon Donkey Hint Door
-9
-vanilla_value(&GloomyGalleon;Galleon Lobby - Far Left
-
-levelGloomyGalleon
-
-kongdonkey
-6
-location_id'%plando_GalleonDonkeyDoor_wrinkly_door
-ƒ*¡
-!
-nameGalleon Diddy Hint Door
-:
-vanilla_value)'GloomyGalleon;Galleon Lobby - Far Right
-
-levelGloomyGalleon
-
-kongdiddy
-5
-location_id&$plando_GalleonDiddyDoor_wrinkly_door
-∆*√
-!
-nameGalleon Lanky Hint Door
-<
-vanilla_value+)GloomyGalleon;Galleon Lobby - Close Right
-
-levelGloomyGalleon
-
-konglanky
-5
-location_id&$plando_GalleonLankyDoor_wrinkly_door
-∆*√
- 
-nameGalleon Tiny Hint Door
-?
-vanilla_value.,GloomyGalleon;Galleon Lobby - Near DK Portal
-
-levelGloomyGalleon
-
-kongtiny
-4
-location_id%#plando_GalleonTinyDoor_wrinkly_door
-»*≈
-"
-nameGalleon Chunky Hint Door
-;
-vanilla_value*(GloomyGalleon;Galleon Lobby - Close Left
-
-levelGloomyGalleon
-
-kongchunky
-6
-location_id'%plando_GalleonChunkyDoor_wrinkly_door
-¬*ø
-!
-nameForest Donkey Hint Door
-9
-vanilla_value(&FungiForest;Forest Lobby - On High Box
-
-levelFungiForest
-
-kongdonkey
-5
-location_id&$plando_ForestDonkeyDoor_wrinkly_door
- *«
- 
-nameForest Diddy Hint Door
-D
-vanilla_value31FungiForest;Forest Lobby - Near Gorilla Gone Door
-
-levelFungiForest
-
-kongdiddy
-4
-location_id%#plando_ForestDiddyDoor_wrinkly_door
-Œ*À
- 
-nameForest Lanky Hint Door
-H
-vanilla_value75FungiForest;Forest Lobby - Opposite Gorilla Gone Door
-
-levelFungiForest
-
-konglanky
-4
-location_id%#plando_ForestLankyDoor_wrinkly_door
-ø*º
-
-nameForest Tiny Hint Door
-<
-vanilla_value+)FungiForest;Forest Lobby - Near B. Locker
-
-levelFungiForest
-
-kongtiny
-3
-location_id$"plando_ForestTinyDoor_wrinkly_door
-ƒ*¡
-!
-nameForest Chunky Hint Door
-;
-vanilla_value*(FungiForest;Forest Lobby - Near Entrance
-
-levelFungiForest
-
-kongchunky
-5
-location_id&$plando_ForestChunkyDoor_wrinkly_door
-æ*ª
- 
-nameCaves Donkey Hint Door
-6
-vanilla_value%#CrystalCaves;Caves Lobby - Far Left
-
-levelCrystalCaves
-
-kongdonkey
-4
-location_id%#plando_CavesDonkeyDoor_wrinkly_door
-º*π
-
-nameCaves Diddy Hint Door
-7
-vanilla_value&$CrystalCaves;Caves Lobby - Top Ledge
-
-levelCrystalCaves
-
-kongdiddy
-3
-location_id$"plando_CavesDiddyDoor_wrinkly_door
-º*π
-
-nameCaves Lanky Hint Door
-7
-vanilla_value&$CrystalCaves;Caves Lobby - Near Left
-
-levelCrystalCaves
-
-konglanky
-3
-location_id$"plando_CavesLankyDoor_wrinkly_door
-π*∂
-
-nameCaves Tiny Hint Door
-7
-vanilla_value&$CrystalCaves;Caves Lobby - Far Right
-
-levelCrystalCaves
-
-kongtiny
-2
-location_id#!plando_CavesTinyDoor_wrinkly_door
-¿*Ω
- 
-nameCaves Chunky Hint Door
-8
-vanilla_value'%CrystalCaves;Caves Lobby - Near Right
-
-levelCrystalCaves
-
-kongchunky
-4
-location_id%#plando_CavesChunkyDoor_wrinkly_door
-À*»
-!
-nameCastle Donkey Hint Door
-A
-vanilla_value0.CreepyCastle;Castle Lobby - Central Pillar (1)
-
-levelCreepyCastle
-
-kongdonkey
-5
-location_id&$plando_CastleDonkeyDoor_wrinkly_door
-»*≈
- 
-nameCastle Diddy Hint Door
-A
-vanilla_value0.CreepyCastle;Castle Lobby - Central Pillar (2)
-
-levelCreepyCastle
-
-kongdiddy
-4
-location_id%#plando_CastleDiddyDoor_wrinkly_door
-»*≈
- 
-nameCastle Lanky Hint Door
-A
-vanilla_value0.CreepyCastle;Castle Lobby - Central Pillar (3)
-
-levelCreepyCastle
-
-konglanky
-4
-location_id%#plando_CastleLankyDoor_wrinkly_door
-≈*¬
-
-nameCastle Tiny Hint Door
-A
-vanilla_value0.CreepyCastle;Castle Lobby - Central Pillar (4)
-
-levelCreepyCastle
-
-kongtiny
-3
-location_id$"plando_CastleTinyDoor_wrinkly_door
-À*»
-!
-nameCastle Chunky Hint Door
-A
-vanilla_value0.CreepyCastle;Castle Lobby - Central Pillar (5)
-
-levelCreepyCastle
-
-kongchunky
-5
-location_id&$plando_CastleChunkyDoor_wrinkly_door
-
-nameWrinkly Doors
-ü
-CrownPadí*è
-
-singulararena
-ÿ
-	locations 2«
-À*»
-6
-	reward_id)'plando_JapesBattleArena_location_reward
-
-nameJapes Battle Arena
-
-levelJungleJapes
-1
-location_id" plando_JapesBattleArena_location
-%
-vanilla_valueNear Low Hill Shop
-—*Œ
-6
-	reward_id)'plando_AztecBattleArena_location_reward
-
-nameAztec Battle Arena
-
-level
-AngryAztec
-1
-location_id" plando_AztecBattleArena_location
-,
-vanilla_valueTiny Temple: Vulture Room
-’*“
-8
-	reward_id+)plando_FactoryBattleArena_location_reward
-
-nameFactory Battle Arena
-
-levelFranticFactory
-3
-location_id$"plando_FactoryBattleArena_location
-&
-vanilla_valueUnder R&D Grate (1)
-“*œ
-8
-	reward_id+)plando_GalleonBattleArena_location_reward
-
-nameGalleon Battle Arena
-
-levelGloomyGalleon
-3
-location_id$"plando_GalleonBattleArena_location
-$
-vanilla_valueUnder Cavern Shop
-ÿ*’
-7
-	reward_id*(plando_ForestBattleArena_location_reward
-
-nameForest Battle Arena
-
-levelFungiForest
-2
-location_id#!plando_ForestBattleArena_location
-/
-vanilla_valueMushroom Exterior Top Ladder
-Œ*À
-6
-	reward_id)'plando_CavesBattleArena_location_reward
-
-nameCaves Battle Arena
-
-levelCrystalCaves
-1
-location_id" plando_CavesBattleArena_location
-'
-vanilla_valueRotating Cabin: Wall
-œ*Ã
-7
-	reward_id*(plando_CastleBattleArena_location_reward
-
-nameCastle Battle Arena
-
-levelCreepyCastle
-2
-location_id#!plando_CastleBattleArena_location
-%
-vanilla_valueGreenhouse: Center
-—*Œ
-7
-	reward_id*(plando_IslesBattleArena1_location_reward
-
-nameIsles Battle Arena 1
-
-level	DKIsles
-2
-location_id#!plando_IslesBattleArena1_location
-+
-vanilla_valueSnide's Room: Under Rock
-÷*”
-7
-	reward_id*(plando_IslesBattleArena2_location_reward
-
-nameIsles Battle Arena 2
-
-level	DKIsles
-2
-location_id#!plando_IslesBattleArena2_location
-0
-vanilla_valueFungi Lobby: Gorilla Gone Box
- *«
-5
-	reward_id(&plando_HelmBattleArena_location_reward
-
-nameHelm Battle Arena
-
-levelHideoutHelm
-0
-location_id!plando_HelmBattleArena_location
-'
-vanilla_valueTop of Blast-o-Matic
-
-nameBattle Crown Arenas
-¡4
-	TnsPortal≥4*∞4
-
-singular
-tns_portal
-3
-	locations‚32ﬂ3
-π*∂
-#
-nameJungle Japes TnS Portal 1
-
-none_possible  
-
-levelJungleJapes
-0
-vanilla_valueJungleJapes;First Tunnel Cave
-0
-location_id!plando_JungleJapes_0_tns_portal
-ú*ô
-#
-nameJungle Japes TnS Portal 2
-
-none_possible  
-
-levelJungleJapes
-
-vanilla_value 
-0
-location_id!plando_JungleJapes_1_tns_portal
-∫*∑
-#
-nameJungle Japes TnS Portal 3
-
-none_possible  
-
-levelJungleJapes
-1
-vanilla_value JungleJapes;Rambi Boulder Cave
-0
-location_id!plando_JungleJapes_2_tns_portal
-†*ù
-#
-nameJungle Japes TnS Portal 4
-
-none_possible 
-
-levelJungleJapes
-
-vanilla_valuenone
-0
-location_id!plando_JungleJapes_3_tns_portal
-†*ù
-#
-nameJungle Japes TnS Portal 5
-
-none_possible 
-
-levelJungleJapes
-
-vanilla_valuenone
-0
-location_id!plando_JungleJapes_4_tns_portal
-¬*ø
-"
-nameAngry Aztec TnS Portal 1
-
-none_possible  
-
-level
-AngryAztec
-<
-vanilla_value+)AngryAztec;Right of Quicksand Tunnel Shop
-/
-location_id plando_AngryAztec_0_tns_portal
-∑*¥
-"
-nameAngry Aztec TnS Portal 2
-
-none_possible  
-
-level
-AngryAztec
-1
-vanilla_value AngryAztec;Left of Tunnel Shop
-/
-location_id plando_AngryAztec_1_tns_portal
-≥*∞
-"
-nameAngry Aztec TnS Portal 3
-
-none_possible  
-
-level
-AngryAztec
--
-vanilla_valueAngryAztec;Near Oasis Shop
-/
-location_id plando_AngryAztec_2_tns_portal
-∫*∑
-"
-nameAngry Aztec TnS Portal 4
-
-none_possible 
-
-level
-AngryAztec
-4
-vanilla_value#!AngryAztec;Near Vulture Cage Shop
-/
-location_id plando_AngryAztec_3_tns_portal
-Æ*´
-"
-nameAngry Aztec TnS Portal 5
-
-none_possible 
-
-level
-AngryAztec
-(
-vanilla_valueAngryAztec;Behind 5DT
-/
-location_id plando_AngryAztec_4_tns_portal
-ø*º
-&
-nameFrantic Factory TnS Portal 1
-
-none_possible  
-
-levelFranticFactory
--
-vanilla_valueFranticFactory;Arcade Room
-3
-location_id$"plando_FranticFactory_0_tns_portal
-√*¿
-&
-nameFrantic Factory TnS Portal 2
-
-none_possible  
-
-levelFranticFactory
-1
-vanilla_value FranticFactory;Production Room
-3
-location_id$"plando_FranticFactory_1_tns_portal
-Œ*À
-&
-nameFrantic Factory TnS Portal 3
-
-none_possible  
-
-levelFranticFactory
-<
-vanilla_value+)FranticFactory;R&D across from Piano Game
-3
-location_id$"plando_FranticFactory_2_tns_portal
-ø*º
-&
-nameFrantic Factory TnS Portal 4
-
-none_possible 
-
-levelFranticFactory
--
-vanilla_valueFranticFactory;Block Tower
-3
-location_id$"plando_FranticFactory_3_tns_portal
-¿*Ω
-&
-nameFrantic Factory TnS Portal 5
-
-none_possible 
-
-levelFranticFactory
-.
-vanilla_valueFranticFactory;Storage Room
-3
-location_id$"plando_FranticFactory_4_tns_portal
-…*∆
-%
-nameGloomy Galleon TnS Portal 1
-
-none_possible  
-
-levelGloomyGalleon
-:
-vanilla_value)'GloomyGalleon;Cavern Alcove Past Planks
-2
-location_id#!plando_GloomyGalleon_0_tns_portal
-π*∂
-%
-nameGloomy Galleon TnS Portal 2
-
-none_possible  
-
-levelGloomyGalleon
-*
-vanilla_valueGloomyGalleon;Deep Hole
-2
-location_id#!plando_GloomyGalleon_1_tns_portal
-∫*∑
-%
-nameGloomy Galleon TnS Portal 3
-
-none_possible  
-
-levelGloomyGalleon
-+
-vanilla_valueGloomyGalleon;Behind 2DS
-2
-location_id#!plando_GloomyGalleon_2_tns_portal
-ƒ*¡
-%
-nameGloomy Galleon TnS Portal 4
-
-none_possible 
-
-levelGloomyGalleon
-5
-vanilla_value$"GloomyGalleon;Behind Enguarde Door
-2
-location_id#!plando_GloomyGalleon_3_tns_portal
-∂*≥
-%
-nameGloomy Galleon TnS Portal 5
-
-none_possible 
-
-levelGloomyGalleon
-'
-vanilla_valueGloomyGalleon;Cactus
-2
-location_id#!plando_GloomyGalleon_4_tns_portal
-Ω*∫
-#
-nameFungi Forest TnS Portal 1
-
-none_possible  
-
-levelFungiForest
-4
-vanilla_value#!FungiForest;Behind Thornvine Barn
-0
-location_id!plando_FungiForest_0_tns_portal
-Ω*∫
-#
-nameFungi Forest TnS Portal 2
-
-none_possible  
-
-levelFungiForest
-4
-vanilla_value#!FungiForest;Beanstalk Area Alcove
-0
-location_id!plando_FungiForest_1_tns_portal
-∑*¥
-#
-nameFungi Forest TnS Portal 3
-
-none_possible  
-
-levelFungiForest
-.
-vanilla_valueFungiForest;Near Mills Shop
-0
-location_id!plando_FungiForest_2_tns_portal
-Ω*∫
-#
-nameFungi Forest TnS Portal 4
-
-none_possible 
-
-levelFungiForest
-4
-vanilla_value#!FungiForest;Top of Giant Mushroom
-0
-location_id!plando_FungiForest_3_tns_portal
-π*∂
-#
-nameFungi Forest TnS Portal 5
-
-none_possible 
-
-levelFungiForest
-0
-vanilla_valueFungiForest;Owl Area Clearing
-0
-location_id!plando_FungiForest_4_tns_portal
-Ω*∫
-$
-nameCrystal Caves TnS Portal 1
-
-none_possible  
-
-levelCrystalCaves
-1
-vanilla_value CrystalCaves;On Rotating Cabin
-1
-location_id" plando_CrystalCaves_0_tns_portal
-æ*ª
-$
-nameCrystal Caves TnS Portal 2
-
-none_possible  
-
-levelCrystalCaves
-2
-vanilla_value!CrystalCaves;Ice Cave Near Shop
-1
-location_id" plando_CrystalCaves_1_tns_portal
-æ*ª
-$
-nameCrystal Caves TnS Portal 3
-
-none_possible  
-
-levelCrystalCaves
-2
-vanilla_value!CrystalCaves;Giant Boulder Room
-1
-location_id" plando_CrystalCaves_2_tns_portal
-∫*∑
-$
-nameCrystal Caves TnS Portal 4
-
-none_possible 
-
-levelCrystalCaves
-.
-vanilla_valueCrystalCaves;On Lanky Cabin
-1
-location_id" plando_CrystalCaves_3_tns_portal
-∂*≥
-$
-nameCrystal Caves TnS Portal 5
-
-none_possible 
-
-levelCrystalCaves
-*
-vanilla_valueCrystalCaves;Near Igloo
-1
-location_id" plando_CrystalCaves_4_tns_portal
-ª*∏
-$
-nameCreepy Castle TnS Portal 1
-
-none_possible  
-
-levelCreepyCastle
-/
-vanilla_valueCreepyCastle;Near Greenhouse
-1
-location_id" plando_CreepyCastle_0_tns_portal
-¡*æ
-$
-nameCreepy Castle TnS Portal 2
-
-none_possible  
-
-levelCreepyCastle
-5
-vanilla_value$"CreepyCastle;Rocketbarrel Overhang
-1
-location_id" plando_CreepyCastle_1_tns_portal
-¬*ø
-$
-nameCreepy Castle TnS Portal 3
-
-none_possible  
-
-levelCreepyCastle
-6
-vanilla_value%#CreepyCastle;Lowest ledge near tree
-1
-location_id" plando_CreepyCastle_2_tns_portal
-¿*Ω
-$
-nameCreepy Castle TnS Portal 4
-
-none_possible 
-
-levelCreepyCastle
-4
-vanilla_value#!CreepyCastle;Near Lower Cave Shop
-1
-location_id" plando_CreepyCastle_3_tns_portal
-¿*Ω
-$
-nameCreepy Castle TnS Portal 5
-
-none_possible 
-
-levelCreepyCastle
-4
-vanilla_value#!CreepyCastle;Near Upper Cave Shop
-1
-location_id" plando_CreepyCastle_4_tns_portal
-!
-nameTroff 'n' Scoff Portals
-⁄
-Fairy–*Õ
-
-singularfairy
-õ
-	locationsç2ä
-ƒ*¡
--
-	reward_id plando_fairy_0_location_reward
-
-nameJungle Japes Fairy 1
-
-levelJungleJapes
-(
-location_idplando_fairy_0_location
-.
-vanilla_valueJungleJapes;Rambi Door Pool
-¬*ø
--
-	reward_id plando_fairy_1_location_reward
-
-nameJungle Japes Fairy 2
-
-levelJungleJapes
-(
-location_idplando_fairy_1_location
-,
-vanilla_valueJungleJapes;Painting Room
-ƒ*¡
--
-	reward_id plando_fairy_2_location_reward
-
-nameAngry Aztec Fairy 1
-
-level
-AngryAztec
-(
-location_idplando_fairy_2_location
-0
-vanilla_valueAngryAztec;Tiny 5-Door Temple
-æ*ª
--
-	reward_id plando_fairy_3_location_reward
-
-nameAngry Aztec Fairy 2
-
-level
-AngryAztec
-(
-location_idplando_fairy_3_location
-*
-vanilla_valueAngryAztec;Llama Temple
-…*∆
--
-	reward_id plando_fairy_4_location_reward
-!
-nameFrantic Factory Fairy 1
-
-levelFranticFactory
-(
-location_idplando_fairy_4_location
--
-vanilla_valueFranticFactory;Number Game
- *«
--
-	reward_id plando_fairy_5_location_reward
-!
-nameFrantic Factory Fairy 2
-
-levelFranticFactory
-(
-location_idplando_fairy_5_location
-.
-vanilla_valueFranticFactory;Testing Shop
-…*∆
--
-	reward_id plando_fairy_6_location_reward
- 
-nameGloomy Galleon Fairy 1
-
-levelGloomyGalleon
-(
-location_idplando_fairy_6_location
-/
-vanilla_valueGloomyGalleon;In Punch Chest
-“*œ
--
-	reward_id plando_fairy_7_location_reward
- 
-nameGloomy Galleon Fairy 2
-
-levelGloomyGalleon
-(
-location_idplando_fairy_7_location
-8
-vanilla_value'%GloomyGalleon;Inside Tiny 5-Door Ship
-√*¿
--
-	reward_id plando_fairy_8_location_reward
-
-nameFungi Forest Fairy 1
-
-levelFungiForest
-(
-location_idplando_fairy_8_location
--
-vanilla_valueFungiForest;Thornvine Barn
-¡*æ
--
-	reward_id plando_fairy_9_location_reward
-
-nameFungi Forest Fairy 2
-
-levelFungiForest
-(
-location_idplando_fairy_9_location
-+
-vanilla_valueFungiForest;Dark Rafters
-Õ* 
-.
-	reward_id!plando_fairy_10_location_reward
-
-nameCrystal Caves Fairy 1
-
-levelCrystalCaves
-)
-location_idplando_fairy_10_location
-3
-vanilla_value" CrystalCaves;Diddy Candles Cabin
-ƒ*¡
-.
-	reward_id!plando_fairy_11_location_reward
-
-nameCrystal Caves Fairy 2
-
-levelCrystalCaves
-)
-location_idplando_fairy_11_location
-*
-vanilla_valueCrystalCaves;Tiny Igloo
-À*»
-.
-	reward_id!plando_fairy_12_location_reward
-
-nameCreepy Castle Fairy 1
-
-levelCreepyCastle
-)
-location_idplando_fairy_12_location
-1
-vanilla_value CreepyCastle;Tree Sniping Room
-«*ƒ
-.
-	reward_id!plando_fairy_13_location_reward
-
-nameCreepy Castle Fairy 2
-
-levelCreepyCastle
-)
-location_idplando_fairy_13_location
--
-vanilla_valueCreepyCastle;Near Car Race
-π*∂
-.
-	reward_id!plando_fairy_14_location_reward
-
-nameD.K. Isles Fairy 1
-
-level	DKIsles
-)
-location_idplando_fairy_14_location
-'
-vanilla_valueDKIsles;Small Island
-º*π
-.
-	reward_id!plando_fairy_15_location_reward
-
-nameD.K. Isles Fairy 2
-
-level	DKIsles
-)
-location_idplando_fairy_15_location
-*
-vanilla_valueDKIsles;Upper Krem Isle
-∫*∑
-.
-	reward_id!plando_fairy_16_location_reward
-
-nameD.K. Isles Fairy 3
-
-level	DKIsles
-)
-location_idplando_fairy_16_location
-(
-vanilla_valueDKIsles;Factory Lobby
-∏*µ
-.
-	reward_id!plando_fairy_17_location_reward
-
-nameD.K. Isles Fairy 4
-
-level	DKIsles
-)
-location_idplando_fairy_17_location
-&
-vanilla_valueDKIsles;Fungi Lobby
-≈*¬
-.
-	reward_id!plando_fairy_18_location_reward
-
-nameHideout Helm Fairy 1
-
-levelHideoutHelm
-)
-location_idplando_fairy_18_location
--
-vanilla_valueHideoutHelm;Key 8 Room (1)
-≈*¬
-.
-	reward_id!plando_fairy_19_location_reward
-
-nameHideout Helm Fairy 2
-
-levelHideoutHelm
-)
-location_idplando_fairy_19_location
--
-vanilla_valueHideoutHelm;Key 8 Room (2)
-
-nameBanana Fairies
-◊4
-GloomyGalleon≈4*¬4
-
-nameGloomy Galleon
-•4
-	locationsó4*î4
-“
-Enemies∆2√
-S*Q
-'
-nameGalleon Enemy: Chest Room (0)
-&
-valueGalleonMainEnemy_ChestRoom0
-S*Q
-'
-nameGalleon Enemy: Chest Room (1)
-&
-valueGalleonMainEnemy_ChestRoom1
-Y*W
-)
-name!Galleon Enemy: Near Vine Cannon
-*
-value!GalleonMainEnemy_NearVineCannon
-T*R
-&
-nameGalleon Enemy: Cranky Cannon
-(
-valueGalleonMainEnemy_CrankyCannon
-T*R
-&
-nameGalleon Enemy: Peanut Tunnel
-(
-valueGalleonMainEnemy_PeanutTunnel
-V*T
-'
-nameGalleon Enemy: Coconut Tunnel
-)
-value GalleonMainEnemy_CoconutTunnel
-[*Y
--
-name%#Galleon Lighthouse Enemy: Enemy (0)
-(
-valueGalleonLighthouseEnemy_Enemy0
-[*Y
--
-name%#Galleon Lighthouse Enemy: Enemy (1)
-(
-valueGalleonLighthouseEnemy_Enemy1
-Â
-	All Kongs◊2‘
-U*S
-2
-name*(Galleon Battle Arena (Under Cavern Shop)
-
-valueGalleonBattleArena
-S*Q
-(
-name Galleon Fairy (In Punch Chest)
-%
-valueGalleonBananaFairybyCranky
-[*Y
-/
-name'%Galleon Fairy (In Tiny's 5-Door Ship)
-&
-valueGalleonBananaFairy5DoorShip
-:*8
-
-nameGalleon Boss Defeated
-
-value
-GalleonKey
-Y*W
-2
-name*(Galleon Dirt (Lighthouse: Interior Rear)
-!
-valueRainbowCoin_Location09
-K*I
-%
-nameGalleon Crate (Near Cactus)
- 
-valueMelonCrate_Location05
-T*R
-$
-nameGalleon Chest (Headphones)
-*
-value!BreakableGalleonHeadphonesChest
-Z*X
-1
-name)'Galleon Chest (High platform near Hole)
-#
-valueBreakableGalleonHighHole
-f*d
-<
-name42Galleon Chest (High platform near Enguarde Alcove)
-$
-valueBreakableGalleonHighKevin
-g*e
->
-name64Galleon Chest (Middle platform near Enguarde Alcove)
-#
-valueBreakableGalleonMidKevin
-[*Y
-3
-name+)Galleon Chest (Middle platform near Hole)
-"
-valueBreakableGalleonMidHole
-]*[
-.
-name&$Galleon Chest (Close near Submarine)
-)
-value BreakableGalleonCloseSubmarine
-Y*W
-0
-name(&Galleon Chest (Close near 2 Door Ship)
-#
-valueBreakableGalleonClose2DS
-R*P
-&
-nameGalleon Chest (Under Tunnel)
-&
-valueBreakableGalleonUnderTunnel
-`*^
-2
-name*(Galleon Chest (Under Diddy 5DS Entrance)
-(
-valueBreakableGalleonUnderDiddy5DS
-U*S
-(
-name Galleon Chest (Near Mech Fish)
-'
-valueBreakableGalleonNearMechFish
-Q*O
-&
-nameGalleon Chest (2DS: Nearest)
-%
-valueBreakableGalleon2DSNearest
-K*I
-#
-nameGalleon Chest (2DS: Near)
-"
-valueBreakableGalleon2DSNear
-I*G
-"
-nameGalleon Chest (2DS: Far)
-!
-valueBreakableGalleon2DSFar
-S*Q
-'
-nameGalleon Chest (2DS: Furthest)
-&
-valueBreakableGalleon2DSFurthest
-Í
-Chunkyﬂ2‹
-A*?
-
-nameGalleon Chunky Medal
-
-valueGalleonChunkyMedal
-A*?
-
-nameGalleon Chunky Chest
-
-valueGalleonChunkyChest
-L*J
-$
-nameGalleon Chunky Cannon Game
-"
-valueGalleonChunkyCannonGame
-E*C
- 
-nameGalleon Chunky Seasick
-
-valueGalleonChunkySeasick
-O*M
-)
-name!Galleon Kasplat: Musical Cactus
- 
-valueGalleonKasplatNearSub
-K*I
-$
-nameGalleon Chunky 5 Door Ship
-!
-valueGalleonChunky5DoorShip
-C*A
-(
-name Galleon Chunky Balloon: Cactus
-
-value
-Balloon043
-H*F
--
-name%#Galleon Chunky Balloon: Cannon Game
-
-value
-Balloon048
-F*D
-+
-name#!Galleon Chunky Balloon: Above 2DS
-
-value
-Balloon049
-J*H
-#
-nameGalleon Chunky Half-Medal
-!
-valueGalleonChunkyHalfMedal
-¸
-DiddyÚ2Ô
-?*=
-
-nameGalleon Diddy Medal
-
-valueGalleonDiddyMedal
-P*N
-)
-name!Galleon Diddy Top of Lighthouse
-!
-valueGalleonDiddyShipSwitch
-Y*W
-,
-name$"Galleon Kasplat: Lighthouse Alcove
-'
-valueGalleonKasplatLighthouseArea
-O*M
-)
-name!Galleon Diddy Gold Tower Barrel
- 
-valueGalleonDiddyGoldTower
-F*D
- 
-nameGalleon Diddy Mechfish
- 
-valueGalleonDiddyMechafish
-I*G
-#
-nameGalleon Diddy 5 Door Ship
- 
-valueGalleonDiddy5DoorShip
-B*@
-'
-nameGalleon Diddy Balloon: Cactus
-
-value
-Balloon039
-E*C
-*
-name" Galleon Diddy Balloon: Seal Cage
-
-value
-Balloon044
-F*D
-+
-name#!Galleon Diddy Balloon: Gold Tower
-
-value
-Balloon047
-H*F
-"
-nameGalleon Diddy Half-Medal
- 
-valueGalleonDiddyHalfMedal
-è
-LankyÖ2Ç
-?*=
-
-nameGalleon Lanky Medal
-
-valueGalleonLankyMedal
-Q*O
-+
-name#!Galleon Kasplat: Cannon Game Room
- 
-valueGalleonKasplatCannons
-P*N
-&
-nameGalleon Lanky Enguarde Chest
-$
-valueGalleonLankyEnguardeChest
-O*M
-)
-name!Galleon Lanky Gold Tower Barrel
- 
-valueGalleonLankyGoldTower
-I*G
-#
-nameGalleon Lanky 2 Door Ship
- 
-valueGalleonLanky2DoorShip
-I*G
-#
-nameGalleon Lanky 5 Door Ship
- 
-valueGalleonLanky5DoorShip
-P*N
-5
-name-+Galleon Lanky Balloon: Underneath Crown (1)
-
-value
-Balloon041
-P*N
-5
-name-+Galleon Lanky Balloon: Underneath Crown (2)
-
-value
-Balloon042
-E*C
-*
-name" Galleon Lanky Balloon: Above 5DS
-
-value
-Balloon050
-H*F
-"
-nameGalleon Lanky Half-Medal
- 
-valueGalleonLankyHalfMedal
-ª
-Tiny≤2Ø
-=*;
-
-nameGalleon Tiny Medal
-
-valueGalleonTinyMedal
-K*I
-%
-nameGalleon Kasplat: Past Vines
- 
-valueGalleonKasplatNearLab
-G*E
-%
-nameGalleon Tiny Mermaid Reward
-
-valueGalleonTinyPearls
-L*J
-'
-nameGalleon Tiny Submarine Barrel
-
-valueGalleonTinySubmarine
-G*E
-"
-nameGalleon Tiny 2 Door Ship
-
-valueGalleonTiny2DoorShip
-G*E
-"
-nameGalleon Tiny 5 Door Ship
-
-valueGalleonTiny5DoorShip
-D*B
-&
-nameTreasure Chest Far Left Clam
-
-valueGalleonPearl0
-B*@
-$
-nameTreasure Chest Center Clam
-
-valueGalleonPearl1
-E*C
-'
-nameTreasure Chest Far Right Clam
-
-valueGalleonPearl2
-G*E
-)
-name!Treasure Chest Close Right Clam
-
-valueGalleonPearl3
-F*D
-(
-name Treasure Chest Close Left Clam
-
-valueGalleonPearl4
-@*>
-%
-nameGalleon Tiny Balloon: KEVIN
-
-value
-Balloon040
-E*C
-*
-name" Galleon Tiny Balloon: By Snide's
-
-value
-Balloon051
-E*C
-*
-name" Galleon Tiny Balloon: Gold Tower
-
-value
-Balloon052
-F*D
-!
-nameGalleon Tiny Half-Medal
-
-valueGalleonTinyHalfMedal
-ò
-Donkeyç2ä
-A*?
-
-nameGalleon Donkey Medal
-
-valueGalleonDonkeyMedal
-K*I
-#
-nameGalleon Donkey Lighthouse
-"
-valueGalleonDonkeyLighthouse
-O*M
-&
-nameGalleon Donkey Free the Seal
-#
-valueGalleonDonkeyFreetheSeal
-H*F
-"
-nameGalleon Donkey Seal Race
- 
-valueGalleonDonkeySealRace
-S*Q
-+
-name#!Galleon Kasplat: Diddy Gold Tower
-"
-valueGalleonKasplatGoldTower
-K*I
-$
-nameGalleon Donkey 5 Door Ship
-!
-valueGalleonDonkey5DoorShip
-O*M
-4
-name,*Galleon Donkey Balloon: Outside lighthouse
-
-value
-Balloon045
-N*L
-3
-name+)Galleon Donkey Balloon: Near the 3 Chests
-
-value
-Balloon046
-N*L
-3
-name+)Galleon Donkey Balloon: Inside Lighthouse
-
-value
-Balloon064
-J*H
-#
-nameGalleon Donkey Half-Medal
-!
-valueGalleonDonkeyHalfMedal
-—.
-DKIsles≈.*¬.
-
-name
-D.K. Isles
-©.
-	locationsõ.*ò.
-Å
-Enemiesı
-2Ú
-
-S*Q
-,
-name$"Isles Japes Lobby Enemy: Enemy (0)
-!
-valueJapesLobbyEnemy_Enemy0
-S*Q
-,
-name$"Isles Japes Lobby Enemy: Enemy (1)
-!
-valueJapesLobbyEnemy_Enemy1
-W*U
-.
-name&$Isles Factory Lobby Enemy: Enemy (0)
-#
-valueFactoryLobbyEnemy_Enemy0
-N*L
-(
-name Isles Castle Lobby Enemy: Left
- 
-valueCastleLobbyEnemy_Left
-W*U
--
-name%#Isles Castle Lobby Enemy: Far Right
-$
-valueCastleLobbyEnemy_FarRight
-Y*W
-.
-name&$Isles Castle Lobby Enemy: Near Right
-%
-valueCastleLobbyEnemy_NearRight
-W*U
-)
-name!Isles Enemy: Pineapple Cage (0)
-(
-valueIslesMainEnemy_PineappleCage0
-S*Q
-'
-nameIsles Enemy: Fungi Cannon (0)
-&
-valueIslesMainEnemy_FungiCannon0
-R*P
-%
-nameIsles Enemy: Japes Entrance
-'
-valueIslesMainEnemy_JapesEntrance
-R*P
-%
-nameIsles Enemy: Monkeyport Pad
-'
-valueIslesMainEnemy_MonkeyportPad
-Y*W
-)
-name!Isles Enemy: Upper Factory Path
-*
-value!IslesMainEnemy_UpperFactoryPath
-J*H
-!
-nameIsles Enemy: Near Aztec
-#
-valueIslesMainEnemy_NearAztec
-S*Q
-'
-nameIsles Enemy: Fungi Cannon (1)
-&
-valueIslesMainEnemy_FungiCannon1
-W*U
-)
-name!Isles Enemy: Pineapple Cage (1)
-(
-valueIslesMainEnemy_PineappleCage1
-^*\
--
-name%#Isles Enemy: Lower Factory Path (0)
-+
-value" IslesMainEnemy_LowerFactoryPath0
-^*\
--
-name%#Isles Enemy: Lower Factory Path (1)
-+
-value" IslesMainEnemy_LowerFactoryPath1
-Ê
-	All Kongsÿ2’
-<*:
-
-namePre-Given Time (0)
-
-valueTimeLocationDay
->*<
-
-namePre-Given Time (1)
-
-valueTimeLocationNight
-N*L
-)
-name!Isles Japes Lobby Entrance Item
-
-valueIslesDonkeyJapesRock
-K*I
-$
-nameIsles Fairy (Small Island)
-!
-valueIslesBananaFairyIsland
-V*T
-'
-nameIsles Fairy (Upper Krem Isle)
-)
-value IslesBananaFairyCrocodisleIsle
-[*Y
-9
-name1/Isles Battle Arena 1 (Snide's Room: Under Rock)
-
-valueIslesBattleArena1
-R*P
-%
-nameIsles Fairy (Factory Lobby)
-'
-valueIslesBananaFairyFactoryLobby
-`*^
->
-name64Isles Battle Arena 2 (Fungi Lobby: Gorilla Gone Box)
-
-valueIslesBattleArena2
-O*M
-#
-nameIsles Fairy (Fungi Lobby)
-&
-valueIslesBananaFairyForestLobby
-U*S
-.
-name&$Isles Dirt (Front of Fungi Building)
-!
-valueRainbowCoin_Location03
-X*V
-1
-name)'Isles Dirt (Under Caves Lobby Entrance)
-!
-valueRainbowCoin_Location04
-O*M
-(
-name Isles Dirt (On Aztec Building)
-!
-valueRainbowCoin_Location05
-J*H
-#
-nameIsles Dirt (Prison: Back)
-!
-valueRainbowCoin_Location12
-[*Y
-4
-name,*Isles Dirt (Training Grounds: Rear Tunnel)
-!
-valueRainbowCoin_Location13
-\*Z
-5
-name-+Isles Dirt (Training Grounds: Banana Hoard)
-!
-valueRainbowCoin_Location14
-R*P
-+
-name#!Isles Dirt (Castle Lobby: Center)
-!
-valueRainbowCoin_Location15
-T*R
-&
-nameIsles Boulder (Near Level 2)
-(
-valueHoldableBoulderIslesNearAztec
-T*R
-&
-nameIsles Boulder (Near Level 6)
-(
-valueHoldableBoulderIslesNearCaves
-O*M
-%
-nameIsles Boulder (Japes Lobby)
-$
-valueHoldableBoulderJapesLobby
-Q*O
-&
-nameIsles Boulder (Castle Lobby)
-%
-valueHoldableBoulderCastleLobby
-O*M
-%
-nameIsles Boulder (Caves Lobby)
-$
-valueHoldableBoulderCavesLobby
-ö
-Chunkyè2å
-=*;
-
-nameIsles Chunky Medal
-
-valueIslesChunkyMedal
-L*J
-%
-nameIsles Chunky Pineapple Cage
-!
-valueIslesChunkyCagedBanana
-L*J
-#
-nameIsles Chunky Triangle Pad
-#
-valueIslesChunkyInstrumentPad
-G*E
-"
-nameIsles Chunky Pound the X
-
-valueIslesChunkyPoundtheX
-O*M
-&
-nameIsles Kasplat: Galleon Lobby
-#
-valueIslesKasplatGalleonLobby
-M*K
-(
-name Isles Chunky Helm Lobby Barrel
-
-valueIslesChunkyHelmLobby
-F*D
-!
-nameIsles Chunky Half-Medal
-
-valueIslesChunkyHalfMedal
-ä
-DiddyÄ2˝
-;*9
-
-nameIsles Diddy Medal
-
-valueIslesDiddyMedal
-P*N
-*
-name" Isles Diddy Snides Spring Barrel
- 
-valueIslesDiddySnidesLobby
-G*E
-!
-nameIsles Diddy Peanut Cage
- 
-valueIslesDiddyCagedBanana
-D*B
-#
-nameIsles Diddy Summit Barrel
-
-valueIslesDiddySummit
-H*F
- 
-nameIsles Diddy Guitar Pad
-"
-valueIslesDiddyInstrumentPad
-M*K
-%
-nameIsles Kasplat: Castle Lobby
-"
-valueIslesKasplatCastleLobby
-D*B
- 
-nameIsles Diddy Half-Medal
-
-valueIslesDiddyHalfMedal
-õ
-Lankyë2é
-;*9
-
-nameIsles Lanky Medal
-
-valueIslesLankyMedal
-F*D
- 
-nameIsles Lanky Grape Cage
- 
-valueIslesLankyCagedBanana
-M*K
-!
-nameIsles Lanky Sprint Cage
-&
-valueIslesLankyPrisonOrangsprint
-N*L
-&
-nameIsles Lanky Japes Instrument
-"
-valueIslesLankyInstrumentPad
-Q*O
-*
-name" Isles Kasplat: Caves Lobby Punch
-!
-valueIslesKasplatCavesLobby
-O*M
-)
-name!Isles Lanky Castle Lobby Barrel
- 
-valueIslesLankyCastleLobby
-D*B
- 
-nameIsles Lanky Half-Medal
-
-valueIslesLankyHalfMedal
-ú
-Tinyì2ê
-9*7
-
-nameIsles Tiny Medal
-
-valueIslesTinyMedal
-F*D
-!
-nameIsles Tiny Feather Cage
-
-valueIslesTinyCagedBanana
-I*G
-"
-nameIsles Tiny Saxophone Pad
-!
-valueIslesTinyInstrumentPad
-D*B
-!
-nameThe Banana Fairy's Gift
-
-valueCameraAndShockwave
-E*C
-&
-nameReturning the Banana Fairies
-
-valueRarewareBanana
-K*I
-'
-nameIsles Tiny Aztec Lobby Barrel
-
-valueIslesTinyAztecLobby
-S*Q
-*
-name" Isles Kasplat: Factory Lobby Box
-#
-valueIslesKasplatFactoryLobby
-M*K
-'
-nameIsles Tiny Galleon Lobby Swim
- 
-valueIslesTinyGalleonLobby
-B*@
-
-nameIsles Tiny Half-Medal
-
-valueIslesTinyHalfMedal
-¡
-Donkey∂2≥
-=*;
-
-nameIsles Donkey Medal
-
-valueIslesDonkeyMedal
-J*H
-#
-nameIsles Donkey Coconut Cage
-!
-valueIslesDonkeyCagedBanana
-J*H
-!
-nameIsles Donkey Bongos Pad
-#
-valueIslesDonkeyInstrumentPad
-G*E
-!
-nameIsles Donkey Caves Lava
- 
-valueIslesDonkeyLavaBanana
-I*G
-#
-nameIsles Kasplat: Helm Lobby
- 
-valueIslesKasplatHelmLobby
-F*D
-!
-nameIsles Donkey Half-Medal
-
-valueIslesDonkeyHalfMedal
-ˆ)
-CrystalCavesÂ)*‚)
-
-nameCrystal Caves
-∆)
-	locations∏)*µ)
-Ã
-Enemies¿2Ω
-A*?
-
-nameCaves Enemy: Start
-
-valueCavesMainEnemy_Start
-S*Q
-&
-nameCaves Enemy: Near Ice Castle
-'
-valueCavesMainEnemy_NearIceCastle
-L*J
-"
-nameCaves Enemy: Outside 5DC
-$
-valueCavesMainEnemy_Outside5DC
-P*N
-$
-nameCaves Enemy: 1DC Waterfall
-&
-valueCavesMainEnemy_1DCWaterfall
-J*H
-!
-nameCaves Enemy: Near Funky
-#
-valueCavesMainEnemy_NearFunky
-J*H
-!
-nameCaves Enemy: Near Snide
-#
-valueCavesMainEnemy_NearSnide
-S*Q
-&
-nameCaves Enemy: Near Bonus Room
-'
-valueCavesMainEnemy_NearBonusRoom
-R*P
-%
-nameCaves Enemy: 1DC Headphones
-'
-valueCavesMainEnemy_1DCHeadphones
-O*M
-)
-name!Caves Donkey Igloo Enemy: Right
- 
-valueCaves5DIDKEnemy_Right
-M*K
-(
-name Caves Donkey Igloo Enemy: Left
-
-valueCaves5DIDKEnemy_Left
-V*T
-+
-name#!Caves Tiny Igloo Enemy: Big Enemy
-%
-valueCaves5DITinyEnemy_BigEnemy
-J*H
-'
-nameCaves Lanky Cabin Enemy: Near
-
-valueCaves1DCEnemy_Near
-ù
-	All Kongsè2å
-H*F
-"
-nameCaves Fairy (Tiny Igloo)
- 
-valueCavesBananaFairyIgloo
-T*R
-3
-name+)Caves Battle Arena (Rotating Cabin: Wall)
-
-valueCavesBattleArena
-Q*O
-+
-name#!Caves Fairy (Diddy Candles Cabin)
- 
-valueCavesBananaFairyCabin
-6*4
-
-nameCaves Boss Defeated
-
-value
-CavesKey
-I*G
-"
-nameCaves Dirt (Giant Kosha)
-!
-valueRainbowCoin_Location10
-I*G
-
-nameCaves Boulder (Small)
-$
-valueHoldableBoulderCavesSmall
-I*G
-
-nameCaves Boulder (Large)
-$
-valueHoldableBoulderCavesLarge
-‚
-Chunky◊2‘
-=*;
-
-nameCaves Chunky Medal
-
-valueCavesChunkyMedal
-J*H
-#
-nameCaves Chunky Gorilla Gone
-!
-valueCavesChunkyGorillaGone
-T*R
-(
-name Caves Chunky Transparent Igloo
-&
-valueCavesChunkyTransparentIgloo
-G*E
-%
-nameCaves Kasplat: On the Igloo
-
-valueCavesKasplatOn5DI
-I*G
-#
-nameCaves Chunky 5 Door Igloo
- 
-valueCavesChunky5DoorIgloo
-I*G
-#
-nameCaves Chunky 5 Door Cabin
- 
-valueCavesChunky5DoorCabin
-C*A
-(
-name Caves Chunky Balloon: By Snide
-
-value
-Balloon071
-E*C
-*
-name" Caves Chunky Balloon: Bonus Room
-
-value
-Balloon076
->*<
-#
-nameCaves Chunky Balloon: 5DI
-
-value
-Balloon085
-F*D
-!
-nameCaves Chunky Half-Medal
-
-valueCavesChunkyHalfMedal
-Ì
-Diddy„2‡
-;*9
-
-nameCaves Diddy Medal
-
-valueCavesDiddyMedal
-L*J
-$
-nameCaves Diddy Jetpack Barrel
-"
-valueCavesDiddyJetpackBarrel
-Q*O
-+
-name#!Caves Kasplat: Mini Room by Funky
- 
-valueCavesKasplatNearFunky
-G*E
-"
-nameCaves Diddy 5 Door Igloo
-
-valueCavesDiddy5DoorIgloo
-R*P
-(
-name Caves Diddy 5 Door Cabin Lower
-$
-valueCavesDiddy5DoorCabinLower
-R*P
-(
-name Caves Diddy 5 Door Cabin Upper
-$
-valueCavesDiddy5DoorCabinUpper
-C*A
-(
-name Caves Diddy Balloon: Around W4
-
-value
-Balloon070
-E*C
-*
-name" Caves Diddy Balloon: Outside 5DC
-
-value
-Balloon075
-=*;
-"
-nameCaves Diddy Balloon: 5DI
-
-value
-Balloon087
-D*B
- 
-nameCaves Diddy Half-Medal
-
-valueCavesDiddyHalfMedal
-„
-LankyŸ2÷
-;*9
-
-nameCaves Lanky Medal
-
-valueCavesLankyMedal
-L*J
-)
-name!Caves Kasplat: On Warp 5 Pillar
-
-valueCavesKasplatPillar
-F*D
-!
-nameCaves Lanky Beetle Race
-
-valueCavesLankyBeetleRace
-P*N
-/
-name'%Caves Lanky Ice Castle Slam Challenge
-
-valueCavesLankyCastle
-G*E
-"
-nameCaves Lanky 5 Door Igloo
-
-valueCavesLanky5DoorIgloo
-G*E
-"
-nameCaves Lanky Sprint Cabin
-
-valueCavesLanky1DoorCabin
-C*A
-(
-name Caves Lanky Balloon: Waterfall
-
-value
-Balloon073
-=*;
-"
-nameCaves Lanky Balloon: 5DI
-
-value
-Balloon080
-S*Q
-8
-name0.Caves Lanky Balloon: Inside Tile Flip Minigame
-
-value
-Balloon086
-D*B
- 
-nameCaves Lanky Half-Medal
-
-valueCavesLankyHalfMedal
-ò
-Tinyè2å
-9*7
-
-nameCaves Tiny Medal
-
-valueCavesTinyMedal
-I*G
-%
-nameCaves Tiny Mini Cave Barrel
-
-valueCavesTinyCaveBarrel
-N*L
-%
-nameCaves Tiny Monkeyport Igloo
-#
-valueCavesTinyMonkeyportIgloo
-R*P
-,
-name$"Caves Kasplat: Cabins Central Rise
- 
-valueCavesKasplatNearCandy
-E*C
-!
-nameCaves Tiny 5 Door Igloo
-
-valueCavesTiny5DoorIgloo
-E*C
-!
-nameCaves Tiny 5 Door Cabin
-
-valueCavesTiny5DoorCabin
-F*D
-+
-name#!Caves Tiny Balloon: By Cabin Shop
-
-value
-Balloon072
-J*H
-/
-name'%Caves Tiny Balloon: By Hidden Kasplat
-
-value
-Balloon077
-<*:
-!
-nameCaves Tiny Balloon: 5DI
-
-value
-Balloon079
-<*:
-!
-nameCaves Tiny Balloon: 5DC
-
-value
-Balloon084
-B*@
-
-nameCaves Tiny Half-Medal
-
-valueCavesTinyHalfMedal
-Ì
-Donkey‚2ﬂ
-=*;
-
-nameCaves Donkey Medal
-
-valueCavesDonkeyMedal
-J*H
-#
-nameCaves Donkey Baboon Blast
-!
-valueCavesDonkeyBaboonBlast
-L*J
-(
-name Caves Kasplat: Near Ice Castle
-
-valueCavesKasplatNearLab
-I*G
-#
-nameCaves Donkey 5 Door Igloo
- 
-valueCavesDonkey5DoorIgloo
-N*L
-%
-nameCaves Donkey Rotating Cabin
-#
-valueCavesDonkeyRotatingCabin
-I*G
-#
-nameCaves Donkey 5 Door Cabin
- 
-valueCavesDonkey5DoorCabin
-L*J
-1
-name)'Caves Donkey Balloon: Entrance Ice Wall
-
-value
-Balloon074
-H*F
--
-name%#Caves Donkey Balloon: Giant Boulder
-
-value
-Balloon078
->*<
-#
-nameCaves Donkey Balloon: 5DI
-
-value
-Balloon081
-F*D
-!
-nameCaves Donkey Half-Medal
-
-valueCavesDonkeyHalfMedal
-Œ
-HideoutHelmæ*ª
-
-nameHideout Helm
-†
-	locationsí*è
-®
-	All Kongsö2ó
-R*P
-2
-name*(Helm Battle Arena (Top of Blast-o-Matic)
-
-valueHelmBattleArena
-F*D
-%
-nameHelm Fairy (Key 8 Room (1))
-
-valueHelmBananaFairy1
-F*D
-%
-nameHelm Fairy (Key 8 Room (2))
-
-valueHelmBananaFairy2
-1*/
-
-nameThe End of Helm
-
-value	HelmKey
-ß
-Enemiesõ2ò
-D*B
-
-nameHelm Enemy: Start (0)
-
-valueHelmMainEnemy_Start0
-D*B
-
-nameHelm Enemy: Start (1)
-
-valueHelmMainEnemy_Start1
-=*;
-
-nameHelm Enemy: Hill
-
-valueHelmMainEnemy_Hill
-O*M
-%
-nameHelm Enemy: Switch Room (0)
-$
-valueHelmMainEnemy_SwitchRoom0
-O*M
-%
-nameHelm Enemy: Switch Room (1)
-$
-valueHelmMainEnemy_SwitchRoom1
-K*I
-#
-nameHelm Enemy: Mini Room (0)
-"
-valueHelmMainEnemy_MiniRoom0
-K*I
-#
-nameHelm Enemy: Mini Room (1)
-"
-valueHelmMainEnemy_MiniRoom1
-K*I
-#
-nameHelm Enemy: Mini Room (2)
-"
-valueHelmMainEnemy_MiniRoom2
-K*I
-#
-nameHelm Enemy: Mini Room (3)
-"
-valueHelmMainEnemy_MiniRoom3
-A*?
-
-nameHelm Enemy: DKRoom
-
-valueHelmMainEnemy_DKRoom
-O*M
-%
-nameHelm Enemy: Chunky Room (0)
-$
-valueHelmMainEnemy_ChunkyRoom0
-O*M
-%
-nameHelm Enemy: Chunky Room (1)
-$
-valueHelmMainEnemy_ChunkyRoom1
-F*D
-
-nameHelm Enemy: Tiny Room
-!
-valueHelmMainEnemy_TinyRoom
-M*K
-$
-nameHelm Enemy: Lanky Room (0)
-#
-valueHelmMainEnemy_LankyRoom0
-M*K
-$
-nameHelm Enemy: Lanky Room (1)
-#
-valueHelmMainEnemy_LankyRoom1
-M*K
-$
-nameHelm Enemy: Diddy Room (0)
-#
-valueHelmMainEnemy_DiddyRoom0
-M*K
-$
-nameHelm Enemy: Diddy Room (1)
-#
-valueHelmMainEnemy_DiddyRoom1
-F*D
-
-nameHelm Enemy: Nav Right
-!
-valueHelmMainEnemy_NavRight
-D*B
-
-nameHelm Enemy: Nav Left
- 
-valueHelmMainEnemy_NavLeft
-∑
-Medals¨2©
-;*9
-
-nameHelm Donkey Medal
-
-valueHelmDonkeyMedal
-;*9
-
-nameHelm Chunky Medal
-
-valueHelmChunkyMedal
-7*5
-
-nameHelm Tiny Medal
-
-valueHelmTinyMedal
-9*7
-
-nameHelm Lanky Medal
-
-valueHelmLankyMedal
-9*7
-
-nameHelm Diddy Medal
-
-valueHelmDiddyMedal
-®N
-FungiForestòN*ïN
-
-nameFungi Forest
-˙M
-	locationsÏM*ÈM
-◊&
-EnemiesÀ&2»&
-S*Q
-'
-nameForest Enemy: Hollow Tree (0)
-&
-valueForestMainEnemy_HollowTree0
-S*Q
-'
-nameForest Enemy: Hollow Tree (1)
-&
-valueForestMainEnemy_HollowTree1
-_*]
-,
-name$"Forest Enemy: Hollow Tree Entrance
--
-value$"ForestMainEnemy_HollowTreeEntrance
-\*Z
-,
-name$"Forest Enemy: Tree Melon Crate (0)
-*
-value!ForestMainEnemy_TreeMelonCrate0
-\*Z
-,
-name$"Forest Enemy: Tree Melon Crate (1)
-*
-value!ForestMainEnemy_TreeMelonCrate1
-\*Z
-,
-name$"Forest Enemy: Tree Melon Crate (2)
-*
-value!ForestMainEnemy_TreeMelonCrate2
-Y*W
-*
-name" Forest Enemy: Apple Gauntlet (0)
-)
-value ForestMainEnemy_AppleGauntlet0
-Y*W
-*
-name" Forest Enemy: Apple Gauntlet (1)
-)
-value ForestMainEnemy_AppleGauntlet1
-Y*W
-*
-name" Forest Enemy: Apple Gauntlet (2)
-)
-value ForestMainEnemy_AppleGauntlet2
-Y*W
-*
-name" Forest Enemy: Apple Gauntlet (3)
-)
-value ForestMainEnemy_AppleGauntlet3
-Y*W
-*
-name" Forest Enemy: Near Beanstalk (0)
-)
-value ForestMainEnemy_NearBeanstalk0
-Y*W
-*
-name" Forest Enemy: Near Beanstalk (1)
-)
-value ForestMainEnemy_NearBeanstalk1
-P*N
-$
-nameForest Enemy: Green Tunnel
-&
-valueForestMainEnemy_GreenTunnel
-T*R
-'
-nameForest Enemy: Near Low Warp 5
-'
-valueForestMainEnemy_NearLowWarp5
-k*i
-3
-name+)Forest Enemy: Near Pink Tunnel Bounce Tag
-2
-value)'ForestMainEnemy_NearPinkTunnelBounceTag
-k*i
-8
-name0.Forest Enemy: Near Giant Mushroom Rocketbarrel
--
-value$"ForestMainEnemy_NearGMRocketbarrel
-m*k
-4
-name,*Forest Enemy: Between Yellow Tunnel And RB
-3
-value*(ForestMainEnemy_BetweenYellowTunnelAndRB
-N*L
-#
-nameForest Enemy: Near Cranky
-%
-valueForestMainEnemy_NearCranky
-h*f
-7
-name/-Forest Enemy: Near Pink Tunnel Giant Mushroom
-+
-value" ForestMainEnemy_NearPinkTunnelGM
-Y*W
-/
-name'%Forest Enemy: Giant Mushroom Rear Tag
-$
-valueForestMainEnemy_GMRearTag
-W*U
-(
-name Forest Enemy: Near Face Puzzle
-)
-value ForestMainEnemy_NearFacePuzzle
-L*J
-"
-nameForest Enemy: Near Crown
-$
-valueForestMainEnemy_NearCrown
-V*T
-(
-name Forest Enemy: Near High Warp 5
-(
-valueForestMainEnemy_NearHighWarp5
-U*S
-'
-nameForest Enemy: Top Of Mushroom
-(
-valueForestMainEnemy_TopOfMushroom
-[*Y
-*
-name" Forest Enemy: Near Apple Dropoff
-+
-value" ForestMainEnemy_NearAppleDropoff
-R*P
-%
-nameForest Enemy: Near DKPortal
-'
-valueForestMainEnemy_NearDKPortal
-Q*O
-%
-nameForest Enemy: Near Well Tag
-&
-valueForestMainEnemy_NearWellTag
-W*U
-)
-name!Forest Enemy: Yellow Tunnel (0)
-(
-valueForestMainEnemy_YellowTunnel0
-W*U
-)
-name!Forest Enemy: Yellow Tunnel (1)
-(
-valueForestMainEnemy_YellowTunnel1
-W*U
-)
-name!Forest Enemy: Yellow Tunnel (2)
-(
-valueForestMainEnemy_YellowTunnel2
-W*U
-)
-name!Forest Enemy: Yellow Tunnel (3)
-(
-valueForestMainEnemy_YellowTunnel3
-L*J
-"
-nameForest Enemy: Near Snide
-$
-valueForestMainEnemy_NearSnide
-`*^
-4
-name,*Forest Enemy: Near the hidden Rainbow Coin
-&
-valueForestMainEnemy_NearIsoCoin
-N*L
-#
-nameForest Enemy: Near BBlast
-%
-valueForestMainEnemy_NearBBlast
-U*S
-'
-nameForest Enemy: Near Dark Attic
-(
-valueForestMainEnemy_NearDarkAttic
-S*Q
-&
-nameForest Enemy: Near Well Exit
-'
-valueForestMainEnemy_NearWellExit
-W*U
-(
-name Forest Enemy: Near Blue Tunnel
-)
-value ForestMainEnemy_NearBlueTunnel
-P*N
-%
-nameForest Enemy: Thornvine (0)
-%
-valueForestMainEnemy_Thornvine0
-P*N
-%
-nameForest Enemy: Thornvine (1)
-%
-valueForestMainEnemy_Thornvine1
-P*N
-%
-nameForest Enemy: Thornvine (2)
-%
-valueForestMainEnemy_Thornvine2
-\*Z
-*
-name" Forest Enemy: Thornvine Entrance
-,
-value#!ForestMainEnemy_ThornvineEntrance
-Y*W
-,
-name$"Forest Anthill Enemy: Gauntlet (0)
-'
-valueForestAnthillEnemy_Gauntlet0
-Y*W
-,
-name$"Forest Anthill Enemy: Gauntlet (1)
-'
-valueForestAnthillEnemy_Gauntlet1
-Y*W
-,
-name$"Forest Anthill Enemy: Gauntlet (2)
-'
-valueForestAnthillEnemy_Gauntlet2
-Y*W
-,
-name$"Forest Anthill Enemy: Gauntlet (3)
-'
-valueForestAnthillEnemy_Gauntlet3
-O*M
-(
-name Forest Winch Room Enemy: Enemy
-!
-valueForestWinchEnemy_Enemy
-W*U
-,
-name$"Forest Thornvine Barn Enemy: Enemy
-%
-valueForestThornBarnEnemy_Enemy
-S*Q
-(
-name Forest Mill Front Enemy: Enemy
-%
-valueForestMillFrontEnemy_Enemy
-Q*O
-'
-nameForest Mill Back Enemy: Enemy
-$
-valueForestMillRearEnemy_Enemy
-d*b
-7
-name/-Forest Giant Mushroom Enemy: Above Night Door
-'
-valueForestGMEnemy_AboveNightDoor
-S*Q
-/
-name'%Forest Giant Mushroom Enemy: Path (0)
-
-valueForestGMEnemy_Path0
-S*Q
-/
-name'%Forest Giant Mushroom Enemy: Path (1)
-
-valueForestGMEnemy_Path1
-[*Y
-4
-name,*Forest Lanky Zingers Room Enemy: Enemy (0)
-!
-valueForestLeapEnemy_Enemy0
-[*Y
-4
-name,*Forest Lanky Zingers Room Enemy: Enemy (1)
-!
-valueForestLeapEnemy_Enemy1
-Z*X
-.
-name&$Forest Chunky Face Room Enemy: Enemy
-&
-valueForestFacePuzzleEnemy_Enemy
-ˆ
-
-	All KongsË
-2Â
-
-^*\
-<
-name42Forest Battle Arena (Mushroom Exterior Top Ladder)
-
-valueForestBattleArena
-N*L
-%
-nameForest Fairy (Dark Rafters)
-#
-valueForestBananaFairyRafters
-S*Q
-'
-nameForest Fairy (Thornvine Barn)
-&
-valueForestBananaFairyThornvines
-8*6
-
-nameForest Boss Defeated
-
-value	ForestKey
-I*G
-"
-nameForest Dirt (Mill Grass)
-!
-valueRainbowCoin_Location07
-Q*O
-*
-name" Forest Dirt (Front of Beanstalk)
-!
-valueRainbowCoin_Location08
-P*N
-*
-name" Forest Crate (Owl Tree Clearing)
- 
-valueMelonCrate_Location08
-R*P
-,
-name$"Forest Crate (Near Thornvine Barn)
- 
-valueMelonCrate_Location09
-R*P
-,
-name$"Forest Crate (Behind Rafters Barn)
- 
-valueMelonCrate_Location10
-X*V
-2
-name*(Forest Crate (Thornvine Barn: Back Left)
- 
-valueMelonCrate_Location11
-P*N
-'
-nameForest Keg (Mill Front: Near)
-#
-valueHoldableKegMillFrontNear
-N*L
-&
-nameForest Keg (Mill Front: Far)
-"
-valueHoldableKegMillFrontFar
-D*B
- 
-nameForest Keg (Mill Back)
-
-valueHoldableKegMillRear
-N*L
-%
-nameForest Box (Thornvine Barn)
-#
-valueBreakableForestThornvine
-J*H
-!
-nameForest Box (Mill Front)
-#
-valueBreakableForestMillFront
-Z*X
-*
-name" Forest Box (Mill Rear: Triangle)
-*
-value!BreakableForestMillRearTriangle
-R*P
-&
-nameForest Box (Mill Rear: Mini)
-&
-valueBreakableForestMillRearMini
-≈
-Chunky∫2∑
-?*=
-
-nameForest Chunky Medal
-
-valueForestChunkyMedal
-F*D
- 
-nameForest Chunky Minecart
- 
-valueForestChunkyMinecarts
-i*g
-6
-name.,Forest Kasplat: Mushroom Exterior Night Door
--
-value$"ForestKasplatUpperMushroomExterior
-J*H
-#
-nameForest Chunky Face Puzzle
-!
-valueForestChunkyFacePuzzle
-E*C
-$
-nameForest Chunky Keg Crushing
-
-valueForestChunkyKegs
-F*D
-$
-nameForest Chunky Apple Rescue
-
-valueForestChunkyApple
-S*Q
-8
-name0.Forest Chunky Balloon: Upper Mushroom Exterior
-
-value
-Balloon062
-G*E
-,
-name$"Forest Chunky Balloon: Face Puzzle
-
-value
-Balloon069
-H*F
-"
-nameForest Chunky Half-Medal
- 
-valueForestChunkyHalfMedal
-≠
-Diddy£2†
-=*;
-
-nameForest Diddy Medal
-
-valueForestDiddyMedal
-V*T
--
-name%#Forest Diddy Top of Mushroom Barrel
-#
-valueForestDiddyTopofMushroom
-[*Y
-/
-name'%Forest Kasplat: Inside Giant Mushroom
-&
-valueForestKasplatInsideMushroom
-B*@
-
-nameForest Diddy Owl Race
-
-valueForestDiddyOwlRace
-H*F
-!
-nameForest Diddy Winch Cage
-!
-valueForestDiddyCagedBanana
-F*D
-#
-nameForest Diddy Dark Rafters
-
-valueForestDiddyRafters
-E*C
-*
-name" Forest Diddy Balloon: By Snide's
-
-value
-Balloon059
-E*C
-*
-name" Forest Diddy Balloon: Winch Room
-
-value
-Balloon065
-F*D
-!
-nameForest Diddy Half-Medal
-
-valueForestDiddyHalfMedal
-¿
-Lanky∂2≥
-=*;
-
-nameForest Lanky Medal
-
-valueForestLankyMedal
-G*E
-$
-nameForest Lanky Zinger Bounce
-
-valueForestLankyZingers
-X*V
-,
-name$"Forest Lanky Colored Mushroom Slam
-&
-valueForestLankyColoredMushrooms
-H*F
-"
-nameForest Lanky Rabbit Race
- 
-valueForestLankyRabbitRace
-M*K
-(
-name Forest Kasplat: Under Owl Tree
-
-valueForestKasplatOwlTree
-F*D
-%
-nameForest Lanky Attic Shooting
-
-valueForestLankyAttic
-R*P
-7
-name/-Forest Lanky Balloon: Upper Mushroom Interior
-
-value
-Balloon067
-R*P
-7
-name/-Forest Lanky Balloon: Lower Mushroom Interior
-
-value
-Balloon068
-F*D
-!
-nameForest Lanky Half-Medal
-
-valueForestLankyHalfMedal
-í
-Tinyâ2Ü
-;*9
-
-nameForest Tiny Medal
-
-valueForestTinyMedal
-N*L
-%
-nameForest Tiny Mushroom Barrel
-#
-valueForestTinyMushroomBarrel
-j*h
-7
-name/-Forest Kasplat: Mushroom Exterior Lower Floor
--
-value$"ForestKasplatLowerMushroomExterior
-F*D
-$
-nameForest Tiny Anthill Banana
-
-valueForestTinyAnthill
-F*D
-!
-nameForest Tiny Spider Boss
-
-valueForestTinySpiderBoss
-N*L
-*
-name" Forest Tiny Top of the Beanstalk
-
-valueForestTinyBeanstalk
-A*?
-&
-nameForest Second Anthill Reward
-
-value
-ForestBean
-Q*O
-6
-name.,Forest Tiny Balloon: Lower Mushroom Exterior
-
-value
-Balloon060
-O*M
-4
-name,*Forest Tiny Balloon: Behind Thornvine Barn
-
-value
-Balloon063
-D*B
- 
-nameForest Tiny Half-Medal
-
-valueForestTinyHalfMedal
-√
-Donkey∏2µ
-?*=
-
-nameForest Donkey Medal
-
-valueForestDonkeyMedal
-L*J
-$
-nameForest Donkey Baboon Blast
-"
-valueForestDonkeyBaboonBlast
-T*R
-(
-name Forest Donkey Mushroom Cannons
-&
-valueForestDonkeyMushroomCannons
-D*B
-#
-nameForest Donkey Mill Levers
-
-valueForestDonkeyMill
-U*S
-/
-name'%Forest Kasplat: Behind Thornvine Barn
- 
-valueForestKasplatNearBarn
-N*L
--
-name%#Forest Donkey Thornvine Barn Barrel
-
-valueForestDonkeyBarn
-R*P
-7
-name/-Forest Donkey Balloon: Behind Dark Attic Barn
-
-value
-Balloon061
-C*A
-(
-name Forest Donkey Balloon: In Mill
-
-value
-Balloon066
-H*F
-"
-nameForest Donkey Half-Medal
- 
-valueForestDonkeyHalfMedal
-¿*
-	Minigames≤**Ø*
-
-name	Minigames
-ó*
-levelså**â*
-°
-CreepyCastleê*ç
-
-nameCreepy Castle
-Ò
-	locations„2‡
-[*Y
-#
-nameCastle Diddy Above Castle
-!
-valueCastleDiddyAboveCastle
-
-kongDiddy
-^*\
-+
-name#!Castle Chunky Tree Sniping Barrel
-
-valueCastleChunkyTree
-
-kongChunky
-T*R
-
-nameCastle Diddy Ballroom
-
-valueCastleDiddyBallroom
-
-kongDiddy
-N*L
-
-nameCastle Lanky Tower
-
-valueCastleLankyTower
-
-kongLanky
-Q*O
-
-nameCastle Chunky Crypt
-
-valueCastleChunkyCrypt
-
-kongChunky
-T*R
- 
-nameCastle Tiny Over Chasm
-
-valueCastleTinyOverChasm
-
-kongTiny
-R*P
-
-nameCastle Lanky Dungeon
-
-valueCastleLankyDungeon
-
-kongLanky
-ø
-FranticFactory¨*©
-
-nameFrantic Factory
-ã
-	locations˝2˙
-[*Y
-#
-nameFactory Diddy Block Tower
-!
-valueFactoryDiddyBlockTower
-
-kongDiddy
-j*h
-+
-name#!Factory Lanky Testing Room Barrel
-(
-valueFactoryLankyTestingRoomBarrel
-
-kongLanky
-i*g
-+
-name#!Factory Diddy Storage Room Barrel
-'
-valueFactoryDiddyChunkyRoomBarrel
-
-kongDiddy
-a*_
-)
-name!Factory Chunky Barrel by Arcade
- 
-valueFactoryChunkybyArcade
-
-kongChunky
-a*_
-'
-nameFactory Tiny Production Twirl
-$
-valueFactoryTinyProductionRoom
-
-kongTiny
-ä
-FungiForest˙*˜
-
-nameFungi Forest
-‹
-	locationsŒ2À
-g*e
--
-name%#Forest Diddy Top of Mushroom Barrel
-#
-valueForestDiddyTopofMushroom
-
-kongDiddy
-^*\
-%
-nameForest Tiny Mushroom Barrel
-#
-valueForestTinyMushroomBarrel
-
-kongTiny
-^*\
-$
-nameForest Donkey Baboon Blast
-"
-valueForestDonkeyBaboonBlast
-
-kongDonkey
-i*g
-,
-name$"Forest Lanky Colored Mushroom Slam
-&
-valueForestLankyColoredMushrooms
-
-kongLanky
-S*Q
-
-nameForest Diddy Owl Race
-
-valueForestDiddyOwlRace
-
-kongDiddy
-`*^
--
-name%#Forest Donkey Thornvine Barn Barrel
-
-valueForestDonkeyBarn
-
-kongDonkey
-ÿ
-GloomyGalleon∆*√
-
-nameGloomy Galleon
-¶
-	locationsò2ï
-`*^
-)
-name!Galleon Diddy Gold Tower Barrel
- 
-valueGalleonDiddyGoldTower
-
-kongDiddy
-`*^
-)
-name!Galleon Lanky Gold Tower Barrel
- 
-valueGalleonLankyGoldTower
-
-kongLanky
-\*Z
-'
-nameGalleon Tiny Submarine Barrel
-
-valueGalleonTinySubmarine
-
-kongTiny
-W*U
-"
-nameGalleon Tiny 2 Door Ship
-
-valueGalleonTiny2DoorShip
-
-kongTiny
-]*[
-$
-nameGalleon Donkey 5 Door Ship
-!
-valueGalleonDonkey5DoorShip
-
-kongDonkey
-Z*X
-#
-nameGalleon Diddy 5 Door Ship
- 
-valueGalleonDiddy5DoorShip
-
-kongDiddy
-]*[
-$
-nameGalleon Chunky 5 Door Ship
-!
-valueGalleonChunky5DoorShip
-
-kongChunky
-ì
-DKIslesá*Ñ
-
-name
-D.K. Isles
-Î
-	locations›2⁄
-[*Y
-'
-nameIsles Tiny Aztec Lobby Barrel
-
-valueIslesTinyAztecLobby
-
-kongTiny
-a*_
-*
-name" Isles Diddy Snides Spring Barrel
- 
-valueIslesDiddySnidesLobby
-
-kongDiddy
-U*S
-#
-nameIsles Diddy Summit Barrel
-
-valueIslesDiddySummit
-
-kongDiddy
-`*^
-)
-name!Isles Lanky Castle Lobby Barrel
- 
-valueIslesLankyCastleLobby
-
-kongLanky
-_*]
-(
-name Isles Chunky Helm Lobby Barrel
-
-valueIslesChunkyHelmLobby
-
-kongChunky
-∂
-CrystalCaves•*¢
-
-nameCrystal Caves
-Ü
-	locations¯2ı
-\*Z
-#
-nameCaves Donkey Baboon Blast
-!
-valueCavesDonkeyBaboonBlast
-
-kongDonkey
-]*[
-$
-nameCaves Diddy Jetpack Barrel
-"
-valueCavesDiddyJetpackBarrel
-
-kongDiddy
-Y*W
-%
-nameCaves Tiny Mini Cave Barrel
-
-valueCavesTinyCaveBarrel
-
-kongTiny
-[*Y
-#
-nameCaves Chunky 5 Door Cabin
- 
-valueCavesChunky5DoorCabin
-
-kongChunky
-Ì
-HideoutHelm›*⁄
-
-nameHideout Helm
-ø
-	locations±2Æ
-E*C
-
-nameHelm Donkey 1
-
-valueHelmDonkey1
-
-kongDonkey
-E*C
-
-nameHelm Donkey 2
-
-valueHelmDonkey2
-
-kongDonkey
-B*@
-
-nameHelm Diddy 1
-
-value
-HelmDiddy1
-
-kongDiddy
-B*@
-
-nameHelm Diddy 2
-
-value
-HelmDiddy2
-
-kongDiddy
-B*@
-
-nameHelm Lanky 1
-
-value
-HelmLanky1
-
-kongLanky
-B*@
-
-nameHelm Lanky 2
-
-value
-HelmLanky2
-
-kongLanky
-?*=
-
-nameHelm Tiny 1
-
-value	HelmTiny1
-
-kongTiny
-?*=
-
-nameHelm Tiny 2
-
-value	HelmTiny2
-
-kongTiny
-E*C
-
-nameHelm Chunky 1
-
-valueHelmChunky1
-
-kongChunky
-E*C
-
-nameHelm Chunky 2
-
-valueHelmChunky2
-
-kongChunky
-∂
-
-AngryAztecß*§
 
 nameAngry Aztec
-ä
-	locations¸2˘
-p*n
-5
-name-+Aztec Donkey Sealed Quicksand Tunnel Barrel
-#
-valueAztecDonkeyQuicksandCave
-
-kongDonkey
-b*`
-)
-name!Aztec Chunky Giant Caged Barrel
-!
-valueAztecChunkyCagedBarrel
-
-kongChunky
-Z*X
-#
-nameAztec Lanky 5 Door Temple
- 
-valueAztecLanky5DoorTemple
-
-kongLanky
-]*[
-$
-nameAztec Chunky 5 Door Temple
-!
-valueAztecChunky5DoorTemple
-
-kongChunky
-f*d
-)
-name!Aztec Lanky Llama Temple Barrel
+Ã=
+JungleJapesº=*π=
+û=
+	locationsê=*ç=
+Õ
+Tinyƒ2¡
+9*7
+
+nameJapes Tiny Medal
+
+valueJapesTinyMedal
+K*I
 &
-valueAztecLankyLlamaTempleBarrel
-
-kongLanky
-¿
-JungleJapes∞*≠
-
-nameJungle Japes
-í
-	locationsÑ2Å
-\*Z
-'
-nameJapes Lanky Grape Gate Barrel
-
-valueJapesLankyGrapeGate
-
-kongLanky
-c*a
+nameJapes Tiny Timed Cage Banana
+
+valueJapesTinyCagedBanana
+S*Q
 (
 name Japes Tiny Feather Gate Barrel
 %
 valueJapesTinyFeatherGateBarrel
-
-kongTiny
-g*e
+T*R
+*
+name" Japes Kasplat: Hive Tunnel Upper
+$
+valueJapesKasplatLeftTunnelFar
+9*7
+
+nameJapes Tiny Stump
+
+valueJapesTinyStump
+=*;
+
+nameJapes Tiny Beehive
+
+valueJapesTinyBeehive
+?*=
+$
+nameJapes Tiny Balloon: By Hut
+
+value
+Balloon008
+F*D
++
+name#!Japes Tiny Balloon: In Fairy Room
+
+value
+Balloon009
+E*C
+*
+name" Japes Tiny Balloon: In Shellhive
+
+value
+Balloon013
+B*@
+
+nameJapes Tiny Half-Medal
+
+valueJapesTinyHalfMedal
+Ò
+ChunkyÊ2„
+=*;
+
+nameJapes Chunky Medal
+
+valueJapesChunkyMedal
+A*?
+
+nameJapes Chunky Boulder
+
+valueJapesChunkyBoulder
+O*M
+(
+name Japes Chunky Timed Cage Banana
+!
+valueJapesChunkyCagedBanana
+U*S
 )
 name!Japes Chunky Giant Bonus Barrel
 &
 valueJapesChunkyGiantBonusBarrel
-
-kongChunky
-S*Q
+I*G
 "
-nameJapes Lanky Slope Barrel
-
-valueJapesLankySlope
-
-kongLanky
-Ù?
-ShopsÍ?*Á?
-
-nameShops
-”?
-levels»?*≈?
-Œ	
-CreepyCastleΩ	*∫	
-
-nameCreepy Castle
-û	
-	locationsê	2ç	
-C*A
-
-nameCastle Cranky Shared
-
-valueSuperDuperSimianSlam
-9*7
-
-nameCastle Funky Shared
-
-valueSniperSight
-;*9
-
-nameCastle Candy Shared
-
-valueMusicUpgrade2
-A*?
-
-nameCastle Cranky Donkey
-
-valueDonkeyCastlePotion
-?*=
-
-nameCastle Cranky Diddy
-
-valueDiddyCastlePotion
-?*=
-
-nameCastle Cranky Lanky
-
-valueLankyCastlePotion
-=*;
-
-nameCastle Cranky Tiny
-
-valueTinyCastlePotion
-A*?
-
-nameCastle Cranky Chunky
-
-valueChunkyCastlePotion
-=*;
-
-nameCastle Funky Donkey
-
-valueDonkeyCastleGun
-;*9
-
-nameCastle Funky Diddy
-
-valueDiddyCastleGun
-;*9
-
-nameCastle Funky Lanky
-
-valueLankyCastleGun
-9*7
-
-nameCastle Funky Tiny
-
-valueTinyCastleGun
-=*;
-
-nameCastle Funky Chunky
-
-valueChunkyCastleGun
-D*B
-
-nameCastle Candy Donkey
+nameJapes Chunky Underground
 !
-valueDonkeyCastleInstrument
-B*@
-
-nameCastle Candy Diddy
- 
-valueDiddyCastleInstrument
-B*@
-
-nameCastle Candy Lanky
- 
-valueLankyCastleInstrument
-@*>
-
-nameCastle Candy Tiny
-
-valueTinyCastleInstrument
-D*B
-
-nameCastle Candy Chunky
-!
-valueChunkyCastleInstrument
-‹	
-FranticFactory…	*∆	
-
-nameFrantic Factory
-®	
-	locationsö	2ó	
-;*9
-
-nameFactory Cranky Donkey
-
-valueGorillaGrab
-;*9
-
-nameFactory Cranky Diddy
-
-valueSimianSpring
-<*:
-
-nameFactory Cranky Lanky
-
-valueBaboonBalloon
-;*9
-
-nameFactory Cranky Tiny
-
-valuePonyTailTwirl
-<*:
-
-nameFactory Cranky Chunky
-
-valuePrimatePunch
-8*6
-
-nameFactory Funky Shared
-
-value	AmmoBelt1
-C*A
-
-nameFactory Cranky Shared
-
-valueSharedFactoryPotion
-?*=
-
-nameFactory Funky Donkey
-
-valueDonkeyFactoryGun
-=*;
-
-nameFactory Funky Diddy
-
-valueDiddyFactoryGun
-=*;
-
-nameFactory Funky Lanky
-
-valueLankyFactoryGun
-;*9
-
-nameFactory Funky Tiny
-
-valueTinyFactoryGun
-?*=
-
-nameFactory Funky Chunky
-
-valueChunkyFactoryGun
+valueJapesChunkyUnderground
+L*J
+$
+nameJapes Kasplat: Underground
+"
+valueJapesKasplatUnderground
 F*D
-
-nameFactory Candy Shared
-"
-valueSharedFactoryInstrument
++
+name#!Japes Chunky Balloon: In Cave (1)
+
+value
+Balloon003
 F*D
-
-nameFactory Candy Donkey
-"
-valueDonkeyFactoryInstrument
-D*B
-
-nameFactory Candy Diddy
-!
-valueDiddyFactoryInstrument
-D*B
-
-nameFactory Candy Lanky
-!
-valueLankyFactoryInstrument
-B*@
-
-nameFactory Candy Tiny
- 
-valueTinyFactoryInstrument
++
+name#!Japes Chunky Balloon: In Cave (2)
+
+value
+Balloon010
 F*D
-
-nameFactory Candy Chunky
-"
-valueChunkyFactoryInstrument
-ı	
-GloomyGalleon„	*‡	
-
-nameGloomy Galleon
-√	
-	locationsµ	2≤	
-<*:
-
-nameGalleon Candy Shared
-
-valueMusicUpgrade1
-C*A
-
-nameGalleon Cranky Shared
-
-valueSharedGalleonPotion
-C*A
-
-nameGalleon Cranky Donkey
-
-valueDonkeyGalleonPotion
-A*?
-
-nameGalleon Cranky Diddy
-
-valueDiddyGalleonPotion
-A*?
-
-nameGalleon Cranky Lanky
-
-valueLankyGalleonPotion
-?*=
-
-nameGalleon Cranky Tiny
-
-valueTinyGalleonPotion
-C*A
-
-nameGalleon Cranky Chunky
-
-valueChunkyGalleonPotion
-?*=
-
-nameGalleon Funky Shared
-
-valueSharedGalleonGun
-?*=
-
-nameGalleon Funky Donkey
-
-valueDonkeyGalleonGun
-=*;
-
-nameGalleon Funky Diddy
-
-valueDiddyGalleonGun
-=*;
-
-nameGalleon Funky Lanky
-
-valueLankyGalleonGun
-;*9
-
-nameGalleon Funky Tiny
-
-valueTinyGalleonGun
-?*=
-
-nameGalleon Funky Chunky
-
-valueChunkyGalleonGun
++
+name#!Japes Chunky Balloon: In Cave (3)
+
+value
+Balloon011
 F*D
-
-nameGalleon Candy Donkey
-"
-valueDonkeyGalleonInstrument
-D*B
-
-nameGalleon Candy Diddy
 !
-valueDiddyGalleonInstrument
-D*B
-
-nameGalleon Candy Lanky
-!
-valueLankyGalleonInstrument
-B*@
-
-nameGalleon Candy Tiny
- 
-valueTinyGalleonInstrument
-F*D
-
-nameGalleon Candy Chunky
-"
-valueChunkyGalleonInstrument
-ﬂ
-DKIsles”*–
-
-name
-D.K. Isles
-∑
-	locations©2¶
-8*6
-
-nameIsles Cranky Shared
-
-value
-SimianSlam
--*+
-
-nameJetpac
-
-valueRarewareCoin
-?*=
-
-nameIsles Cranky Donkey
-
-valueDonkeyIslesPotion
-=*;
-
-nameIsles Cranky Diddy
-
-valueDiddyIslesPotion
-=*;
-
-nameIsles Cranky Lanky
-
-valueLankyIslesPotion
-;*9
-
-nameIsles Cranky Tiny
-
-valueTinyIslesPotion
-?*=
-
-nameIsles Cranky Chunky
-
-valueChunkyIslesPotion
-ö	
-CrystalCavesâ	*Ü	
-
-nameCrystal Caves
-Í
-	locations‹2Ÿ
-=*;
-
-nameCaves Cranky Lanky
-
-valueOrangstandSprint
-6*4
-
-nameCaves Cranky Tiny
-
-value
-Monkeyport
-9*7
-
-nameCaves Cranky Chunky
-
-valueGorillaGone
-6*4
-
-nameCaves Funky Shared
-
-value	AmmoBelt2
-7*5
-
-nameCaves Candy Shared
-
-value
-ThirdMelon
-?*=
-
-nameCaves Cranky Shared
-
-valueSharedCavesPotion
-?*=
-
-nameCaves Cranky Donkey
-
-valueDonkeyCavesPotion
-=*;
-
-nameCaves Cranky Diddy
-
-valueDiddyCavesPotion
-;*9
-
-nameCaves Funky Donkey
-
-valueDonkeyCavesGun
-9*7
-
-nameCaves Funky Diddy
-
-valueDiddyCavesGun
-9*7
-
-nameCaves Funky Lanky
-
-valueLankyCavesGun
-7*5
-
-nameCaves Funky Tiny
-
-valueTinyCavesGun
-;*9
-
-nameCaves Funky Chunky
-
-valueChunkyCavesGun
-B*@
-
-nameCaves Candy Donkey
- 
-valueDonkeyCavesInstrument
-@*>
-
-nameCaves Candy Diddy
+nameJapes Chunky Half-Medal
 
-valueDiddyCavesInstrument
-@*>
-
-nameCaves Candy Lanky
-
-valueLankyCavesInstrument
->*<
-
-nameCaves Candy Tiny
-
-valueTinyCavesInstrument
-B*@
-
-nameCaves Candy Chunky
- 
-valueChunkyCavesInstrument
-≥
-FungiForest£*†
-
-nameFungi Forest
-Ö
-	locations˜2Ù
->*<
-
-nameForest Cranky Shared
-
-valueSuperSimianSlam
-8*6
-
-nameForest Funky Shared
-
-value
-HomingAmmo
-A*?
-
-nameForest Cranky Donkey
-
-valueDonkeyForestPotion
-?*=
-
-nameForest Cranky Diddy
-
-valueDiddyForestPotion
-?*=
-
-nameForest Cranky Lanky
-
-valueLankyForestPotion
-=*;
-
-nameForest Cranky Tiny
-
-valueTinyForestPotion
-A*?
-
-nameForest Cranky Chunky
-
-valueChunkyForestPotion
-=*;
-
-nameForest Funky Donkey
-
-valueDonkeyForestGun
-;*9
-
-nameForest Funky Diddy
-
-valueDiddyForestGun
-;*9
-
-nameForest Funky Lanky
-
-valueLankyForestGun
-9*7
-
-nameForest Funky Tiny
-
-valueTinyForestGun
-=*;
-
-nameForest Funky Chunky
-
-valueChunkyForestGun
-Î
-
-AngryAztec‹*Ÿ
-
-nameAngry Aztec
-ø
-	locations±2Æ
-8*6
-
-nameAztec Cranky Donkey
-
-value
-StrongKong
->*<
-
-nameAztec Cranky Diddy
-
-valueRocketbarrelBoost
-3*1
-
-nameAztec Candy Donkey
-
-valueBongos
-2*0
-
-nameAztec Candy Diddy
-
-valueGuitar
-4*2
-
-nameAztec Candy Lanky
-
-value
-Trombone
-4*2
-
-nameAztec Candy Tiny
-
-value	Saxophone
-5*3
-
-nameAztec Candy Chunky
-
-value
-Triangle
-?*=
-
-nameAztec Cranky Shared
-
-valueSharedAztecPotion
-=*;
-
-nameAztec Cranky Lanky
-
-valueLankyAztecPotion
-;*9
-
-nameAztec Cranky Tiny
-
-valueTinyAztecPotion
-?*=
-
-nameAztec Cranky Chunky
-
-valueChunkyAztecPotion
-;*9
-
-nameAztec Funky Shared
-
-valueSharedAztecGun
-;*9
-
-nameAztec Funky Donkey
-
-valueDonkeyAztecGun
-9*7
-
-nameAztec Funky Diddy
-
-valueDiddyAztecGun
-9*7
-
-nameAztec Funky Lanky
-
-valueLankyAztecGun
-7*5
-
-nameAztec Funky Tiny
-
-valueTinyAztecGun
-;*9
-
-nameAztec Funky Chunky
-
-valueChunkyAztecGun
-B*@
-
-nameAztec Candy Shared
- 
-valueSharedAztecInstrument
-˜
-JungleJapesÁ*‰
-
-nameJungle Japes
-…
-	locationsª2∏
-9*7
-
-nameJapes Cranky Donkey
-
-valueBaboonBlast
-9*7
-
-nameJapes Cranky Diddy
-
-valueChimpyCharge
-7*5
-
-nameJapes Cranky Lanky
-
-value
-Orangstand
-6*4
-
-nameJapes Cranky Tiny
-
-value
-MiniMonkey
-9*7
-
-nameJapes Cranky Chunky
-
-valueHunkyChunky
-7*5
-
-nameJapes Funky Donkey
-
-value
-CoconutGun
-5*3
-
-nameJapes Funky Diddy
-
-value	PeanutGun
-4*2
-
-nameJapes Funky Lanky
-
-value
-GrapeGun
-5*3
-
-nameJapes Funky Tiny
-
-value
-FeatherGun
-9*7
-
-nameJapes Funky Chunky
-
-valuePineappleGun
-?*=
-
-nameJapes Cranky Shared
-
-valueSharedJapesPotion
-;*9
-
-nameJapes Funky Shared
-
-valueSharedJapesGun
-Ã=
-JungleJapesº=*π=
-
-nameJungle Japes
-û=
-	locationsê=*ç=
+valueJapesChunkyHalfMedal
 É
 Enemies˜2Ù
 A*?
@@ -30077,6 +29577,166 @@ W*U
 name" Japes Tiny Hive Enemy: Main Room
 '
 valueJapesShellhiveEnemy_MainRoom
+Á
+Lanky›2⁄
+;*9
+
+nameJapes Lanky Medal
+
+valueJapesLankyMedal
+M*K
+'
+nameJapes Lanky Timed Cage Banana
+ 
+valueJapesLankyCagedBanana
+K*I
+'
+nameJapes Lanky Grape Gate Barrel
+
+valueJapesLankyGrapeGate
+B*@
+"
+nameJapes Lanky Slope Barrel
+
+valueJapesLankySlope
+Q*O
+-
+name%#Japes Kasplat: By Lanky Slope Bonus
+
+valueJapesKasplatNearLab
+O*M
++
+name#!Japes Lanky Painting Room Zingers
+
+valueJapesLankyFairyCave
+@*>
+%
+nameJapes Lanky Balloon: By Hut
+
+value
+Balloon004
+C*A
+(
+name Japes Lanky Balloon: By his BP
+
+value
+Balloon012
+J*H
+/
+name'%Japes Lanky Balloon: In Painting Room
+
+value
+Balloon014
+D*B
+ 
+nameJapes Lanky Half-Medal
+
+valueJapesLankyHalfMedal
+õ
+Donkeyê2ç
+=*;
+
+nameJapes Donkey Medal
+
+valueJapesDonkeyMedal
+:*8
+ 
+nameJapes Cage: Diddy Kong
+
+value	DiddyKong
+O*M
+(
+name Japes Donkey Floor Cage Banana
+!
+valueJapesDonkeyCagedBanana
+J*H
+#
+nameJapes Donkey Baboon Blast
+!
+valueJapesDonkeyBaboonBlast
+U*S
+*
+name" Japes Kasplat: Hive Tunnel Lower
+%
+valueJapesKasplatLeftTunnelNear
+C*A
+(
+name Japes Donkey Balloon: By Snide
+
+value
+Balloon002
+I*G
+.
+name&$Japes Donkey Balloon: By Underground
+
+value
+Balloon006
+D*B
+)
+name!Japes Donkey Balloon: By Cranky
+
+value
+Balloon007
+F*D
+!
+nameJapes Donkey Half-Medal
+
+valueJapesDonkeyHalfMedal
+„
+DiddyŸ2÷
+;*9
+
+nameJapes Diddy Medal
+
+valueJapesDiddyMedal
+M*K
+'
+nameJapes Diddy Timed Cage Banana
+ 
+valueJapesDiddyCagedBanana
+H*F
+%
+nameJapes Diddy Top of Mountain
+
+valueJapesDiddyMountain
+D*B
+#
+nameJapes Diddy Peanut Tunnel
+
+valueJapesDiddyTunnel
+_*]
+2
+name*(Japes Kasplat: Tunnel Near Painting Room
+'
+valueJapesKasplatNearPaintingRoom
+B*@
+
+nameJapes Diddy Minecart
+
+valueJapesDiddyMinecarts
+I*G
+.
+name&$Japes Diddy Balloon: Inside Mountain
+
+value
+Balloon000
+A*?
+&
+nameJapes Diddy Balloon: In Cave
+
+value
+Balloon001
+?*=
+$
+nameJapes Diddy Balloon: By W5
+
+value
+Balloon005
+D*B
+ 
+nameJapes Diddy Half-Medal
+
+valueJapesDiddyHalfMedal
 “
 	All Kongsƒ2¡
 M*K
@@ -30145,276 +29805,611 @@ B*@
 nameJapes Hut (Tiny)
  
 valueBreakableJapesTinyHut
-Ò
-ChunkyÊ2„
+
+nameJungle Japes
+≈H
+CreepyCastle¥H*±H
+ïH
+	locationsáH*ÑH
+ã
+TinyÇ2ˇ
+;*9
+
+nameCastle Tiny Medal
+
+valueCastleTinyMedal
+T*R
+,
+name$"Castle Kasplat: On a lone platform
+"
+valueCastleKasplatLowerLedge
+@*>
+
+nameCastle Tiny Car Race
+
+valueCastleTinyCarRace
+B*@
+
+nameCastle Tiny Trash Can
+
+valueCastleTinyTrashCan
+C*A
+
+nameCastle Tiny Mausoleum
+
+valueCastleTinyMausoleum
+D*B
+ 
+nameCastle Tiny Over Chasm
+
+valueCastleTinyOverChasm
+M*K
+2
+name*(Castle Tiny Balloon: Behind Museum Glass
+
+value
+Balloon092
+D*B
+)
+name!Castle Tiny Balloon: Near Funky
+
+value
+Balloon103
+D*B
+ 
+nameCastle Tiny Half-Medal
+
+valueCastleTinyHalfMedal
+€
+Chunky–2Õ
+?*=
+
+nameCastle Chunky Medal
+
+valueCastleChunkyMedal
+L*J
++
+name#!Castle Chunky Tree Sniping Barrel
+
+valueCastleChunkyTree
 =*;
 
-nameJapes Chunky Medal
+nameCastle Chunky Shed
 
-valueJapesChunkyMedal
+valueCastleChunkyShed
 A*?
 
-nameJapes Chunky Boulder
+nameCastle Chunky Museum
 
-valueJapesChunkyBoulder
-O*M
-(
-name Japes Chunky Timed Cage Banana
-!
-valueJapesChunkyCagedBanana
-U*S
-)
-name!Japes Chunky Giant Bonus Barrel
-&
-valueJapesChunkyGiantBonusBarrel
-I*G
-"
-nameJapes Chunky Underground
-!
-valueJapesChunkyUnderground
-L*J
-$
-nameJapes Kasplat: Underground
-"
-valueJapesKasplatUnderground
-F*D
-+
-name#!Japes Chunky Balloon: In Cave (1)
-
-value
-Balloon003
-F*D
-+
-name#!Japes Chunky Balloon: In Cave (2)
-
-value
-Balloon010
-F*D
-+
-name#!Japes Chunky Balloon: In Cave (3)
-
-value
-Balloon011
-F*D
-!
-nameJapes Chunky Half-Medal
-
-valueJapesChunkyHalfMedal
-„
-DiddyŸ2÷
-;*9
-
-nameJapes Diddy Medal
-
-valueJapesDiddyMedal
-M*K
-'
-nameJapes Diddy Timed Cage Banana
- 
-valueJapesDiddyCagedBanana
-H*F
-%
-nameJapes Diddy Top of Mountain
-
-valueJapesDiddyMountain
-D*B
-#
-nameJapes Diddy Peanut Tunnel
-
-valueJapesDiddyTunnel
-_*]
-2
-name*(Japes Kasplat: Tunnel Near Painting Room
-'
-valueJapesKasplatNearPaintingRoom
-B*@
-
-nameJapes Diddy Minecart
-
-valueJapesDiddyMinecarts
-I*G
-.
-name&$Japes Diddy Balloon: Inside Mountain
-
-value
-Balloon000
-A*?
-&
-nameJapes Diddy Balloon: In Cave
-
-value
-Balloon001
+valueCastleChunkyMuseum
 ?*=
-$
-nameJapes Diddy Balloon: By W5
+
+nameCastle Chunky Crypt
+
+valueCastleChunkyCrypt
+U*S
+.
+name&$Castle Kasplat: Near Upper Cave Shop
+!
+valueCastleKasplatNearCandy
+B*@
+'
+nameCastle Chunky Balloon: Museum
 
 value
-Balloon005
-D*B
- 
-nameJapes Diddy Half-Medal
-
-valueJapesDiddyHalfMedal
-Á
-Lanky›2⁄
-;*9
-
-nameJapes Lanky Medal
-
-valueJapesLankyMedal
-M*K
-'
-nameJapes Lanky Timed Cage Banana
- 
-valueJapesLankyCagedBanana
-K*I
-'
-nameJapes Lanky Grape Gate Barrel
-
-valueJapesLankyGrapeGate
-B*@
-"
-nameJapes Lanky Slope Barrel
-
-valueJapesLankySlope
-Q*O
--
-name%#Japes Kasplat: By Lanky Slope Bonus
-
-valueJapesKasplatNearLab
-O*M
-+
-name#!Japes Lanky Painting Room Zingers
-
-valueJapesLankyFairyCave
+Balloon093
+G*E
+,
+name$"Castle Chunky Balloon: Dungeon (1)
+
+value
+Balloon096
+G*E
+,
+name$"Castle Chunky Balloon: Dungeon (2)
+
+value
+Balloon098
 @*>
 %
-nameJapes Lanky Balloon: By Hut
+nameCastle Chunky Balloon: Tree
 
 value
-Balloon004
-C*A
-(
-name Japes Lanky Balloon: By his BP
+Balloon100
+@*>
+%
+nameCastle Chunky Balloon: Shed
 
 value
-Balloon012
-J*H
-/
-name'%Japes Lanky Balloon: In Painting Room
-
-value
-Balloon014
-D*B
+Balloon101
+H*F
+"
+nameCastle Chunky Half-Medal
  
-nameJapes Lanky Half-Medal
-
-valueJapesLankyHalfMedal
-Õ
-Tinyƒ2¡
-9*7
-
-nameJapes Tiny Medal
-
-valueJapesTinyMedal
-K*I
+valueCastleChunkyHalfMedal
+Ÿ$
+EnemiesÕ$2 $
+S*Q
+'
+nameCastle Enemy: Near Bridge (0)
 &
-nameJapes Tiny Timed Cage Banana
+valueCastleMainEnemy_NearBridge0
+S*Q
+'
+nameCastle Enemy: Near Bridge (1)
+&
+valueCastleMainEnemy_NearBridge1
+]*[
+,
+name$"Castle Enemy: Wooden Extrusion (0)
++
+value" CastleMainEnemy_WoodenExtrusion0
+]*[
+,
+name$"Castle Enemy: Wooden Extrusion (1)
++
+value" CastleMainEnemy_WoodenExtrusion1
+J*H
+!
+nameCastle Enemy: Near Shed
+#
+valueCastleMainEnemy_NearShed
+P*N
+$
+nameCastle Enemy: Near Library
+&
+valueCastleMainEnemy_NearLibrary
+L*J
+"
+nameCastle Enemy: Near Tower
+$
+valueCastleMainEnemy_NearTower
+P*N
+$
+nameCastle Enemy: Museum Steps
+&
+valueCastleMainEnemy_MuseumSteps
+Q*O
+%
+nameCastle Enemy: Near Low Cave
+&
+valueCastleMainEnemy_NearLowCave
+\*Z
++
+name#!Castle Enemy: Path To Low Kasplat
++
+value" CastleMainEnemy_PathToLowKasplat
+F*D
 
-valueJapesTinyCagedBanana
+nameCastle Enemy: Low TnS
+!
+valueCastleMainEnemy_LowTnS
+U*S
+'
+nameCastle Enemy: Path To Dungeon
+(
+valueCastleMainEnemy_PathToDungeon
+V*T
+'
+nameCastle Enemy: Near Headphones
+)
+value CastleMainEnemy_NearHeadphones
+P*N
+&
+nameCastle Ballroom Enemy: Start
+$
+valueCastleBallroomEnemy_Start
+U*S
+)
+name!Castle Dungeon Enemy: Face Room
+&
+valueCastleDungeonEnemy_FaceRoom
+W*U
+*
+name" Castle Dungeon Enemy: Chair Room
+'
+valueCastleDungeonEnemy_ChairRoom
+f*d
+2
+name*(Castle Dungeon Enemy: Outside Lanky Room
+.
+value%#CastleDungeonEnemy_OutsideLankyRoom
+Z*X
+-
+name%#Castle Lower Cave Enemy: Near Crypt
+'
+valueCastleLowCaveEnemy_NearCrypt
+\*Z
+.
+name&$Castle Lower Cave Enemy: Stair Right
+(
+valueCastleLowCaveEnemy_StairRight
+Z*X
+-
+name%#Castle Lower Cave Enemy: Stair Left
+'
+valueCastleLowCaveEnemy_StairLeft
+b*`
+1
+name)'Castle Lower Cave Enemy: Near Mausoleum
++
+value" CastleLowCaveEnemy_NearMausoleum
+Z*X
+-
+name%#Castle Lower Cave Enemy: Near Funky
+'
+valueCastleLowCaveEnemy_NearFunky
+V*T
++
+name#!Castle Lower Cave Enemy: Near Tag
+%
+valueCastleLowCaveEnemy_NearTag
+\*Z
+.
+name&$Castle Crypt Enemy: Diddy Coffin (0)
+(
+valueCastleCryptEnemy_DiddyCoffin0
+\*Z
+.
+name&$Castle Crypt Enemy: Diddy Coffin (1)
+(
+valueCastleCryptEnemy_DiddyCoffin1
+\*Z
+.
+name&$Castle Crypt Enemy: Diddy Coffin (2)
+(
+valueCastleCryptEnemy_DiddyCoffin2
+\*Z
+.
+name&$Castle Crypt Enemy: Diddy Coffin (3)
+(
+valueCastleCryptEnemy_DiddyCoffin3
+^*\
+/
+name'%Castle Crypt Enemy: Chunky Coffin (0)
+)
+value CastleCryptEnemy_ChunkyCoffin0
+^*\
+/
+name'%Castle Crypt Enemy: Chunky Coffin (1)
+)
+value CastleCryptEnemy_ChunkyCoffin1
+^*\
+/
+name'%Castle Crypt Enemy: Chunky Coffin (2)
+)
+value CastleCryptEnemy_ChunkyCoffin2
+^*\
+/
+name'%Castle Crypt Enemy: Chunky Coffin (3)
+)
+value CastleCryptEnemy_ChunkyCoffin3
+[*Y
+,
+name$"Castle Crypt Enemy: Minecart Entry
+)
+value CastleCryptEnemy_MinecartEntry
+H*F
+"
+nameCastle Crypt Enemy: Fork
+ 
+valueCastleCryptEnemy_Fork
 S*Q
 (
-name Japes Tiny Feather Gate Barrel
+name Castle Crypt Enemy: Near Diddy
 %
-valueJapesTinyFeatherGateBarrel
-T*R
+valueCastleCryptEnemy_NearDiddy
+U*S
+)
+name!Castle Crypt Enemy: Near Chunky
+&
+valueCastleCryptEnemy_NearChunky
+Y*W
++
+name#!Castle Mausoleum Enemy: Tiny Path
+(
+valueCastleMausoleumEnemy_TinyPath
+`*^
+0
+name(&Castle Mausoleum Enemy: Lanky Path (0)
 *
-name" Japes Kasplat: Hive Tunnel Upper
+value!CastleMausoleumEnemy_LankyPath0
+`*^
+0
+name(&Castle Mausoleum Enemy: Lanky Path (1)
+*
+value!CastleMausoleumEnemy_LankyPath1
+`*^
+/
+name'%Castle Upper Cave Enemy: Near Dungeon
++
+value" CastleUpperCaveEnemy_NearDungeon
+X*V
++
+name#!Castle Upper Cave Enemy: Near Pit
+'
+valueCastleUpperCaveEnemy_NearPit
+b*`
+0
+name(&Castle Upper Cave Enemy: Near Entrance
+,
+value#!CastleUpperCaveEnemy_NearEntrance
+Z*X
+-
+name%#Castle Library Enemy: Fork Left (0)
+'
+valueCastleLibraryEnemy_ForkLeft0
+Z*X
+-
+name%#Castle Library Enemy: Fork Left (1)
+'
+valueCastleLibraryEnemy_ForkLeft1
+Y*W
++
+name#!Castle Library Enemy: Fork Center
+(
+valueCastleLibraryEnemy_ForkCenter
+W*U
+*
+name" Castle Library Enemy: Fork Right
+'
+valueCastleLibraryEnemy_ForkRight
+Z*X
+-
+name%#Castle Museum Enemy: Main Floor (0)
+'
+valueCastleMuseumEnemy_MainFloor0
+Z*X
+-
+name%#Castle Museum Enemy: Main Floor (1)
+'
+valueCastleMuseumEnemy_MainFloor1
+Z*X
+-
+name%#Castle Museum Enemy: Main Floor (2)
+'
+valueCastleMuseumEnemy_MainFloor2
+Z*X
+-
+name%#Castle Museum Enemy: Main Floor (3)
+'
+valueCastleMuseumEnemy_MainFloor3
+L*J
 $
-valueJapesKasplatLeftTunnelFar
-9*7
-
-nameJapes Tiny Stump
-
-valueJapesTinyStump
+nameCastle Museum Enemy: Start
+"
+valueCastleMuseumEnemy_Start
+V*T
++
+name#!Castle Tree Enemy: Start Room (0)
+%
+valueCastleTreeEnemy_StartRoom0
+V*T
++
+name#!Castle Tree Enemy: Start Room (1)
+%
+valueCastleTreeEnemy_StartRoom1
+û
+Lankyî2ë
 =*;
 
-nameJapes Tiny Beehive
+nameCastle Lanky Medal
 
-valueJapesTinyBeehive
-?*=
-$
-nameJapes Tiny Balloon: By Hut
-
-value
-Balloon008
-F*D
-+
-name#!Japes Tiny Balloon: In Fairy Room
-
-value
-Balloon009
+valueCastleLankyMedal
+Y*W
+4
+name,*Castle Kasplat: Near Rocketbarrel Overhang
+
+valueCastleKasplatHalfway
+=*;
+
+nameCastle Lanky Tower
+
+valueCastleLankyTower
+G*E
+!
+nameCastle Lanky Greenhouse
+ 
+valueCastleLankyGreenhouse
+E*C
+ 
+nameCastle Lanky Mausoleum
+
+valueCastleLankyMausoleum
+A*?
+
+nameCastle Lanky Dungeon
+
+valueCastleLankyDungeon
 E*C
 *
-name" Japes Tiny Balloon: In Shellhive
+name" Castle Lanky Balloon: Wind Tower
 
 value
-Balloon013
-B*@
-
-nameJapes Tiny Half-Medal
-
-valueJapesTinyHalfMedal
-õ
-Donkeyê2ç
-=*;
-
-nameJapes Donkey Medal
-
-valueJapesDonkeyMedal
-:*8
- 
-nameJapes Cage: Diddy Kong
-
-value	DiddyKong
-O*M
-(
-name Japes Donkey Floor Cage Banana
-!
-valueJapesDonkeyCagedBanana
-J*H
-#
-nameJapes Donkey Baboon Blast
-!
-valueJapesDonkeyBaboonBlast
-U*S
-*
-name" Japes Kasplat: Hive Tunnel Lower
-%
-valueJapesKasplatLeftTunnelNear
-C*A
-(
-name Japes Donkey Balloon: By Snide
-
-value
-Balloon002
-I*G
-.
-name&$Japes Donkey Balloon: By Underground
-
-value
-Balloon006
+Balloon088
 D*B
 )
-name!Japes Donkey Balloon: By Cranky
+name!Castle Lanky Balloon: Mausoleum
 
 value
-Balloon007
+Balloon089
+F*D
++
+name#!Castle Lanky Balloon: Dungeon (1)
+
+value
+Balloon095
+F*D
++
+name#!Castle Lanky Balloon: Dungeon (2)
+
+value
+Balloon097
 F*D
 !
-nameJapes Donkey Half-Medal
+nameCastle Lanky Half-Medal
 
-valueJapesDonkeyHalfMedal™!
+valueCastleLankyHalfMedal
+ó
+Donkeyå2â
+?*=
+
+nameCastle Donkey Medal
+
+valueCastleDonkeyMedal
+E*C
+$
+nameCastle Donkey Tree Sniping
+
+valueCastleDonkeyTree
+K*I
+)
+name!Castle Kasplat: Inside the Tree
+
+valueCastleKasplatTree
+C*A
+
+nameCastle Donkey Library
+
+valueCastleDonkeyLibrary
+F*D
+ 
+nameCastle Donkey Minecart
+ 
+valueCastleDonkeyMinecarts
+C*A
+
+nameCastle Donkey Dungeon
+
+valueCastleDonkeyDungeon
+T*R
+9
+name1/Castle Donkey Balloon: Beside Minecart Entrance
+
+value
+Balloon091
+@*>
+%
+nameCastle Donkey Balloon: Tree
+
+value
+Balloon099
+H*F
+"
+nameCastle Donkey Half-Medal
+ 
+valueCastleDonkeyHalfMedal
+˜
+DiddyÌ2Í
+=*;
+
+nameCastle Diddy Medal
+
+valueCastleDiddyMedal
+J*H
+#
+nameCastle Diddy Above Castle
+!
+valueCastleDiddyAboveCastle
+C*A
+
+nameCastle Diddy Ballroom
+
+valueCastleDiddyBallroom
+N*L
++
+name#!Castle Kasplat: Lower Cave Center
+
+valueCastleKasplatCrypt
+=*;
+
+nameCastle Diddy Crypt
+
+valueCastleDiddyCrypt
+A*?
+
+nameCastle Diddy Dungeon
+
+valueCastleDiddyDungeon
+D*B
+)
+name!Castle Diddy Balloon: Beside W1
+
+value
+Balloon082
+J*H
+/
+name'%Castle Diddy Balloon: Inside Ballroom
+
+value
+Balloon083
+L*J
+1
+name)'Castle Diddy Balloon: Inside the Coffin
+
+value
+Balloon090
+M*K
+2
+name*(Castle Diddy Balloon: Dungeon Chain Room
+
+value
+Balloon094
+O*M
+4
+name,*Castle Diddy Balloon: Above Crypt Entrance
+
+value
+Balloon102
+F*D
+!
+nameCastle Diddy Half-Medal
+
+valueCastleDiddyHalfMedal
+Ñ
+	All Kongsˆ2Û
+P*N
+*
+name" Castle Fairy (Tree Sniping Room)
+ 
+valueCastleBananaFairyTree
+P*N
+&
+nameCastle Fairy (Near Car Race)
+$
+valueCastleBananaFairyBallroom
+T*R
+2
+name*(Castle Battle Arena (Greenhouse: Center)
+
+valueCastleBattleArena
+8*6
+
+nameCastle Boss Defeated
+
+value	CastleKey
+V*T
+/
+name'%Castle Dirt (Top of Castle Near Shop)
+!
+valueRainbowCoin_Location11
+[*Y
+5
+name-+Castle Crate (Lower Cave: Behind Mausoleum)
+ 
+valueMelonCrate_Location12
+G*E
+!
+nameCastle Boulder (Museum)
+ 
+valueHoldableBoulderMuseum
+?*=
+
+nameCastle Box (Shed)
+
+valueBreakableCastleShed
+
+nameCreepy Castle™!
 Army Dillo 1 (Japes)	JapesBoss™
 Dogadon 1 (Aztec)	AztecBoss™!
 Mad Jack (Factory)FactoryBoss™!
@@ -30700,14 +30695,514 @@ Monkeyport30¬
 	Shockwave53 —T
 •B
 BGMùB*öB
-
-nameBGM
 àB
 subcategoriesˆA*ÛA
+¡
+Japes∑*¥
+ä
+songsÄ2˝
+0*.
+
+nameJungle Japes
+
+value	JapesMain
+A*?
+&
+nameJungle Japes (Starting Area)
+
+value
+JapesStart
+=*;
+ 
+nameJungle Japes (Tunnels)
+
+valueJapesTunnels
+A*?
+&
+nameJungle Japes (Cranky's Area)
+
+value
+JapesStorm
+E*C
+*
+name" Jungle Japes (Caves/Underground)
+
+value
+JapesCaves
+@*>
+%
+nameJungle Japes (Baboon Blast)
+
+value
+JapesBlast
+;*9
+!
+nameJungle Japes (Minecart)
+
+value	JapesCart
+>*<
+#
+nameJungle Japes (Army Dillo)
+
+value
+JapesDillo
+
+typeBGM
+
+nameJungle Japes
+¥
+Aztec™*ß
+˛
+songsÙ2Ò
+/*-
+
+nameAngry Aztec
+
+value	AztecMain
+<*:
+
+nameAngry Aztec (Tunnels)
+
+valueAztecTunnels
+:*8
+
+nameAngry Aztec (Temple)
+
+valueAztecTemple
+4*2
+
+nameAngry Aztec (5DT)
+
+value
+Aztec5DT
+?*=
+$
+nameAngry Aztec (Baboon Blast)
+
+value
+AztecBlast
+@*>
+$
+nameAngry Aztec (Beetle Slide)
+
+valueAztecBeetle
+M*K
+(
+name Angry Aztec (Chunky Klaptraps)
+
+valueAztecChunkyKlaptraps
+<*:
+
+nameAngry Aztec (Dogadon)
+
+valueAztecDogadon
+
+typeBGM
+
+nameAngry Aztec
+ï
+Islesã*à
+‚
+songsÿ2’
+:*8
+
+nameTraining Grounds
+
+valueTrainingGrounds
+(*&
+
+name
+DK Isles
+
+valueIsles
+A*?
+#
+nameDK Isles (K. Rool's Ship)
+
+valueIslesKremIsle
+B*@
+&
+nameDK Isles (K. Lumsy's Prison)
+
+valueIslesKLumsy
+A*?
+(
+name DK Isles (Banana Fairy Island)
+
+value
+IslesBFI
+@*>
+!
+nameDK Isles (Snide's Room)
+
+valueIslesSnideRoom
+9*7
+
+nameJungle Japes (Lobby)
+
+value
+JapesLobby
+8*6
+
+nameAngry Aztec (Lobby)
+
+value
+AztecLobby
+>*<
+!
+nameFrantic Factory (Lobby)
+
+valueFactoryLobby
+=*;
+ 
+nameGloomy Galleon (Lobby)
+
+valueGalleonLobby
+:*8
+
+nameFungi Forest (Lobby)
+
+valueForestLobby
+:*8
+
+nameCrystal Caves (Lobby)
+
+value
+CavesLobby
+;*9
+
+nameCreepy Castle (Lobby)
+
+valueCastleLobby
+8*6
+
+nameHideout Helm (Lobby)
+
+value	HelmLobby
+
+typeBGM
+
+name
+DK Isles
+ÿ
+MovesŒ*À
+ú
+songsí2è
+0*.
+
+nameStrong Kong
+
+value
+StrongKong
+9*7
+
+nameRocketbarrel Boost
+
+valueRocketbarrel
+2*0
+
+nameOrangstand Sprint
+
+valueSprint
+0*.
+
+nameMini Monkey
+
+value
+MiniMonkey
+2*0
+
+nameHunky Chunky
+
+valueHunkyChunky
+2*0
+
+nameGorilla Gone
+
+valueGorillaGone
+%*#
+
+nameRambi
+
+valueRambi
++*)
+
+name
+Enguarde
+
+value
+Enguarde
+
+typeBGM
+
+nameMoves and Animals
+†
+Minigameì*ê
+È
+songsﬂ2‹
+3*1
+
+nameBonus Minigames
+
+value	Minigames
+3*1
+
+nameMad Maze Maul
+
+valueMadMazeMaul
+6*4
+
+nameStealthy Snoop
+
+valueStealthySnoop
+8*6
+
+nameMinecart Mayhem
+
+valueMinecartMayhem
+
+typeBGM
+
+name	Minigames
+ó
+Battleå*â
+‰
+songs⁄2◊
+2*0
+
+nameBattle Arena
+
+valueBattleArena
+5*3
+
+nameTroff 'n' Scoff
+
+valueTroffNScoff
+F*D
+$
+nameAwaiting Entering the Boss
+
+valueAwaitingBossEntry
+<*:
+
+nameBoss Introduction
+
+valueBossIntroduction
+,**
+
+name	Mini Boss
+
+value
+MiniBoss
+6*4
+
+nameK. Rool's Battle
+
+valueKRoolBattle
+
+typeBGM
+
+name	Battles
+Ó
+Factory‚*ﬂ
+≤
+songs®2•
+5*3
+
+nameFrantic Factory
+
+valueFactoryMain
+M*K
++
+name#!Frantic Factory (Production Room)
+
+valueFactoryProduction
+M*K
+
+nameFrantic Factory (R&D)
+(
+valueFactoryResearchAndDevelopment
+G*E
+(
+name Frantic Factory (Crusher Room)
+
+valueFactoryCrusher
+C*A
+$
+nameFrantic Factory (Car Race)
+
+valueFactoryCarRace
+@*>
+$
+nameFrantic Factory (Mad Jack)
+
+valueFactoryJack
+
+typeBGM
+
+nameFrantic Factory
+Ã
+Forest¡*æ
+î
+songsä2á
+6*4
+
+nameFungi Forest (Day)
+
+value	ForestDay
+:*8
+
+nameFungi Forest (Night)
+
+valueForestNight
+8*6
+
+nameFungi Forest (Barn)
+
+value
+ForestBarn
+8*6
+
+nameFungi Forest (Mill)
+
+value
+ForestMill
+>*<
+ 
+nameFungi Forest (Anthill)
+
+valueForestAnthill
+F*D
+'
+nameFungi Forest (Giant Mushroom)
+
+valueForestMushroom
+O*M
++
+name#!Fungi Forest (Mushroom Top Rooms)
+
+valueForestMushroomRooms
+<*:
+
+nameFungi Forest (Spider)
+
+valueForestSpider
+A*?
+%
+nameFungi Forest (Baboon Blast)
+
+valueForestBlast
+E*C
+$
+nameFungi Forest (Rabbit Race)
+
+valueForestRabbitRace
+<*:
+!
+nameFungi Forest (Minecart)
+
+value
+ForestCart
+>*<
+ 
+nameFungi Forest (Dogadon)
+
+valueForestDogadon
+
+typeBGM
+
+nameFungi Forest
+ƒ
+Galleon∏*µ
+â
+songsˇ2¸
+A*?
+"
+nameGloomy Galleon (Tunnels)
+
+valueGalleonTunnels
+A*?
+"
+nameGloomy Galleon (Outside)
+
+valueGalleonOutside
+G*E
+%
+nameGloomy Galleon (Lighthouse)
+
+valueGalleonLighthouse
+J*H
+*
+name" Gloomy Galleon (Mechanical Fish)
+
+valueGalleonMechFish
+9*7
+
+nameGloomy Galleon (2DS)
+
+value
+Galleon2DS
+C*A
+(
+name Gloomy Galleon (5DS/Submarine)
+
+value
+Galleon5DS
+H*F
+)
+name!Gloomy Galleon (Mermaid Palace)
+
+valueGalleonMermaid
+D*B
+'
+nameGloomy Galleon (Pearls Chest)
+
+valueGalleonChest
+D*B
+'
+nameGloomy Galleon (Baboon Blast)
+
+valueGalleonBlast
+D*B
+$
+nameGloomy Galleon (Seal Race)
+
+valueGalleonSealRace
+C*A
+#
+nameGloomy Galleon (Pufftoss)
+
+valueGalleonPufftoss
+
+typeBGM
+
+nameGloomy Galleon
+ë
+Helmà*Ö
+€
+songs—2Œ
+C*A
+)
+name!Hideout Helm (Blast-O-Matic On)
+
+value	HelmBoMOn
+E*C
+*
+name" Hideout Helm (Blast-O-Matic Off)
+
+value
+HelmBoMOff
+@*>
+&
+nameHideout Helm (Bonus Barrels)
+
+value	HelmBonus
+
+typeBGM
+
+nameHideout Helm
 ™
 NPC¢*ü
-
-nameNPCs
 ˝
 songsÛ2
 -*+
@@ -30738,10 +31233,65 @@ Snide's HQ
 valueWrinklyKong
 
 typeBGM
+
+nameNPCs
+ö
+Cavesê*ç
+‚
+songsÿ2’
+-*+
+
+nameCrystal Caves
+
+valueCaves
+<*:
+ 
+nameCrystal Caves (Igloos)
+
+valueCavesIgloos
+<*:
+ 
+nameCrystal Caves (Cabins)
+
+valueCavesCabins
+I*G
+'
+nameCrystal Caves (Rotating Room)
+
+valueCavesRotatingRoom
+J*H
+-
+name%#Crystal Caves (Giant Kosha Tantrum)
+
+valueCavesTantrum
+A*?
+&
+nameCrystal Caves (Baboon Blast)
+
+value
+CavesBlast
+F*D
+'
+nameCrystal Caves (Tile Flipping)
+
+valueCavesIceCastle
+E*C
+%
+nameCrystal Caves (Beetle Race)
+
+valueCavesBeetleRace
+?*=
+$
+nameCrystal Caves (Army Dillo)
+
+value
+CavesDillo
+
+typeBGM
+
+nameCrystal Caves
 Ò
 CastleÊ*„
-
-nameCreepy Castle
 ∏
 songsÆ2´
 .*,
@@ -30829,271 +31379,10 @@ C*A
 valueCastleKutOut
 
 typeBGM
-¥
-Aztec™*ß
-
-nameAngry Aztec
-˛
-songsÙ2Ò
-/*-
-
-nameAngry Aztec
-
-value	AztecMain
-<*:
-
-nameAngry Aztec (Tunnels)
 
-valueAztecTunnels
-:*8
-
-nameAngry Aztec (Temple)
-
-valueAztecTemple
-4*2
-
-nameAngry Aztec (5DT)
-
-value
-Aztec5DT
-?*=
-$
-nameAngry Aztec (Baboon Blast)
-
-value
-AztecBlast
-@*>
-$
-nameAngry Aztec (Beetle Slide)
-
-valueAztecBeetle
-M*K
-(
-name Angry Aztec (Chunky Klaptraps)
-
-valueAztecChunkyKlaptraps
-<*:
-
-nameAngry Aztec (Dogadon)
-
-valueAztecDogadon
-
-typeBGM
-ë
-Helmà*Ö
-
-nameHideout Helm
-€
-songs—2Œ
-C*A
-)
-name!Hideout Helm (Blast-O-Matic On)
-
-value	HelmBoMOn
-E*C
-*
-name" Hideout Helm (Blast-O-Matic Off)
-
-value
-HelmBoMOff
-@*>
-&
-nameHideout Helm (Bonus Barrels)
-
-value	HelmBonus
-
-typeBGM
-ƒ
-Galleon∏*µ
-
-nameGloomy Galleon
-â
-songsˇ2¸
-A*?
-"
-nameGloomy Galleon (Tunnels)
-
-valueGalleonTunnels
-A*?
-"
-nameGloomy Galleon (Outside)
-
-valueGalleonOutside
-G*E
-%
-nameGloomy Galleon (Lighthouse)
-
-valueGalleonLighthouse
-J*H
-*
-name" Gloomy Galleon (Mechanical Fish)
-
-valueGalleonMechFish
-9*7
-
-nameGloomy Galleon (2DS)
-
-value
-Galleon2DS
-C*A
-(
-name Gloomy Galleon (5DS/Submarine)
-
-value
-Galleon5DS
-H*F
-)
-name!Gloomy Galleon (Mermaid Palace)
-
-valueGalleonMermaid
-D*B
-'
-nameGloomy Galleon (Pearls Chest)
-
-valueGalleonChest
-D*B
-'
-nameGloomy Galleon (Baboon Blast)
-
-valueGalleonBlast
-D*B
-$
-nameGloomy Galleon (Seal Race)
-
-valueGalleonSealRace
-C*A
-#
-nameGloomy Galleon (Pufftoss)
-
-valueGalleonPufftoss
-
-typeBGM
-Ó
-Factory‚*ﬂ
-
-nameFrantic Factory
-≤
-songs®2•
-5*3
-
-nameFrantic Factory
-
-valueFactoryMain
-M*K
-+
-name#!Frantic Factory (Production Room)
-
-valueFactoryProduction
-M*K
-
-nameFrantic Factory (R&D)
-(
-valueFactoryResearchAndDevelopment
-G*E
-(
-name Frantic Factory (Crusher Room)
-
-valueFactoryCrusher
-C*A
-$
-nameFrantic Factory (Car Race)
-
-valueFactoryCarRace
-@*>
-$
-nameFrantic Factory (Mad Jack)
-
-valueFactoryJack
-
-typeBGM
-ï
-Islesã*à
-
-name
-DK Isles
-‚
-songsÿ2’
-:*8
-
-nameTraining Grounds
-
-valueTrainingGrounds
-(*&
-
-name
-DK Isles
-
-valueIsles
-A*?
-#
-nameDK Isles (K. Rool's Ship)
-
-valueIslesKremIsle
-B*@
-&
-nameDK Isles (K. Lumsy's Prison)
-
-valueIslesKLumsy
-A*?
-(
-name DK Isles (Banana Fairy Island)
-
-value
-IslesBFI
-@*>
-!
-nameDK Isles (Snide's Room)
-
-valueIslesSnideRoom
-9*7
-
-nameJungle Japes (Lobby)
-
-value
-JapesLobby
-8*6
-
-nameAngry Aztec (Lobby)
-
-value
-AztecLobby
->*<
-!
-nameFrantic Factory (Lobby)
-
-valueFactoryLobby
-=*;
- 
-nameGloomy Galleon (Lobby)
-
-valueGalleonLobby
-:*8
-
-nameFungi Forest (Lobby)
-
-valueForestLobby
-:*8
-
-nameCrystal Caves (Lobby)
-
-value
-CavesLobby
-;*9
-
-nameCreepy Castle (Lobby)
-
-valueCastleLobby
-8*6
-
-nameHideout Helm (Lobby)
-
-value	HelmLobby
-
-typeBGM
+nameCreepy Castle
 Ï
 Story‚*ﬂ
-
-nameMenus and Story
 ≤
 songs®2•
 ,**
@@ -31152,448 +31441,16 @@ KRoolTheme
 valueEndSequence
 
 typeBGM
-ö
-Cavesê*ç
-
-nameCrystal Caves
-‚
-songsÿ2’
--*+
-
-nameCrystal Caves
-
-valueCaves
-<*:
- 
-nameCrystal Caves (Igloos)
-
-valueCavesIgloos
-<*:
- 
-nameCrystal Caves (Cabins)
-
-valueCavesCabins
-I*G
-'
-nameCrystal Caves (Rotating Room)
-
-valueCavesRotatingRoom
-J*H
--
-name%#Crystal Caves (Giant Kosha Tantrum)
-
-valueCavesTantrum
-A*?
-&
-nameCrystal Caves (Baboon Blast)
-
-value
-CavesBlast
-F*D
-'
-nameCrystal Caves (Tile Flipping)
 
-valueCavesIceCastle
-E*C
-%
-nameCrystal Caves (Beetle Race)
-
-valueCavesBeetleRace
-?*=
-$
-nameCrystal Caves (Army Dillo)
-
-value
-CavesDillo
+nameMenus and Story
 
-typeBGM
-ÿ
-MovesŒ*À
-
-nameMoves and Animals
-ú
-songsí2è
-0*.
-
-nameStrong Kong
-
-value
-StrongKong
-9*7
-
-nameRocketbarrel Boost
-
-valueRocketbarrel
-2*0
-
-nameOrangstand Sprint
-
-valueSprint
-0*.
-
-nameMini Monkey
-
-value
-MiniMonkey
-2*0
-
-nameHunky Chunky
-
-valueHunkyChunky
-2*0
-
-nameGorilla Gone
-
-valueGorillaGone
-%*#
-
-nameRambi
-
-valueRambi
-+*)
-
-name
-Enguarde
-
-value
-Enguarde
-
-typeBGM
-†
-Minigameì*ê
-
-name	Minigames
-È
-songsﬂ2‹
-3*1
-
-nameBonus Minigames
-
-value	Minigames
-3*1
-
-nameMad Maze Maul
-
-valueMadMazeMaul
-6*4
-
-nameStealthy Snoop
-
-valueStealthySnoop
-8*6
-
-nameMinecart Mayhem
-
-valueMinecartMayhem
-
-typeBGM
-¡
-Japes∑*¥
-
-nameJungle Japes
-ä
-songsÄ2˝
-0*.
-
-nameJungle Japes
-
-value	JapesMain
-A*?
-&
-nameJungle Japes (Starting Area)
-
-value
-JapesStart
-=*;
- 
-nameJungle Japes (Tunnels)
-
-valueJapesTunnels
-A*?
-&
-nameJungle Japes (Cranky's Area)
-
-value
-JapesStorm
-E*C
-*
-name" Jungle Japes (Caves/Underground)
-
-value
-JapesCaves
-@*>
-%
-nameJungle Japes (Baboon Blast)
-
-value
-JapesBlast
-;*9
-!
-nameJungle Japes (Minecart)
-
-value	JapesCart
->*<
-#
-nameJungle Japes (Army Dillo)
-
-value
-JapesDillo
-
-typeBGM
-Ã
-Forest¡*æ
-
-nameFungi Forest
-î
-songsä2á
-6*4
-
-nameFungi Forest (Day)
-
-value	ForestDay
-:*8
-
-nameFungi Forest (Night)
-
-valueForestNight
-8*6
-
-nameFungi Forest (Barn)
-
-value
-ForestBarn
-8*6
-
-nameFungi Forest (Mill)
-
-value
-ForestMill
->*<
- 
-nameFungi Forest (Anthill)
-
-valueForestAnthill
-F*D
-'
-nameFungi Forest (Giant Mushroom)
-
-valueForestMushroom
-O*M
-+
-name#!Fungi Forest (Mushroom Top Rooms)
-
-valueForestMushroomRooms
-<*:
-
-nameFungi Forest (Spider)
-
-valueForestSpider
-A*?
-%
-nameFungi Forest (Baboon Blast)
-
-valueForestBlast
-E*C
-$
-nameFungi Forest (Rabbit Race)
-
-valueForestRabbitRace
-<*:
-!
-nameFungi Forest (Minecart)
-
-value
-ForestCart
->*<
- 
-nameFungi Forest (Dogadon)
-
-valueForestDogadon
-
-typeBGM
-ó
-Battleå*â
-
-name	Battles
-‰
-songs⁄2◊
-2*0
-
-nameBattle Arena
-
-valueBattleArena
-5*3
-
-nameTroff 'n' Scoff
-
-valueTroffNScoff
-F*D
-$
-nameAwaiting Entering the Boss
-
-valueAwaitingBossEntry
-<*:
-
-nameBoss Introduction
-
-valueBossIntroduction
-,**
-
-name	Mini Boss
-
-value
-MiniBoss
-6*4
-
-nameK. Rool's Battle
-
-valueKRoolBattle
-
-typeBGM
+nameBGM
 ¶
 ItemsEventsñ*ì
-
-nameItems and Events
 Ù
 subcategories‚*ﬂ
-∆
-	MinorItem∏*µ
-
-nameMinor Items
-Ü
-songs¸2˘
-9*7
-
-nameMelon Slice Drop
-
-valueMelonSliceDrop
-7*5
-
-nameMelon Slice Get
-
-valueMelonSliceGet
-7*5
-
-nameBanana Coin Get
-
-valueBananaCoinGet
-?*=
-
-nameCrystal Coconut Get
-
-valueCrystalCoconutGet
-.*,
-
-name
-Fairy Tick
-
-value	FairyTick
-;*9
-
-nameMinecart Coin Get
-
-valueMinecartCoinGet
-9*7
-
-nameDrop Coins (Minecart)
-
-value	DropCoins
-/*-
-
-name
-Checkpoint
-
-value
-Checkpoint
-0*.
-
-nameNormal Star
-
-value
-NormalStar
-
-type	MinorItem
-ˆ
-	MajorItemË*Â
-
-nameMajor Items
-∂
-songs¨2©
-,**
-
-name	Oh Banana
-
-value
-OhBanana
-5*3
-
-nameGolden Banana/Key Get
-
-valueGBGet
-**(
-
-name
-Move Get
-
-value	MoveGet
-(*&
-
-name	Gun Get
-
-valueGunGet
-9*7
-
-nameBanana Medal Get
-
-valueBananaMedalGet
-6*4
-
-nameBlueprint Drop
-
-valueBlueprintDrop
-4*2
-
-nameBlueprint Get
-
-valueBlueprintGet
-6*4
-
-nameHeadphones Get
-
-valueHeadphonesGet
-;*9
-
-nameDrop Rainbow Coin
-
-valueDropRainbowCoin
-9*7
-
-nameRainbow Coin Get
-
-valueRainbowCoinGet
-9*7
-
-nameCompany Coin Get
-
-valueCompanyCoinGet
-**(
-
-name
-Bean Get
-
-value	BeanGet
-,**
-
-name	Pearl Get
-
-value
-PearlGet
-
-type	MajorItem
 ö
 Eventê*ç
-
-nameEvents
 Á
 songs›2⁄
 )*'
@@ -31682,9 +31539,13 @@ A*?
 value
 FinalCBGet
 
-typeEvent“ÜK
-ä
-	MinorItem¸2˘
+typeEvent
+
+nameEvents
+∆
+	MinorItem∏*µ
+Ü
+songs¸2˘
 9*7
 
 nameMelon Slice Drop
@@ -31734,8 +31595,14 @@ Checkpoint
 
 value
 NormalStar
-∫
-	MajorItem¨2©
+
+type	MinorItem
+
+nameMinor Items
+ˆ
+	MajorItemË*Â
+∂
+songs¨2©
 ,**
 
 name	Oh Banana
@@ -31805,93 +31672,12 @@ NormalStar
 
 value
 PearlGet
-Á
-Event›2⁄
-)*'
-
-name	Success
-
-value	Success
-)*'
-
-name	Failure
-
-value	Failure
-6*4
-
-nameSuccess (Races)
-
-valueSuccessRaces
-B*@
-%
-nameFailure (Races & Try Again)
-
-valueFailureRaces
-0*.
-
-nameBoss Unlock
-
-value
-BossUnlock
-0*.
-
-nameBoss Defeat
-
-value
-BossDefeat
-,**
-
-nameBongo Blast
-
-valueBongos
-.*,
-
-nameGuitar Gazump
-
-valueGuitar
-2*0
-
-nameTrombone Tremor
 
-value
-Trombone
-2*0
-
-nameSaxophone Slam
-
-value	Saxophone
-3*1
-
-nameTriangle Trample
-
-value
-Triangle
-6*4
-
-nameBaboon Balloon
-
-valueBaboonBalloon
-7*5
-
-nameTransformation
-
-valueTransformation
-@*>
-$
-nameGoing through Vulture Ring
-
-valueVultureRing
-A*?
-!
-nameBarrel Blast Final Star
-
-valueBBlastFinalStar
-1*/
-
-name100th CB Get
+type	MajorItem
 
-value
-FinalCBGet
+nameMajor Items
+
+nameItems and Events“ÜK
 œ:
 BGM«:2ƒ:
 :*8
@@ -32531,7 +32317,216 @@ KRoolTheme
 
 nameMonkey Smash
 
-valueMonkeySmash⁄Ö
+valueMonkeySmash
+Á
+Event›2⁄
+)*'
+
+name	Success
+
+value	Success
+)*'
+
+name	Failure
+
+value	Failure
+6*4
+
+nameSuccess (Races)
+
+valueSuccessRaces
+B*@
+%
+nameFailure (Races & Try Again)
+
+valueFailureRaces
+0*.
+
+nameBoss Unlock
+
+value
+BossUnlock
+0*.
+
+nameBoss Defeat
+
+value
+BossDefeat
+,**
+
+nameBongo Blast
+
+valueBongos
+.*,
+
+nameGuitar Gazump
+
+valueGuitar
+2*0
+
+nameTrombone Tremor
+
+value
+Trombone
+2*0
+
+nameSaxophone Slam
+
+value	Saxophone
+3*1
+
+nameTriangle Trample
+
+value
+Triangle
+6*4
+
+nameBaboon Balloon
+
+valueBaboonBalloon
+7*5
+
+nameTransformation
+
+valueTransformation
+@*>
+$
+nameGoing through Vulture Ring
+
+valueVultureRing
+A*?
+!
+nameBarrel Blast Final Star
+
+valueBBlastFinalStar
+1*/
+
+name100th CB Get
+
+value
+FinalCBGet
+ä
+	MinorItem¸2˘
+9*7
+
+nameMelon Slice Drop
+
+valueMelonSliceDrop
+7*5
+
+nameMelon Slice Get
+
+valueMelonSliceGet
+7*5
+
+nameBanana Coin Get
+
+valueBananaCoinGet
+?*=
+
+nameCrystal Coconut Get
+
+valueCrystalCoconutGet
+.*,
+
+name
+Fairy Tick
+
+value	FairyTick
+;*9
+
+nameMinecart Coin Get
+
+valueMinecartCoinGet
+9*7
+
+nameDrop Coins (Minecart)
+
+value	DropCoins
+/*-
+
+name
+Checkpoint
+
+value
+Checkpoint
+0*.
+
+nameNormal Star
+
+value
+NormalStar
+∫
+	MajorItem¨2©
+,**
+
+name	Oh Banana
+
+value
+OhBanana
+5*3
+
+nameGolden Banana/Key Get
+
+valueGBGet
+**(
+
+name
+Move Get
+
+value	MoveGet
+(*&
+
+name	Gun Get
+
+valueGunGet
+9*7
+
+nameBanana Medal Get
+
+valueBananaMedalGet
+6*4
+
+nameBlueprint Drop
+
+valueBlueprintDrop
+4*2
+
+nameBlueprint Get
+
+valueBlueprintGet
+6*4
+
+nameHeadphones Get
+
+valueHeadphonesGet
+;*9
+
+nameDrop Rainbow Coin
+
+valueDropRainbowCoin
+9*7
+
+nameRainbow Coin Get
+
+valueRainbowCoinGet
+9*7
+
+nameCompany Coin Get
+
+valueCompanyCoinGet
+**(
+
+name
+Bean Get
+
+value	BeanGet
+,**
+
+name	Pearl Get
+
+value
+PearlGet⁄Ö
 Japes Coconut Gatesjapes_coconut_gatesWThe gates that block the tunnels from Japes main to its various tunnels will be opened. 
 ⁄b
 Japes Shellhive Gatejapes_shellhive_gate2The gate to the shellhive area in Japes is opened. ⁄W
@@ -32582,4 +32577,8 @@ AngryAztecAngry Aztec Í4
 HexagonhexagonhRotate around the center and dodge the closing walls. Survive 45 seconds to win (less in bonus barrels). Ú^
 Minesweeperminesweeper@Clear a 9x9 board hiding 10 mines. The first dig is always safe. Ú_
 PicrosspicrossISolve a random 10x10 nonogram from its clues. Five mistakes and you lose. ÚJ
-Wordlewordle6Guess the five-letter word for this seed in six tries. 
+Wordlewordle6Guess the five-letter word for this seed in six tries. ˙]
+Boot Sequenceboot_sequence;The sound effect upon launching the game will be randomized ˙?
+
+Voicelines
+voicelines#Some voice lines will be randomized 

@@ -741,7 +741,7 @@ def showWinConditionInternal(ROM_COPY: LocalROM, win_condition: WinConditionComp
 
     elif win_condition == WinConditionComplex.krem_kapture:
         output_image = getImageFile(ROM_COPY, 14, 0x90, True, 32, 32, TextureFormat.RGBA5551)
-        num_im = numberToImage(count, (20, 20), ROM_COPY)
+        num_im = numberToImage(count, (20, 20), ROM_COPY, -2)
         output_image.paste(num_im, (6, 6), num_im)
 
     elif win_condition == WinConditionComplex.dk_rap_items:
@@ -765,7 +765,7 @@ def showWinConditionInternal(ROM_COPY: LocalROM, win_condition: WinConditionComp
     elif win_condition == WinConditionComplex.blast_courses:
         img_bytes = js.getFile("base-hack/assets/file_screen/tracker_images/dkpad.png")
         output_image = Image.open(BytesIO(bytes(img_bytes))).resize((32, 32))
-        num_im = numberToImage(count, (20, 20), ROM_COPY)
+        num_im = numberToImage(count, (20, 20), ROM_COPY, -2)
         output_image.paste(num_im, (6, 6), num_im)
 
     else:
@@ -812,10 +812,8 @@ def showWinConditionInternal(ROM_COPY: LocalROM, win_condition: WinConditionComp
             base_im.paste(item_im, (paste_x, paste_y), item_im)
 
         output_image = base_im.resize((32, 32))
-        num_im = numberToImage(count, (20, 20), ROM_COPY)
+        num_im = numberToImage(count, (20, 20), ROM_COPY, -2)
         output_image.paste(num_im, (6, 6), num_im)
-
-    print("Found task: ", win_condition.name, output_image is not None, file_index)
 
     if output_image:
         writeWinConImage(output_image, ROM_COPY, file_index)

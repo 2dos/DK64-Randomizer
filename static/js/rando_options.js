@@ -1699,9 +1699,8 @@ function update_win_con_num_access() {
     "giant_kosha",
     "beanstalk",
     "shut_down_blast_o_matic",
-    "jamboree_easy",
-    "jamboree_medium",
-    "jamboree_hard",
+    "random",
+    "beat_krool",
   ];
   const KROOL_WIN_CONS = [
     "easy_random",

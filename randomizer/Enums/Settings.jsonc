@@ -966,6 +966,15 @@
   },
 
   /*
+    SFXOptions:
+    - Various SFX Categories that can be changed
+  */
+  "SFXOptions": {
+    "boot_sequence": 1,
+    "voicelines": 2
+  },
+
+  /*
     ShockwaveStatus:
     - Determines how Banana Fairy Isle is handled.
     - vanilla: Camera and Shockwave are given.
@@ -1104,6 +1113,19 @@
   },
 
   /*
+    TaskJamboree:
+    - determines the difficulty of the jamboree
+    - easy: low target length
+    - medium: medium target length
+    - hard: high target length
+  */
+  "TaskJamboree": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+  },
+
+  /*
     TrainingBarrels:
     - Determines if and how training barrels are randomized.
     - normal: Training barrels give vanilla moves.
@@ -1176,9 +1198,7 @@
     "giant_kosha": 33,
     "beanstalk": 34,
     "shut_down_blast_o_matic": 35,
-    "jamboree_easy": 36,
-    "jamboree_medium": 37,
-    "jamboree_hard": 38
+    "random": 36
   },
 
   /*
@@ -1560,7 +1580,8 @@
     "arcade_minigame_pool_selected": 336,
     "jetpac_minigame_pool_selected": 337,
     "misc_movement_changes": 338,
-    "required_task_count": 339
+    "required_task_count": 339,
+    "task_jamboree": 340
   },
   /*
     SettingsStringDataType:
@@ -1640,6 +1661,7 @@
     "random_colors": { "obj": "ColorOptions" },
     "random_models": { "obj": "RandomModels" },
     "random_prices": { "obj": "RandomPrices" },
+    "random_sfx": { "obj": "SFXOptions" },
     "shockwave_status": { "obj": "ShockwaveStatus" },
     "shuffle_loading_zones": { "obj": "ShuffleLoadingZones" },
     "sound_type": { "obj": "SoundType" },
@@ -1660,6 +1682,7 @@
     "task_6_condition": { "obj": "WinConditionComplex" },
     "task_7_condition": { "obj": "WinConditionComplex" },
     "task_8_condition": { "obj": "WinConditionComplex" },
+    "task_jamboree": { "obj": "TaskJamboree" },
     "blocker_selection_behavior": { "obj": "BLockerSetting" },
     "tns_selection_behavior": { "obj": "TroffSetting" },
     "medal_jetpac_behavior": { "obj": "RandomRequirement" },
@@ -2102,6 +2125,7 @@
     "SettingsStringEnum.task_6_condition": { "obj": "WinConditionComplex" },
     "SettingsStringEnum.task_7_condition": { "obj": "WinConditionComplex" },
     "SettingsStringEnum.task_8_condition": { "obj": "WinConditionComplex" },
+    "SettingsStringEnum.task_jamboree": { "obj": "TaskJamboree" },
     "SettingsStringEnum.blocker_selection_behavior": { "obj": "BLockerSetting" },
     "SettingsStringEnum.tns_selection_behavior": { "obj": "TroffSetting" },
     "SettingsStringEnum.medal_jetpac_behavior": { "obj": "RandomRequirement" },

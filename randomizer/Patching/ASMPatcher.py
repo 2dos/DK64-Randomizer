@@ -255,6 +255,15 @@ def patchAssemblyCosmetic(ROM_COPY: ROM, settings: Settings, has_dom: bool = Tru
         writeValue(ROM_COPY, 0x806C8580, Overlay.Static, 0x15010002, offset_dict, 4)
         writeValue(ROM_COPY, 0x806C8584, Overlay.Static, 0x240B0000 | settings.menu_kong, offset_dict, 4)
         writeValue(ROM_COPY, 0x806C8588, Overlay.Static, 0xA08B0000, offset_dict, 4)
+    if settings.voice_sfx_data_randomized:
+        writeValue(ROM_COPY, 0x806B7FF6, Overlay.Static, settings.voice_sfx_data.get("get_out", 0x1A2), offset_dict)
+        writeValue(ROM_COPY, 0x800264F6, Overlay.Bonus, settings.voice_sfx_data.get("well_done", 0x143), offset_dict)
+        writeValue(ROM_COPY, 0x80027BCA, Overlay.Bonus, settings.voice_sfx_data.get("reload", 0x3BC), offset_dict)
+        writeValue(ROM_COPY, 0x8002825A, Overlay.Bonus, settings.voice_sfx_data.get("reload", 0x3BC), offset_dict)
+        writeValue(ROM_COPY, 0x800299B6, Overlay.Bonus, settings.voice_sfx_data.get("reload", 0x3BC), offset_dict)
+        writeValue(ROM_COPY, 0x8002A8C2, Overlay.Bonus, settings.voice_sfx_data.get("reload", 0x3BC), offset_dict)
+        writeValue(ROM_COPY, 0x80027DA2, Overlay.Bonus, settings.voice_sfx_data.get("hurry", 0x142), offset_dict)
+        writeValue(ROM_COPY, 0x806D7AA4, Overlay.Static, settings.voice_sfx_data.get("knock_out", 0x424), offset_dict)
 
 
 def isFasterCheckEnabled(spoiler, fast_check: FasterChecksSelected):

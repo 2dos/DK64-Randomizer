@@ -26132,10 +26132,6 @@ window.SELECTOR_INFO = {
           {
             "name": "Forest Box (Mill Rear: Triangle)",
             "value": "BreakableForestMillRearTriangle"
-          },
-          {
-            "name": "Forest Box (Mill Rear: Mini)",
-            "value": "BreakableForestMillRearMini"
           }
         ],
         "Chunky": [
@@ -32868,6 +32864,34 @@ window.SELECTOR_INFO = {
       "tied": "",
       "tooltip": "Environmental elements will receive random colors.",
       "value": "environment"
+    }
+  ],
+  "random_sfx": [
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Boot Sequence",
+      "num_val": 0,
+      "shift": -1,
+      "tied": "",
+      "tooltip": "The sound effect upon launching the game will be randomized",
+      "value": "boot_sequence"
+    },
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Voicelines",
+      "num_val": 0,
+      "shift": -1,
+      "tied": "",
+      "tooltip": "Some voice lines will be randomized",
+      "value": "voicelines"
     }
   ],
   "remove_barriers": [

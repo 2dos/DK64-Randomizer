@@ -8,6 +8,9 @@
         <option id="{{ prefix }}inactive" value="inactive" selected>
             No Task
         </option>
+        <option id="{{ prefix }}random" value="random">
+            Random
+        </option>
     {% endif %}
     <optgroup label="Items">
         <option id="{{ prefix }}req_key" value="req_key">
@@ -97,6 +100,11 @@
         </option>
     </optgroup>
     <optgroup label="Miscellaneous">
+        {% if is_task %}
+            <option id="{{ prefix }}beat_krool" value="beat_krool" title="Defeat K. Rool (ship is spawned from the start)">
+                Defeat K. Rool
+            </option>
+        {% endif %}
         <option id="{{ prefix }}krem_kapture" value="krem_kapture" title="Photograph all enemies using the fairy camera">
             Kremling Kapture
         </option>
@@ -119,15 +127,6 @@
             </option>
             <option id="{{ prefix }}hard_random" value="hard_random">
                 Random (Hard)
-            </option>
-            <option id="{{ prefix }}jamboree_easy" value="jamboree_easy">
-                Task Jamboree (Easy)
-            </option>
-            <option id="{{ prefix }}jamboree_medium" value="jamboree_medium">
-                Task Jamboree (Medium)
-            </option>
-            <option id="{{ prefix }}jamboree_hard" value="jamboree_hard">
-                Task Jamboree (Hard)
             </option>
         </optgroup>
     {% endif %}

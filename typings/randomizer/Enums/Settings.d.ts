@@ -585,6 +585,11 @@ export enum RemovedBarriersSelected {
     helm_punch_gates = 19,
 }
 
+export enum SFXOptions {
+    boot_sequence = 1,
+    voicelines = 2,
+}
+
 export enum ShockwaveStatus {
     vanilla = 0,
     shuffled = 1,
@@ -653,6 +658,12 @@ export enum TagAnywhere {
     on = 2,
 }
 
+export enum TaskJamboree {
+    easy = 0,
+    medium = 1,
+    hard = 2,
+}
+
 export enum TrainingBarrels {
     normal = 0,
     shuffled = 1,
@@ -705,9 +716,7 @@ export enum WinConditionComplex {
     giant_kosha = 33,
     beanstalk = 34,
     shut_down_blast_o_matic = 35,
-    jamboree_easy = 36,
-    jamboree_medium = 37,
-    jamboree_hard = 38,
+    random = 36,
 }
 
 export enum WrinklyHints {
@@ -1065,6 +1074,7 @@ export enum SettingsStringEnum {
     jetpac_minigame_pool_selected = 337,
     misc_movement_changes = 338,
     required_task_count = 339,
+    task_jamboree = 340,
 }
 
 export enum SettingsStringDataType {
@@ -1136,6 +1146,7 @@ export const SettingsMap = {
     'random_colors': ColorOptions,
     'random_models': RandomModels,
     'random_prices': RandomPrices,
+    'random_sfx': SFXOptions,
     'shockwave_status': ShockwaveStatus,
     'shuffle_loading_zones': ShuffleLoadingZones,
     'sound_type': SoundType,
@@ -1156,6 +1167,7 @@ export const SettingsMap = {
     'task_6_condition': WinConditionComplex,
     'task_7_condition': WinConditionComplex,
     'task_8_condition': WinConditionComplex,
+    'task_jamboree': TaskJamboree,
     'blocker_selection_behavior': BLockerSetting,
     'tns_selection_behavior': TroffSetting,
     'medal_jetpac_behavior': RandomRequirement,
@@ -1406,6 +1418,7 @@ export const SettingsStringTypeMap = {
     SettingsStringEnum.task_6_condition: WinConditionComplex,
     SettingsStringEnum.task_7_condition: WinConditionComplex,
     SettingsStringEnum.task_8_condition: WinConditionComplex,
+    SettingsStringEnum.task_jamboree: TaskJamboree,
     SettingsStringEnum.blocker_selection_behavior: BLockerSetting,
     SettingsStringEnum.tns_selection_behavior: TroffSetting,
     SettingsStringEnum.medal_jetpac_behavior: RandomRequirement,
