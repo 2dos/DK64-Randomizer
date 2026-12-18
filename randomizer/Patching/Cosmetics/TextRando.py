@@ -259,6 +259,8 @@ crown_heads = (
     "Vulture",
     "Boulder",
     "Electric",
+    "Stooge",
+    "Classic",
 )
 
 crown_tails = (
@@ -340,6 +342,10 @@ crown_tails = (
     "Crossfire",
     "Royale",
     "Boogaloo",
+    "Stoogery",
+    "Calamity",
+    "Damage",
+    "Classic",
 )
 
 

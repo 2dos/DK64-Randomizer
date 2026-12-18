@@ -308,8 +308,8 @@ def ShuffleBossesBasedOnOwnedItems(spoiler, ownedKongs: dict, ownedMoves: dict):
         if not spoiler.settings.boss_location_rando:
             # This is outrageously niche, I sure hope it doesn't break
             spoiler.settings.boss_kongs = [
-                spoiler.settings.random.choice([kong for kong in GetKongOptionsForBoss(Maps.JapesBoss, False) if kong in bossOptions[Levels.JungleJapes]]),
-                spoiler.settings.random.choice([kong for kong in GetKongOptionsForBoss(Maps.AztecBoss, False) if kong in bossOptions[Levels.AngryAztec]]),
+                spoiler.settings.random.choice([kong for kong in GetKongOptionsForBoss(Maps.JapesBoss, False) if kong in ownedKongs[Levels.JungleJapes]]),
+                spoiler.settings.random.choice([kong for kong in GetKongOptionsForBoss(Maps.AztecBoss, False) if kong in ownedKongs[Levels.AngryAztec]]),
                 spoiler.settings.random.choice(
                     [
                         kong
@@ -317,13 +317,13 @@ def ShuffleBossesBasedOnOwnedItems(spoiler, ownedKongs: dict, ownedMoves: dict):
                             Maps.FactoryBoss,
                             HardBossesEnabled(spoiler.settings, HardBossesSelected.alternative_mad_jack_kongs),
                         )
-                        if kong in bossOptions[Levels.FranticFactory]
+                        if kong in ownedKongs[Levels.FranticFactory]
                     ]
                 ),
-                spoiler.settings.random.choice([kong for kong in GetKongOptionsForBoss(Maps.GalleonBoss, False) if kong in bossOptions[Levels.GloomyGalleon]]),
-                spoiler.settings.random.choice([kong for kong in GetKongOptionsForBoss(Maps.FungiBoss, False) if kong in bossOptions[Levels.FungiForest]]),
-                spoiler.settings.random.choice([kong for kong in GetKongOptionsForBoss(Maps.CavesBoss, False) if kong in bossOptions[Levels.CrystalCaves]]),
-                spoiler.settings.random.choice([kong for kong in GetKongOptionsForBoss(Maps.CastleBoss, False) if kong in bossOptions[Levels.CreepyCastle]]),
+                spoiler.settings.random.choice([kong for kong in GetKongOptionsForBoss(Maps.GalleonBoss, False) if kong in ownedKongs[Levels.GloomyGalleon]]),
+                spoiler.settings.random.choice([kong for kong in GetKongOptionsForBoss(Maps.FungiBoss, False) if kong in ownedKongs[Levels.FungiForest]]),
+                spoiler.settings.random.choice([kong for kong in GetKongOptionsForBoss(Maps.CavesBoss, False) if kong in ownedKongs[Levels.CrystalCaves]]),
+                spoiler.settings.random.choice([kong for kong in GetKongOptionsForBoss(Maps.CastleBoss, False) if kong in ownedKongs[Levels.CreepyCastle]]),
             ]
         else:
             spoiler.settings.boss_kongs = newBossKongs

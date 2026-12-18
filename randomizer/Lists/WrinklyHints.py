@@ -170,10 +170,9 @@ class HintSet:
         self.expectedDistribution = {}
         self.currentDistribution = {}
         self.wothLocationUnhintedScores = {}
-
-    def ClearHintMessages(self) -> None:
-        """Reset the hint message for all hints."""
-        self.hints = getDefaultHintList()
+        self.unhintedScore = 0
+        self.worstHintedLocations = {}
+        self.globally_hinted_location_ids = []
 
     def getRandomHintLocation(self, random, location_list=None, kongs=None, levels=None, move_name=None) -> HintLocation:
         """Return an unoccupied hint location. The parameters can be used to specify location requirements."""
@@ -213,117 +212,122 @@ class HintSet:
 
     def CalculateHintScores(self, spoiler, multipath_dict_goals):
         """Evaluate the strength of the hints and attempt to distill it into a score."""
+        self.unhintedScore = 0
         self.wothLocationUnhintedScores = {}
-        # This evaluation only matters with multipath hints - if you're not on multipath hints, aint nothin gonna happen
-        if self.expectedDistribution[HintType.Multipath] > 0:
-            spoiler.unhinted_score = 0
-            spoiler.poor_scoring_locations = {}
-            hint_tree = BuildPathHintTree(spoiler.woth_paths)
-            # Some locations are known quantities and can be pruned from the tree
-            del hint_tree[Locations.BananaHoard]
-            if spoiler.settings.key_8_helm:
-                if Locations.HelmKey in hint_tree:
-                    del hint_tree[Locations.HelmKey]
-            # Decorate the tree with information from our placed hints
-            for hint in self.hints:
-                # Hints with direct locations are either Multipath hints, WotH hints, Entrance hints, or Kong hints
-                if hint.related_location is not None and hint.related_location in hint_tree.keys() and hint.hint_type != HintType.Joke:  # ...or it's the WotB hint, what a guy
-                    if hint.hint_type == HintType.Multipath:
-                        hint_tree[hint.related_location].path_hinted = True
-                        # Other locations in the same region as a path hint should be noted down as weakly-hinted, as "clear you hinted regions" is common advice
-                        location_ids_in_region = GetLocationIdsInHintRegion(spoiler, hint.related_hint_region_id)
-                        for loc_id in location_ids_in_region:
-                            if loc_id in hint_tree.keys():
-                                # This could be either a very weak hint towards these locations or lampshading by more powerful items
-                                hint_tree[loc_id].in_region_with_path_hint = True
-                    # Anything that isn't a multipath hint here is functionally a WotH hint
-                    else:
-                        hint_tree[hint.related_location].woth_hinted = True
-                elif hint.hint_type == HintType.RegionItemCount:
-                    # Region item count (scouring) hints don't tell you how valuable any of the items are, but it gives you something to look into, so it's a weaker hint
+        self.worstHintedLocations = {}
+        # This evaluation only matters with certain hint types - without em, aint nothin gonna happen
+        spoiler.unhinted_score = 0
+        spoiler.poor_scoring_locations = {}
+        hint_tree = BuildPathHintTree(spoiler.woth_paths)
+        # Some locations are known quantities and can be pruned from the tree
+        del hint_tree[Locations.BananaHoard]
+        if spoiler.settings.key_8_helm:
+            if Locations.HelmKey in hint_tree:
+                del hint_tree[Locations.HelmKey]
+        # Decorate the tree with information from our placed hints
+        for hint in self.hints:
+            # Hints with direct locations are either Multipath hints, WotH hints, Entrance hints, or Kong hints
+            if hint.related_location is not None and hint.related_location in hint_tree.keys() and hint.hint_type != HintType.Joke:  # ...or it's the WotB hint, what a guy
+                if hint.hint_type == HintType.Multipath:
+                    hint_tree[hint.related_location].path_hinted = True
+                    # Other locations in the same region as a path hint should be noted down as weakly-hinted, as "clear you hinted regions" is common advice
                     location_ids_in_region = GetLocationIdsInHintRegion(spoiler, hint.related_hint_region_id)
                     for loc_id in location_ids_in_region:
                         if loc_id in hint_tree.keys():
-                            hint_tree[loc_id].region_hinted = True
-            for loc in hint_tree.keys():
-                if loc in multipath_dict_goals.keys():
-                    hint_tree[loc].goals = multipath_dict_goals[loc]
-                # I'm pretty sure this can only happen to training moves
+                            # This could be either a very weak hint towards these locations or lampshading by more powerful items
+                            hint_tree[loc_id].in_region_with_path_hint = True
+                # Anything that isn't a multipath hint here is functionally a WotH hint
                 else:
-                    hint_tree[loc].goals = []
-            # Loop through nodes, front-to-back, earliest items to latest items, applying unhinted_score based on the connections
-            for node in hint_tree.values():
-                node_location = spoiler.LocationList[node.node_location_id]
-                location_item = ItemList[node_location.item]
-                # If the item here is a Kong, it both can't be on the path to anything and is already given a required Kong hint
-                if location_item.type == Types.Kong:
-                    continue
-                # A scouring hint to a vial has considerable strength as of 5.0, but it's still worse than a direct hint. Problems could arise if there are multiple WotH vials in the same region.
-                if node.region_hinted and location_item.type not in (Types.Key, Types.Kong):
+                    hint_tree[hint.related_location].woth_hinted = True
+            elif hint.hint_type == HintType.RegionItemCount:
+                # Region item count (scouring) hints don't tell you how valuable any of the items are, but it gives you something to look into, so it's a weaker hint
+                location_ids_in_region = GetLocationIdsInHintRegion(spoiler, hint.related_hint_region_id)
+                for loc_id in location_ids_in_region:
+                    if loc_id in hint_tree.keys():
+                        hint_tree[loc_id].region_hinted = True
+        for loc in hint_tree.keys():
+            if loc in multipath_dict_goals.keys():
+                hint_tree[loc].goals = multipath_dict_goals[loc]
+            # I'm pretty sure this can only happen to training moves
+            else:
+                hint_tree[loc].goals = []
+        # Loop through nodes, front-to-back, earliest items to latest items, applying unhinted_score based on the connections
+        for node in hint_tree.values():
+            node_location = spoiler.LocationList[node.node_location_id]
+            location_item = ItemList[node_location.item]
+            # If the item here is a Kong, it both can't be on the path to anything and is already given a required Kong hint
+            if location_item.type == Types.Kong:
+                continue
+            # A scouring hint to a vial has considerable strength as of 5.0, but it's still worse than a direct hint. Problems could arise if there are multiple WotH vials in the same region.
+            if node.region_hinted and location_item.type not in (Types.Key, Types.Kong):
+                node.score_multiplier *= 0.5
+            # Medal locations and Bosses get an automatic x1.5 unhinted multiplier because they are awful to orphan
+            if node_location.type in (Types.Medal, Types.HalfMedal, Types.Key):
+                node.score_multiplier *= 1.5
+            # Scores get a multplier boost if the location is not in the main map of a level. This is to simulate having to go out of your way to find this unhinted item.
+            # This isn't a foolproof metric, but you are generally more likely to peek or check locations in the main map of each level.
+            elif node_location.level != Levels.DKIsles and node_location.type != Types.Shop and node.node_location_id != Locations.RarewareCoin:
+                # The exceptions:
+                # 1. No Isles checks get this boost - all Isles checks are relatively accessible compared to a check deeper in a level.
+                # 2. Shops do not get this boost. You're reasonably likely to look at shops, as most of them fall in the main map. This includes Jetpac.
+                # 3. Boss and Medal locations are already getting a *hefty* multiplier and don't need any more.
+                node_map = GetMapId(spoiler.settings, GetRegionIdOfLocation(spoiler, node.node_location_id))
+                if node_map not in (Maps.JungleJapes, Maps.AngryAztec, Maps.FranticFactory, Maps.GloomyGalleon, Maps.FungiForest, Maps.CrystalCaves, Maps.CreepyCastle):
+                    node.score_multiplier *= 1.1
+            # Shop locations are much easier (or at least predictable) to find and peek their contents
+            if node_location.type == Types.Shop:
+                node.score_multiplier *= 0.4
+            # Keys are always an endpoint of a path (unless it's DK Rap win con). These items should be the culmination of other hints and therefore highly unlikely to end up unhinted.
+            if not spoiler.settings.HasWinRequirement(WinConditionComplex.dk_rap_items) and location_item.type == Types.Key:
+                node.score_multiplier *= 0.7
+            # Training barrel locations don't matter if they're hinted or not because you start with them
+            if node.node_location_id in TrainingBarrelLocations or node.node_location_id in PreGivenLocations:
+                node.score_multiplier *= 0
+            # If this location is hinted, bail before giving it a flat score - this makes the location's final score always 0
+            if node.path_hinted or node.woth_hinted or node.score_multiplier == 0:
+                node.score_multiplier *= 0
+                continue
+            # The baseline unhinted score for a node is inversely proportional to the number of goals this location is on the path to
+            # If something is on the path to a lot of goals, it's often found early and usually less disastrous to be missed
+            node.unhinted_score += sqrt(1.0 / max(1, len(node.goals)))  # If something is on the path to 0 goals, it's probably a "diving for level 4" situation, and those are quite dicey
+            for parent_loc_id in node.parents:
+                parent_node = hint_tree[parent_loc_id]
+                # If this is the only child of this parent and the parent is directly hinted, this is the only location that can resolve that hint.
+                if len(parent_node.children) == 1 and (parent_node.path_hinted or parent_node.woth_hinted):
+                    # Halve the unhinted contribution of this node per hinted solo-parent
                     node.score_multiplier *= 0.5
-                # Medal locations and Bosses get an automatic x1.5 unhinted multiplier because they are awful to orphan
-                if node_location.type in (Types.Medal, Types.HalfMedal, Types.Key):
-                    node.score_multiplier *= 1.5
-                # Scores get a multplier boost if the location is not in the main map of a level. This is to simulate having to go out of your way to find this unhinted item.
-                # This isn't a foolproof metric, but you are generally more likely to peek or check locations in the main map of each level.
-                elif node_location.level != Levels.DKIsles and node_location.type != Types.Shop and node.node_location_id != Locations.RarewareCoin:
-                    # The exceptions:
-                    # 1. No Isles checks get this boost - all Isles checks are relatively accessible compared to a check deeper in a level.
-                    # 2. Shops do not get this boost. You're reasonably likely to look at shops, as most of them fall in the main map. This includes Jetpac.
-                    # 3. Boss and Medal locations are already getting a *hefty* multiplier and don't need any more.
-                    node_map = GetMapId(spoiler.settings, GetRegionIdOfLocation(spoiler, node.node_location_id))
-                    if node_map not in (Maps.JungleJapes, Maps.AngryAztec, Maps.FranticFactory, Maps.GloomyGalleon, Maps.FungiForest, Maps.CrystalCaves, Maps.CreepyCastle):
-                        node.score_multiplier *= 1.1
-                # Shop locations are much easier (or at least predictable) to find and peek their contents
-                if node_location.type == Types.Shop:
-                    node.score_multiplier *= 0.4
-                # Keys are always an endpoint of a path (unless it's DK Rap win con). These items should be the culmination of other hints and therefore highly unlikely to end up unhinted.
-                if not spoiler.settings.HasWinRequirement(WinConditionComplex.dk_rap_items) and location_item.type == Types.Key:
-                    node.score_multiplier *= 0.7
-                # Training barrel locations don't matter if they're hinted or not because you start with them
-                if node.node_location_id in TrainingBarrelLocations or node.node_location_id in PreGivenLocations:
-                    node.score_multiplier *= 0
-                # If this location is hinted, bail before giving it a flat score - this makes the location's final score always 0
-                if node.path_hinted or node.woth_hinted or node.score_multiplier == 0:
-                    node.score_multiplier *= 0
-                    continue
-                # The baseline unhinted score for a node is inversely proportional to the number of goals this location is on the path to
-                # If something is on the path to a lot of goals, it's often found early and usually less disastrous to be missed
-                node.unhinted_score += sqrt(1.0 / max(1, len(node.goals)))  # If something is on the path to 0 goals, it's probably a "diving for level 4" situation, and those are quite dicey
-                for parent_loc_id in node.parents:
-                    parent_node = hint_tree[parent_loc_id]
-                    # If this is the only child of this parent and the parent is directly hinted, this is the only location that can resolve that hint.
-                    if len(parent_node.children) == 1 and (parent_node.path_hinted or parent_node.woth_hinted):
-                        # Halve the unhinted contribution of this node per hinted solo-parent
-                        node.score_multiplier *= 0.5
-                    # A woth-hinted location with multiple children means it could resolve in many ways, which could possibly leave this item effectively unhinted
-                    # If the parents are path hinted, we need to analyze siblings' goals to determine if this location uniquely solves some portion of the parent's path
-                    elif len(parent_node.children) > 1 and parent_node.path_hinted:
-                        # Compile a list of all goals that the siblings are on the path to - this is always a subset of the parent's goals!
-                        sibling_nodes = [hint_tree[loc_id] for loc_id in parent_node.children if loc_id != node.node_location_id and loc_id in hint_tree.keys()]
-                        sibling_goals = set([goal for node in sibling_nodes for goal in node.goals])
-                        # If this node has *any* goals that are unique to this location, then this is the only location that can resolve that portion of the parent's path hint.
-                        if any(set(node.goals).difference(sibling_goals)):
-                            # Because of that, it makes this less unhinted
-                            node.score_multiplier *= 0.6
-                        # Identify any particularly problematic siblings more directly
-                        for child_loc_id in parent_node.children:
-                            if child_loc_id != node.node_location_id and child_loc_id in hint_tree.keys():
-                                child_node = hint_tree[child_loc_id]
-                                # If a parent is path hinted and this sibling could resolve this node's goals, one of the two would be effectively unhinted
-                                if set(node.goals).issubset(set(child_node.goals)):
-                                    # Split the difference - the current node being evaluated gets half the value
-                                    node.unhinted_score += 0.5
-                                    # If the goals *exactly* match, then the current node could mask their sibling, even if the sibling is hinted!
-                                    if node.goals == child_node.goals:
-                                        child_node.unhinted_score += 0.5
-                                    # Note that if both are unhinted you'll double the score, which is appropriate for two unhinted items that could resolve the same path hint
+                # A woth-hinted location with multiple children means it could resolve in many ways, which could possibly leave this item effectively unhinted
+                # If the parents are path hinted, we need to analyze siblings' goals to determine if this location uniquely solves some portion of the parent's path
+                elif len(parent_node.children) > 1 and parent_node.path_hinted:
+                    # Compile a list of all goals that the siblings are on the path to - this is always a subset of the parent's goals!
+                    sibling_nodes = [hint_tree[loc_id] for loc_id in parent_node.children if loc_id != node.node_location_id and loc_id in hint_tree.keys()]
+                    sibling_goals = set([goal for node in sibling_nodes for goal in node.goals])
+                    # If this node has *any* goals that are unique to this location, then this is the only location that can resolve that portion of the parent's path hint.
+                    if any(set(node.goals).difference(sibling_goals)):
+                        # Because of that, it makes this less unhinted
+                        node.score_multiplier *= 0.6
+                    # Identify any particularly problematic siblings more directly
+                    for child_loc_id in parent_node.children:
+                        if child_loc_id != node.node_location_id and child_loc_id in hint_tree.keys():
+                            child_node = hint_tree[child_loc_id]
+                            # If a parent is path hinted and this sibling could resolve this node's goals, one of the two would be effectively unhinted
+                            if set(node.goals).issubset(set(child_node.goals)):
+                                # Split the difference - the current node being evaluated gets half the value
+                                node.unhinted_score += 0.5
+                                # If the goals *exactly* match, then the current node could mask their sibling, even if the sibling is hinted!
+                                if node.goals == child_node.goals:
+                                    child_node.unhinted_score += 0.5
+                                # Note that if both are unhinted you'll double the score, which is appropriate for two unhinted items that could resolve the same path hint
 
-            # Now that we've completed tree decoration, we can assess the damage - we have to do this at the end because sibling calculations can affect nodes that were previously calculated
-            for node in hint_tree.values():
-                node_score = node.unhinted_score * node.score_multiplier
-                spoiler.unhinted_score += node_score
-                self.wothLocationUnhintedScores[node.node_location_id] = node_score
+        # Now that we've completed tree decoration, we can assess the damage - we have to do this at the end because sibling calculations can affect nodes that were previously calculated
+        for node in hint_tree.values():
+            node_score = node.unhinted_score * node.score_multiplier
+            spoiler.unhinted_score += node_score
+            self.wothLocationUnhintedScores[node.node_location_id] = node_score
+            self.unhintedScore += node_score
+            # Arbitrary threshold of .25 to be worth mentioning in the spoiler
+            if node_score > 0.25:
+                self.worstHintedLocations[node.node_location_id] = node_score
 
 
 def UpdateHint(WrinklyHint: HintLocation, message: str):
@@ -723,3 +727,243 @@ PointSpreadBase = [
 ]
 for item in PointSpreadBase:
     PointSpreadSelector.append({"name": item[0], "value": item[0].lower().replace(" ", "_"), "tooltip": "", "default": item[1]})
+
+
+class HintTypeInfo:
+    """Class that represents additional information about a Hint Type."""
+    
+    def __init__(self, name: str, description: str, hint_type: HintType, default_weight: int, classification: str, hidden: bool = False, guaranteed_amount = 0):
+        self.name = name
+        self.description = description
+        self.hint_type = hint_type
+        self.default_weight = default_weight
+        self.hint_classification = classification  # Either 'primary', 'filler', or 'guaranteed'
+        self.hidden = hidden
+        self.guaranteed_amount = guaranteed_amount
+
+HintTypeInfos = {
+    # None = 0
+    HintType.NoPrimary: HintTypeInfo(
+        name="None",
+        description="No primary hint type, best supplemented with strong filler hints",
+        hint_type=HintType.NoPrimary,
+        default_weight=0,
+        classification="primary",
+    ),
+    # Joke = 1
+    HintType.Joke: HintTypeInfo(
+        name="Joke",
+        description="A joke hint that is not useful for progression, but is very funny",
+        hint_type=HintType.Joke,
+        default_weight=1,
+        classification="guaranteed",
+        guaranteed_amount=1
+    ),
+    # KRoolOrder = 2
+    HintType.KRoolOrder: HintTypeInfo(
+        name="K. Rool Order",
+        description="A hint that tells you the order of K. Rool's phases",
+        hint_type=HintType.KRoolOrder,
+        default_weight=1,
+        classification="guaranteed",
+        guaranteed_amount=1
+    ),
+    # HelmOrder = 3
+    HintType.HelmOrder: HintTypeInfo(
+        name="Helm Order",
+        description="A hint that tells you the order of Helm's phases",
+        hint_type=HintType.HelmOrder,
+        default_weight=1,
+        classification="guaranteed",
+        guaranteed_amount=1
+    ),
+    # MoveLocation = 4
+    HintType.MoveLocation: HintTypeInfo(
+        name="Move Location",
+        description="Pre Item Rando hint that told you what shop a move was found in",
+        hint_type=HintType.MoveLocation,
+        default_weight=1,
+        classification="filler",
+        hidden=True  # Disabled due to non-item rando hints being pretty much useless
+    ),
+    # DirtPatch = 5
+    HintType.DirtPatch: HintTypeInfo(
+        name="Dirt Patch Location",
+        description="Really really bad hint that told you where dirt patches are",
+        hint_type=HintType.DirtPatch,
+        default_weight=1,
+        classification="filler",
+        hidden=True  # Disabled due to being ***really*** bad
+    ),
+    # BLocker = 6
+    HintType.BLocker: HintTypeInfo(
+        name="B. Locker Value",
+        description="Deprecated hint that tells you the value of a B. Locker",
+        hint_type=HintType.BLocker,
+        default_weight=1,
+        classification="filler",
+        hidden=True  # Disabled due to being bad
+    ),
+    # TroffNScoff = 7
+    HintType.TroffNScoff: HintTypeInfo(
+        name="Troff 'n' Scoff Value",
+        description="Deprecated hint that tells you the value of a Troff 'n' Scoff",
+        hint_type=HintType.TroffNScoff,
+        default_weight=1,
+        classification="filler",
+        hidden=True  # Disabled due to being bad
+    ),
+    # KongLocation = 8
+    HintType.KongLocation: HintTypeInfo(
+        name="Kong Location",
+        description="Deprecated hint that had something to do with Kong locations when they were in cages? I dunno this one's so old and bad the code is gone.",
+        hint_type=HintType.KongLocation,
+        default_weight=1,
+        classification="guaranteed",
+        hidden=True,  # Disabled due to being non-existent? Not really sure where these guys went but it's an old thing so cya
+    ),
+    # MedalsRequired = 9
+    HintType.MedalsRequired: HintTypeInfo(
+        name="Medals Required",
+        description="Deprecated hint that told you how many medals you needed for Jetpac",
+        hint_type=HintType.MedalsRequired,
+        default_weight=1,
+        classification="guaranteed",
+        hidden=True  # Disabled due to being useless when Cranky tells you the value anyway
+    ),
+    # Entrance = 10
+    HintType.Entrance: HintTypeInfo(
+        name="Entrance",
+        description="Deprecated hint that told you which entrances would lead you to major areas",
+        hint_type=HintType.Entrance,
+        default_weight=1,
+        classification="filler",
+        hidden=True  # Disabled due to being replaced with the improved EntranceV2
+    ),
+    # EntranceV2 = 11
+    HintType.EntranceV2: HintTypeInfo(
+        name="Entrance V2",
+        description="Hints that tell you an entrance that has a required item behind it",
+        hint_type=HintType.EntranceV2,
+        default_weight=1.1,
+        classification="filler",
+    ),
+    # RequiredKongHint = 12
+    HintType.RequiredKongHint: HintTypeInfo(
+        name="Kong Locations",
+        description="Hints that will hint the location of every playable Kong to find within the seed",
+        hint_type=HintType.RequiredKongHint,
+        default_weight=1,
+        classification="guaranteed",
+    ),
+    # RequiredKeyHint = 13
+    HintType.RequiredKeyHint: HintTypeInfo(
+        name="Key Path Hints",
+        description="Old single path hints for keys. For you enterprising souls looking to revive multipath, look elsewhere, this is broken.",
+        hint_type=HintType.RequiredKeyHint,
+        default_weight=1,
+        classification="guaranteed",
+        hidden=True  # Disabled due to being replaced with multipath
+    ),
+    # RequiredWinConditionHint = 14
+    HintType.RequiredWinConditionHint: HintTypeInfo(
+        name="Win Condition Path Hints",
+        description="Old single path hints for win conditions. Seriously, this is totally broken, don't try it.",
+        hint_type=HintType.RequiredWinConditionHint,
+        default_weight=1,
+        classification="guaranteed",
+        hidden=True  # Disabled due to being replaced with multipath
+    ),
+    # RequiredHelmDoorHint = 15
+    HintType.RequiredHelmDoorHint: HintTypeInfo(
+        name="Helm Doors",
+        description="Hints that tell you what items are required to open Helm doors (if they are random)",
+        hint_type=HintType.RequiredHelmDoorHint,
+        default_weight=1,
+        classification="guaranteed",
+    ),
+    # FullShopWithItems = 16
+    HintType.FullShopWithItems: HintTypeInfo(
+        name="Full Shop Hints",
+        description="Non-Item Rando hints that tell you every item sold in a specific shop",
+        hint_type=HintType.FullShopWithItems,
+        default_weight=1,
+        classification="filler",
+        hidden=True  # Disabled due to non-item rando hints being pretty much useless
+    ),
+    # WothLocation = 17
+    HintType.WothLocation: HintTypeInfo(
+        name="Woth Location",
+        description="Hints that tell you a location that contains a required item",
+        hint_type=HintType.WothLocation,
+        default_weight=1.1,
+        classification="filler",
+    ),
+    # FoolishMove = 18
+    HintType.FoolishMove: HintTypeInfo(
+        name="Foolish Move",
+        description="Unused hints that (tried) tell you a move that is not required to beat the seed. Disabled due to potential to lie/mislead.",
+        hint_type=HintType.FoolishMove,
+        default_weight=1,
+        classification="filler",
+        hidden=True  # Disabled due to potential to lie/mislead
+    ),
+    # FoolishRegion = 19
+    HintType.FoolishRegion: HintTypeInfo(
+        name="Foolish Region",
+        description="Hints that tell you a region that contains no required items",
+        hint_type=HintType.FoolishRegion,
+        default_weight=0.8,
+        classification="filler"
+    ),
+    # ForeseenPathless = 20
+    HintType.ForeseenPathless: HintTypeInfo(
+        name="Foreseen Pathless",
+        description="Hints that tell you an item that is not on any Way of the Hoard paths",
+        hint_type=HintType.ForeseenPathless,
+        default_weight=1,
+        classification="filler",
+        hidden=True  # Disabled due to very advanced logic knowledge requirements - could be enabled now that it's opt-in?
+    ),
+    # Multipath = 21
+    HintType.Multipath: HintTypeInfo(
+        name="Multipath",
+        description="Multipath hints give the region of a required item and *all* Way of the Hoard paths it lies on",
+        hint_type=HintType.Multipath,
+        default_weight=1,
+        classification="primary",
+    ),
+    # RegionItemCount = 22
+    HintType.RegionItemCount: HintTypeInfo(
+        name="Scouring",
+        description="Hints that tell you how many vials are in a specific region",
+        hint_type=HintType.RegionItemCount,
+        default_weight=0.9,
+        classification="filler",
+    ),
+    # ItemHinting = 23
+    HintType.ItemHinting: HintTypeInfo(
+        name="Item Hinting",
+        description="Hints that tell you either the region containing or the level and kong needed for a specific item",
+        hint_type=HintType.ItemHinting,
+        default_weight=1,
+        classification="primary",
+    ),
+    # Plando = 24
+    HintType.Plando: HintTypeInfo(
+        name="Plando",
+        description="Manually entered hints as a part of the plandomizer",
+        hint_type=HintType.Plando,
+        default_weight=1,
+        classification="primary",
+        hidden=True  # Not meant to be seen in the UI
+    ),
+    # RequiredSlamHint = 25
+    HintType.RequiredSlamHint: HintTypeInfo(
+        name="Required Slam Hint",
+        description="Hint thats tell you what level slam upgrades found in. Only created if you do not start with Super Simian Slam.",
+        hint_type=HintType.RequiredSlamHint,
+        default_weight=1,
+        classification="guaranteed",
+    ),
+}

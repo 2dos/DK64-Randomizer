@@ -1,6 +1,7 @@
 {
     "HintType": {
         // Hint type enum
+        "NoPrimary": 0,
         "Joke": 1,
         "KRoolOrder": 2,
         "HelmOrder": 3,

@@ -8,20 +8,15 @@ import time
 import json
 import zipfile
 import codecs
+import importlib.util
 from io import BytesIO
 import pkgutil
 import sys
 from typing import Any, TypedDict
 
-baseclasses_loaded = False
-try:
-    # DO NOT DO IMPORTS FOR AP BEFORE THIS OR IN THIS BLOCK
-    # THIS BLOCK JUST DETERMINES IF AP IS INSTALLED
-    import BaseClasses
-
-    baseclasses_loaded = True
-except ImportError:
-    pass
+# DO NOT DO IMPORTS FOR AP BEFORE THIS OR IN THIS BLOCK
+# THIS CHECK JUST DETERMINES IF AP IS INSTALLED
+baseclasses_loaded = importlib.util.find_spec("BaseClasses") is not None
 if baseclasses_loaded:
 
     # Add paths for APWorld context - use __file__ to get the correct base path

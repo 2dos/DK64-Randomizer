@@ -8,6 +8,7 @@ from typing import TYPE_CHECKING, Any, List, Optional, Set, Tuple, Union
 from functools import lru_cache
 
 import js
+from randomizer.CompileHintsRework import CompileHints2
 import randomizer.ItemPool as ItemPool
 import randomizer.Lists.Exceptions as Ex
 import randomizer.ShuffleExits as ShuffleExits
@@ -1365,7 +1366,7 @@ def CalculateWothPaths(spoiler: Spoiler, WothLocations: List[Union[Locations, in
     # This should never happen, but it's *really* bad if it does, so this quickly double checks the work.
     for goal, path in spoiler.woth_paths.items():
         if len(path) < 1:
-            raise Ex.FillException("Rare path calculation error - report this to the devs with your settings string. Error code PL-1")
+            raise Ex.FillException("Rare path calculation error - report this to the devs with your settings string. Error code PL-1-" + str(goal))
     for goal, path in spoiler.krool_paths.items():
         if len(path) < 1:
             # Some K. Rool fights are expected to have no items on the path
@@ -1380,7 +1381,7 @@ def CalculateWothPaths(spoiler: Spoiler, WothLocations: List[Union[Locations, in
             if spoiler.settings.training_barrels == TrainingBarrels.normal:
                 expectedEmptyPathPhases.extend([Maps.JapesBoss, Maps.AztecBoss, Maps.CavesBoss])
             if goal not in expectedEmptyPathPhases:
-                raise Ex.FillException("Rare path calculation error - report this to the devs with your settings string. Error code PL-2")
+                raise Ex.FillException("Rare path calculation error - report this to the devs with your settings string. Error code PL-2-" + str(goal))
     for goal, path in spoiler.rap_win_con_paths.items():
         if len(path) < 1:
             # One verse is sometimes expected to have no items on the path
@@ -1389,7 +1390,7 @@ def CalculateWothPaths(spoiler: Spoiler, WothLocations: List[Union[Locations, in
             if spoiler.settings.training_barrels == TrainingBarrels.normal:
                 expectedEmptyPathVerses.append(Events.ChunkyVerse)
             if rap_assoc_name[goal] not in expectedEmptyPathVerses:
-                raise Ex.FillException("Rare path calculation error - report this to the devs with your settings string. Error code PL-3")
+                raise Ex.FillException("Rare path calculation error - report this to the devs with your settings string. Error code PL-3-" + str(goal))
 
 
 def CalculateFoolish(spoiler: Spoiler, WothLocations: List[Union[Locations, int]], MajorItems: List[Items]) -> None:
@@ -4093,7 +4094,7 @@ def Generate_Spoiler(spoiler: Spoiler) -> Tuple[bytes, Spoiler]:
     compileMicrohints(spoiler)
     js.postMessage("Compiled Microhints...")
     if spoiler.settings.wrinkly_hints != WrinklyHints.off:
-        compileHints(spoiler)
+        CompileHints2(spoiler)
     if spoiler.settings.spoiler_hints != SpoilerHints.off:
         compileSpoilerHints(spoiler)
     js.postMessage("Compiled Hints...")

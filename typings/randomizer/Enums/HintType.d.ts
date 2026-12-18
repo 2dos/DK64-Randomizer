@@ -1,4 +1,5 @@
 export enum HintType {
+    NoPrimary = 0,
     Joke = 1,
     KRoolOrder = 2,
     HelmOrder = 3,

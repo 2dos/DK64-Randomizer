@@ -1039,7 +1039,7 @@ function postToastMessage(message, is_warning, progress_ratio) {
     gen_error_count += 1;
     if (gen_error_count >= 3) {
       pushToHistory(
-        `You have failed generation ${gen_error_count} times. We would highly advise you report this as a bug to the developers at <a href='discord.dk64randomizer.com' class='no-decoration'>the discord</a> or <a href='https://github.com/2dos/DK64-Randomizer/issues/new' class='no-decoration'>GitHub</a>`,
+        `You have failed generation ${gen_error_count} times. We would highly advise you report your Settings String as a bug to the developers at <a href='discord.dk64randomizer.com' class='no-decoration'>the discord</a> or <a href='https://github.com/2dos/DK64-Randomizer/issues/new' class='no-decoration'>GitHub</a>`,
         true
       );
     }

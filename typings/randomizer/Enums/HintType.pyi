@@ -1,6 +1,7 @@
 from enum import IntEnum
 
 class HintType(IntEnum):
+    NoPrimary = 0
     Joke = 1
     KRoolOrder = 2
     HelmOrder = 3
