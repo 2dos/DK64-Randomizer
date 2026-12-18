@@ -1717,6 +1717,60 @@ window.SELECTOR_INFO = {
       "value": "arcade"
     }
   ],
+  "filler_hint_types": [
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Entrance V2",
+      "num_val": 0,
+      "shift": 0,
+      "tied": "",
+      "tooltip": "Hints that tell you an entrance that has a required item behind it",
+      "value": "EntranceV2"
+    },
+    {
+      "check_count": 0,
+      "default": 1,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "WotH Location",
+      "num_val": 0,
+      "shift": 0,
+      "tied": "",
+      "tooltip": "Hints that tell you a location that contains a required item",
+      "value": "WothLocation"
+    },
+    {
+      "check_count": 0,
+      "default": 1,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Foolish Region",
+      "num_val": 0,
+      "shift": 0,
+      "tied": "",
+      "tooltip": "Hints that tell you a region that contains no required items",
+      "value": "FoolishRegion"
+    },
+    {
+      "check_count": 0,
+      "default": 1,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Scouring",
+      "num_val": 0,
+      "shift": 0,
+      "tied": "",
+      "tooltip": "Hints that tell you how many vials are in a specific region",
+      "value": "RegionItemCount"
+    }
+  ],
   "glitches": [
     {
       "check_count": 0,
@@ -1886,6 +1940,86 @@ window.SELECTOR_INFO = {
       "tied": "",
       "tooltip": "An alternative to Phase walking that allows you to use fairy camera and Chunky to go through walls",
       "value": "phasefall"
+    }
+  ],
+  "guaranteed_hint_types": [
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Joke",
+      "num_val": 0,
+      "shift": 0,
+      "tied": "",
+      "tooltip": "A joke hint that is not useful for progression, but is very funny",
+      "value": "Joke"
+    },
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "K. Rool Order",
+      "num_val": 0,
+      "shift": 0,
+      "tied": "",
+      "tooltip": "A hint that tells you the order of K. Rool's phases",
+      "value": "KRoolOrder"
+    },
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Helm Order",
+      "num_val": 0,
+      "shift": 0,
+      "tied": "",
+      "tooltip": "A hint that tells you the order of Helm's phases",
+      "value": "HelmOrder"
+    },
+    {
+      "check_count": 0,
+      "default": 1,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Kong Locations",
+      "num_val": 0,
+      "shift": 0,
+      "tied": "",
+      "tooltip": "Hints that will hint the location of every playable Kong to find within the seed",
+      "value": "RequiredKongHint"
+    },
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Helm Doors",
+      "num_val": 0,
+      "shift": 0,
+      "tied": "",
+      "tooltip": "Hints that tell you what items are required to open Helm doors (if they are random)",
+      "value": "RequiredHelmDoorHint"
+    },
+    {
+      "check_count": 0,
+      "default": 1,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Required Slam Hint",
+      "num_val": 0,
+      "shift": 0,
+      "tied": "",
+      "tooltip": "Hint that tells you which levels the slam upgrades are in. Only created if you do not start with Super Simian Slam.",
+      "value": "RequiredSlamHint"
     }
   ],
   "hard_bosses": [
@@ -26132,10 +26266,6 @@ window.SELECTOR_INFO = {
           {
             "name": "Forest Box (Mill Rear: Triangle)",
             "value": "BreakableForestMillRearTriangle"
-          },
-          {
-            "name": "Forest Box (Mill Rear: Mini)",
-            "value": "BreakableForestMillRearMini"
           }
         ],
         "Chunky": [
@@ -32736,6 +32866,47 @@ window.SELECTOR_INFO = {
       "tied": "",
       "tooltip": "",
       "value": "shopkeepers"
+    }
+  ],
+  "primary_hint_types": [
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "None",
+      "num_val": 0,
+      "shift": 0,
+      "tied": "",
+      "tooltip": "No primary hint type, best supplemented with strong filler hints",
+      "value": "NoPrimary"
+    },
+    {
+      "check_count": 0,
+      "default": 1,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Multipath",
+      "num_val": 0,
+      "shift": 0,
+      "tied": "",
+      "tooltip": "Multipath hints give the region of a required item and all Way of the Hoard paths it lies on",
+      "value": "Multipath"
+    },
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Item Hinting",
+      "num_val": 0,
+      "shift": 0,
+      "tied": "",
+      "tooltip": "Hints that tell you either the region containing or the level and kong needed for a specific item",
+      "value": "ItemHinting"
     }
   ],
   "random_colors": [

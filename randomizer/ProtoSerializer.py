@@ -9,10 +9,12 @@ import logging
 import zlib
 from types import SimpleNamespace
 from typing import Any, Dict, Iterable, List, Tuple, TYPE_CHECKING
+from randomizer.Enums.HintType import HintType
 from randomizer.Enums.Items import Items
 from randomizer.Enums.Kongs import Kongs
-from randomizer.Enums.Settings import FreeTradeSetting, HardBossesSelected, HardModeSelected, HelmDoorItem, MiscChangesSelected, SlamRequirement, TagAnywhere
+from randomizer.Enums.Settings import FreeTradeSetting, HardBossesSelected, HardModeSelected, HelmDoorItem, MiscChangesSelected, SlamRequirement, TagAnywhere, WrinklyHints
 from randomizer.Enums.Types import BarrierItems
+from randomizer.Lists.WrinklyHints import DefaultFillerHintTypes, DefaultGuaranteedHintTypes, DefaultPrimaryHintType
 
 from randomizer.proto_gen import (
     endgame_settings_pb2,
@@ -976,6 +978,9 @@ def _populate_qol_settings(settings: "Settings", proto: qol_settings_pb2.Quality
     proto.hints.hint_door_item_count = int(settings.hint_door_item_count)
     proto.hints.pause_hints_setting = settings.pause_hints_setting
     proto.hints.pause_hints_lockout_timer = int(settings.pause_hints_lockout_timer)
+    proto.hints.primary_hint_type = settings.primary_hint_type
+    proto.hints.filler_hint_types.extend(_enum_values(settings.filler_hint_types_selected))
+    proto.hints.guaranteed_hint_types.extend(_enum_values(settings.guaranteed_hint_types_selected))
 
     proto.hints.spoiler_hints.type = settings.spoiler_hints
     proto.hints.spoiler_hints.include_woth_count = bool(settings.spoiler_include_woth_count)
@@ -1012,6 +1017,19 @@ def _apply_qol_settings(proto: qol_settings_pb2.QualityOfLifeSettings, settings:
     settings.hint_door_item_count = int(proto.hints.hint_door_item_count)
     settings.pause_hints_setting = proto.hints.pause_hints_setting
     settings.pause_hints_lockout_timer = int(proto.hints.pause_hints_lockout_timer)
+    if proto.hints.HasField("primary_hint_type"):
+        settings.primary_hint_type = proto.hints.primary_hint_type
+        settings.filler_hint_types_selected = list(proto.hints.filler_hint_types)
+        settings.guaranteed_hint_types_selected = list(proto.hints.guaranteed_hint_types)
+    elif settings.wrinkly_hints in (WrinklyHints.item_hinting, WrinklyHints.item_hinting_advanced):
+        # Settings strings from before hint type rework
+        settings.primary_hint_type = HintType.ItemHinting
+        settings.filler_hint_types_selected = []
+        settings.guaranteed_hint_types_selected = []
+    else:
+        settings.primary_hint_type = DefaultPrimaryHintType
+        settings.filler_hint_types_selected = list(DefaultFillerHintTypes)
+        settings.guaranteed_hint_types_selected = list(DefaultGuaranteedHintTypes)
 
     settings.spoiler_hints = proto.hints.spoiler_hints.type
     settings.spoiler_include_woth_count = bool(proto.hints.spoiler_hints.include_woth_count)

@@ -55,7 +55,7 @@ from randomizer.Lists.Minigame import (
 )
 from randomizer.Lists.Multiselectors import FasterCheckSelector, RemovedBarrierSelector, QoLSelector, BossesSelector, CustomMinigameSelector, getCustomMinigameName
 from randomizer.Lists.EnemyTypes import EnemySelector, enemy_location_list
-from randomizer.Lists.WrinklyHints import HintSet
+from randomizer.Lists.WrinklyHints import HintSet, HintTypeInfos
 from randomizer.Logic import CollectibleRegionsOriginal, LogicVarHolder, RegionsOriginal
 from randomizer.Prices import ProgressiveMoves
 from randomizer.Settings import Settings
@@ -468,6 +468,10 @@ class Spoiler:
         settings["Galleon Water Level"] = self.settings.galleon_water.name
         settings["Chunky Phase Slam Requirement"] = self.settings.chunky_phase_slam_req.name
         settings["Hint Preset"] = self.settings.wrinkly_hints
+        if self.settings.wrinkly_hints != WrinklyHints.off:
+            settings["Primary Hint Type"] = HintTypeInfos[self.settings.primary_hint_type].name
+            settings["Filler Hint Types"] = [HintTypeInfos[hint_type].name for hint_type in self.settings.filler_hint_types_selected]
+            settings["Guaranteed Hint Types"] = [HintTypeInfos[hint_type].name for hint_type in self.settings.guaranteed_hint_types_selected]
         if self.settings.progressive_hint_item != ProgressiveHintItem.off:
             settings["Progressive Hint Item"] = self.settings.progressive_hint_item.name
             settings["Progressive Hint Cap"] = int(self.settings.progressive_hint_count)
@@ -475,7 +479,6 @@ class Spoiler:
             settings["Hint Door Item"] = self.settings.hint_door_item.name
             settings["Hint Door Item Cap"] = int(self.settings.hint_door_item_count)
         settings["Dim Solved Hints"] = self.settings.dim_solved_hints
-        settings["No Joke Hints"] = self.settings.serious_hints
         settings["Item Reward Previews"] = self.settings.item_reward_previews
         settings["Bonus Barrel Rando"] = self.dumpMultiselector(self.settings.minigames_list_selected, MinigameSelector)
         settings["Custom Arcade Minigames"] = self.settings.custom_minigames_enabled

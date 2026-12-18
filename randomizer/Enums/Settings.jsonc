@@ -1550,7 +1550,10 @@
     "custom_minigames_enabled": 335,
     "arcade_minigame_pool_selected": 336,
     "jetpac_minigame_pool_selected": 337,
-    "misc_movement_changes": 338
+    "misc_movement_changes": 338,
+    "primary_hint_type": 339,
+    "filler_hint_types_selected": 340,
+    "guaranteed_hint_types_selected": 341
   },
   /*
     SettingsStringDataType:
@@ -1659,6 +1662,9 @@
     "random_starting_region_new": { "obj": "RandomStartingRegion" },
     "cb_medal_behavior_new": { "obj": "CBRequirement" },
     "wrinkly_hints": { "obj": "WrinklyHints" },
+    "primary_hint_type": { "obj": "HintType" },
+    "filler_hint_types_selected": { "obj": "HintType" },
+    "guaranteed_hint_types_selected": { "obj": "HintType" },
     "pause_hints_setting": { "obj": "PauseHintSetting" },
     "spoiler_hints": { "obj": "SpoilerHints" },
     "starting_kong": { "obj": "Kongs" },
@@ -2137,6 +2143,13 @@
       "obj": "PauseHintSetting"
     },
     "SettingsStringEnum.wrinkly_hints": { "obj": "WrinklyHints" },
+    "SettingsStringEnum.primary_hint_type": { "obj": "HintType" },
+    "SettingsStringEnum.filler_hint_types_selected": {
+      "obj": "SettingsStringDataType.list"
+    },
+    "SettingsStringEnum.guaranteed_hint_types_selected": {
+      "obj": "SettingsStringDataType.list"
+    },
     "SettingsStringEnum.wrinkly_location_rando": {
       "obj": "SettingsStringDataType.bool"
     },
@@ -2449,6 +2462,8 @@
       "obj": "FasterChecksSelected"
     },
     "SettingsStringEnum.hard_bosses_selected": { "obj": "HardBossesSelected" },
+    "SettingsStringEnum.filler_hint_types_selected": { "obj": "HintType" },
+    "SettingsStringEnum.guaranteed_hint_types_selected": { "obj": "HintType" },
     "SettingsStringEnum.starting_moves_list_1": { "obj": "Items" },
     "SettingsStringEnum.starting_moves_list_2": { "obj": "Items" },
     "SettingsStringEnum.starting_moves_list_3": { "obj": "Items" },

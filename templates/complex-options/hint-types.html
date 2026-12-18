@@ -1,0 +1,87 @@
+<div class="flex-container hint-types">
+    <div class="hint-type-column">
+        <p class="select-title">Primary Hints</p>
+        <select name="primary_hint_type"
+                id="primary_hint_type"
+                display_name="Primary Hint Type"
+                class="form-select d-none"
+                aria-label="Primary Hint Type">
+            {% for hint_type in primary_hint_types %}
+                <option value="{{ hint_type.value }}" {% if hint_type.default %}selected{% endif %}>
+                    {{ hint_type.name }}
+                </option>
+            {% endfor %}
+        </select>
+        <div class="d-grid gap-2">
+            {% for hint_type in primary_hint_types %}
+                <button type="button"
+                        class="btn btn-secondary text-start primary-hint-card {% if hint_type.default %}active{% endif %}"
+                        aria-pressed="{{ 'true' if hint_type.default else 'false' }}"
+                        data-value="{{ hint_type.value }}">
+                    <span class="d-block fw-bold">{{ hint_type.name }}</span>
+                    <small class="d-block">{{ hint_type.tooltip }}</small>
+                </button>
+            {% endfor %}
+        </div>
+    </div>
+    <div class="hint-type-column">
+        <p class="select-title"
+           id="filler_hint_types_title"
+           data-toggle="tooltip"
+           title="Filler hints share the hint doors left over after the primary and guaranteed hints. If none are picked, those doors get joke hints.">Filler Hints</p>
+        <select name="filler_hint_types_selected"
+                id="filler_hint_types_selected"
+                display_name="Filler Hint Types"
+                class="form-select selected d-none"
+                aria-label="Filler Hint Types"
+                multiple>
+            {% for hint_type in filler_hint_types %}
+                <option value="{{ hint_type.value }}" {% if hint_type.default %}selected{% endif %}>
+                    {{ hint_type.name }}
+                </option>
+            {% endfor %}
+        </select>
+        <div class="d-grid gap-2" role="group" aria-labelledby="filler_hint_types_title">
+            {% for hint_type in filler_hint_types %}
+                <label class="btn btn-secondary text-start" title="{{ hint_type.tooltip }}">
+                    <input class="form-check-input me-2 hint-type-checkbox"
+                           type="checkbox"
+                           data-select="filler_hint_types_selected"
+                           value="{{ hint_type.value }}"
+                           {% if hint_type.default %}checked{% endif %}/>
+                    {{ hint_type.name }}
+                </label>
+            {% endfor %}
+        </div>
+    </div>
+    <div class="hint-type-column">
+        <p class="select-title"
+           id="guaranteed_hint_types_title"
+           data-toggle="tooltip"
+           title="Guaranteed hints get their hint doors before the primary and filler hints.">Guaranteed Hints</p>
+        <select name="guaranteed_hint_types_selected"
+                id="guaranteed_hint_types_selected"
+                display_name="Guaranteed Hint Types"
+                class="form-select selected d-none"
+                aria-label="Guaranteed Hint Types"
+                multiple>
+            {% for hint_type in guaranteed_hint_types %}
+                <option value="{{ hint_type.value }}" {% if hint_type.default %}selected{% endif %}>
+                    {{ hint_type.name }}
+                </option>
+            {% endfor %}
+        </select>
+        <div class="d-grid gap-2" role="group" aria-labelledby="guaranteed_hint_types_title">
+            {% for hint_type in guaranteed_hint_types %}
+                <label class="btn btn-secondary text-start" title="{{ hint_type.tooltip }}">
+                    <input class="form-check-input me-2 hint-type-checkbox"
+                           type="checkbox"
+                           data-select="guaranteed_hint_types_selected"
+                           value="{{ hint_type.value }}"
+                           {% if hint_type.default %}checked{% endif %}/>
+                    {{ hint_type.name }}
+                </label>
+            {% endfor %}
+        </div>
+    </div>
+</div>

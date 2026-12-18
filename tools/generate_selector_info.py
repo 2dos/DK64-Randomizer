@@ -19,7 +19,7 @@ from randomizer.Lists.Multiselectors import BossesSelector, CBRandoSelector, Cus
 from randomizer.Lists.Plandomizer import PlandomizerPanels, PlannableCustomLocations, PlannableItems, PlannableKroolPhases, PlannableMinigames, PlannableSpawns
 from randomizer.Lists.Songs import ExcludedSongsSelector, MusicSelectionPanel, PlannableSongs, SongFilteringSelector
 from randomizer.Lists.Warps import VanillaBananaportSelector
-from randomizer.Lists.WrinklyHints import PointSpreadSelector
+from randomizer.Lists.WrinklyHints import FillerHintTypeSelector, GuaranteedHintTypeSelector, PointSpreadSelector, PrimaryHintTypeSelector
 from randomizer.proto_gen import selector_info_pb2
 
 _REPO_ROOT = os.path.join(os.path.dirname(__file__), "..")
@@ -54,6 +54,9 @@ ENTRY_FIELDS = [
     ("faster_checks", FasterCheckSelector),
     ("cb_rando_levels", CBRandoSelector),
     ("custom_minigames", CustomMinigameSelector),
+    ("primary_hint_types", PrimaryHintTypeSelector),
+    ("filler_hint_types", FillerHintTypeSelector),
+    ("guaranteed_hint_types", GuaranteedHintTypeSelector),
 ]
 
 # Proto field name → Python dict (google.protobuf.Struct fields)

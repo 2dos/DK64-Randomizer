@@ -731,8 +731,8 @@ for item in PointSpreadBase:
 
 class HintTypeInfo:
     """Class that represents additional information about a Hint Type."""
-    
-    def __init__(self, name: str, description: str, hint_type: HintType, default_weight: int, classification: str, hidden: bool = False, guaranteed_amount = 0):
+
+    def __init__(self, name: str, description: str, hint_type: HintType, default_weight: int, classification: str, hidden: bool = False, guaranteed_amount=0):
         self.name = name
         self.description = description
         self.hint_type = hint_type
@@ -740,6 +740,7 @@ class HintTypeInfo:
         self.hint_classification = classification  # Either 'primary', 'filler', or 'guaranteed'
         self.hidden = hidden
         self.guaranteed_amount = guaranteed_amount
+
 
 HintTypeInfos = {
     # None = 0
@@ -752,30 +753,15 @@ HintTypeInfos = {
     ),
     # Joke = 1
     HintType.Joke: HintTypeInfo(
-        name="Joke",
-        description="A joke hint that is not useful for progression, but is very funny",
-        hint_type=HintType.Joke,
-        default_weight=1,
-        classification="guaranteed",
-        guaranteed_amount=1
+        name="Joke", description="A joke hint that is not useful for progression, but is very funny", hint_type=HintType.Joke, default_weight=1, classification="guaranteed", guaranteed_amount=1
     ),
     # KRoolOrder = 2
     HintType.KRoolOrder: HintTypeInfo(
-        name="K. Rool Order",
-        description="A hint that tells you the order of K. Rool's phases",
-        hint_type=HintType.KRoolOrder,
-        default_weight=1,
-        classification="guaranteed",
-        guaranteed_amount=1
+        name="K. Rool Order", description="A hint that tells you the order of K. Rool's phases", hint_type=HintType.KRoolOrder, default_weight=1, classification="guaranteed", guaranteed_amount=1
     ),
     # HelmOrder = 3
     HintType.HelmOrder: HintTypeInfo(
-        name="Helm Order",
-        description="A hint that tells you the order of Helm's phases",
-        hint_type=HintType.HelmOrder,
-        default_weight=1,
-        classification="guaranteed",
-        guaranteed_amount=1
+        name="Helm Order", description="A hint that tells you the order of Helm's phases", hint_type=HintType.HelmOrder, default_weight=1, classification="guaranteed", guaranteed_amount=1
     ),
     # MoveLocation = 4
     HintType.MoveLocation: HintTypeInfo(
@@ -784,7 +770,7 @@ HintTypeInfos = {
         hint_type=HintType.MoveLocation,
         default_weight=1,
         classification="filler",
-        hidden=True  # Disabled due to non-item rando hints being pretty much useless
+        hidden=True,  # Disabled due to non-item rando hints being pretty much useless
     ),
     # DirtPatch = 5
     HintType.DirtPatch: HintTypeInfo(
@@ -793,7 +779,7 @@ HintTypeInfos = {
         hint_type=HintType.DirtPatch,
         default_weight=1,
         classification="filler",
-        hidden=True  # Disabled due to being ***really*** bad
+        hidden=True,  # Disabled due to being ***really*** bad
     ),
     # BLocker = 6
     HintType.BLocker: HintTypeInfo(
@@ -802,7 +788,7 @@ HintTypeInfos = {
         hint_type=HintType.BLocker,
         default_weight=1,
         classification="filler",
-        hidden=True  # Disabled due to being bad
+        hidden=True,  # Disabled due to being bad
     ),
     # TroffNScoff = 7
     HintType.TroffNScoff: HintTypeInfo(
@@ -811,7 +797,7 @@ HintTypeInfos = {
         hint_type=HintType.TroffNScoff,
         default_weight=1,
         classification="filler",
-        hidden=True  # Disabled due to being bad
+        hidden=True,  # Disabled due to being bad
     ),
     # KongLocation = 8
     HintType.KongLocation: HintTypeInfo(
@@ -829,7 +815,7 @@ HintTypeInfos = {
         hint_type=HintType.MedalsRequired,
         default_weight=1,
         classification="guaranteed",
-        hidden=True  # Disabled due to being useless when Cranky tells you the value anyway
+        hidden=True,  # Disabled due to being useless when Cranky tells you the value anyway
     ),
     # Entrance = 10
     HintType.Entrance: HintTypeInfo(
@@ -838,7 +824,7 @@ HintTypeInfos = {
         hint_type=HintType.Entrance,
         default_weight=1,
         classification="filler",
-        hidden=True  # Disabled due to being replaced with the improved EntranceV2
+        hidden=True,  # Disabled due to being replaced with the improved EntranceV2
     ),
     # EntranceV2 = 11
     HintType.EntranceV2: HintTypeInfo(
@@ -863,7 +849,7 @@ HintTypeInfos = {
         hint_type=HintType.RequiredKeyHint,
         default_weight=1,
         classification="guaranteed",
-        hidden=True  # Disabled due to being replaced with multipath
+        hidden=True,  # Disabled due to being replaced with multipath
     ),
     # RequiredWinConditionHint = 14
     HintType.RequiredWinConditionHint: HintTypeInfo(
@@ -872,7 +858,7 @@ HintTypeInfos = {
         hint_type=HintType.RequiredWinConditionHint,
         default_weight=1,
         classification="guaranteed",
-        hidden=True  # Disabled due to being replaced with multipath
+        hidden=True,  # Disabled due to being replaced with multipath
     ),
     # RequiredHelmDoorHint = 15
     HintType.RequiredHelmDoorHint: HintTypeInfo(
@@ -889,11 +875,11 @@ HintTypeInfos = {
         hint_type=HintType.FullShopWithItems,
         default_weight=1,
         classification="filler",
-        hidden=True  # Disabled due to non-item rando hints being pretty much useless
+        hidden=True,  # Disabled due to non-item rando hints being pretty much useless
     ),
     # WothLocation = 17
     HintType.WothLocation: HintTypeInfo(
-        name="Woth Location",
+        name="WotH Location",
         description="Hints that tell you a location that contains a required item",
         hint_type=HintType.WothLocation,
         default_weight=1.1,
@@ -906,15 +892,11 @@ HintTypeInfos = {
         hint_type=HintType.FoolishMove,
         default_weight=1,
         classification="filler",
-        hidden=True  # Disabled due to potential to lie/mislead
+        hidden=True,  # Disabled due to potential to lie/mislead
     ),
     # FoolishRegion = 19
     HintType.FoolishRegion: HintTypeInfo(
-        name="Foolish Region",
-        description="Hints that tell you a region that contains no required items",
-        hint_type=HintType.FoolishRegion,
-        default_weight=0.8,
-        classification="filler"
+        name="Foolish Region", description="Hints that tell you a region that contains no required items", hint_type=HintType.FoolishRegion, default_weight=0.8, classification="filler"
     ),
     # ForeseenPathless = 20
     HintType.ForeseenPathless: HintTypeInfo(
@@ -923,12 +905,12 @@ HintTypeInfos = {
         hint_type=HintType.ForeseenPathless,
         default_weight=1,
         classification="filler",
-        hidden=True  # Disabled due to very advanced logic knowledge requirements - could be enabled now that it's opt-in?
+        hidden=True,  # Disabled due to very advanced logic knowledge requirements - could be enabled now that it's opt-in?
     ),
     # Multipath = 21
     HintType.Multipath: HintTypeInfo(
         name="Multipath",
-        description="Multipath hints give the region of a required item and *all* Way of the Hoard paths it lies on",
+        description="Multipath hints give the region of a required item and all Way of the Hoard paths it lies on",
         hint_type=HintType.Multipath,
         default_weight=1,
         classification="primary",
@@ -956,14 +938,35 @@ HintTypeInfos = {
         hint_type=HintType.Plando,
         default_weight=1,
         classification="primary",
-        hidden=True  # Not meant to be seen in the UI
+        hidden=True,  # Not meant to be seen in the UI
     ),
     # RequiredSlamHint = 25
     HintType.RequiredSlamHint: HintTypeInfo(
         name="Required Slam Hint",
-        description="Hint thats tell you what level slam upgrades found in. Only created if you do not start with Super Simian Slam.",
+        description="Hint that tells you which levels the slam upgrades are in. Only created if you do not start with Super Simian Slam.",
         hint_type=HintType.RequiredSlamHint,
         default_weight=1,
         classification="guaranteed",
     ),
 }
+
+# Default Hint Type
+DefaultPrimaryHintType = HintType.Multipath
+DefaultFillerHintTypes = [HintType.WothLocation, HintType.FoolishRegion, HintType.RegionItemCount]
+DefaultGuaranteedHintTypes = [HintType.RequiredKongHint, HintType.RequiredSlamHint]
+
+PrimaryHintTypeSelector = [
+    {"name": info.name, "value": hint_type.name, "tooltip": info.description, "default": int(hint_type == DefaultPrimaryHintType)}
+    for hint_type, info in HintTypeInfos.items()
+    if info.hint_classification == "primary" and not info.hidden
+]
+FillerHintTypeSelector = [
+    {"name": info.name, "value": hint_type.name, "tooltip": info.description, "default": int(hint_type in DefaultFillerHintTypes)}
+    for hint_type, info in HintTypeInfos.items()
+    if info.hint_classification == "filler" and not info.hidden
+]
+GuaranteedHintTypeSelector = [
+    {"name": info.name, "value": hint_type.name, "tooltip": info.description, "default": int(hint_type in DefaultGuaranteedHintTypes)}
+    for hint_type, info in HintTypeInfos.items()
+    if info.hint_classification == "guaranteed" and not info.hidden
+]

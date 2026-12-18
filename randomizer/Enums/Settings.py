@@ -12,6 +12,7 @@ from randomizer.Enums.Items import Items
 from randomizer.Enums.Levels import Levels
 from randomizer.Lists.EnemyTypes import Enemies
 from randomizer.Enums.Maps import Maps
+from randomizer.Enums.HintType import HintType
 
 # Each select-based setting should have its own associated enum class. The enum
 # values should exactly match the input values in the HTML (not the IDs).

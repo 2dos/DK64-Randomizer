@@ -2,6 +2,8 @@ syntax = "proto3";
 
 package randomizer.proto;
 
+import "common/hint_type.proto";
+
 message MiscChanges {
     bool auto_dance_skip = 1;
     bool fast_boot = 2;
@@ -135,6 +137,9 @@ message HintSettings {
     int32 hint_door_item_count = 10;
     PauseHintSetting pause_hints_setting = 11;
     int32 pause_hints_lockout_timer = 12;
+    optional common.HintType primary_hint_type = 13;
+    repeated common.HintType filler_hint_types = 14;
+    repeated common.HintType guaranteed_hint_types = 15;
 }
 
 enum ProgressiveHintCurve {

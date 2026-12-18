@@ -51,6 +51,7 @@ from randomizer.Lists.Multiselectors import CustomMinigameData
 from randomizer.Lists.ShufflableExit import ShufflableExits
 from randomizer.Lists.Songs import song_data
 from randomizer.Lists.Switches import SwitchData
+from randomizer.Lists.WrinklyHints import DefaultFillerHintTypes, DefaultGuaranteedHintTypes, DefaultPrimaryHintType
 from randomizer.Patching.Library.Generic import IsItemSelected, HelmDoorInfo, HelmDoorRandomInfo, DoorItemToBarrierItem, getCompletableBonuses, IsDDMSSelected, MEDAL_PROGRESSIVE_RATIOS
 from randomizer.Patching.CoinPlacer import gen_mayhem_coins
 from randomizer.Patching.Library.Wordle import wordle_words
@@ -889,6 +890,9 @@ class Settings:
         self.spoiler_include_level_order = False
         self.spoiler_include_blocker_info = False
         self.serious_hints = False
+        self.primary_hint_type = DefaultPrimaryHintType
+        self.filler_hint_types_selected = list(DefaultFillerHintTypes)
+        self.guaranteed_hint_types_selected = list(DefaultGuaranteedHintTypes)
         self.fast_warps = False
         self.dpad_display = DPadDisplays.off
         self.auto_keys = False

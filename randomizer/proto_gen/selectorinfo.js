@@ -48,7 +48,7 @@ if (goog.DEBUG && !COMPILED) {
  * @private {!Array<number>}
  * @const
  */
-proto.randomizer.proto.SelectorInfo.repeatedFields_ = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,18,19,21,22,23,24,27,28,29,30];
+proto.randomizer.proto.SelectorInfo.repeatedFields_ = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,18,19,21,22,23,24,27,28,29,30,31,32,33];
 
 
 
@@ -136,6 +136,12 @@ fasterChecksList: jspb.Message.toObjectList(msg.getFasterChecksList(),
 cbRandoLevelsList: jspb.Message.toObjectList(msg.getCbRandoLevelsList(),
     proto.randomizer.proto.SelectorEntry.toObject, includeInstance),
 customMinigamesList: jspb.Message.toObjectList(msg.getCustomMinigamesList(),
+    proto.randomizer.proto.SelectorEntry.toObject, includeInstance),
+primaryHintTypesList: jspb.Message.toObjectList(msg.getPrimaryHintTypesList(),
+    proto.randomizer.proto.SelectorEntry.toObject, includeInstance),
+fillerHintTypesList: jspb.Message.toObjectList(msg.getFillerHintTypesList(),
+    proto.randomizer.proto.SelectorEntry.toObject, includeInstance),
+guaranteedHintTypesList: jspb.Message.toObjectList(msg.getGuaranteedHintTypesList(),
     proto.randomizer.proto.SelectorEntry.toObject, includeInstance)
   };
 
@@ -322,6 +328,21 @@ proto.randomizer.proto.SelectorInfo.deserializeBinaryFromReader = function(msg, 
       var value = new proto.randomizer.proto.SelectorEntry;
       reader.readMessage(value,proto.randomizer.proto.SelectorEntry.deserializeBinaryFromReader);
       msg.addCustomMinigames(value);
+      break;
+    case 31:
+      var value = new proto.randomizer.proto.SelectorEntry;
+      reader.readMessage(value,proto.randomizer.proto.SelectorEntry.deserializeBinaryFromReader);
+      msg.addPrimaryHintTypes(value);
+      break;
+    case 32:
+      var value = new proto.randomizer.proto.SelectorEntry;
+      reader.readMessage(value,proto.randomizer.proto.SelectorEntry.deserializeBinaryFromReader);
+      msg.addFillerHintTypes(value);
+      break;
+    case 33:
+      var value = new proto.randomizer.proto.SelectorEntry;
+      reader.readMessage(value,proto.randomizer.proto.SelectorEntry.deserializeBinaryFromReader);
+      msg.addGuaranteedHintTypes(value);
       break;
     default:
       reader.skipField();
@@ -588,6 +609,30 @@ proto.randomizer.proto.SelectorInfo.serializeBinaryToWriter = function(message, 
   if (f.length > 0) {
     writer.writeRepeatedMessage(
       30,
+      f,
+      proto.randomizer.proto.SelectorEntry.serializeBinaryToWriter
+    );
+  }
+  f = message.getPrimaryHintTypesList();
+  if (f.length > 0) {
+    writer.writeRepeatedMessage(
+      31,
+      f,
+      proto.randomizer.proto.SelectorEntry.serializeBinaryToWriter
+    );
+  }
+  f = message.getFillerHintTypesList();
+  if (f.length > 0) {
+    writer.writeRepeatedMessage(
+      32,
+      f,
+      proto.randomizer.proto.SelectorEntry.serializeBinaryToWriter
+    );
+  }
+  f = message.getGuaranteedHintTypesList();
+  if (f.length > 0) {
+    writer.writeRepeatedMessage(
+      33,
       f,
       proto.randomizer.proto.SelectorEntry.serializeBinaryToWriter
     );
@@ -1728,6 +1773,120 @@ proto.randomizer.proto.SelectorInfo.prototype.addCustomMinigames = function(opt_
  */
 proto.randomizer.proto.SelectorInfo.prototype.clearCustomMinigamesList = function() {
   return this.setCustomMinigamesList([]);
+};
+
+
+/**
+ * repeated SelectorEntry primary_hint_types = 31;
+ * @return {!Array<!proto.randomizer.proto.SelectorEntry>}
+ */
+proto.randomizer.proto.SelectorInfo.prototype.getPrimaryHintTypesList = function() {
+  return /** @type{!Array<!proto.randomizer.proto.SelectorEntry>} */ (
+    jspb.Message.getRepeatedWrapperField(this, proto.randomizer.proto.SelectorEntry, 31));
+};
+
+
+/**
+ * @param {!Array<!proto.randomizer.proto.SelectorEntry>} value
+ * @return {!proto.randomizer.proto.SelectorInfo} returns this
+*/
+proto.randomizer.proto.SelectorInfo.prototype.setPrimaryHintTypesList = function(value) {
+  return jspb.Message.setRepeatedWrapperField(this, 31, value);
+};
+
+
+/**
+ * @param {!proto.randomizer.proto.SelectorEntry=} opt_value
+ * @param {number=} opt_index
+ * @return {!proto.randomizer.proto.SelectorEntry}
+ */
+proto.randomizer.proto.SelectorInfo.prototype.addPrimaryHintTypes = function(opt_value, opt_index) {
+  return jspb.Message.addToRepeatedWrapperField(this, 31, opt_value, proto.randomizer.proto.SelectorEntry, opt_index);
+};
+
+
+/**
+ * Clears the list making it empty but non-null.
+ * @return {!proto.randomizer.proto.SelectorInfo} returns this
+ */
+proto.randomizer.proto.SelectorInfo.prototype.clearPrimaryHintTypesList = function() {
+  return this.setPrimaryHintTypesList([]);
+};
+
+
+/**
+ * repeated SelectorEntry filler_hint_types = 32;
+ * @return {!Array<!proto.randomizer.proto.SelectorEntry>}
+ */
+proto.randomizer.proto.SelectorInfo.prototype.getFillerHintTypesList = function() {
+  return /** @type{!Array<!proto.randomizer.proto.SelectorEntry>} */ (
+    jspb.Message.getRepeatedWrapperField(this, proto.randomizer.proto.SelectorEntry, 32));
+};
+
+
+/**
+ * @param {!Array<!proto.randomizer.proto.SelectorEntry>} value
+ * @return {!proto.randomizer.proto.SelectorInfo} returns this
+*/
+proto.randomizer.proto.SelectorInfo.prototype.setFillerHintTypesList = function(value) {
+  return jspb.Message.setRepeatedWrapperField(this, 32, value);
+};
+
+
+/**
+ * @param {!proto.randomizer.proto.SelectorEntry=} opt_value
+ * @param {number=} opt_index
+ * @return {!proto.randomizer.proto.SelectorEntry}
+ */
+proto.randomizer.proto.SelectorInfo.prototype.addFillerHintTypes = function(opt_value, opt_index) {
+  return jspb.Message.addToRepeatedWrapperField(this, 32, opt_value, proto.randomizer.proto.SelectorEntry, opt_index);
+};
+
+
+/**
+ * Clears the list making it empty but non-null.
+ * @return {!proto.randomizer.proto.SelectorInfo} returns this
+ */
+proto.randomizer.proto.SelectorInfo.prototype.clearFillerHintTypesList = function() {
+  return this.setFillerHintTypesList([]);
+};
+
+
+/**
+ * repeated SelectorEntry guaranteed_hint_types = 33;
+ * @return {!Array<!proto.randomizer.proto.SelectorEntry>}
+ */
+proto.randomizer.proto.SelectorInfo.prototype.getGuaranteedHintTypesList = function() {
+  return /** @type{!Array<!proto.randomizer.proto.SelectorEntry>} */ (
+    jspb.Message.getRepeatedWrapperField(this, proto.randomizer.proto.SelectorEntry, 33));
+};
+
+
+/**
+ * @param {!Array<!proto.randomizer.proto.SelectorEntry>} value
+ * @return {!proto.randomizer.proto.SelectorInfo} returns this
+*/
+proto.randomizer.proto.SelectorInfo.prototype.setGuaranteedHintTypesList = function(value) {
+  return jspb.Message.setRepeatedWrapperField(this, 33, value);
+};
+
+
+/**
+ * @param {!proto.randomizer.proto.SelectorEntry=} opt_value
+ * @param {number=} opt_index
+ * @return {!proto.randomizer.proto.SelectorEntry}
+ */
+proto.randomizer.proto.SelectorInfo.prototype.addGuaranteedHintTypes = function(opt_value, opt_index) {
+  return jspb.Message.addToRepeatedWrapperField(this, 33, opt_value, proto.randomizer.proto.SelectorEntry, opt_index);
+};
+
+
+/**
+ * Clears the list making it empty but non-null.
+ * @return {!proto.randomizer.proto.SelectorInfo} returns this
+ */
+proto.randomizer.proto.SelectorInfo.prototype.clearGuaranteedHintTypesList = function() {
+  return this.setGuaranteedHintTypesList([]);
 };
 
 

@@ -466,6 +466,103 @@ document
   .getElementById("spoiler_hints")
   .addEventListener("change", disable_points);
 
+// Show the selected primary hint type as the active card
+function update_primary_hint_cards() {
+  const selected = document.getElementById("primary_hint_type").value;
+  for (const card of document.getElementsByClassName("primary-hint-card")) {
+    const active = card.dataset.value === selected;
+    card.classList.toggle("active", active);
+    card.setAttribute("aria-pressed", active);
+  }
+}
+
+for (const card of document.getElementsByClassName("primary-hint-card")) {
+  card.addEventListener("click", function () {
+    const selector = document.getElementById("primary_hint_type");
+    selector.value = card.dataset.value;
+    selector.dispatchEvent(new Event("change"));
+  });
+}
+
+document
+  .getElementById("primary_hint_type")
+  .addEventListener("change", update_primary_hint_cards);
+
+// Tick the checkbox of each selected filler and guaranteed hint type
+function update_hint_type_checkboxes() {
+  for (const checkbox of document.getElementsByClassName("hint-type-checkbox")) {
+    const selector = document.getElementById(checkbox.dataset.select);
+    const option = selector.querySelector(`option[value="${checkbox.value}"]`);
+    checkbox.checked = option.selected;
+  }
+}
+
+for (const checkbox of document.getElementsByClassName("hint-type-checkbox")) {
+  checkbox.addEventListener("change", function () {
+    const selector = document.getElementById(checkbox.dataset.select);
+    const option = selector.querySelector(`option[value="${checkbox.value}"]`);
+    option.selected = checkbox.checked;
+    selector.dispatchEvent(new Event("change"));
+  });
+}
+
+// Disable the hint type selectors when hints are off
+function disable_hint_types() {
+  const disabled = document.getElementById("wrinkly_hints").value === "off";
+  const selectors = [
+    ...document.getElementsByClassName("primary-hint-card"),
+    ...document.getElementsByClassName("hint-type-checkbox"),
+  ];
+
+  for (const selector of selectors) {
+    if (disabled) {
+      selector.setAttribute("disabled", "disabled");
+    } else {
+      selector.removeAttribute("disabled");
+    }
+  }
+}
+
+document
+  .getElementById("wrinkly_hints")
+  .addEventListener("change", disable_hint_types);
+
+// Set the hint type selectors to the picks of the chosen hint preset
+function apply_hint_type_preset() {
+  const wrinkly_hints = document.getElementById("wrinkly_hints").value;
+  if (wrinkly_hints === "off") {
+    return;
+  }
+  // Item hinting only gives item hints, the other presets use the default picks
+  const item_hinting =
+    wrinkly_hints === "item_hinting" ||
+    wrinkly_hints === "item_hinting_advanced";
+  const selectors = [
+    "primary_hint_type",
+    "filler_hint_types_selected",
+    "guaranteed_hint_types_selected",
+  ];
+
+  for (const selector of selectors) {
+    for (const option of document.getElementById(selector).options) {
+      option.selected = item_hinting
+        ? option.value === "ItemHinting"
+        : option.defaultSelected;
+    }
+  }
+  update_primary_hint_cards();
+  update_hint_type_checkboxes();
+}
+
+document
+  .getElementById("wrinkly_hints")
+  .addEventListener("change", apply_hint_type_preset);
+
+// Saved settings can finish loading before this script runs so show them now
+update_primary_hint_cards();
+update_hint_type_checkboxes();
+disable_hint_types();
+
 // Disable Prog Slam Selector when Prog Slam is off
 function disable_slam_selector() {
   const selector = document.getElementById("slamModalActivator");
@@ -594,6 +691,7 @@ document
       "nav-overworld-tab",
       "nav-progression-tab",
       "nav-qol-tab",
+      "nav-hints-tab",
     ];
     tabs.forEach((tab) =>
       document.getElementById(tab).setAttribute("disabled", "disabled")
@@ -613,6 +711,7 @@ document
       "nav-overworld-tab",
       "nav-progression-tab",
       "nav-qol-tab",
+      "nav-hints-tab",
     ];
     tabs.forEach((tab) =>
       document.getElementById(tab).removeAttribute("disabled")
@@ -1072,6 +1171,8 @@ document.getElementById("randomize_settings").addEventListener("click", function
   generateToast(`Randomizing settings (${document.getElementById('random-weights').value}). All non-cosmetic settings have been overwritten.`);
 
   randomize_settings();
+  // Randomizing sets the hint preset without a change event
+  apply_hint_type_preset();
 
   // Run additional functions to ensure there are no conflicts.
   update_ui_states();
@@ -2385,6 +2486,9 @@ function update_ui_states() {
   toggle_bananaport_selector();
   disable_helm_hurry(null);
   disable_points(null);
+  update_primary_hint_cards();
+  update_hint_type_checkboxes();
+  disable_hint_types();
   disable_slam_selector(null);
   toggle_logic_type(null);
   toggle_key_settings(null);

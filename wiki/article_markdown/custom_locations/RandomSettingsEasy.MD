@@ -260,7 +260,7 @@ The generated settings will be of lesser difficulty. Requirements for B. Locker,
 	- Caves Ice Walls: 100%
 	- Helm Star Gates: 100%
 	- Helm Punch Gates: 100%
-- No Joke Hints: 70%
+- Serious Hints: 70%
 - Shuffle Shops: 50%
 - Smaller Shops: 50%
 - Starting Kong: 

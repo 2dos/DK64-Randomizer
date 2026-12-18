@@ -59,4 +59,7 @@ message SelectorInfo {
   repeated SelectorEntry faster_checks = 28;
   repeated SelectorEntry cb_rando_levels = 29;
   repeated SelectorEntry custom_minigames = 30;
+  repeated SelectorEntry primary_hint_types = 31;
+  repeated SelectorEntry filler_hint_types = 32;
+  repeated SelectorEntry guaranteed_hint_types = 33;
 }

@@ -275,7 +275,7 @@ The generated settings will be of average difficulty. Requirements for B. Locker
 	- Caves Ice Walls: 70%
 	- Helm Star Gates: 70%
 	- Helm Punch Gates: 70%
-- No Joke Hints: 30%
+- Serious Hints: 30%
 - Shuffle Helm Location / Include Helm: 50%
 - Shuffle Shops: 50%
 - Smaller Shops: 50%

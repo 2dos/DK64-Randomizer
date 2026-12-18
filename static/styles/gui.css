@@ -501,6 +501,17 @@ i {
   min-width: 200px;
 }
 
+/* QoL is a single full-width panel, where a stretched switch gets scaled past the panel's left edge */
+#nav-qol .item-switch {
+  max-width: 450px;
+}
+
+/* Switches in even columns, as many as fit */
+.switch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(400px, 100%), 1fr));
+}
+
 .item-select {
   text-align: center;
   margin: 10px 30px 10px 40px;
@@ -638,6 +649,62 @@ i {
   border-top: none;
   margin-left: 0px !important;
   min-width: 250px !important;
+}
+
+/* Primary, Filler and Guaranteed Hints in as many columns as the panel has room for */
+.hint-types {
+  container-type: inline-size;
+}
+
+.hint-type-column {
+  flex: 1 0 100%;
+  padding: 10px;
+}
+
+.hint-type-column .d-grid {
+  max-width: 265px;
+  margin: 0 auto;
+}
+
+/* Filler and Guaranteed Hints side by side under Primary Hints */
+@container (min-width: 450px) {
+  .hint-type-column + .hint-type-column {
+    flex-basis: 0;
+  }
+
+  .hint-type-column:last-child {
+    border-left: var(--bs-border-width) solid var(--bs-border-color);
+  }
+}
+
+/* All three side by side */
+@container (min-width: 700px) {
+  .hint-type-column {
+    flex-basis: 0;
+  }
+
+  .hint-type-column + .hint-type-column {
+    border-left: var(--bs-border-width) solid var(--bs-border-color);
+  }
+}
+
+/* Hint type checkboxes are an empty box on their bar and show a tick */
+.hint-type-checkbox,
+.hint-type-checkbox:checked {
+  background-color: transparent;
+  border-color: #fff;
+  background-image: var(--bs-form-check-bg-image) !important;
+}
+
+.primary-hint-card.active,
+.btn:has(> .hint-type-checkbox:checked) {
+  background-color: var(--donk-green);
+  border-color: var(--donk-green);
+}
+
+.btn:has(> .hint-type-checkbox:disabled) {
+  opacity: var(--bs-btn-disabled-opacity);
+  pointer-events: none;
 }
 
 .modal-body {

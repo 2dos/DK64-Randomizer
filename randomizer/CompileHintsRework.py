@@ -7,7 +7,21 @@ from randomizer.Enums.Locations import Locations
 from randomizer.Enums.Maps import Maps
 from randomizer.Enums.MoveTypes import MoveTypes
 from randomizer.Enums.Regions import Regions
-from randomizer.Enums.Settings import ActivateAllBananaports, BananaportRando, CannonStatus, ClimbingStatus, FasterChecksSelected, HardBossesSelected, ItemRandoListSelected, KongModels, ProgressiveHintItem, ShockwaveStatus, SlamRequirement, WinConditionComplex, WrinklyHints
+from randomizer.Enums.Settings import (
+    ActivateAllBananaports,
+    BananaportRando,
+    CannonStatus,
+    ClimbingStatus,
+    FasterChecksSelected,
+    HardBossesSelected,
+    ItemRandoListSelected,
+    KongModels,
+    ProgressiveHintItem,
+    ShockwaveStatus,
+    SlamRequirement,
+    WinConditionComplex,
+    WrinklyHints,
+)
 from randomizer.Enums.Types import BarrierItems, Types
 
 from randomizer.CompileHints import ApplyColorToPlandoHint, AssociateHintsWithFlags, GenerateMultipathDict, GenerateMultipathHintMessageForLocation, GetConnectedEntrances, IsMultipathHintTooLong
@@ -49,24 +63,10 @@ def CompileHints2(spoiler: Spoiler) -> bool:
     # UNRESOLVED RESTRICTIONS:
     # - Not really sure what to do if items are in shops. This has to limit the primary hint type? (no multipath)
     #   - Maybe run the old method?
-    # - What to do if they pick no filler?
-    #   - I guess it'll just fill with joke hints? You can't really dupe the primary hints
 
-    ### TODO: These should eventually come from the settings (and thus the UI) - hardcoded for now
-    # # The Standard:
-    chosen_primary_hint_type = HintType.Multipath
-    chosen_filler_hint_types = [HintType.WothLocation, HintType.FoolishRegion, HintType.RegionItemCount]
-    chosen_guaranteed_hint_types = [HintType.RequiredKongHint, HintType.RequiredSlamHint]
-
-    # # The Item Hinting:
-    # chosen_primary_hint_type = HintType.ItemHinting
-    # chosen_filler_hint_types = []
-    # chosen_guaranteed_hint_types = []
-    
-    # The ???:
-    # chosen_primary_hint_type = HintType.NoPrimary
-    # chosen_filler_hint_types = [HintType.RegionItemCount, HintType.FoolishRegion]
-    # chosen_guaranteed_hint_types = [HintType.RequiredKongHint, HintType.RequiredSlamHint]
+    chosen_primary_hint_type = spoiler.settings.primary_hint_type
+    chosen_filler_hint_types = spoiler.settings.filler_hint_types_selected
+    chosen_guaranteed_hint_types = spoiler.settings.guaranteed_hint_types_selected
 
     # Initial calculations needed for the hint generation process go here
     woth_key_ids = [
@@ -78,7 +78,7 @@ def CompileHints2(spoiler: Spoiler) -> bool:
             key_location_ids[location.item] = location_id
     useless_locations = CalculateUselessLocations(spoiler)
     multipath_dict_hints, multipath_dict_goals = GenerateMultipathDict(spoiler, useless_locations)
-    
+
     # Establish initial filler hint weights - these may change as HintSet generations are attempted
     filler_hint_weights = {}
     for hint_type in chosen_filler_hint_types:
@@ -127,9 +127,9 @@ def CompileHints2(spoiler: Spoiler) -> bool:
                 hintset.expectedDistribution[HintType.RequiredHelmDoorHint] += 1
             if spoiler.settings.coin_door_random:
                 hintset.expectedDistribution[HintType.RequiredHelmDoorHint] += 1
-                
+
         remaining_hint_space = hintset.hint_cap - sum(hintset.expectedDistribution.values())
-        
+
         # Next, we need to calculate the hint quantity for the primary hint type
         if chosen_primary_hint_type == HintType.Multipath:
             # Calculate the minimum number of multipath hints - this is done in two parts:
@@ -139,9 +139,7 @@ def CompileHints2(spoiler: Spoiler) -> bool:
             # K. Rool seeds get a guaranteed hint for each non-trivial phase
             if spoiler.settings.win_condition_spawns_ship:
                 # Count the number of non-trivial phases
-                min_hint_count += len(
-                    [kong for kong in spoiler.settings.krool_order if kong in spoiler.krool_paths and len(spoiler.krool_paths[kong]) - len(useless_locations[kong]) > 0]
-                )
+                min_hint_count += len([kong for kong in spoiler.settings.krool_order if kong in spoiler.krool_paths and len(spoiler.krool_paths[kong]) - len(useless_locations[kong]) > 0])
             if spoiler.settings.HasWinRequirement(WinConditionComplex.req_bean):
                 min_hint_count += 1
             # Some win conditions need help finding the camera (if you don't start with it)
@@ -259,7 +257,7 @@ def CompileHints2(spoiler: Spoiler) -> bool:
             # If you start with a ton of moves, there may be only a handful of things to hint
             if len(item_region_locations_to_hint) < hintset.expectedDistribution[HintType.ItemHinting]:
                 hintset.expectedDistribution[HintType.ItemHinting] = len(item_region_locations_to_hint)
-            
+
         remaining_hint_space = hintset.hint_cap - sum(hintset.expectedDistribution.values())
 
         # If we're under the cap, fill with filler hints, proportional to their weights
@@ -302,13 +300,13 @@ def CompileHints2(spoiler: Spoiler) -> bool:
         if HintType.RequiredSlamHint in hintset.expectedDistribution and hintset.expectedDistribution[HintType.RequiredSlamHint] > 0:
             # If we're using hint doors, put it on a random hint door
             hint_location = hintset.getRandomHintLocation(random=spoiler.settings.random)
-    
+
             # # If we're using progressive hints, put it on the last hint -- DEPRECATED: Many settings need the slam hint sooner than the last hint
             # if spoiler.settings.progressive_hint_item != ProgressiveHintItem.off:
             #     hint_location = [hint for hint in hintset.hints if hint.level == Levels.CreepyCastle and hint.kong == Kongs.chunky][0]
             #     if hint_location.hint_type == HintType.Plando:
             #         hint_location = hintset.getRandomHintLocation(random=spoiler.settings.random)
-    
+
             # If hint_location is none, then there's no room for the slam hint. This is very likely plando's fault and intentionally done.
             if hint_location is not None:
                 # Loop through locations looking for the slams - from prior calculations we can guarantee there are at least two in non-starting move locations
@@ -576,7 +574,7 @@ def CompileHints2(spoiler: Spoiler) -> bool:
                 # If this the previous approach failed to get a hint door (staggeringly unlikely) or the item doesn't lock any goals, get a random hint door
                 if hint_location is None:
                     hint_location = hintset.getRandomHintLocation(random=spoiler.settings.random)
-    
+
                 hintset.globally_hinted_location_ids.append(loc)
                 region = spoiler.RegionList[GetRegionIdOfLocation(spoiler, loc)]
                 message = GenerateMultipathHintMessageForLocation(spoiler, loc, region, multipath_dict_hints)
@@ -711,7 +709,10 @@ def CompileHints2(spoiler: Spoiler) -> bool:
                 ):
                     continue
                 # If warps are pre-activated and cross-map, you might enter the Castle Crypt or the Llama Temple via the warps, and those transitions aren't hintable.
-                if spoiler.settings.activate_all_bananaports == ActivateAllBananaports.all and spoiler.settings.bananaport_rando in (BananaportRando.crossmap_coupled, BananaportRando.crossmap_decoupled):
+                if spoiler.settings.activate_all_bananaports == ActivateAllBananaports.all and spoiler.settings.bananaport_rando in (
+                    BananaportRando.crossmap_coupled,
+                    BananaportRando.crossmap_decoupled,
+                ):
                     # Best to not entrance hint these maps in those worlds just in case.
                     if woth_map in (Maps.CastleCrypt, Maps.AztecLlamaTemple):
                         continue
@@ -859,7 +860,7 @@ def CompileHints2(spoiler: Spoiler) -> bool:
                     hinted_loc_id = spoiler.settings.random.choice(hintable_location_ids)
                     rerolls += 1
                 # After this point, the path_location_id is locked in and cannot be changed!
-    
+
                 hintset.globally_hinted_location_ids.append(hinted_loc_id)
                 hintable_location_ids.remove(hinted_loc_id)
                 # Attempt to find a door that will be accessible before the location is
@@ -893,7 +894,9 @@ def CompileHints2(spoiler: Spoiler) -> bool:
                         [
                             loc
                             for loc in region.locations
-                            if not spoiler.LocationList[loc.id].inaccessible and spoiler.LocationList[loc.id].type in spoiler.settings.shuffled_location_types and not spoiler.LocationList[loc.id].constant
+                            if not spoiler.LocationList[loc.id].inaccessible
+                            and spoiler.LocationList[loc.id].type in spoiler.settings.shuffled_location_types
+                            and not spoiler.LocationList[loc.id].constant
                         ]
                     )
                     if region.level == Levels.Shops and region.hint_name != HintRegion.Jetpac:  # Jetpac isn't a "real" shop, it's in the Shops level for convenience
@@ -936,7 +939,7 @@ def CompileHints2(spoiler: Spoiler) -> bool:
                     message = f"It would be \x05foolish\x05 to explore the {level_color}{HINT_REGION_PAIRING.get(hinted_region_name, hinted_region_name.name)}{level_color}."
                 hint_location.hint_type = HintType.FoolishRegion
                 UpdateHint(hint_location, message)
-    
+
         # TEMPORARILY SHELVED - may revisit in the future with either more processing power or a more clever approach
         # Pathless hints are the evolution of foolish moves - it hints a move that is not on the path to anything else.
         # You may use a pathless move as a part of an either/or, but it will not be strictly required for anything.
@@ -1003,7 +1006,7 @@ def CompileHints2(spoiler: Spoiler) -> bool:
                     hintset.expectedDistribution[HintType.Joke] += 1
                     continue
                 region_name_to_hint = None
-    
+
                 # Try to find a scouring-hintable region that actually contains useful info
                 valid_region_found = False
                 hintset.CalculateHintScores(spoiler, multipath_dict_goals)
@@ -1123,7 +1126,7 @@ def CompileHints2(spoiler: Spoiler) -> bool:
                 associated_hint = f"\x08The final battle\x08 will be against {kong_krool_text}."
                 hint_location.hint_type = HintType.KRoolOrder
                 UpdateHint(hint_location, associated_hint)
-            
+
         # Finally, place our joke hints
         if HintType.Joke in hintset.expectedDistribution:
             for i in range(hintset.expectedDistribution[HintType.Joke]):

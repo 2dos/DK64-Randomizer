@@ -2136,13 +2136,7 @@
             "qol_uses_hard": true
         },
         "serious_hints": {
-            "setting_type": "bool",
-            "options": {
-                "easy": 70,
-                "standard": 30,
-                "difficult": 0
-            },
-            "qol_uses_hard": true
+            "ignore": true
         },
         "cannons_require_blast": {
             "setting_type": "bool",

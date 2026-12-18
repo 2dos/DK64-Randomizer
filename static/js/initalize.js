@@ -1865,6 +1865,10 @@ function load_settings(json) {
       requestAnimationFrame(processQueue);
     } else {
       trigger_ui_update();
+      // Settings saved before hint type rework
+      if (!("primary_hint_type" in json)) {
+        apply_hint_type_preset();
+      }
     }
   }
 

@@ -1055,6 +1055,9 @@ export enum SettingsStringEnum {
     arcade_minigame_pool_selected = 336,
     jetpac_minigame_pool_selected = 337,
     misc_movement_changes = 338,
+    primary_hint_type = 339,
+    filler_hint_types_selected = 340,
+    guaranteed_hint_types_selected = 341,
 }
 
 export enum SettingsStringDataType {
@@ -1155,6 +1158,9 @@ export const SettingsMap = {
     'random_starting_region_new': RandomStartingRegion,
     'cb_medal_behavior_new': CBRequirement,
     'wrinkly_hints': WrinklyHints,
+    'primary_hint_type': HintType,
+    'filler_hint_types_selected': HintType,
+    'guaranteed_hint_types_selected': HintType,
     'pause_hints_setting': PauseHintSetting,
     'spoiler_hints': SpoilerHints,
     'starting_kong': Kongs,
@@ -1417,6 +1423,9 @@ export const SettingsStringTypeMap = {
     SettingsStringEnum.wrinkly_available: SettingsStringDataType.bool,
     SettingsStringEnum.pause_hints_setting: PauseHintSetting,
     SettingsStringEnum.wrinkly_hints: WrinklyHints,
+    SettingsStringEnum.primary_hint_type: HintType,
+    SettingsStringEnum.filler_hint_types_selected: SettingsStringDataType.list,
+    SettingsStringEnum.guaranteed_hint_types_selected: SettingsStringDataType.list,
     SettingsStringEnum.wrinkly_location_rando: SettingsStringDataType.bool,
     SettingsStringEnum.spoiler_hints: SpoilerHints,
     SettingsStringEnum.spoiler_include_woth_count: SettingsStringDataType.bool,
@@ -1594,6 +1603,8 @@ export const SettingsStringListTypeMap = {
     SettingsStringEnum.remove_barriers_selected: RemovedBarriersSelected,
     SettingsStringEnum.faster_checks_selected: FasterChecksSelected,
     SettingsStringEnum.hard_bosses_selected: HardBossesSelected,
+    SettingsStringEnum.filler_hint_types_selected: HintType,
+    SettingsStringEnum.guaranteed_hint_types_selected: HintType,
     SettingsStringEnum.starting_moves_list_1: Items,
     SettingsStringEnum.starting_moves_list_2: Items,
     SettingsStringEnum.starting_moves_list_3: Items,

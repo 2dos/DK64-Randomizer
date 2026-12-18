@@ -27,7 +27,7 @@ The generated settings will be of greater difficulty. Requirements for B. Locker
 - Enable Plandomizer
 - Wipe File on Death
 - Guaranteed Starting Keys
-- No Joke Hints
+- Serious Hints
 
 # Other Settings
 - Activate Bananaports: 
