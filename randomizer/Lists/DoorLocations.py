@@ -1169,6 +1169,7 @@ door_locations = {
             group=11,
             moveless=False,
             kong_lst=[Kongs.diddy, Kongs.lanky, Kongs.tiny, Kongs.chunky],
+            dk_portal_logic=lambda s: isBarrierRemoved(s, RemovedBarriersSelected.aztec_tiny_temple_ice),
         ),
         DoorData(
             name="Tiny Temple - Across from KONG Room - right",
@@ -1178,6 +1179,7 @@ door_locations = {
             group=11,
             moveless=False,
             kong_lst=[Kongs.diddy, Kongs.lanky, Kongs.tiny, Kongs.chunky],
+            dk_portal_logic=lambda s: isBarrierRemoved(s, RemovedBarriersSelected.aztec_tiny_temple_ice),
         ),
         DoorData(
             name="Tiny Temple - Next to Opening to Underwater Room",
@@ -1187,6 +1189,7 @@ door_locations = {
             group=11,
             moveless=False,
             kong_lst=[Kongs.diddy, Kongs.lanky, Kongs.tiny, Kongs.chunky],
+            dk_portal_logic=lambda s: isBarrierRemoved(s, RemovedBarriersSelected.aztec_tiny_temple_ice),
         ),
         DoorData(
             name="Tiny Temple - Across from Opening to Underwater Room",
@@ -1196,6 +1199,7 @@ door_locations = {
             group=11,
             moveless=False,
             kong_lst=[Kongs.diddy, Kongs.lanky, Kongs.tiny, Kongs.chunky],
+            dk_portal_logic=lambda s: isBarrierRemoved(s, RemovedBarriersSelected.aztec_tiny_temple_ice),
         ),
         DoorData(
             name="Llama Temple Stairs - left",
@@ -1841,7 +1845,7 @@ door_locations = {
         DoorData(
             name="By Foyer Shop",
             map=Maps.FranticFactory,
-            logicregion=Regions.Testing,
+            logicregion=Regions.SnideHole,
             location=[1593.8304847526517, 810.6666666666666, 2075.6473067054426, 0],
             scale=0.7179990853726972,
             group=5,
