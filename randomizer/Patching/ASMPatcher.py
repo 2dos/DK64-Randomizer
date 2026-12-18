@@ -255,6 +255,15 @@ def patchAssemblyCosmetic(ROM_COPY: ROM, settings: Settings, has_dom: bool = Tru
         writeValue(ROM_COPY, 0x806C8580, Overlay.Static, 0x15010002, offset_dict, 4)
         writeValue(ROM_COPY, 0x806C8584, Overlay.Static, 0x240B0000 | settings.menu_kong, offset_dict, 4)
         writeValue(ROM_COPY, 0x806C8588, Overlay.Static, 0xA08B0000, offset_dict, 4)
+    if settings.voice_sfx_data_randomized:
+        writeValue(ROM_COPY, 0x806B7FF6, Overlay.Static, settings.voice_sfx_data.get("get_out", 0x1A2), offset_dict)
+        writeValue(ROM_COPY, 0x800264F6, Overlay.Bonus, settings.voice_sfx_data.get("well_done", 0x143), offset_dict)
+        writeValue(ROM_COPY, 0x80027BCA, Overlay.Bonus, settings.voice_sfx_data.get("reload", 0x3BC), offset_dict)
+        writeValue(ROM_COPY, 0x8002825A, Overlay.Bonus, settings.voice_sfx_data.get("reload", 0x3BC), offset_dict)
+        writeValue(ROM_COPY, 0x800299B6, Overlay.Bonus, settings.voice_sfx_data.get("reload", 0x3BC), offset_dict)
+        writeValue(ROM_COPY, 0x8002A8C2, Overlay.Bonus, settings.voice_sfx_data.get("reload", 0x3BC), offset_dict)
+        writeValue(ROM_COPY, 0x80027DA2, Overlay.Bonus, settings.voice_sfx_data.get("hurry", 0x142), offset_dict)
+        writeValue(ROM_COPY, 0x806D7AA4, Overlay.Static, settings.voice_sfx_data.get("knock_out", 0x424), offset_dict)
 
 
 def isFasterCheckEnabled(spoiler, fast_check: FasterChecksSelected):
@@ -2152,7 +2161,7 @@ def patchAssembly(ROM_COPY: LocalROM, spoiler):
                 ROM_COPY.seek(0x1FFF800 + (index * 6))
                 ROM_COPY.writeMultipleBytes(int(duration * scale_down), 2)
                 ROM_COPY.writeMultipleBytes(int(cooldown * scale_down), 2)
-    if settings.HasWinRequirement(WinConditionComplex.kill_the_rabbit):
+    if settings.HasWinRequirement(WinConditionComplex.kill_the_rabbit) or settings.HasWinRequirement(WinConditionComplex.kill_the_rabbit_no_elmer):
         writeFunction(ROM_COPY, 0x806B2320, Overlay.Static, "winRabbitSeed", offset_dict)
         writeValue(ROM_COPY, 0x806B231A, Overlay.Static, 40, offset_dict)  # Change song that plays to success (for the laughs)
         # Make sure the rabbit always is there, even if the check is done

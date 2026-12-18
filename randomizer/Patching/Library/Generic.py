@@ -24,6 +24,7 @@ from randomizer.Enums.Settings import (
     HelmSetting,
     HelmBonuses,
     ColorOptions,
+    SFXOptions,
 )
 from randomizer.Patching.Library.Assets import getPointerLocation, TableNames
 
@@ -362,6 +363,11 @@ def IsDDMSSelected(multiselector_setting: List[Union["MiscChangesSelected", Any]
 def IsColorOptionSelected(settings, color_option: ColorOptions) -> bool:
     """Determine whether an option within the random colors multiselector is enabled."""
     return color_option.name in settings.random_colors_selected
+
+
+def ISSFXOoptionSelected(settings, sfx_option: SFXOptions) -> bool:
+    """Determine whether an option within the random sfx multiselector is enabled."""
+    return sfx_option.name in settings.random_sfx_selected
 
 
 class SpawnerChange:

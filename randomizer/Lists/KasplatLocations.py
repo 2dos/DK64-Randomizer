@@ -571,7 +571,7 @@ KasplatLocationList = {
             xmax=1602,
             zmin=2120,
             zmax=2240,
-            region=Regions.Testing,
+            region=Regions.SnideHole,
         ),
         KasplatLocation(
             name="Factory Kasplat: In Power Hut",

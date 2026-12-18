@@ -527,6 +527,10 @@ class RemovedBarriersSelected(IntEnum):
     helm_star_gates = 18
     helm_punch_gates = 19
 
+class SFXOptions(IntEnum):
+    boot_sequence = 1
+    voicelines = 2
+
 class ShockwaveStatus(IntEnum):
     vanilla = 0
     shuffled = 1
@@ -586,6 +590,11 @@ class TagAnywhere(IntEnum):
     restricted = 1
     on = 2
 
+class TaskJamboree(IntEnum):
+    easy = 0
+    medium = 1
+    hard = 2
+
 class TrainingBarrels(IntEnum):
     normal = 0
     shuffled = 1
@@ -630,6 +639,13 @@ class WinConditionComplex(IntEnum):
     blast_courses = 27
     tasks = 28
     inactive = 29
+    kill_the_rabbit_no_elmer = 30
+    spider_boss = 31
+    req_cb = 32
+    giant_kosha = 33
+    beanstalk = 34
+    shut_down_blast_o_matic = 35
+    random = 36
 
 class WrinklyHints(IntEnum):
     off = 0
@@ -983,6 +999,16 @@ class SettingsStringEnum(IntEnum):
     arcade_minigame_pool_selected = 336
     jetpac_minigame_pool_selected = 337
     misc_movement_changes = 338
+    required_task_count = 339
+    task_jamboree = 340
+    task_1_starred = 341
+    task_2_starred = 342
+    task_3_starred = 343
+    task_4_starred = 344
+    task_5_starred = 345
+    task_6_starred = 346
+    task_7_starred = 347
+    task_8_starred = 348
 
 class SettingsStringDataType(IntEnum):
     bool = 1
@@ -1052,6 +1078,7 @@ SettingsMap: dict = {
     "random_colors": ColorOptions,
     "random_models": RandomModels,
     "random_prices": RandomPrices,
+    "random_sfx": SFXOptions,
     "shockwave_status": ShockwaveStatus,
     "shuffle_loading_zones": ShuffleLoadingZones,
     "sound_type": SoundType,
@@ -1072,6 +1099,7 @@ SettingsMap: dict = {
     "task_6_condition": WinConditionComplex,
     "task_7_condition": WinConditionComplex,
     "task_8_condition": WinConditionComplex,
+    "task_jamboree": TaskJamboree,
     "blocker_selection_behavior": BLockerSetting,
     "tns_selection_behavior": TroffSetting,
     "medal_jetpac_behavior": RandomRequirement,
@@ -1322,6 +1350,7 @@ SettingsStringTypeMap: dict = {
     SettingsStringEnum.task_6_condition: WinConditionComplex,
     SettingsStringEnum.task_7_condition: WinConditionComplex,
     SettingsStringEnum.task_8_condition: WinConditionComplex,
+    SettingsStringEnum.task_jamboree: TaskJamboree,
     SettingsStringEnum.blocker_selection_behavior: BLockerSetting,
     SettingsStringEnum.tns_selection_behavior: TroffSetting,
     SettingsStringEnum.medal_jetpac_behavior: RandomRequirement,
@@ -1331,6 +1360,7 @@ SettingsStringTypeMap: dict = {
     SettingsStringEnum.cb_medal_behavior_new: CBRequirement,
     SettingsStringEnum.random_starting_region_new: RandomStartingRegion,
     SettingsStringEnum.win_condition_count: SettingsStringDataType.u8,
+    SettingsStringEnum.required_task_count: SettingsStringDataType.u8,
     SettingsStringEnum.lives: SettingsStringDataType.u16,
     SettingsStringEnum.task_1_count: SettingsStringDataType.u8,
     SettingsStringEnum.task_2_count: SettingsStringDataType.u8,
@@ -1439,6 +1469,14 @@ SettingsStringTypeMap: dict = {
     SettingsStringEnum.prog_slam_level_8: SlamRequirement,
     SettingsStringEnum.dos_door_rando: SettingsStringDataType.bool,
     SettingsStringEnum.season5_door_rando: SettingsStringDataType.bool,
+    SettingsStringEnum.task_1_starred: SettingsStringDataType.bool,
+    SettingsStringEnum.task_2_starred: SettingsStringDataType.bool,
+    SettingsStringEnum.task_3_starred: SettingsStringDataType.bool,
+    SettingsStringEnum.task_4_starred: SettingsStringDataType.bool,
+    SettingsStringEnum.task_5_starred: SettingsStringDataType.bool,
+    SettingsStringEnum.task_6_starred: SettingsStringDataType.bool,
+    SettingsStringEnum.task_7_starred: SettingsStringDataType.bool,
+    SettingsStringEnum.task_8_starred: SettingsStringDataType.bool,
     SettingsStringEnum.switchsanity_enabled: SettingsStringDataType.bool,
     SettingsStringEnum.switchsanity_switch_isles_to_kroc_top: SwitchsanityKong,
     SettingsStringEnum.switchsanity_switch_isles_helm_lobby: SwitchsanityGone,
@@ -1595,6 +1633,7 @@ SettingsStringIntRangeMap: dict = {
     SettingsStringEnum.hint_door_item_count: {"max": 3500, "min": 0},
     SettingsStringEnum.pause_hints_lockout_timer: {"max": 255, "min": 0},
     SettingsStringEnum.win_condition_count: {"max": 255, "min": 0},
+    SettingsStringEnum.required_task_count: {"max": 255, "min": 0},
     SettingsStringEnum.lives: {"max": 65535, "min": 1},
     SettingsStringEnum.task_1_count: {"max": 255, "min": 0},
     SettingsStringEnum.task_2_count: {"max": 255, "min": 0},

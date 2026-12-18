@@ -70,7 +70,7 @@ ColoredBananaGroupList = [
         map_id=Maps.FranticFactory,
         name="W3 (1 custom, 1 Chunky)",
         konglist=[Kongs.donkey, Kongs.diddy, Kongs.lanky, Kongs.tiny, Kongs.chunky],
-        region=Regions.Testing,  # Other bunch is in FranticFactoryStart
+        region=Regions.SnideHole,  # Other bunch is in FranticFactoryStart
         locations=[[5, 1.0, 1541.3790283203125, 823.6666870117188, 2159.98583984375]],
     ),
     ColoredBananaGroup(
@@ -86,7 +86,7 @@ ColoredBananaGroupList = [
         map_id=Maps.FranticFactory,
         name="Snide room on metal boxes",
         konglist=[Kongs.donkey, Kongs.diddy, Kongs.lanky, Kongs.tiny, Kongs.chunky],
-        region=Regions.Testing,
+        region=Regions.SnideHole,
         locations=[[5, 1.0, 1515, 856, 2255], [5, 1.0, 1557, 856, 2092]],
     ),
     ColoredBananaGroup(
@@ -1738,7 +1738,7 @@ ColoredBananaGroupList = [
         map_id=Maps.FranticFactory,
         name="Lower step of Snide",
         konglist=[Kongs.donkey, Kongs.diddy, Kongs.lanky, Kongs.tiny, Kongs.chunky],
-        region=Regions.Testing,
+        region=Regions.SnideHole,
         locations=[[1, 1.0, 1627, 818, 2087], [1, 1.0, 1627, 818, 2148], [1, 1.0, 1674, 818, 2148], [1, 1.0, 1746, 818, 2148], [1, 1.0, 1828, 818, 2148]],
     ),
     ColoredBananaGroup(
@@ -2314,7 +2314,7 @@ BalloonList = [
         name="In front of Snide",
         speed=5,
         konglist=[Kongs.donkey, Kongs.diddy, Kongs.lanky, Kongs.tiny, Kongs.chunky],
-        region=Regions.Testing,
+        region=Regions.SnideHole,
         vanilla=True,
         points=[[1665, 871, 2094], [1799, 870, 2194]],
     ),

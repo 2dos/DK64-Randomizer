@@ -213,6 +213,10 @@ RandomColorItems = [
     MultiselectorItem("Misc Objects", -1, "Miscellaneous Objects will receive random colors."),
     MultiselectorItem("Environment", -1, "Environmental elements will receive random colors."),
 ]
+RandomSFXItems = [
+    MultiselectorItem("Boot Sequence", -1, "The sound effect upon launching the game will be randomized"),
+    MultiselectorItem("Voicelines", -1, "Some voice lines will be randomized"),
+]
 
 
 def parseMultiselector(items: list[MultiselectorItem]) -> list:
@@ -270,6 +274,7 @@ QoLSelector = parseMultiselector(QoLItems)
 RemovedBarrierSelector = parseMultiselector(RemovedBarrierItems)
 FasterCheckSelector = parseMultiselector(FasterCheckItems)
 RandomColorSelector = parseMultiselector(RandomColorItems)
+RandomSFXSelector = parseMultiselector(RandomSFXItems)
 BossesSelector = [
     {
         "name": name,

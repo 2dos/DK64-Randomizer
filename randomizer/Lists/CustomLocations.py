@@ -1849,7 +1849,7 @@ CustomLocations = {
             y=810,
             z=2240,
             max_size=48,
-            logic_region=Regions.Testing,
+            logic_region=Regions.SnideHole,
             group=5,
         ),
         CustomLocation(
@@ -1860,7 +1860,7 @@ CustomLocations = {
             z=2210.0,
             rot_y=2163,
             max_size=64,
-            logic_region=Regions.Testing,
+            logic_region=Regions.SnideHole,
             group=5,
         ),
         CustomLocation(
@@ -2146,7 +2146,7 @@ CustomLocations = {
             z=2159.589,
             rot_y=68,
             max_size=WARP_MAX_SIZE,
-            logic_region=Regions.Testing,
+            logic_region=Regions.SnideHole,
             group=5,
             vanilla_port=True,
             tied_warp_event=Events.FactoryW3bTagged,

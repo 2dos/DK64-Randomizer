@@ -394,7 +394,7 @@ BananaportVanilla = {
     Warps.FactorySnides: BananaportData(
         name="Frantic Factory: Outside Snide's",
         map_id=Maps.FranticFactory,
-        region_id=Regions.Testing,
+        region_id=Regions.SnideHole,
         obj_id_vanilla=0x143,
         vanilla_warp=2,
         swap_index=39,

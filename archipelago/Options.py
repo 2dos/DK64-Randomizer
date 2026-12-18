@@ -39,12 +39,18 @@ class Goal(Choice):
     - treasure_hurry: Run down the timer by collecting treasure! You win when the timer reaches 0. If you beat Helm, the wincon automatically changes to beating K. Rool.
     - krools_challenge: K. Rool's ship does not spawn until you collect All keys, Defeat All bosses, Play all Bonus Barrels, and collect All Blueprints.
     - kill_the_rabbit: Kill the rabbit in Chunky's igloo in Caves. Turn it to Ash. Simple as that.
+    - kill_the_rabbit_no_elmer: Kill the rabbit in Chunky's igloo in Caves. Turn it to Ash. Simple as that. (Turns off the Elmer Fudd text)
     - mechanical_fish: Shoot the Mechanical Fish's heart in Gloomy Galleon to win.
     - dk_arcade: Beat the second round of DK Arcade in Frantic Factory to win.
     - jetpac: Beat Jetpac in Cranky's Lab to win.
     - toy_monster: Defeat the Toy Monster in Frantic Factory to win.
     - rareware_gb: Return the Banana Fairies and collect the Banana Fairy Queen's reward to win.
     - blast_courses: Complete a certain number of Baboon Blast courses to win. See goal_quantity option for more info.
+    - spider_boss: Kill the Spider Boss
+    - colored_bananas: Find a certain amount of colored bananas to win. See goal_quantity option for more info.
+    - giant_kosha: Kill the Giant Kosha at the top of Crystal Caves
+    - beanstalk: Grow the Beanstalk in Fungi Forest
+    - shut_down_blast_o_matic: Shut down the Blast-o-Matic in Hideout Helm
     - tasks: Complete every task listed in the goal_tasks option to win. See goal_tasks option for more info.
     """
 
@@ -75,6 +81,12 @@ class Goal(Choice):
     option_rareware_gb = 23
     option_blast_courses = 24
     option_tasks = 25
+    option_kill_the_rabbit_no_elmer = 26
+    option_spider_boss = 27
+    option_colored_bananas = 28
+    option_giant_kosha = 29
+    option_beanstalk = 30
+    option_shut_down_blast_o_matic = 31
     default = 7
 
 
@@ -189,10 +201,12 @@ class GoalTasks(OptionDict):
     Tasks that need an amount (maximum in parenthesis):
     - "keys" (8), "golden_bananas" (201), "blueprints" (40), "company_coins" (2), "medals" (40), "crowns" (10)
     - "fairies" (20), "rainbow_coins" (16), "pearls" (5), "bosses" (7), "bonuses" (53), "blast_courses" (7)
+    - "colored_bananas" (3500)
     - "kremling_kapture" (44): enemy types to photograph. Amounts above what your seed can photograph (Kasplats excluded) are lowered to that number.
 
     Tasks without an amount (use 1):
-    - "acquire_key_8", "dk_rap", "kill_the_rabbit", "bean", "mechanical_fish", "dk_arcade", "jetpac", "toy_monster", "rareware_gb"
+    - "acquire_key_8", "dk_rap", "kill_the_rabbit", "kill_the_rabbit_no_elmer", "spider_boss"
+    - "giant_kosha", "beanstalk", "beat_krool", "bean", "mechanical_fish", "dk_arcade", "jetpac", "toy_monster", "rareware_gb"
 
     The tasks work like the goals with the same name, see the goal option for what each one means.
     Having bonuses as a task disables auto_complete_bonus_barrels.
@@ -212,7 +226,14 @@ class GoalTasks(OptionDict):
         "kremling_kapture": 44,
         "dk_rap": 1,
         "kill_the_rabbit": 1,
+        "kill_the_rabbit_no_elmer": 1,
+        "spider_boss": 1,
+        "giant_kosha": 1,
+        "beanstalk": 1,
+        "shut_down_blast_o_matic": 1,
+        "beat_krool": 1,
         "golden_bananas": 201,
+        "colored_bananas": 3500,
         "blueprints": 40,
         "company_coins": 2,
         "medals": 40,

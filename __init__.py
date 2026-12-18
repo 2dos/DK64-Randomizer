@@ -1514,6 +1514,7 @@ if baseclasses_loaded:
                 "Goal": self.options.goal.value,
                 "win_condition_item": self.spoiler.settings.win_condition_item.value,
                 "win_condition_count": int(self.spoiler.settings.win_condition_count),
+                "required_task_count": int(self.spoiler.settings.required_task_count),
                 "win_condition_spawns_ship": bool(self.spoiler.settings.win_condition_spawns_ship),
                 "win_condition_tasks": self.get_win_condition_tasks(),
                 "helm_hurry": self.spoiler.settings.helm_hurry,

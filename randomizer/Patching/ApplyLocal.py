@@ -12,7 +12,7 @@ from datetime import datetime as Datetime
 from datetime import timezone
 import js
 from randomizer.Enums.Models import Model, ModelNames, HeadResizeImmune
-from randomizer.Enums.Settings import RandomModels, BigHeadMode, ColorOptions
+from randomizer.Enums.Settings import RandomModels, BigHeadMode, ColorOptions, SFXOptions
 from randomizer.Lists.Songs import ExcludedSongsSelector
 from randomizer.Patching.Cosmetics.TextRando import writeCrownNames
 from randomizer.Patching.Cosmetics.Holiday import applyHolidayMode
@@ -26,7 +26,7 @@ from randomizer.Patching.CosmeticColors import (
 from randomizer.Patching.Hash import get_hash_images
 from randomizer.Patching.MusicRando import randomize_music
 from randomizer.Patching.Patcher import ROM
-from randomizer.Patching.Library.Generic import recalculatePointerJSON, camelCaseToWords, getHoliday, Holidays, IsColorOptionSelected, TERMINATING_SFXS
+from randomizer.Patching.Library.Generic import recalculatePointerJSON, camelCaseToWords, getHoliday, Holidays, IsColorOptionSelected, ISSFXOoptionSelected, TERMINATING_SFXS
 from randomizer.Patching.Library.Assets import getPointerLocation, TableNames, writeText
 from randomizer.Patching.ASMPatcher import patchAssemblyCosmetic, disableDynamicReverb, fixLankyIncompatibility
 from randomizer.Patching.MirrorMode import truncateFiles
@@ -241,7 +241,17 @@ async def patching_response(data, from_patch_gen=False, lanky_from_history=False
 
             # Fog
             holiday = getHoliday(settings)
-            settings.boot_sfx = random.choice(TERMINATING_SFXS)
+            if ISSFXOoptionSelected(settings, SFXOptions.boot_sequence):
+                settings.boot_sfx = random.choice(TERMINATING_SFXS)
+            if ISSFXOoptionSelected(settings, SFXOptions.voicelines):
+                settings.voice_sfx_data_randomized = True
+                VOICE_SFX_DATA = settings.voice_sfx_data.copy()
+                values = list(VOICE_SFX_DATA.values())
+                random.shuffle(values)
+                index = 0
+                for key in settings.voice_sfx_data:
+                    settings.voice_sfx_data[key] = values[index]
+                    index += 1
             fog_enabled = [0, 0, 0]  # 0 = Vanilla, 1 = Set to a default (defined by either holiday mode or a custom default), 2 = rando
             default_colors = [
                 [0x8A, 0x52, 0x16],  # Aztec
