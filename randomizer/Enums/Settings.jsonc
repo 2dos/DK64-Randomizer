@@ -1581,7 +1581,15 @@
     "jetpac_minigame_pool_selected": 337,
     "misc_movement_changes": 338,
     "required_task_count": 339,
-    "task_jamboree": 340
+    "task_jamboree": 340,
+    "task_1_starred": 341,
+    "task_2_starred": 342,
+    "task_3_starred": 343,
+    "task_4_starred": 344,
+    "task_5_starred": 345,
+    "task_6_starred": 346,
+    "task_7_starred": 347,
+    "task_8_starred": 348
   },
   /*
     SettingsStringDataType:
@@ -2386,6 +2394,14 @@
     "SettingsStringEnum.prog_slam_level_8": { "obj": "SlamRequirement" },
     "SettingsStringEnum.dos_door_rando": { "obj": "SettingsStringDataType.bool" },
     "SettingsStringEnum.season5_door_rando": { "obj": "SettingsStringDataType.bool" },
+    "SettingsStringEnum.task_1_starred": { "obj": "SettingsStringDataType.bool" },
+    "SettingsStringEnum.task_2_starred": { "obj": "SettingsStringDataType.bool" },
+    "SettingsStringEnum.task_3_starred": { "obj": "SettingsStringDataType.bool" },
+    "SettingsStringEnum.task_4_starred": { "obj": "SettingsStringDataType.bool" },
+    "SettingsStringEnum.task_5_starred": { "obj": "SettingsStringDataType.bool" },
+    "SettingsStringEnum.task_6_starred": { "obj": "SettingsStringDataType.bool" },
+    "SettingsStringEnum.task_7_starred": { "obj": "SettingsStringDataType.bool" },
+    "SettingsStringEnum.task_8_starred": { "obj": "SettingsStringDataType.bool" },
     "SettingsStringEnum.switchsanity_enabled": { "obj": "SettingsStringDataType.bool" },
     "SettingsStringEnum.switchsanity_switch_isles_to_kroc_top": { "obj": "SwitchsanityKong" },
     "SettingsStringEnum.switchsanity_switch_isles_helm_lobby": { "obj": "SwitchsanityGone" },

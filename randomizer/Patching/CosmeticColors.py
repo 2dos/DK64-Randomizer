@@ -700,7 +700,7 @@ def writeWinConImage(image: Image, ROM_COPY: LocalROM, file_index: int = 195):
     writeColorImageToROM(image, TableNames.TexturesHUD, file_index, 32, 32, False, TextureFormat.RGBA5551, ROM_COPY)
 
 
-def showWinConditionInternal(ROM_COPY: LocalROM, win_condition: WinConditionComplex, count: int, file_index: int):
+def showWinConditionInternal(ROM_COPY: LocalROM, win_condition: WinConditionComplex, count: int, file_index: int, starred: bool = False):
     """Write an image file with the win condition."""
     static_file_assets = {
         WinConditionComplex.get_key8: "base-hack/assets/displays/key8.png",
@@ -717,6 +717,8 @@ def showWinConditionInternal(ROM_COPY: LocalROM, win_condition: WinConditionComp
         WinConditionComplex.shut_down_blast_o_matic: "base-hack/assets/displays/blast_o_matic.png",
     }
     output_image = None
+    NUMBER_KERNING = -5
+    STAR_SIZE = 15
 
     if win_condition in static_file_assets:
         img_bytes = js.getFile(static_file_assets[win_condition])
@@ -741,7 +743,7 @@ def showWinConditionInternal(ROM_COPY: LocalROM, win_condition: WinConditionComp
 
     elif win_condition == WinConditionComplex.krem_kapture:
         output_image = getImageFile(ROM_COPY, 14, 0x90, True, 32, 32, TextureFormat.RGBA5551)
-        num_im = numberToImage(count, (20, 20), ROM_COPY, -2)
+        num_im = numberToImage(count, (20, 20), ROM_COPY, NUMBER_KERNING)
         output_image.paste(num_im, (6, 6), num_im)
 
     elif win_condition == WinConditionComplex.dk_rap_items:
@@ -756,6 +758,15 @@ def showWinConditionInternal(ROM_COPY: LocalROM, win_condition: WinConditionComp
         output_image.paste(item_im_right, (32, 0), item_im_right)
         output_image = output_image.transpose(Image.FLIP_TOP_BOTTOM).resize((32, 32))
 
+    elif win_condition == WinConditionComplex.beat_krool:
+        output_image = Image.new(mode="RGBA", size=(128, 127))
+        for i in range(7):
+            segment = getImageFile(ROM_COPY, 25, 0x767 + i, True, 64, 32, TextureFormat.RGBA5551)
+            x = (i & 1) * 64
+            y = (i >> 1) * 32
+            output_image.paste(segment, (x, y), segment)
+        output_image = output_image.transpose(Image.FLIP_TOP_BOTTOM).resize((32, 32))
+
     elif win_condition == WinConditionComplex.rareware_gb_check:
         item_im_load = getImageFile(ROM_COPY, 25, 0xAD5, True, 36, 48, TextureFormat.RGBA5551)
         output_image = Image.new(mode="RGBA", size=(48, 48))
@@ -765,7 +776,7 @@ def showWinConditionInternal(ROM_COPY: LocalROM, win_condition: WinConditionComp
     elif win_condition == WinConditionComplex.blast_courses:
         img_bytes = js.getFile("base-hack/assets/file_screen/tracker_images/dkpad.png")
         output_image = Image.open(BytesIO(bytes(img_bytes))).resize((32, 32))
-        num_im = numberToImage(count, (20, 20), ROM_COPY, -2)
+        num_im = numberToImage(count, (20, 20), ROM_COPY, NUMBER_KERNING)
         output_image.paste(num_im, (6, 6), num_im)
 
     else:
@@ -812,8 +823,13 @@ def showWinConditionInternal(ROM_COPY: LocalROM, win_condition: WinConditionComp
             base_im.paste(item_im, (paste_x, paste_y), item_im)
 
         output_image = base_im.resize((32, 32))
-        num_im = numberToImage(count, (20, 20), ROM_COPY, -2)
+        num_im = numberToImage(count, (20, 20), ROM_COPY, NUMBER_KERNING)
         output_image.paste(num_im, (6, 6), num_im)
+
+    if starred:
+        img_bytes = js.getFile("base-hack/assets/displays/task_star.png")
+        star_image = Image.open(BytesIO(bytes(img_bytes))).resize((STAR_SIZE, STAR_SIZE))
+        output_image.paste(star_image, (32 - STAR_SIZE, 32 - STAR_SIZE), star_image)
 
     if output_image:
         writeWinConImage(output_image, ROM_COPY, file_index)
@@ -836,19 +852,19 @@ def showWinCondition(settings: Settings, ROM_COPY: LocalROM):
         global_count = settings.required_task_count
         counter = 0
         task_segments = [
-            {"type": settings.task_1_condition, "count": settings.task_1_count},
-            {"type": settings.task_2_condition, "count": settings.task_2_count},
-            {"type": settings.task_3_condition, "count": settings.task_3_count},
-            {"type": settings.task_4_condition, "count": settings.task_4_count},
-            {"type": settings.task_5_condition, "count": settings.task_5_count},
-            {"type": settings.task_6_condition, "count": settings.task_6_count},
-            {"type": settings.task_7_condition, "count": settings.task_7_count},
-            {"type": settings.task_8_condition, "count": settings.task_8_count},
+            {"type": settings.task_1_condition, "count": settings.task_1_count, "starred": settings.task_1_starred},
+            {"type": settings.task_2_condition, "count": settings.task_2_count, "starred": settings.task_2_starred},
+            {"type": settings.task_3_condition, "count": settings.task_3_count, "starred": settings.task_3_starred},
+            {"type": settings.task_4_condition, "count": settings.task_4_count, "starred": settings.task_4_starred},
+            {"type": settings.task_5_condition, "count": settings.task_5_count, "starred": settings.task_5_starred},
+            {"type": settings.task_6_condition, "count": settings.task_6_count, "starred": settings.task_6_starred},
+            {"type": settings.task_7_condition, "count": settings.task_7_count, "starred": settings.task_7_starred},
+            {"type": settings.task_8_condition, "count": settings.task_8_count, "starred": settings.task_8_starred},
         ]
         for task in task_segments:
             if task["type"] == WinConditionComplex.inactive:
                 continue
-            showWinConditionInternal(ROM_COPY, task["type"], task["count"], 196 + counter)
+            showWinConditionInternal(ROM_COPY, task["type"], task["count"], 196 + counter, task["starred"])
             counter += 1
 
     showWinConditionInternal(ROM_COPY, win_con, global_count, 195)

@@ -1,5 +1,40 @@
 {% from 'complex-options/tasks-list.html' import task_list %}
 
+<style>
+    .star-checkbox-wrapper {
+        display: inline-block;
+    }
+    .star-checkbox-input {
+        position: absolute;
+        opacity: 0;
+        width: 0;
+        height: 0;
+    }
+    .star-checkbox-label {
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        user-select: none;
+    }
+    .star-icon {
+        font-size: 2rem;
+        color: var(--donk-dark-green);
+        transition: all 0.2s ease-in-out;
+    }
+    .star-checkbox-label:hover .star-icon {
+        color: var(--donk-green);
+    }
+    .star-checkbox-input:checked + .star-checkbox-label .star-icon {
+        color: var(--donk-green);
+        transform: scale(1.05);
+    }
+    .star-checkbox-input:focus-visible + .star-checkbox-label .star-icon {
+        outline: 2px solid var(--donk-green);
+        outline-offset: 4px;
+        border-radius: 4px;
+    }
+</style>
 <div class="modal fade"
      id="tasks_modal"
      tabindex="-1"
@@ -42,6 +77,17 @@
                                                 title="Amount of the item specified to complete the task."
                                                 default="1"
                                                 placeholder="1"/>
+                                        <!-- Star -->
+                                        <div class="position-relative" style="width: 3rem">
+                                            <div class="position-absolute top-50 start-50 translate-middle">
+                                                <div class="star-checkbox-wrapper">
+                                                    <input type="checkbox" id="task_{{ i + 1}}_starred" class="form-check-input star-checkbox-input" name="task_{{ i + 1}}_starred" value="True" />
+                                                    <label for="task_{{ i + 1}}_starred" class="star-checkbox-label" title="Star Task: Makes the task hard required to beat the seed">
+                                                        <i class="fa-solid fa-star star-icon"></i>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
                                     </div>
                                 </div>
                             </div>

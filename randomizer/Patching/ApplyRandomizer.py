@@ -747,14 +747,14 @@ def patching_response(fill_result_or_spoiler, settings=None, rom=None):
                 ROM_COPY.write(spoiler.settings.win_condition_count)
     elif win_con == WinConditionComplex.tasks:
         task_segments = [
-            {"type": spoiler.settings.task_1_condition, "count": spoiler.settings.task_1_count},
-            {"type": spoiler.settings.task_2_condition, "count": spoiler.settings.task_2_count},
-            {"type": spoiler.settings.task_3_condition, "count": spoiler.settings.task_3_count},
-            {"type": spoiler.settings.task_4_condition, "count": spoiler.settings.task_4_count},
-            {"type": spoiler.settings.task_5_condition, "count": spoiler.settings.task_5_count},
-            {"type": spoiler.settings.task_6_condition, "count": spoiler.settings.task_6_count},
-            {"type": spoiler.settings.task_7_condition, "count": spoiler.settings.task_7_count},
-            {"type": spoiler.settings.task_8_condition, "count": spoiler.settings.task_8_count},
+            {"type": spoiler.settings.task_1_condition, "count": spoiler.settings.task_1_count, "starred": spoiler.settings.task_1_starred},
+            {"type": spoiler.settings.task_2_condition, "count": spoiler.settings.task_2_count, "starred": spoiler.settings.task_2_starred},
+            {"type": spoiler.settings.task_3_condition, "count": spoiler.settings.task_3_count, "starred": spoiler.settings.task_3_starred},
+            {"type": spoiler.settings.task_4_condition, "count": spoiler.settings.task_4_count, "starred": spoiler.settings.task_4_starred},
+            {"type": spoiler.settings.task_5_condition, "count": spoiler.settings.task_5_count, "starred": spoiler.settings.task_5_starred},
+            {"type": spoiler.settings.task_6_condition, "count": spoiler.settings.task_6_count, "starred": spoiler.settings.task_6_starred},
+            {"type": spoiler.settings.task_7_condition, "count": spoiler.settings.task_7_count, "starred": spoiler.settings.task_7_starred},
+            {"type": spoiler.settings.task_8_condition, "count": spoiler.settings.task_8_count, "starred": spoiler.settings.task_8_starred},
         ]
         ROM_COPY.seek(sav + 0x11D)
         ROM_COPY.write(WinConROM.tasks)
@@ -767,7 +767,7 @@ def patching_response(fill_result_or_spoiler, settings=None, rom=None):
             if win_con_data is not None:
                 task_type = win_con_data["index"]
                 ROM_COPY.seek(sav + (4 * task_index))
-                ROM_COPY.write(1)  # Task active
+                ROM_COPY.write(2 if task["starred"] else 1)  # Task active
                 ROM_COPY.write(task_type)
                 if task_type == WinConROM.flag:
                     ROM_COPY.writeMultipleBytes(win_con_data["flag"], 2)

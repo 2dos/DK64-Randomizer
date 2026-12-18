@@ -156,6 +156,8 @@ int canAccessWinCondition(int master_win_con, RequirementArg *custom_win_con_dat
                 if (task->active) {
                     if (canAccessWinCondition(task->goal_type, &task->req)) {
                         count++;
+                    } else if (task->active == 2) { // starred
+                        return 0;
                     }
                 }
             }
