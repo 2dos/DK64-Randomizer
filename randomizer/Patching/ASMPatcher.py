@@ -1515,12 +1515,10 @@ def patchAssembly(ROM_COPY: LocalROM, spoiler):
         # Dropsanity
         writeFunction(ROM_COPY, 0x80729E54, Overlay.Static, "indicateCollectionStatus", offset_dict)
         writeFunction(ROM_COPY, 0x806BB310, Overlay.Static, "rulerEnemyDeath", offset_dict)
-        if IsItemSelected(settings.enemy_drop_rando, settings.dropsanity_levels_selected, Levels.FungiForest):
-            writeValue(ROM_COPY, 0x807278CA, Overlay.Static, 0xFFF, offset_dict)  # Disable enemy switching in Fungi
-            writeFunction(ROM_COPY, 0x806ADFC0, Overlay.Static, "tomatoDeath", offset_dict)
-        if IsItemSelected(settings.enemy_drop_rando, settings.dropsanity_levels_selected, Levels.AngryAztec):
-            writeHook(ROM_COPY, 0x806680B4, Overlay.Static, "checkBeforeApplyingQuicksand", offset_dict)
-            writeValue(ROM_COPY, 0x806680B8, Overlay.Static, 0x8E2C0058, offset_dict, 4)  # LW $t4, 0x58 ($s1)
+        writeValue(ROM_COPY, 0x807278CA, Overlay.Static, 0xFFF, offset_dict)  # Disable enemy switching in Fungi
+        writeFunction(ROM_COPY, 0x806ADFC0, Overlay.Static, "tomatoDeath", offset_dict)
+        writeHook(ROM_COPY, 0x806680B4, Overlay.Static, "checkBeforeApplyingQuicksand", offset_dict)
+        writeValue(ROM_COPY, 0x806680B8, Overlay.Static, 0x8E2C0058, offset_dict, 4)  # LW $t4, 0x58 ($s1)
         # Leave enemies in unselected levels out of the pause menu check counts
         dropsanity_levels = getSym("dropsanity_levels")
         for location_id, location in LocationListOriginal.items():
