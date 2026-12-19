@@ -1674,6 +1674,8 @@ if baseclasses_loaded:
             spoiler_handle.write(f"Goal: {pp_wincon(self.spoiler.settings.win_condition_item, self.spoiler.settings.win_condition_count)}")
             spoiler_handle.write("\n")
             if self.spoiler.settings.win_condition_item == WinConditionComplex.tasks:
+                spoiler_handle.write(f"    Required Tasks: {self.spoiler.settings.required_task_count}")
+                spoiler_handle.write("\n")
                 for task in pp_tasks(self.spoiler.settings):
                     spoiler_handle.write(f"    Task: {task}")
                     spoiler_handle.write("\n")

@@ -1075,6 +1075,8 @@ class Settings:
         self.task_8_condition = WinConditionComplex.inactive
         self.task_8_count = 1
         self.task_8_starred = False
+        self.required_task_count = 8  # Every task
+        self.task_jamboree = TaskJamboree.easy
         self.key_8_helm = False
         self.k_rool_vanilla_requirement = False
         self.random_starting_region = False
@@ -2351,7 +2353,7 @@ class Settings:
             score_target = jamb_data[0]
             slack = jamb_data[1]
             modal_rate = jamb_data[2]
-            tasks_selected = self.calculateJamboree(score_target, modal_rate, list(existing_tasks), random_count)
+            tasks_selected = self.calculateJamboree(score_target, modal_rate, list(existing_tasks), random_count) if random_count > 0 else []
             task_counter = 0
             for task_index in range(1, 9):
                 task_condition = getattr(self, f"task_{task_index}_condition")

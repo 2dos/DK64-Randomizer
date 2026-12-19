@@ -617,9 +617,7 @@ def patching_response(fill_result_or_spoiler, settings=None, rom=None):
 
     # Win Condition
     win_con_table = {
-        WinConditionComplex.beat_krool: {
-            "index": WinConROM.krool,
-        },
+        WinConditionComplex.beat_krool: {"index": WinConROM.flag, "flag": 0x298},  # K. Rool Defeated Flag
         WinConditionComplex.get_key8: {"index": WinConROM.reqitem_solo, "item": ReqItems.Key, "level": 7},
         WinConditionComplex.get_keys_3_and_8: {
             "index": WinConROM.tasks_nopause,

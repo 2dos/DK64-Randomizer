@@ -1993,6 +1993,7 @@ class LogicVarHolder:
             WinConditionComplex.req_medal: BarrierItems.Medal,
             WinConditionComplex.req_pearl: BarrierItems.Pearl,
             WinConditionComplex.req_rainbowcoin: BarrierItems.RainbowCoin,
+            WinConditionComplex.req_cb: BarrierItems.ColoredBanana,
         }
         if condition not in win_con_table:
             raise Exception(f"Invalid Win Condition {condition.name}")
