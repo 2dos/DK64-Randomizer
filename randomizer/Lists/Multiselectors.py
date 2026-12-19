@@ -245,6 +245,18 @@ cb_levels = {
     Levels.DKIsles: "DK Isles",
 }
 
+dropsanity_levels = {
+    Levels.JungleJapes: "Jungle Japes",
+    Levels.AngryAztec: "Angry Aztec",
+    Levels.FranticFactory: "Frantic Factory",
+    Levels.GloomyGalleon: "Gloomy Galleon",
+    Levels.FungiForest: "Fungi Forest",
+    Levels.CrystalCaves: "Crystal Caves",
+    Levels.CreepyCastle: "Creepy Castle",
+    Levels.HideoutHelm: "Hideout Helm",
+    Levels.DKIsles: "DK Isles",
+}
+
 bosses = {
     Maps.JapesBoss: "Army Dillo 1",
     Maps.AztecBoss: "Dogadon 1",
@@ -268,6 +280,16 @@ CBRandoSelector = [
         "shift": -1,
     }
     for lvl, name in cb_levels.items()
+]
+
+DropsanityLevelSelector = [
+    {
+        "name": name,
+        "value": lvl.name,
+        "tooltip": name,
+        "shift": -1,
+    }
+    for lvl, name in dropsanity_levels.items()
 ]
 
 QoLSelector = parseMultiselector(QoLItems)

@@ -254,6 +254,9 @@ def _populate_item_settings(settings: "Settings", proto: item_settings_pb2.ItemS
 
     proto.max_snide_reward_requirement = settings.most_snide_rewards
 
+    if settings.dropsanity_levels_selected:
+        proto.dropsanity_levels.extend(_enum_values(settings.dropsanity_levels_selected))
+
 
 def _apply_item_settings(proto: item_settings_pb2.ItemSettings, settings: "Settings") -> None:
     """Apply ItemSettings proto to Settings object."""
@@ -297,6 +300,7 @@ def _apply_item_settings(proto: item_settings_pb2.ItemSettings, settings: "Setti
         setattr(settings, settings_attr, getattr(proto.item_counts, proto_field))
 
     settings.most_snide_rewards = proto.max_snide_reward_requirement
+    settings.dropsanity_levels_selected = list(proto.dropsanity_levels)
 
 
 # =============================================================================

@@ -30,6 +30,7 @@ from typing import Any, Callable, Dict, List, Optional, Type, Union
 import yaml
 
 from randomizer.Enums.Items import Items
+from randomizer.Enums.Levels import Levels
 from randomizer.Enums.Maps import Maps
 from randomizer.Enums.Settings import (
     BananaportRando,
@@ -624,6 +625,7 @@ SETTINGS: Dict[str, Optional[Rule]] = {
     "starting_move_pool_5_count": "starting_moves_list_count_5",
     "helm_key_lock": "key_8_helm",
     "item_pool": item_pool,
+    "dropsanity_levels": names("dropsanity_levels_selected", Levels),
     "half_medal_percentage": "half_medal_percentage",
     "maximum_snide": "most_snide_rewards",
     # Shops

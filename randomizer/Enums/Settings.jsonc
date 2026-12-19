@@ -1589,7 +1589,8 @@
     "task_5_starred": 345,
     "task_6_starred": 346,
     "task_7_starred": 347,
-    "task_8_starred": 348
+    "task_8_starred": 348,
+    "dropsanity_levels_selected": 349
   },
   /*
     SettingsStringDataType:
@@ -1732,6 +1733,7 @@
     "item_rando_list_8": { "obj": "ItemRandoListSelected" },
     "item_rando_list_9": { "obj": "ItemRandoListSelected" },
     "filler_items_selected": { "obj": "ItemRandoFiller" },
+    "dropsanity_levels_selected": { "obj": "Levels" },
     "prog_slam_level_1": { "obj": "SlamRequirement" },
     "prog_slam_level_2": { "obj": "SlamRequirement" },
     "prog_slam_level_3": { "obj": "SlamRequirement" },
@@ -1868,6 +1870,9 @@
       "obj": "SettingsStringDataType.list"
     },
     "SettingsStringEnum.filler_items_selected": {
+      "obj": "SettingsStringDataType.list"
+    },
+    "SettingsStringEnum.dropsanity_levels_selected": {
       "obj": "SettingsStringDataType.list"
     },
     "SettingsStringEnum.enemy_rando": { "obj": "SettingsStringDataType.bool" },
@@ -2467,6 +2472,7 @@
   "SettingsStringListTypeMap": {
     "SettingsStringEnum.enemies_selected": { "obj": "Enemies" },
     "SettingsStringEnum.filler_items_selected": { "obj": "ItemRandoFiller" },
+    "SettingsStringEnum.dropsanity_levels_selected": { "obj": "Levels" },
     "SettingsStringEnum.glitches_selected": { "obj": "GlitchesSelected" },
     "SettingsStringEnum.tricks_selected": { "obj": "TricksSelected" },
     "SettingsStringEnum.item_rando_list_selected": {
