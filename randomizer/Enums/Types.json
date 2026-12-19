@@ -360,7 +360,7 @@
             "name": "Enemy Drops",
             "value": "enemies",
             "tooltip": "Killing enemies that produce sparkles spawns items.",
-            "check_count": 283,
+            "check_count": 290,
             "item_count": 0,
             "is_check": true
         },
@@ -368,7 +368,7 @@
             "name": "Enemy Drops",
             "value": "dummyitem_enemies",
             "tooltip": "Killing enemies that produce sparkles spawns items.",
-            "check_count": 283,
+            "check_count": 290,
             "item_count": 0,
             "is_check": false,
             "is_dummy": true

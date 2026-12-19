@@ -574,6 +574,7 @@ def fillsettings(options: DK64Options, multiworld: MultiWorld, random_obj: Rando
     ]
     settings_dict["decouple_item_rando"] = False
     settings_dict["filler_items_selected"] = [ItemRandoFiller[filler] for filler in options.filler_items_selected]
+    settings_dict["dropsanity_levels_selected"] = [Levels[level] for level in options.dropsanity_levels]
 
     item_pool_selections = set(options.item_pool.value)
     item_pool_key_to_enums: dict[str, list[ItemRandoListSelected]] = {

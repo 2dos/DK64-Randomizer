@@ -53,7 +53,7 @@ from randomizer.Lists.Minigame import (
     TrainingMinigameLocations,
     MinigameSelector,
 )
-from randomizer.Lists.Multiselectors import FasterCheckSelector, RemovedBarrierSelector, QoLSelector, BossesSelector, CustomMinigameSelector, getCustomMinigameName
+from randomizer.Lists.Multiselectors import FasterCheckSelector, RemovedBarrierSelector, QoLSelector, BossesSelector, CustomMinigameSelector, dropsanity_levels, getCustomMinigameName
 from randomizer.Lists.EnemyTypes import EnemySelector, enemy_location_list
 from randomizer.Lists.WrinklyHints import HintSet
 from randomizer.Logic import CollectibleRegionsOriginal, LogicVarHolder, RegionsOriginal
@@ -494,6 +494,8 @@ class Spoiler:
         else:
             settings["Enemy Rando"] = []
         settings["Crown Enemy Rando"] = self.settings.crown_enemy_difficulty.name
+        if self.settings.enemy_drop_rando:
+            settings["Dropsanity Levels"] = [name for lvl, name in dropsanity_levels.items() if IsItemSelected(self.settings.enemy_drop_rando, self.settings.dropsanity_levels_selected, lvl)]
         if self.settings.helm_hurry:
             settings["Game Mode"] = "Helm Hurry"
         if self.settings.spoiler_hints != SpoilerHints.off:

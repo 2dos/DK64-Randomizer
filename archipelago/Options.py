@@ -1121,7 +1121,7 @@ class ItemPool(OptionList):
     - "boulders": Throwable boulder/keg checks
     - "balloons": Colored Balloon checks
     - "breakables": Breakable object checks (boxes, etc.)
-    - "dropsanity": Enemy drop checks
+    - "dropsanity": Enemy drop checks (dropsanity_levels picks which levels)
     """
 
     display_name = "Item Pool"
@@ -1144,6 +1144,38 @@ class ItemPool(OptionList):
         invalid = [k for k in self.value if k not in self.valid_keys]
         if invalid:
             raise OptionError(f"Invalid item_pool keys: {', '.join(invalid)}. Must be one of: {', '.join(sorted(self.valid_keys))}")
+
+
+class DropsanityLevels(OptionList):
+    """Determines which levels' enemies drop items when dropsanity is in the item pool.
+
+    Leave empty to shuffle the enemies in every level. Enemies in levels that aren't picked keep their vanilla drops.
+
+    Valid Keys:
+    "JungleJapes"
+    "AngryAztec"
+    "FranticFactory"
+    "GloomyGalleon"
+    "FungiForest"
+    "CrystalCaves"
+    "CreepyCastle"
+    "HideoutHelm"
+    "DKIsles"
+    """
+
+    display_name = "Dropsanity Levels"
+    valid_keys = {
+        "JungleJapes",
+        "AngryAztec",
+        "FranticFactory",
+        "GloomyGalleon",
+        "FungiForest",
+        "CrystalCaves",
+        "CreepyCastle",
+        "HideoutHelm",
+        "DKIsles",
+    }
+    default = []
 
 
 class RandomizeBlockers(DefaultOnToggle):
@@ -2374,6 +2406,7 @@ class DK64Options(PerGameCommonOptions):
     shopkeeper_hints: ShopkeeperHints
     microhints: MicroHints
     item_pool: ItemPool
+    dropsanity_levels: DropsanityLevels
     logic_type: LogicType
     tricks_selected: TricksSelected
     half_medal_percentage: HalfMedalPercentage
@@ -2494,6 +2527,7 @@ dk64_option_groups: List[OptionGroup] = [
             StartingMovePool5Count,
             HelmKeyLock,
             ItemPool,
+            DropsanityLevels,
             HalfMedalPercentage,
             SnideMaximum,
         ],
