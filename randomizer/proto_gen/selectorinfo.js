@@ -48,7 +48,7 @@ if (goog.DEBUG && !COMPILED) {
  * @private {!Array<number>}
  * @const
  */
-proto.randomizer.proto.SelectorInfo.repeatedFields_ = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,18,19,21,22,23,24,27,28,29,30,31];
+proto.randomizer.proto.SelectorInfo.repeatedFields_ = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,18,19,21,22,23,24,27,28,29,30,31,32];
 
 
 
@@ -138,6 +138,8 @@ cbRandoLevelsList: jspb.Message.toObjectList(msg.getCbRandoLevelsList(),
 customMinigamesList: jspb.Message.toObjectList(msg.getCustomMinigamesList(),
     proto.randomizer.proto.SelectorEntry.toObject, includeInstance),
 randomSfxList: jspb.Message.toObjectList(msg.getRandomSfxList(),
+    proto.randomizer.proto.SelectorEntry.toObject, includeInstance),
+dropsanityLevelsList: jspb.Message.toObjectList(msg.getDropsanityLevelsList(),
     proto.randomizer.proto.SelectorEntry.toObject, includeInstance)
   };
 
@@ -329,6 +331,11 @@ proto.randomizer.proto.SelectorInfo.deserializeBinaryFromReader = function(msg, 
       var value = new proto.randomizer.proto.SelectorEntry;
       reader.readMessage(value,proto.randomizer.proto.SelectorEntry.deserializeBinaryFromReader);
       msg.addRandomSfx(value);
+      break;
+    case 32:
+      var value = new proto.randomizer.proto.SelectorEntry;
+      reader.readMessage(value,proto.randomizer.proto.SelectorEntry.deserializeBinaryFromReader);
+      msg.addDropsanityLevels(value);
       break;
     default:
       reader.skipField();
@@ -603,6 +610,14 @@ proto.randomizer.proto.SelectorInfo.serializeBinaryToWriter = function(message, 
   if (f.length > 0) {
     writer.writeRepeatedMessage(
       31,
+      f,
+      proto.randomizer.proto.SelectorEntry.serializeBinaryToWriter
+    );
+  }
+  f = message.getDropsanityLevelsList();
+  if (f.length > 0) {
+    writer.writeRepeatedMessage(
+      32,
       f,
       proto.randomizer.proto.SelectorEntry.serializeBinaryToWriter
     );
@@ -1781,6 +1796,44 @@ proto.randomizer.proto.SelectorInfo.prototype.addRandomSfx = function(opt_value,
  */
 proto.randomizer.proto.SelectorInfo.prototype.clearRandomSfxList = function() {
   return this.setRandomSfxList([]);
+};
+
+
+/**
+ * repeated SelectorEntry dropsanity_levels = 32;
+ * @return {!Array<!proto.randomizer.proto.SelectorEntry>}
+ */
+proto.randomizer.proto.SelectorInfo.prototype.getDropsanityLevelsList = function() {
+  return /** @type{!Array<!proto.randomizer.proto.SelectorEntry>} */ (
+    jspb.Message.getRepeatedWrapperField(this, proto.randomizer.proto.SelectorEntry, 32));
+};
+
+
+/**
+ * @param {!Array<!proto.randomizer.proto.SelectorEntry>} value
+ * @return {!proto.randomizer.proto.SelectorInfo} returns this
+*/
+proto.randomizer.proto.SelectorInfo.prototype.setDropsanityLevelsList = function(value) {
+  return jspb.Message.setRepeatedWrapperField(this, 32, value);
+};
+
+
+/**
+ * @param {!proto.randomizer.proto.SelectorEntry=} opt_value
+ * @param {number=} opt_index
+ * @return {!proto.randomizer.proto.SelectorEntry}
+ */
+proto.randomizer.proto.SelectorInfo.prototype.addDropsanityLevels = function(opt_value, opt_index) {
+  return jspb.Message.addToRepeatedWrapperField(this, 32, opt_value, proto.randomizer.proto.SelectorEntry, opt_index);
+};
+
+
+/**
+ * Clears the list making it empty but non-null.
+ * @return {!proto.randomizer.proto.SelectorInfo} returns this
+ */
+proto.randomizer.proto.SelectorInfo.prototype.clearDropsanityLevelsList = function() {
+  return this.setDropsanityLevelsList([]);
 };
 
 

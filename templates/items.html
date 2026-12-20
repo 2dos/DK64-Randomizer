@@ -80,6 +80,11 @@
                         </div>
                     </div>
                 </div>
+                <div style="width:50%">
+                    <div class="mx-auto" style="width: fit-content">
+                        {{ dropdown_multiselector(dropsanity_levels, "dropsanity_levels", "Dropsanity Levels", "THIS IS ONLY RELEVANT IF YOU'RE SHUFFLING ENEMY DROPS&#10;Only enemies in the selected levels can drop items. Enemies in other levels keep their vanilla drops. Lobby enemies count as DK Isles.&#10;This defaults to All levels.", "0") }}
+                    </div>
+                </div>
             </div>
             <div class="d-flex" id="item_rando-category-container" data-items="{{ itemRando | tojsonarr | escape }}" data-count="5" data-predicate="item_rando_list_">
                 {% for x in range(5) %}
@@ -432,11 +437,32 @@
         return original_value;
     }
 
+    const dropsanity_level_counts = {
+        "JungleJapes": 38,
+        "AngryAztec": 71,
+        "FranticFactory": 19,
+        "GloomyGalleon": 8,
+        "FungiForest": 55,
+        "CrystalCaves": 12,
+        "CreepyCastle": 52,
+        "HideoutHelm": 19,
+        "DKIsles": 16,
+    }
+
     function getCheckChange(item, original_value) {
         if ((item === "shop") && document.getElementById("smaller_shops").checked) {
             return 60
         } else if ((["halfmedal", "medal_checks"].includes(item)) && islesCBs()) {
             return 40
+        } else if (["enemies", "dummyitem_enemies"].includes(item)) {
+            const selected_levels = document.querySelectorAll("#dropsanity_levels_selected input:checked");
+            if (selected_levels.length > 0) {
+                let total = 0;
+                selected_levels.forEach(level => {
+                    total += dropsanity_level_counts[level.value];
+                });
+                return total;
+            }
         }
         return original_value;
     }

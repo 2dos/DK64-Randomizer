@@ -957,6 +957,125 @@ window.SELECTOR_INFO = {
       "value": "53"
     }
   ],
+  "dropsanity_levels": [
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Jungle Japes",
+      "num_val": 0,
+      "shift": -1,
+      "tied": "",
+      "tooltip": "Jungle Japes",
+      "value": "JungleJapes"
+    },
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Angry Aztec",
+      "num_val": 0,
+      "shift": -1,
+      "tied": "",
+      "tooltip": "Angry Aztec",
+      "value": "AngryAztec"
+    },
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Frantic Factory",
+      "num_val": 0,
+      "shift": -1,
+      "tied": "",
+      "tooltip": "Frantic Factory",
+      "value": "FranticFactory"
+    },
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Gloomy Galleon",
+      "num_val": 0,
+      "shift": -1,
+      "tied": "",
+      "tooltip": "Gloomy Galleon",
+      "value": "GloomyGalleon"
+    },
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Fungi Forest",
+      "num_val": 0,
+      "shift": -1,
+      "tied": "",
+      "tooltip": "Fungi Forest",
+      "value": "FungiForest"
+    },
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Crystal Caves",
+      "num_val": 0,
+      "shift": -1,
+      "tied": "",
+      "tooltip": "Crystal Caves",
+      "value": "CrystalCaves"
+    },
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Creepy Castle",
+      "num_val": 0,
+      "shift": -1,
+      "tied": "",
+      "tooltip": "Creepy Castle",
+      "value": "CreepyCastle"
+    },
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Hideout Helm",
+      "num_val": 0,
+      "shift": -1,
+      "tied": "",
+      "tooltip": "Hideout Helm",
+      "value": "HideoutHelm"
+    },
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "DK Isles",
+      "num_val": 0,
+      "shift": -1,
+      "tied": "",
+      "tooltip": "DK Isles",
+      "value": "DKIsles"
+    }
+  ],
   "enemies": [
     {
       "check_count": 0,
@@ -2858,7 +2977,7 @@ window.SELECTOR_INFO = {
       "value": "balloon"
     },
     {
-      "check_count": 283,
+      "check_count": 290,
       "default": 0,
       "is_check": true,
       "is_dummy": false,
@@ -2871,7 +2990,7 @@ window.SELECTOR_INFO = {
       "value": "enemies"
     },
     {
-      "check_count": 283,
+      "check_count": 290,
       "default": 0,
       "is_check": false,
       "is_dummy": true,

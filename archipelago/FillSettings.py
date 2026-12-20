@@ -50,6 +50,7 @@ from randomizer.Enums.Settings import (
     SpoilerHints,
     SwitchsanityGone,
     SwitchsanityKong,
+    TaskJamboree,
     TricksSelected,
     TroffSetting,
     WrinklyHints,
@@ -574,6 +575,7 @@ def fillsettings(options: DK64Options, multiworld: MultiWorld, random_obj: Rando
     ]
     settings_dict["decouple_item_rando"] = False
     settings_dict["filler_items_selected"] = [ItemRandoFiller[filler] for filler in options.filler_items_selected]
+    settings_dict["dropsanity_levels_selected"] = [Levels[level] for level in options.dropsanity_levels]
 
     item_pool_selections = set(options.item_pool.value)
     item_pool_key_to_enums: dict[str, list[ItemRandoListSelected]] = {
@@ -915,19 +917,22 @@ def fillsettings(options: DK64Options, multiworld: MultiWorld, random_obj: Rando
 
     # Apply goal settings
     settings_dict["win_condition_item"] = GOAL_MAPPING[options.goal]
+    settings_dict["required_task_count"] = options.required_task_count.value
+    settings_dict["task_jamboree"] = TaskJamboree(options.random_task_length.value)
     if options.goal == Goal.option_krools_challenge:
         settings_dict["win_condition_spawns_ship"] = True
     if options.goal in QUANTITY_GOALS.keys():
         goal_name = QUANTITY_GOALS[options.goal]
         settings_dict["win_condition_count"] = calculate_quantity(goal_name, options.goal_quantity.value, random_obj)
     if options.goal == Goal.option_tasks:
-        tasks = build_goal_tasks(options.goal_tasks.value, random_obj)
+        tasks = build_goal_tasks(options.goal_tasks.value, options.starred_tasks.value, random_obj)
         if len(tasks) == 0:
             raise OptionError("Donkey Kong 64: goal is set to tasks, but goal_tasks has no tasks.")
         for task_index in range(8):
-            task_condition, task_count = tasks[task_index] if task_index < len(tasks) else (WinConditionComplex.inactive, 1)
+            task_condition, task_count, task_starred = tasks[task_index] if task_index < len(tasks) else (WinConditionComplex.inactive, 1, False)
             settings_dict[f"task_{task_index + 1}_condition"] = task_condition
             settings_dict[f"task_{task_index + 1}_count"] = task_count
+            settings_dict[f"task_{task_index + 1}_starred"] = task_starred
     if options.goal == Goal.option_treasure_hurry:
         settings_dict.update(
             {

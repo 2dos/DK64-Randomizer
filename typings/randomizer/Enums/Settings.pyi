@@ -1009,6 +1009,7 @@ class SettingsStringEnum(IntEnum):
     task_6_starred = 346
     task_7_starred = 347
     task_8_starred = 348
+    dropsanity_levels_selected = 349
 
 class SettingsStringDataType(IntEnum):
     bool = 1
@@ -1141,6 +1142,7 @@ SettingsMap: dict = {
     "item_rando_list_8": ItemRandoListSelected,
     "item_rando_list_9": ItemRandoListSelected,
     "filler_items_selected": ItemRandoFiller,
+    "dropsanity_levels_selected": Levels,
     "prog_slam_level_1": SlamRequirement,
     "prog_slam_level_2": SlamRequirement,
     "prog_slam_level_3": SlamRequirement,
@@ -1227,6 +1229,7 @@ SettingsStringTypeMap: dict = {
     SettingsStringEnum.enable_tag_anywhere: TagAnywhere,
     SettingsStringEnum.enemies_selected: SettingsStringDataType.list,
     SettingsStringEnum.filler_items_selected: SettingsStringDataType.list,
+    SettingsStringEnum.dropsanity_levels_selected: SettingsStringDataType.list,
     SettingsStringEnum.enemy_rando: SettingsStringDataType.bool,
     SettingsStringEnum.enemy_speed_rando: SettingsStringDataType.bool,
     SettingsStringEnum.faster_checks_enabled: SettingsStringDataType.bool,
@@ -1541,6 +1544,7 @@ SettingsStringTypeMap: dict = {
 SettingsStringListTypeMap: dict = {
     SettingsStringEnum.enemies_selected: Enemies,
     SettingsStringEnum.filler_items_selected: ItemRandoFiller,
+    SettingsStringEnum.dropsanity_levels_selected: Levels,
     SettingsStringEnum.glitches_selected: GlitchesSelected,
     SettingsStringEnum.tricks_selected: TricksSelected,
     SettingsStringEnum.item_rando_list_selected: ItemRandoListSelected,

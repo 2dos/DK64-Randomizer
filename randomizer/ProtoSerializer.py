@@ -254,6 +254,9 @@ def _populate_item_settings(settings: "Settings", proto: item_settings_pb2.ItemS
 
     proto.max_snide_reward_requirement = settings.most_snide_rewards
 
+    if settings.dropsanity_levels_selected:
+        proto.dropsanity_levels.extend(_enum_values(settings.dropsanity_levels_selected))
+
 
 def _apply_item_settings(proto: item_settings_pb2.ItemSettings, settings: "Settings") -> None:
     """Apply ItemSettings proto to Settings object."""
@@ -297,6 +300,7 @@ def _apply_item_settings(proto: item_settings_pb2.ItemSettings, settings: "Setti
         setattr(settings, settings_attr, getattr(proto.item_counts, proto_field))
 
     settings.most_snide_rewards = proto.max_snide_reward_requirement
+    settings.dropsanity_levels_selected = list(proto.dropsanity_levels)
 
 
 # =============================================================================
@@ -787,10 +791,13 @@ def _populate_endgame_settings(settings: "Settings", proto: endgame_settings_pb2
     proto.win_condition.type = settings.win_condition_item
     proto.win_condition.quantity = settings.win_condition_count
     proto.win_condition.spawns_ship = bool(settings.win_condition_spawns_ship)
+    proto.win_condition.required_task_count = settings.required_task_count
+    proto.win_condition.task_jamboree = settings.task_jamboree
     for i in range(1, 9):
         task = proto.win_condition.tasks.add()
         task.condition = _to_int(getattr(settings, f"task_{i}_condition", None))
         task.count = _to_int(getattr(settings, f"task_{i}_count", None), 1)
+        task.starred = bool(getattr(settings, f"task_{i}_starred", False))
 
     # Required keys
     proto.required_keys.random_quantity = bool(settings.keys_random)
@@ -838,9 +845,13 @@ def _apply_endgame_settings(proto: endgame_settings_pb2.EndgameSettings, setting
     settings.win_condition_item = proto.win_condition.type
     settings.win_condition_count = proto.win_condition.quantity
     settings.win_condition_spawns_ship = bool(proto.win_condition.spawns_ship)
+    if proto.win_condition.HasField("required_task_count"):
+        settings.required_task_count = proto.win_condition.required_task_count
+    settings.task_jamboree = proto.win_condition.task_jamboree
     for i, task in enumerate(list(proto.win_condition.tasks)[:8], start=1):
         setattr(settings, f"task_{i}_condition", task.condition)
         setattr(settings, f"task_{i}_count", task.count)
+        setattr(settings, f"task_{i}_starred", task.starred)
 
     settings.select_keys = bool(proto.required_keys.select_starting_keys)
     settings.krool_key_count = proto.required_keys.specified_quantity
@@ -1685,10 +1696,12 @@ PATCH_RESOLVED_SETTINGS: Tuple[str, ...] = (
     # Random win condition and random requirement behaviours
     "win_condition_item",
     "win_condition_count",
+    "win_condition_spawns_ship",
     "medal_requirement",
     "rareware_gb_fairies",
     "mermaid_gb_pearls",
     # Win condition tasks
+    "required_task_count",
     "task_1_condition",
     "task_1_count",
     "task_2_condition",

@@ -38,6 +38,7 @@ from randomizer.Lists.Location import (
     DiddyMoveLocations,
     DonkeyMoveLocations,
     LankyMoveLocations,
+    LocationListOriginal,
     PreGivenLocations,
     ProgressiveHintLocations,
     SharedShopLocations,
@@ -218,7 +219,7 @@ class Settings:
             ItemRandoListSelected.boulderitem: [0, 16],
             ItemRandoListSelected.breakable: [0, 24],
             ItemRandoListSelected.balloon: [0, 104],
-            ItemRandoListSelected.enemies: [0, 289],
+            ItemRandoListSelected.enemies: [0, 290],
             ItemRandoListSelected.trainingmoves: [4, 0],
             ItemRandoListSelected.trainingbarrels: [0, 4],
         }
@@ -1026,6 +1027,7 @@ class Settings:
         ]
         self.decouple_item_rando = False
         self.filler_items_selected = []
+        self.dropsanity_levels_selected = []
         # self.hard_bosses = False  # Deprecated
         self.hard_bosses_selected = []
         self.mirror_mode = False
@@ -1073,6 +1075,8 @@ class Settings:
         self.task_8_condition = WinConditionComplex.inactive
         self.task_8_count = 1
         self.task_8_starred = False
+        self.required_task_count = 8  # Every task
+        self.task_jamboree = TaskJamboree.easy
         self.key_8_helm = False
         self.k_rool_vanilla_requirement = False
         self.random_starting_region = False
@@ -2349,7 +2353,7 @@ class Settings:
             score_target = jamb_data[0]
             slack = jamb_data[1]
             modal_rate = jamb_data[2]
-            tasks_selected = self.calculateJamboree(score_target, modal_rate, list(existing_tasks), random_count)
+            tasks_selected = self.calculateJamboree(score_target, modal_rate, list(existing_tasks), random_count) if random_count > 0 else []
             task_counter = 0
             for task_index in range(1, 9):
                 task_condition = getattr(self, f"task_{task_index}_condition")
@@ -3006,6 +3010,10 @@ class Settings:
         banned_blns = self.getBannedBalloonLocations()
         for loc in banned_blns:
             spoiler.LocationList[loc].inaccessible = True
+        if self.enemy_drop_rando:
+            for location in spoiler.LocationList.values():
+                if location.type == Types.Enemies and not IsItemSelected(self.enemy_drop_rando, self.dropsanity_levels_selected, location.level):
+                    location.inaccessible = True
 
         # Designate the Rock GB as a location for the starting kong
         spoiler.LocationList[Locations.IslesDonkeyJapesRock].kong = self.starting_kong
@@ -3534,6 +3542,10 @@ class Settings:
             self.item_check_counts[ItemRandoListSelected.shop] = [0, 60]
         if IsItemSelected(self.cb_rando_enabled, self.cb_rando_list_selected, Levels.DKIsles):
             self.item_check_counts[ItemRandoListSelected.medal_checks] = [0, 40]
+        if self.dropsanity_levels_selected:
+            self.item_check_counts[ItemRandoListSelected.enemies][1] = len(
+                [location for location in LocationListOriginal.values() if location.type == Types.Enemies and location.level in self.dropsanity_levels_selected]
+            )
         self.item_check_counts[ItemRandoListSelected.kong][0] = 5 - len(self.starting_kong_list)
         self.item_check_counts[ItemRandoListSelected.shopowners][0] = 0  # Reset it back to a default state every time
         self.item_check_counts[ItemRandoListSelected.fungitime][0] = 0  # Reset it back to a default state every time

@@ -84,11 +84,16 @@ message WinCondition {
 
     // Taskmaster win conditions
     repeated WinConditionTask tasks = 4;
+
+    optional int32 required_task_count = 5;
+
+    int32 task_jamboree = 6;  // TaskJamboree value
 }
 
 message WinConditionTask {
     int32 condition = 1;  // WinConditionComplex value
     int32 count = 2;
+    bool starred = 3;
 }
 
 message RequiredKeys {
