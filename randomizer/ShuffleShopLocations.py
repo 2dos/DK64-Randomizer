@@ -50,7 +50,7 @@ available_shops = {
         ShopLocation(Regions.CrankyGeneric, Maps.FranticFactory, Regions.BeyondHatch, Regions.CrankyFactory),
         ShopLocation(Regions.CandyGeneric, Maps.FranticFactory, Regions.BeyondHatch, Regions.CandyFactory),
         ShopLocation(Regions.FunkyGeneric, Maps.FranticFactory, Regions.Testing, Regions.FunkyFactory),
-        ShopLocation(Regions.Snide, Maps.FranticFactory, Regions.Testing, Regions.Snide),
+        ShopLocation(Regions.Snide, Maps.FranticFactory, Regions.SnideHole, Regions.Snide),
     ],
     Levels.GloomyGalleon: [
         ShopLocation(Regions.CrankyGeneric, Maps.GloomyGalleon, Regions.GloomyGalleonStart, Regions.CrankyGalleon, additional_logic=lambda l: l.cannons),
@@ -148,13 +148,13 @@ def ShuffleShopLocations(spoiler):
                 # Add exit to new containing region for logical access
                 region = spoiler.RegionList[shop.containing_region]
                 if shop.new_shop == Regions.CrankyGeneric:
-                    region.exits.append(TransitionFront(shop.new_shop_exit, lambda l: l.crankyAccess and shop.additional_logic(l)))
+                    region.exits.append(TransitionFront(shop.new_shop_exit, lambda l, shop=shop: l.crankyAccess and shop.additional_logic(l)))
                 elif shop.new_shop == Regions.FunkyGeneric:
-                    region.exits.append(TransitionFront(shop.new_shop_exit, lambda l: l.funkyAccess and shop.additional_logic(l)))
+                    region.exits.append(TransitionFront(shop.new_shop_exit, lambda l, shop=shop: l.funkyAccess and shop.additional_logic(l)))
                 elif shop.new_shop == Regions.CandyGeneric:
-                    region.exits.append(TransitionFront(shop.new_shop_exit, lambda l: l.candyAccess and shop.additional_logic(l)))
+                    region.exits.append(TransitionFront(shop.new_shop_exit, lambda l, shop=shop: l.candyAccess and shop.additional_logic(l)))
                 elif shop.new_shop == Regions.Snide:
-                    region.exits.append(TransitionFront(shop.new_shop_exit, lambda l: l.snideAccess and shop.additional_logic(l)))
+                    region.exits.append(TransitionFront(shop.new_shop_exit, lambda l, shop=shop: l.snideAccess and shop.additional_logic(l)))
         assortment[level] = assortment_in_level
     # Write Assortment to spoiler
     spoiler.shuffled_shop_locations = assortment

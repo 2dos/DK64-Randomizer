@@ -2,6 +2,8 @@ syntax = "proto3";
 
 package randomizer.proto;
 
+import "common/level.proto";
+
 enum ItemRandoListSelected {
     ITEM_RANDO_LIST_UNSPECIFIED = 0;
     ITEM_RANDO_LIST_SHOP = 1;
@@ -191,4 +193,6 @@ message ItemSettings {
     ItemCounts item_counts = 6;
     
     int32 max_snide_reward_requirement = 7;
+
+    repeated common.LevelId dropsanity_levels = 8;
 }

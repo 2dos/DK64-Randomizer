@@ -123,7 +123,7 @@ LogicRegions = {
     ]),
 
     Regions.TempleUnderwater: Region("Temple Underwater", HintRegion.TinyTemple, Levels.AngryAztec, False, -1, [
-        LocationLogic(Locations.AztecTinyKlaptrapRoom, lambda l: ((l.mini and l.istiny) or l.CanPhase() or l.generalclips or l.CanPhaseswim())),
+        LocationLogic(Locations.AztecTinyKlaptrapRoom, lambda l: (l.swim and ((l.mini and l.istiny) or l.CanPhase() or l.generalclips)) or l.CanPhaseswim()),
         LocationLogic(Locations.KremKap_AztecTempleEnemy_Underwater, lambda l: l.camera),
     ], [], [
         TransitionFront(Regions.TempleStart, lambda l: Events.AztecIceMelted in l.Events),

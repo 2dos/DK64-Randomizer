@@ -3692,7 +3692,7 @@ BananaCoinGroupList = {
             map_id=Maps.FranticFactory,
             name="Around Snide's HQ W3",
             konglist=[Kongs.donkey, Kongs.diddy, Kongs.lanky, Kongs.tiny, Kongs.chunky],
-            region=Regions.Testing,
+            region=Regions.SnideHole,
             locations=[
                 [1.0, 1527.0517578125, 810.6666870117188, 2140.05322265625],
                 [1.0, 1527.3900146484375, 811.8082885742188, 2186.71630859375],

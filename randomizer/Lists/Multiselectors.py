@@ -213,6 +213,10 @@ RandomColorItems = [
     MultiselectorItem("Misc Objects", -1, "Miscellaneous Objects will receive random colors."),
     MultiselectorItem("Environment", -1, "Environmental elements will receive random colors."),
 ]
+RandomSFXItems = [
+    MultiselectorItem("Boot Sequence", -1, "The sound effect upon launching the game will be randomized"),
+    MultiselectorItem("Voicelines", -1, "Some voice lines will be randomized"),
+]
 
 
 def parseMultiselector(items: list[MultiselectorItem]) -> list:
@@ -241,6 +245,18 @@ cb_levels = {
     Levels.DKIsles: "DK Isles",
 }
 
+dropsanity_levels = {
+    Levels.JungleJapes: "Jungle Japes",
+    Levels.AngryAztec: "Angry Aztec",
+    Levels.FranticFactory: "Frantic Factory",
+    Levels.GloomyGalleon: "Gloomy Galleon",
+    Levels.FungiForest: "Fungi Forest",
+    Levels.CrystalCaves: "Crystal Caves",
+    Levels.CreepyCastle: "Creepy Castle",
+    Levels.HideoutHelm: "Hideout Helm",
+    Levels.DKIsles: "DK Isles",
+}
+
 bosses = {
     Maps.JapesBoss: "Army Dillo 1",
     Maps.AztecBoss: "Dogadon 1",
@@ -266,10 +282,21 @@ CBRandoSelector = [
     for lvl, name in cb_levels.items()
 ]
 
+DropsanityLevelSelector = [
+    {
+        "name": name,
+        "value": lvl.name,
+        "tooltip": name,
+        "shift": -1,
+    }
+    for lvl, name in dropsanity_levels.items()
+]
+
 QoLSelector = parseMultiselector(QoLItems)
 RemovedBarrierSelector = parseMultiselector(RemovedBarrierItems)
 FasterCheckSelector = parseMultiselector(FasterCheckItems)
 RandomColorSelector = parseMultiselector(RandomColorItems)
+RandomSFXSelector = parseMultiselector(RandomSFXItems)
 BossesSelector = [
     {
         "name": name,

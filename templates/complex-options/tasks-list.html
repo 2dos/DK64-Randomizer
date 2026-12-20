@@ -1,0 +1,133 @@
+{% macro task_list(is_task, prefix="") %}
+    {% if is_task == 0 %}
+        <option id="{{ prefix }}tasks" value="tasks" title="Complete a certain amount of configurable tasks to beat the seed">
+            Tasks
+        </option>
+    {% endif %}
+    {% if is_task %}
+        <option id="{{ prefix }}inactive" value="inactive" selected>
+            No Task
+        </option>
+        <option id="{{ prefix }}random" value="random">
+            Random
+        </option>
+    {% endif %}
+    <optgroup label="Items">
+        <option id="{{ prefix }}req_key" value="req_key">
+            Keys
+        </option>
+        <option id="{{ prefix }}req_gb" value="req_gb">
+            Golden Bananas
+        </option>
+        <option id="{{ prefix }}req_bp" value="req_bp">
+            Blueprints
+        </option>
+        <option id="{{ prefix }}req_companycoins" value="req_companycoins">
+            Company Coins
+        </option>
+        <option id="{{ prefix }}req_medal" value="req_medal">
+            Medals
+        </option>
+        <option id="{{ prefix }}req_crown" value="req_crown">
+            Crowns
+        </option>
+        <option id="{{ prefix }}req_fairy" value="req_fairy">
+            Fairies
+        </option>
+        <option id="{{ prefix }}req_rainbowcoin" value="req_rainbowcoin">
+            Rainbow Coins
+        </option>
+        <option id="{{ prefix }}req_bean" value="req_bean">
+            Bean
+        </option>
+        <option id="{{ prefix }}req_pearl" value="req_pearl">
+            Pearls
+        </option>
+        <option id="{{ prefix }}req_cb" value="req_cb">
+            Colored Bananas
+        </option>
+        <option id="{{ prefix }}get_key8" value="get_key8">
+            Acquire Key 8
+        </option>
+        {% if is_task == 0 %}
+            <option selected id="{{ prefix }}get_keys_3_and_8" value="get_keys_3_and_8" title="Acquire Keys 3 and 8 (Vanilla K. Rool Requirement)">
+                Acquire Keys 3 and 8
+            </option>
+        {% endif %}
+    </optgroup>
+    <optgroup label="Checks">
+        <option id="{{ prefix }}req_bosses" value="req_bosses">
+            Bosses
+        </option>
+        <option id="{{ prefix }}req_bonuses" value="req_bonuses">
+            Bonuses
+        </option>
+        <option id="{{ prefix }}blast_courses" value="blast_courses">
+            Blast Courses
+        </option>
+        <option id="{{ prefix }}kill_the_rabbit" value="kill_the_rabbit" title="Kill the rabbit in Chunky's igloo in Caves. Turn it to Ash. Simple as that.">
+            Kill the Rabbit
+        </option>
+        <option id="{{ prefix }}kill_the_rabbit_no_elmer" value="kill_the_rabbit_no_elmer" title="Kill the rabbit in Chunky's igloo in Caves. Turn it to Ash. Simple as that. (Disables the Elmer Fudd gimmick with the regular 'Kill the Rabbit' wincon)">
+            Kill the Rabbit (No Elmer Fudd)
+        </option>
+        <option id="{{ prefix }}giant_kosha" value="giant_kosha">
+            Kill the Giant Kosha
+        </option>
+        <option id="{{ prefix }}beanstalk" value="beanstalk">
+            Grow the Beanstalk
+        </option>
+        <option id="{{ prefix }}shut_down_blast_o_matic" value="shut_down_blast_o_matic">
+            Shut Down the Blast-o-Matic
+        </option>
+        <option id="{{ prefix }}mech_fish" value="mech_fish">
+            Shoot the Mechanical Fish's heart
+        </option>
+        <option id="{{ prefix }}arcade" value="arcade">
+            Complete the second round of DK Arcade
+        </option>
+        <option id="{{ prefix }}jetpac" value="jetpac">
+            Complete the Jetpac Check
+        </option>
+        <option id="{{ prefix }}bad_hit_detection_man" value="bad_hit_detection_man">
+            Defeat the Toy Monster
+        </option>
+        <option id="{{ prefix }}spider_boss" value="spider_boss">
+            Defeat the Spider Boss
+        </option>
+        <option id="{{ prefix }}rareware_gb_check" value="rareware_gb_check">
+            Obtain the secret fairy reward
+        </option>
+    </optgroup>
+    <optgroup label="Miscellaneous">
+        {% if is_task %}
+            <option id="{{ prefix }}beat_krool" value="beat_krool" title="Defeat K. Rool (ship is spawned from the start)">
+                Defeat K. Rool
+            </option>
+        {% endif %}
+        <option id="{{ prefix }}krem_kapture" value="krem_kapture" title="Photograph all enemies using the fairy camera">
+            Kremling Kapture
+        </option>
+        <option id="{{ prefix }}dk_rap_items" value="dk_rap_items" title="Acquire all items referenced in the DK Rap">
+            Complete the DK Rap
+        </option>
+        {% if is_task == 0 %}
+            <option id="{{ prefix }}krools_challenge" value="krools_challenge" title="Beat K. Rool and collect all Keys, Blueprints, Bosses, and Bonus Barrels">
+                Krool's Challenge
+            </option>
+        {% endif %}
+    </optgroup>
+    {% if is_task == 0 %}
+        <optgroup label="Presets">
+            <option id="{{ prefix }}easy_random" value="easy_random">
+                Random (Easy)
+            </option>
+            <option id="{{ prefix }}medium_random" value="medium_random">
+                Random (Medium)
+            </option>
+            <option id="{{ prefix }}hard_random" value="hard_random">
+                Random (Hard)
+            </option>
+        </optgroup>
+    {% endif %}
+{% endmacro %}

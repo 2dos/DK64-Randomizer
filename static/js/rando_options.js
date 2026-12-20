@@ -1194,6 +1194,7 @@ function refreshItemRandoSortable() {
 document.getElementById("smaller_shops").addEventListener("click", refreshItemRandoSortable);
 document.querySelector("#cb_rando_list_selected option[value='DKIsles']").addEventListener("click", refreshItemRandoSortable);
 document.getElementById("cb_rando_enabled").addEventListener("click", refreshItemRandoSortable);
+document.getElementById("dropdown_dropsanity_levels").addEventListener("change", refreshItemRandoSortable);
 document.getElementById("item_rando_list_0").addEventListener("change", unshuffled_pool_list_changed);
 
 // Enable and disable settings based on the pool of unshuffled things changing
@@ -1694,6 +1695,13 @@ function update_win_con_num_access() {
     "rareware_gb_check",
     "tasks",
     "inactive",
+    "kill_the_rabbit_no_elmer",
+    "spider_boss",
+    "giant_kosha",
+    "beanstalk",
+    "shut_down_blast_o_matic",
+    "random",
+    "beat_krool",
   ];
   const KROOL_WIN_CONS = [
     "easy_random",
@@ -2380,6 +2388,7 @@ function update_ui_states() {
   disable_custom_minigames_modal();
   updateSelected("arcade_minigame_pool");
   updateSelected("jetpac_minigame_pool");
+  updateSelected("dropsanity_levels");
   unshuffled_pool_list_changed(null);
   disable_custom_cb_locations_modal();
   toggle_bananaport_selector();

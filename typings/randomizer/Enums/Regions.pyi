@@ -296,3 +296,4 @@ class Regions(IntEnum):
     CabinDoor = 293
     SnideArea = 294
     DarkRoom = 295
+    SnideHole = 296

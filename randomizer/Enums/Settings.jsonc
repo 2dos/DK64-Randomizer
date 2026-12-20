@@ -966,6 +966,15 @@
   },
 
   /*
+    SFXOptions:
+    - Various SFX Categories that can be changed
+  */
+  "SFXOptions": {
+    "boot_sequence": 1,
+    "voicelines": 2
+  },
+
+  /*
     ShockwaveStatus:
     - Determines how Banana Fairy Isle is handled.
     - vanilla: Camera and Shockwave are given.
@@ -1104,6 +1113,19 @@
   },
 
   /*
+    TaskJamboree:
+    - determines the difficulty of the jamboree
+    - easy: low target length
+    - medium: medium target length
+    - hard: high target length
+  */
+  "TaskJamboree": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+  },
+
+  /*
     TrainingBarrels:
     - Determines if and how training barrels are randomized.
     - normal: Training barrels give vanilla moves.
@@ -1169,7 +1191,14 @@
     "rareware_gb_check": 26,
     "blast_courses": 27,
     "tasks": 28,
-    "inactive": 29
+    "inactive": 29,
+    "kill_the_rabbit_no_elmer": 30,
+    "spider_boss": 31,
+    "req_cb": 32,
+    "giant_kosha": 33,
+    "beanstalk": 34,
+    "shut_down_blast_o_matic": 35,
+    "random": 36
   },
 
   /*
@@ -1550,7 +1579,18 @@
     "custom_minigames_enabled": 335,
     "arcade_minigame_pool_selected": 336,
     "jetpac_minigame_pool_selected": 337,
-    "misc_movement_changes": 338
+    "misc_movement_changes": 338,
+    "required_task_count": 339,
+    "task_jamboree": 340,
+    "task_1_starred": 341,
+    "task_2_starred": 342,
+    "task_3_starred": 343,
+    "task_4_starred": 344,
+    "task_5_starred": 345,
+    "task_6_starred": 346,
+    "task_7_starred": 347,
+    "task_8_starred": 348,
+    "dropsanity_levels_selected": 349
   },
   /*
     SettingsStringDataType:
@@ -1630,6 +1670,7 @@
     "random_colors": { "obj": "ColorOptions" },
     "random_models": { "obj": "RandomModels" },
     "random_prices": { "obj": "RandomPrices" },
+    "random_sfx": { "obj": "SFXOptions" },
     "shockwave_status": { "obj": "ShockwaveStatus" },
     "shuffle_loading_zones": { "obj": "ShuffleLoadingZones" },
     "sound_type": { "obj": "SoundType" },
@@ -1650,6 +1691,7 @@
     "task_6_condition": { "obj": "WinConditionComplex" },
     "task_7_condition": { "obj": "WinConditionComplex" },
     "task_8_condition": { "obj": "WinConditionComplex" },
+    "task_jamboree": { "obj": "TaskJamboree" },
     "blocker_selection_behavior": { "obj": "BLockerSetting" },
     "tns_selection_behavior": { "obj": "TroffSetting" },
     "medal_jetpac_behavior": { "obj": "RandomRequirement" },
@@ -1691,6 +1733,7 @@
     "item_rando_list_8": { "obj": "ItemRandoListSelected" },
     "item_rando_list_9": { "obj": "ItemRandoListSelected" },
     "filler_items_selected": { "obj": "ItemRandoFiller" },
+    "dropsanity_levels_selected": { "obj": "Levels" },
     "prog_slam_level_1": { "obj": "SlamRequirement" },
     "prog_slam_level_2": { "obj": "SlamRequirement" },
     "prog_slam_level_3": { "obj": "SlamRequirement" },
@@ -1827,6 +1870,9 @@
       "obj": "SettingsStringDataType.list"
     },
     "SettingsStringEnum.filler_items_selected": {
+      "obj": "SettingsStringDataType.list"
+    },
+    "SettingsStringEnum.dropsanity_levels_selected": {
       "obj": "SettingsStringDataType.list"
     },
     "SettingsStringEnum.enemy_rando": { "obj": "SettingsStringDataType.bool" },
@@ -2092,6 +2138,7 @@
     "SettingsStringEnum.task_6_condition": { "obj": "WinConditionComplex" },
     "SettingsStringEnum.task_7_condition": { "obj": "WinConditionComplex" },
     "SettingsStringEnum.task_8_condition": { "obj": "WinConditionComplex" },
+    "SettingsStringEnum.task_jamboree": { "obj": "TaskJamboree" },
     "SettingsStringEnum.blocker_selection_behavior": { "obj": "BLockerSetting" },
     "SettingsStringEnum.tns_selection_behavior": { "obj": "TroffSetting" },
     "SettingsStringEnum.medal_jetpac_behavior": { "obj": "RandomRequirement" },
@@ -2101,6 +2148,9 @@
     "SettingsStringEnum.cb_medal_behavior_new": { "obj": "CBRequirement" },
     "SettingsStringEnum.random_starting_region_new": { "obj": "RandomStartingRegion" },
     "SettingsStringEnum.win_condition_count": {
+      "obj": "SettingsStringDataType.u8"
+    },
+    "SettingsStringEnum.required_task_count": {
       "obj": "SettingsStringDataType.u8"
     },
     "SettingsStringEnum.lives": {
@@ -2349,6 +2399,14 @@
     "SettingsStringEnum.prog_slam_level_8": { "obj": "SlamRequirement" },
     "SettingsStringEnum.dos_door_rando": { "obj": "SettingsStringDataType.bool" },
     "SettingsStringEnum.season5_door_rando": { "obj": "SettingsStringDataType.bool" },
+    "SettingsStringEnum.task_1_starred": { "obj": "SettingsStringDataType.bool" },
+    "SettingsStringEnum.task_2_starred": { "obj": "SettingsStringDataType.bool" },
+    "SettingsStringEnum.task_3_starred": { "obj": "SettingsStringDataType.bool" },
+    "SettingsStringEnum.task_4_starred": { "obj": "SettingsStringDataType.bool" },
+    "SettingsStringEnum.task_5_starred": { "obj": "SettingsStringDataType.bool" },
+    "SettingsStringEnum.task_6_starred": { "obj": "SettingsStringDataType.bool" },
+    "SettingsStringEnum.task_7_starred": { "obj": "SettingsStringDataType.bool" },
+    "SettingsStringEnum.task_8_starred": { "obj": "SettingsStringDataType.bool" },
     "SettingsStringEnum.switchsanity_enabled": { "obj": "SettingsStringDataType.bool" },
     "SettingsStringEnum.switchsanity_switch_isles_to_kroc_top": { "obj": "SwitchsanityKong" },
     "SettingsStringEnum.switchsanity_switch_isles_helm_lobby": { "obj": "SwitchsanityGone" },
@@ -2414,6 +2472,7 @@
   "SettingsStringListTypeMap": {
     "SettingsStringEnum.enemies_selected": { "obj": "Enemies" },
     "SettingsStringEnum.filler_items_selected": { "obj": "ItemRandoFiller" },
+    "SettingsStringEnum.dropsanity_levels_selected": { "obj": "Levels" },
     "SettingsStringEnum.glitches_selected": { "obj": "GlitchesSelected" },
     "SettingsStringEnum.tricks_selected": { "obj": "TricksSelected" },
     "SettingsStringEnum.item_rando_list_selected": {
@@ -2524,6 +2583,7 @@
     "SettingsStringEnum.hint_door_item_count": { "max": 3500, "min": 0 },
     "SettingsStringEnum.pause_hints_lockout_timer": { "max": 255, "min": 0 },
     "SettingsStringEnum.win_condition_count": { "max": 255, "min": 0 },
+    "SettingsStringEnum.required_task_count": { "max": 255, "min": 0 },
     "SettingsStringEnum.lives": { "max": 65535, "min": 1 },
     "SettingsStringEnum.task_1_count": { "max": 255, "min": 0 },
     "SettingsStringEnum.task_2_count": { "max": 255, "min": 0 },

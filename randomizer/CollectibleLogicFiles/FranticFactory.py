@@ -28,9 +28,7 @@ LogicRegions = {
         Collectible(Collectibles.banana, Kongs.tiny, lambda _: True, None, 7),  # Path to testing room
         Collectible(Collectibles.bunch, Kongs.tiny, lambda _: True, None, 1),  # Block tower side of Mini Monkey tunnel
         Collectible(Collectibles.bunch, Kongs.tiny, lambda l: l.mini or l.CanPhase(), None, 1),  # Spinning wheel
-        Collectible(Collectibles.balloon, Kongs.tiny, lambda l: l.feather, None, 1),  # By Snide's HQ
         Collectible(Collectibles.balloon, Kongs.tiny, lambda l: l.feather, None, 1),  # By Funky's
-        Collectible(Collectibles.bunch, Kongs.chunky, lambda _: True, None, 1),  # W3
         Collectible(Collectibles.balloon, Kongs.chunky, lambda l: l.pineapple, None, 1),  # Above Snide's room
 
         Collectible(Collectibles.coin, Kongs.donkey, lambda _: True, None, 3),  # Steps in block tower room
@@ -39,8 +37,13 @@ LogicRegions = {
         Collectible(Collectibles.coin, Kongs.diddy, lambda _: True, None, 5),  # Bottom of pole to R&D
         Collectible(Collectibles.coin, Kongs.lanky, lambda _: True, None, 4),  # Behind boxes under spinning wheel
         Collectible(Collectibles.coin, Kongs.tiny, lambda _: True, None, 5),  # Bottom of pole to Testing floor
-        Collectible(Collectibles.coin, Kongs.chunky, lambda _: True, None, 3),  # W3, Snide's side
         Collectible(Collectibles.coin, Kongs.chunky, lambda _: True, None, 4),  # Block Tower room, in alcoves
+    ],
+    Regions.SnideHole: [
+        Collectible(Collectibles.balloon, Kongs.tiny, lambda l: l.feather, None, 1),  # By Snide's HQ
+        Collectible(Collectibles.bunch, Kongs.chunky, lambda _: True, None, 1),  # W3
+
+        Collectible(Collectibles.coin, Kongs.chunky, lambda _: True, None, 3),  # W3, Snide's side
     ],
     Regions.RandDUpper: [
         Collectible(Collectibles.balloon, Kongs.donkey, lambda l: l.coconut, None, 1),

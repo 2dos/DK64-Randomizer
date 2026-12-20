@@ -73,7 +73,8 @@ proto.randomizer.proto.WinConditionTask.prototype.toObject = function(opt_includ
 proto.randomizer.proto.WinConditionTask.toObject = function(includeInstance, msg) {
   var f, obj = {
 condition: jspb.Message.getFieldWithDefault(msg, 1, 0),
-count: jspb.Message.getFieldWithDefault(msg, 2, 0)
+count: jspb.Message.getFieldWithDefault(msg, 2, 0),
+starred: jspb.Message.getBooleanFieldWithDefault(msg, 3, false)
   };
 
   if (includeInstance) {
@@ -118,6 +119,10 @@ proto.randomizer.proto.WinConditionTask.deserializeBinaryFromReader = function(m
       var value = /** @type {number} */ (reader.readInt32());
       msg.setCount(value);
       break;
+    case 3:
+      var value = /** @type {boolean} */ (reader.readBool());
+      msg.setStarred(value);
+      break;
     default:
       reader.skipField();
       break;
@@ -161,6 +166,13 @@ proto.randomizer.proto.WinConditionTask.serializeBinaryToWriter = function(messa
       f
     );
   }
+  f = message.getStarred();
+  if (f) {
+    writer.writeBool(
+      3,
+      f
+    );
+  }
 };
 
 
@@ -197,6 +209,24 @@ proto.randomizer.proto.WinConditionTask.prototype.getCount = function() {
  */
 proto.randomizer.proto.WinConditionTask.prototype.setCount = function(value) {
   return jspb.Message.setProto3IntField(this, 2, value);
+};
+
+
+/**
+ * optional bool starred = 3;
+ * @return {boolean}
+ */
+proto.randomizer.proto.WinConditionTask.prototype.getStarred = function() {
+  return /** @type {boolean} */ (jspb.Message.getBooleanFieldWithDefault(this, 3, false));
+};
+
+
+/**
+ * @param {boolean} value
+ * @return {!proto.randomizer.proto.WinConditionTask} returns this
+ */
+proto.randomizer.proto.WinConditionTask.prototype.setStarred = function(value) {
+  return jspb.Message.setProto3BooleanField(this, 3, value);
 };
 
 

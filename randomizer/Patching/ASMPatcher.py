@@ -32,6 +32,7 @@ from randomizer.Enums.Kongs import Kongs
 from randomizer.Enums.Maps import Maps
 from randomizer.Enums.Levels import Levels
 from randomizer.Enums.Locations import Locations
+from randomizer.Lists.Location import LocationListOriginal
 from randomizer.Lists.MapsAndExits import GetExitId, GetMapId
 from randomizer.Enums.Models import Model
 from randomizer.Patching.Patcher import ROM, LocalROM
@@ -255,6 +256,15 @@ def patchAssemblyCosmetic(ROM_COPY: ROM, settings: Settings, has_dom: bool = Tru
         writeValue(ROM_COPY, 0x806C8580, Overlay.Static, 0x15010002, offset_dict, 4)
         writeValue(ROM_COPY, 0x806C8584, Overlay.Static, 0x240B0000 | settings.menu_kong, offset_dict, 4)
         writeValue(ROM_COPY, 0x806C8588, Overlay.Static, 0xA08B0000, offset_dict, 4)
+    if settings.voice_sfx_data_randomized:
+        writeValue(ROM_COPY, 0x806B7FF6, Overlay.Static, settings.voice_sfx_data.get("get_out", 0x1A2), offset_dict)
+        writeValue(ROM_COPY, 0x800264F6, Overlay.Bonus, settings.voice_sfx_data.get("well_done", 0x143), offset_dict)
+        writeValue(ROM_COPY, 0x80027BCA, Overlay.Bonus, settings.voice_sfx_data.get("reload", 0x3BC), offset_dict)
+        writeValue(ROM_COPY, 0x8002825A, Overlay.Bonus, settings.voice_sfx_data.get("reload", 0x3BC), offset_dict)
+        writeValue(ROM_COPY, 0x800299B6, Overlay.Bonus, settings.voice_sfx_data.get("reload", 0x3BC), offset_dict)
+        writeValue(ROM_COPY, 0x8002A8C2, Overlay.Bonus, settings.voice_sfx_data.get("reload", 0x3BC), offset_dict)
+        writeValue(ROM_COPY, 0x80027DA2, Overlay.Bonus, settings.voice_sfx_data.get("hurry", 0x142), offset_dict)
+        writeValue(ROM_COPY, 0x806D7AA4, Overlay.Static, settings.voice_sfx_data.get("knock_out", 0x424), offset_dict)
 
 
 def isFasterCheckEnabled(spoiler, fast_check: FasterChecksSelected):
@@ -1504,11 +1514,22 @@ def patchAssembly(ROM_COPY: LocalROM, spoiler):
     if Types.Enemies in settings.shuffled_location_types:
         # Dropsanity
         writeFunction(ROM_COPY, 0x80729E54, Overlay.Static, "indicateCollectionStatus", offset_dict)
-        writeValue(ROM_COPY, 0x807278CA, Overlay.Static, 0xFFF, offset_dict)  # Disable enemy switching in Fungi
         writeFunction(ROM_COPY, 0x806BB310, Overlay.Static, "rulerEnemyDeath", offset_dict)
+        writeValue(ROM_COPY, 0x807278CA, Overlay.Static, 0xFFF, offset_dict)  # Disable enemy switching in Fungi
         writeFunction(ROM_COPY, 0x806ADFC0, Overlay.Static, "tomatoDeath", offset_dict)
         writeHook(ROM_COPY, 0x806680B4, Overlay.Static, "checkBeforeApplyingQuicksand", offset_dict)
         writeValue(ROM_COPY, 0x806680B8, Overlay.Static, 0x8E2C0058, offset_dict, 4)  # LW $t4, 0x58 ($s1)
+        # Leave enemies in unselected levels out of the pause menu check counts
+        dropsanity_levels = getSym("dropsanity_levels")
+        for location_id, location in LocationListOriginal.items():
+            if location.type == Types.Enemies and not IsItemSelected(settings.enemy_drop_rando, settings.dropsanity_levels_selected, location.level):
+                index = location_id - Locations.JapesMainEnemy_Start
+                value = readValue(ROM_COPY, dropsanity_levels + (index >> 1), Overlay.Custom, offset_dict, 1)
+                if index & 1:
+                    value = (value & 0xF0) | 9
+                else:
+                    value = (value & 0x0F) | 0x90
+                writeValue(ROM_COPY, dropsanity_levels + (index >> 1), Overlay.Custom, value, offset_dict, 1)
 
     remove_blockers = False
     if remove_blockers:
@@ -2152,7 +2173,7 @@ def patchAssembly(ROM_COPY: LocalROM, spoiler):
                 ROM_COPY.seek(0x1FFF800 + (index * 6))
                 ROM_COPY.writeMultipleBytes(int(duration * scale_down), 2)
                 ROM_COPY.writeMultipleBytes(int(cooldown * scale_down), 2)
-    if settings.HasWinRequirement(WinConditionComplex.kill_the_rabbit):
+    if settings.HasWinRequirement(WinConditionComplex.kill_the_rabbit) or settings.HasWinRequirement(WinConditionComplex.kill_the_rabbit_no_elmer):
         writeFunction(ROM_COPY, 0x806B2320, Overlay.Static, "winRabbitSeed", offset_dict)
         writeValue(ROM_COPY, 0x806B231A, Overlay.Static, 40, offset_dict)  # Change song that plays to success (for the laughs)
         # Make sure the rabbit always is there, even if the check is done

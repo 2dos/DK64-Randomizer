@@ -39,13 +39,19 @@ class Goal(Choice):
     - treasure_hurry: Run down the timer by collecting treasure! You win when the timer reaches 0. If you beat Helm, the wincon automatically changes to beating K. Rool.
     - krools_challenge: K. Rool's ship does not spawn until you collect All keys, Defeat All bosses, Play all Bonus Barrels, and collect All Blueprints.
     - kill_the_rabbit: Kill the rabbit in Chunky's igloo in Caves. Turn it to Ash. Simple as that.
+    - kill_the_rabbit_no_elmer: Kill the rabbit in Chunky's igloo in Caves. Turn it to Ash. Simple as that. (Turns off the Elmer Fudd text)
     - mechanical_fish: Shoot the Mechanical Fish's heart in Gloomy Galleon to win.
     - dk_arcade: Beat the second round of DK Arcade in Frantic Factory to win.
     - jetpac: Beat Jetpac in Cranky's Lab to win.
     - toy_monster: Defeat the Toy Monster in Frantic Factory to win.
     - rareware_gb: Return the Banana Fairies and collect the Banana Fairy Queen's reward to win.
     - blast_courses: Complete a certain number of Baboon Blast courses to win. See goal_quantity option for more info.
-    - tasks: Complete every task listed in the goal_tasks option to win. See goal_tasks option for more info.
+    - spider_boss: Kill the Spider Boss
+    - colored_bananas: Find a certain amount of colored bananas to win. See goal_quantity option for more info.
+    - giant_kosha: Kill the Giant Kosha at the top of Crystal Caves
+    - beanstalk: Grow the Beanstalk in Fungi Forest
+    - shut_down_blast_o_matic: Shut down the Blast-o-Matic in Hideout Helm
+    - tasks: Complete the tasks listed in the goal_tasks option to win. See goal_tasks option for more info.
     """
 
     display_name = "Goal"
@@ -75,6 +81,12 @@ class Goal(Choice):
     option_rareware_gb = 23
     option_blast_courses = 24
     option_tasks = 25
+    option_kill_the_rabbit_no_elmer = 26
+    option_spider_boss = 27
+    option_colored_bananas = 28
+    option_giant_kosha = 29
+    option_beanstalk = 30
+    option_shut_down_blast_o_matic = 31
     default = 7
 
 
@@ -114,6 +126,7 @@ class GoalQuantity(OptionDict):
 
     Valid Keys:
     - "golden_bananas"
+    - "colored_bananas"
     - "blueprints"
     - "company_coins"
     - "keys"
@@ -136,6 +149,7 @@ class GoalQuantity(OptionDict):
     min = 1
     max_values_dict: dict[str, int] = {
         "golden_bananas": 201,
+        "colored_bananas": 3500,
         "blueprints": 40,
         "company_coins": 2,
         "keys": 8,
@@ -166,6 +180,7 @@ class GoalQuantity(OptionDict):
 
     default = {
         "golden_bananas": 100,
+        "colored_bananas": 1000,
         "blueprints": 20,
         "company_coins": 2,
         "keys": 8,
@@ -182,20 +197,26 @@ class GoalQuantity(OptionDict):
 
 
 class GoalTasks(OptionDict):
-    """Determines the tasks you need to complete to goal when your goal is "tasks". Every listed task must be completed.
+    """Determines the tasks you need to complete to goal when your goal is "tasks".
 
     This option is ignored for every other goal. List up to 8 tasks, each one at most once.
+    How many of them you need to complete is set by required_task_count, and starred_tasks marks the ones you can't skip.
 
     Tasks that need an amount (maximum in parenthesis):
     - "keys" (8), "golden_bananas" (201), "blueprints" (40), "company_coins" (2), "medals" (40), "crowns" (10)
     - "fairies" (20), "rainbow_coins" (16), "pearls" (5), "bosses" (7), "bonuses" (53), "blast_courses" (7)
+    - "colored_bananas" (3500)
     - "kremling_kapture" (44): enemy types to photograph. Amounts above what your seed can photograph (Kasplats excluded) are lowered to that number.
 
     Tasks without an amount (use 1):
-    - "acquire_key_8", "dk_rap", "kill_the_rabbit", "bean", "mechanical_fish", "dk_arcade", "jetpac", "toy_monster", "rareware_gb"
+    - "acquire_key_8", "dk_rap", "kill_the_rabbit", "kill_the_rabbit_no_elmer", "spider_boss"
+    - "giant_kosha", "beanstalk", "shut_down_blast_o_matic", "beat_krool", "bean", "mechanical_fish", "dk_arcade", "jetpac", "toy_monster", "rareware_gb"
+
+    Random tasks:
+    - "random": how many random tasks to add. They count toward the 8 tasks, never repeat a listed task, and random_task_length sets how long they are.
 
     The tasks work like the goals with the same name, see the goal option for what each one means.
-    Having bonuses as a task disables auto_complete_bonus_barrels.
+    Listing bonuses as a task disables auto_complete_bonus_barrels.
 
     Valid Values:
     - a number from 1 to the maximum value for the task
@@ -212,7 +233,14 @@ class GoalTasks(OptionDict):
         "kremling_kapture": 44,
         "dk_rap": 1,
         "kill_the_rabbit": 1,
+        "kill_the_rabbit_no_elmer": 1,
+        "spider_boss": 1,
+        "giant_kosha": 1,
+        "beanstalk": 1,
+        "shut_down_blast_o_matic": 1,
+        "beat_krool": 1,
         "golden_bananas": 201,
+        "colored_bananas": 3500,
         "blueprints": 40,
         "company_coins": 2,
         "medals": 40,
@@ -229,6 +257,7 @@ class GoalTasks(OptionDict):
         "toy_monster": 1,
         "rareware_gb": 1,
         "blast_courses": 7,
+        "random": 8,
     }
 
     def verify(self, world: type[World], player_name: str, plando_options: PlandoOptions) -> None:
@@ -240,6 +269,8 @@ class GoalTasks(OptionDict):
                 raise OptionError(f"{key} is not a valid key for goal_tasks.")
         if len(self.value) > self.max_tasks:
             raise OptionError(f"goal_tasks can list at most {self.max_tasks} tasks.")
+        if isinstance(self.value.get("random"), numbers.Integral) and len(self.value) - 1 + self.value["random"] > self.max_tasks:
+            raise OptionError(f"goal_tasks can have at most {self.max_tasks} tasks, random tasks included.")
 
         accumulated_errors = []
         for key, value in self.value.items():
@@ -248,6 +279,39 @@ class GoalTasks(OptionDict):
             raise OptionError("Found errors with option goal_tasks:\n" + "\n".join(accumulated_errors))
 
     default = {"keys": 8, "golden_bananas": 100}
+
+
+class RequiredTaskCount(Range):
+    """Determines how many of the goal_tasks you need to complete when your goal is "tasks".
+
+    Starred tasks count toward this number. If it is higher than the number of tasks, every task is needed.
+    """
+
+    display_name = "Required Task Count"
+    range_start = 1
+    range_end = 8
+    default = 8
+
+
+class StarredTasks(OptionList):
+    """Determines which of the goal_tasks you always need to complete, even when required_task_count lets you skip some.
+
+    Use the names from goal_tasks, other names are ignored. "random" stars every random task.
+    """
+
+    display_name = "Starred Tasks"
+    valid_keys = set(GoalTasks.max_values_dict)
+    default = []
+
+
+class RandomTaskLength(Choice):
+    """Determines how long the random tasks in goal_tasks take to complete."""
+
+    display_name = "Random Task Length"
+    option_short = 0
+    option_medium = 1
+    option_long = 2
+    default = 0
 
 
 class OpenLobbies(Toggle):
@@ -1100,7 +1164,7 @@ class ItemPool(OptionList):
     - "boulders": Throwable boulder/keg checks
     - "balloons": Colored Balloon checks
     - "breakables": Breakable object checks (boxes, etc.)
-    - "dropsanity": Enemy drop checks
+    - "dropsanity": Enemy drop checks (dropsanity_levels picks which levels)
     """
 
     display_name = "Item Pool"
@@ -1123,6 +1187,38 @@ class ItemPool(OptionList):
         invalid = [k for k in self.value if k not in self.valid_keys]
         if invalid:
             raise OptionError(f"Invalid item_pool keys: {', '.join(invalid)}. Must be one of: {', '.join(sorted(self.valid_keys))}")
+
+
+class DropsanityLevels(OptionList):
+    """Determines which levels' enemies drop items when dropsanity is in the item pool.
+
+    Leave empty to shuffle the enemies in every level. Enemies in levels that aren't picked keep their vanilla drops.
+
+    Valid Keys:
+    "JungleJapes"
+    "AngryAztec"
+    "FranticFactory"
+    "GloomyGalleon"
+    "FungiForest"
+    "CrystalCaves"
+    "CreepyCastle"
+    "HideoutHelm"
+    "DKIsles"
+    """
+
+    display_name = "Dropsanity Levels"
+    valid_keys = {
+        "JungleJapes",
+        "AngryAztec",
+        "FranticFactory",
+        "GloomyGalleon",
+        "FungiForest",
+        "CrystalCaves",
+        "CreepyCastle",
+        "HideoutHelm",
+        "DKIsles",
+    }
+    default = []
 
 
 class RandomizeBlockers(DefaultOnToggle):
@@ -2353,6 +2449,7 @@ class DK64Options(PerGameCommonOptions):
     shopkeeper_hints: ShopkeeperHints
     microhints: MicroHints
     item_pool: ItemPool
+    dropsanity_levels: DropsanityLevels
     logic_type: LogicType
     tricks_selected: TricksSelected
     half_medal_percentage: HalfMedalPercentage
@@ -2387,6 +2484,9 @@ class DK64Options(PerGameCommonOptions):
     puzzle_rando: PuzzleRando
     goal_quantity: GoalQuantity
     goal_tasks: GoalTasks
+    required_task_count: RequiredTaskCount
+    starred_tasks: StarredTasks
+    random_task_length: RandomTaskLength
     select_starting_kong: SelectStartingKong
     ice_floor_weight: IceFloorWeight
     paper_weight: PaperTrapWeight
@@ -2428,6 +2528,9 @@ dk64_option_groups: List[OptionGroup] = [
             RequireBeatingKrool,
             GoalQuantity,
             GoalTasks,
+            RequiredTaskCount,
+            StarredTasks,
+            RandomTaskLength,
             NumberOfStartingKeys,
             HelmPhaseCount,
             HelmDoor1Item,
@@ -2473,6 +2576,7 @@ dk64_option_groups: List[OptionGroup] = [
             StartingMovePool5Count,
             HelmKeyLock,
             ItemPool,
+            DropsanityLevels,
             HalfMedalPercentage,
             SnideMaximum,
         ],

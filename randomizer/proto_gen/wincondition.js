@@ -85,7 +85,9 @@ type: jspb.Message.getFieldWithDefault(msg, 1, 0),
 quantity: (f = jspb.Message.getField(msg, 2)) == null ? undefined : f,
 spawnsShip: jspb.Message.getBooleanFieldWithDefault(msg, 3, false),
 tasksList: jspb.Message.toObjectList(msg.getTasksList(),
-    proto.randomizer.proto.WinConditionTask.toObject, includeInstance)
+    proto.randomizer.proto.WinConditionTask.toObject, includeInstance),
+requiredTaskCount: (f = jspb.Message.getField(msg, 5)) == null ? undefined : f,
+taskJamboree: jspb.Message.getFieldWithDefault(msg, 6, 0)
   };
 
   if (includeInstance) {
@@ -138,6 +140,14 @@ proto.randomizer.proto.WinCondition.deserializeBinaryFromReader = function(msg, 
       var value = new proto.randomizer.proto.WinConditionTask;
       reader.readMessage(value,proto.randomizer.proto.WinConditionTask.deserializeBinaryFromReader);
       msg.addTasks(value);
+      break;
+    case 5:
+      var value = /** @type {number} */ (reader.readInt32());
+      msg.setRequiredTaskCount(value);
+      break;
+    case 6:
+      var value = /** @type {number} */ (reader.readInt32());
+      msg.setTaskJamboree(value);
       break;
     default:
       reader.skipField();
@@ -195,6 +205,20 @@ proto.randomizer.proto.WinCondition.serializeBinaryToWriter = function(message, 
       4,
       f,
       proto.randomizer.proto.WinConditionTask.serializeBinaryToWriter
+    );
+  }
+  f = /** @type {number} */ (jspb.Message.getField(message, 5));
+  if (f != null) {
+    writer.writeInt32(
+      5,
+      f
+    );
+  }
+  f = message.getTaskJamboree();
+  if (f !== 0) {
+    writer.writeInt32(
+      6,
+      f
     );
   }
 };
@@ -335,6 +359,60 @@ proto.randomizer.proto.WinCondition.prototype.addTasks = function(opt_value, opt
  */
 proto.randomizer.proto.WinCondition.prototype.clearTasksList = function() {
   return this.setTasksList([]);
+};
+
+
+/**
+ * optional int32 required_task_count = 5;
+ * @return {number}
+ */
+proto.randomizer.proto.WinCondition.prototype.getRequiredTaskCount = function() {
+  return /** @type {number} */ (jspb.Message.getFieldWithDefault(this, 5, 0));
+};
+
+
+/**
+ * @param {number} value
+ * @return {!proto.randomizer.proto.WinCondition} returns this
+ */
+proto.randomizer.proto.WinCondition.prototype.setRequiredTaskCount = function(value) {
+  return jspb.Message.setField(this, 5, value);
+};
+
+
+/**
+ * Clears the field making it undefined.
+ * @return {!proto.randomizer.proto.WinCondition} returns this
+ */
+proto.randomizer.proto.WinCondition.prototype.clearRequiredTaskCount = function() {
+  return jspb.Message.setField(this, 5, undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.randomizer.proto.WinCondition.prototype.hasRequiredTaskCount = function() {
+  return jspb.Message.getField(this, 5) != null;
+};
+
+
+/**
+ * optional int32 task_jamboree = 6;
+ * @return {number}
+ */
+proto.randomizer.proto.WinCondition.prototype.getTaskJamboree = function() {
+  return /** @type {number} */ (jspb.Message.getFieldWithDefault(this, 6, 0));
+};
+
+
+/**
+ * @param {number} value
+ * @return {!proto.randomizer.proto.WinCondition} returns this
+ */
+proto.randomizer.proto.WinCondition.prototype.setTaskJamboree = function(value) {
+  return jspb.Message.setProto3IntField(this, 6, value);
 };
 
 

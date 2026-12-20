@@ -33,11 +33,18 @@ GOAL_MAPPING = {
     Goal.option_toy_monster: WinConditionComplex.bad_hit_detection_man,
     Goal.option_rareware_gb: WinConditionComplex.rareware_gb_check,
     Goal.option_blast_courses: WinConditionComplex.blast_courses,
+    Goal.option_kill_the_rabbit_no_elmer: WinConditionComplex.kill_the_rabbit_no_elmer,
+    Goal.option_spider_boss: WinConditionComplex.spider_boss,
+    Goal.option_colored_bananas: WinConditionComplex.req_cb,
+    Goal.option_giant_kosha: WinConditionComplex.giant_kosha,
+    Goal.option_beanstalk: WinConditionComplex.beanstalk,
+    Goal.option_shut_down_blast_o_matic: WinConditionComplex.shut_down_blast_o_matic,
     Goal.option_tasks: WinConditionComplex.tasks,
 }
 # List of goals that care about the quantity field
 QUANTITY_GOALS = {
     Goal.option_golden_bananas: "golden_bananas",
+    Goal.option_colored_bananas: "colored_bananas",
     Goal.option_blueprints: "blueprints",
     Goal.option_company_coins: "company_coins",
     Goal.option_keys: "keys",
@@ -54,6 +61,7 @@ QUANTITY_GOALS = {
 # Maximum possible goals for each wincon
 QUANTITY_MAX = {
     "golden_bananas": 201,
+    "colored_bananas": 3500,
     "blueprints": 40,
     "company_coins": 2,
     "keys": 8,
@@ -66,14 +74,16 @@ QUANTITY_MAX = {
     "bonuses": 53,
     "kremling_kapture": 44,
     "blast_courses": 7,
+    "random": 8,  # Random tasks in goal_tasks
 }
-TASK_GOALS = {task_name: GOAL_MAPPING[Goal.options[task_name]] for task_name in GoalTasks.max_values_dict}
+TASK_GOALS = {task_name: GOAL_MAPPING[Goal.options[task_name]] for task_name in GoalTasks.max_values_dict if task_name in Goal.options}
+TASK_GOALS["beat_krool"] = WinConditionComplex.beat_krool
 
 
 def calculate_quantity(wincon_name: str, option_value: typing.Any, random: Random):
     """Calculate bounds of wincon value."""
     assert wincon_name in QUANTITY_MAX.keys()
-    requested_quantity = option_value.get(wincon_name, GoalQuantity.default[wincon_name])
+    requested_quantity = option_value.get(wincon_name, GoalQuantity.default.get(wincon_name))
 
     try:
         # Try the easy case where this is just a number first
@@ -88,13 +98,18 @@ def calculate_quantity(wincon_name: str, option_value: typing.Any, random: Rando
         return random.randrange(lower_bound, upper_bound)
 
 
-def build_goal_tasks(goal_tasks: typing.Dict[str, typing.Any], random: Random) -> typing.List[typing.Tuple[WinConditionComplex, int]]:
-    """Turn the goal_tasks option into (win condition, amount) pairs, in the order they were listed."""
+def build_goal_tasks(goal_tasks: typing.Dict[str, typing.Any], starred_tasks: typing.List[str], random: Random) -> typing.List[typing.Tuple[WinConditionComplex, int, bool]]:
+    """Turn the goal_tasks option into (win condition, amount, starred) entries, in the order they were listed."""
     tasks = []
     for task_name in list(goal_tasks.keys())[: GoalTasks.max_tasks]:
         # Tasks without an amount, like jetpac, only need doing once
         count = calculate_quantity(task_name, goal_tasks, random) if task_name in QUANTITY_MAX else 1
-        tasks.append((TASK_GOALS[task_name], count))
+        if task_name == "random":
+            # The amount is how many random tasks to add, as many as fit next to the listed ones.
+            count = min(count, GoalTasks.max_tasks - (len(goal_tasks) - 1))
+            tasks.extend([(WinConditionComplex.random, 1, task_name in starred_tasks)] * count)
+        else:
+            tasks.append((TASK_GOALS[task_name], count, task_name in starred_tasks))
     return tasks
 
 
@@ -112,6 +127,7 @@ def pp_wincon(win_condition_item, wc_count=0):
         WinConditionComplex.req_crown: f"{wc_count} Crown{'s' if wc_count != 1 else ''}",
         WinConditionComplex.req_fairy: f"{wc_count} Fair{'ies' if wc_count != 1 else 'y'}",
         WinConditionComplex.req_gb: f"{wc_count} Golden Banana{'s' if wc_count != 1 else ''}",
+        WinConditionComplex.req_cb: f"{wc_count} Colored Banana{'s' if wc_count != 1 else ''}",
         WinConditionComplex.req_key: f"{wc_count} Key{'s' if wc_count != 1 else ''}",
         WinConditionComplex.req_medal: f"{wc_count} Medal{'s' if wc_count != 1 else ''}",
         WinConditionComplex.req_pearl: f"{wc_count} Pearl{'s' if wc_count != 1 else ''}",
@@ -120,6 +136,11 @@ def pp_wincon(win_condition_item, wc_count=0):
         WinConditionComplex.req_bosses: f"{wc_count} Boss{'es' if wc_count != 1 else ''}",
         WinConditionComplex.krools_challenge: "Krool's Challenge",
         WinConditionComplex.kill_the_rabbit: "Kill the Rabbit",
+        WinConditionComplex.kill_the_rabbit_no_elmer: "Kill the Rabbit (No Elmer Fudd)",
+        WinConditionComplex.spider_boss: "Kill the Spider Boss",
+        WinConditionComplex.giant_kosha: "Kill the Giant Kosha",
+        WinConditionComplex.beanstalk: "Grow the Beanstalk",
+        WinConditionComplex.shut_down_blast_o_matic: "Shut down the Blast-o-Matic",
         WinConditionComplex.mech_fish: "Shoot the Mechanical Fish",
         WinConditionComplex.arcade: "Beat DK Arcade Round 2",
         WinConditionComplex.jetpac: "Beat Jetpac",
@@ -140,5 +161,6 @@ def pp_tasks(settings) -> typing.List[str]:
     for task_index in range(1, 9):
         condition = getattr(settings, f"task_{task_index}_condition")
         if condition != WinConditionComplex.inactive:
-            tasks.append(pp_wincon(condition, getattr(settings, f"task_{task_index}_count")))
+            task = pp_wincon(condition, getattr(settings, f"task_{task_index}_count"))
+            tasks.append(f"{task} (Starred)" if getattr(settings, f"task_{task_index}_starred") else task)
     return tasks
