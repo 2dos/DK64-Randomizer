@@ -39,7 +39,7 @@ with open("include/build_os.h", "w") as fh:
     fh.write("#define IS_WINDOWS\n")
 source_asm = []
 created_asm = {}
-for root, dirs, files in os.walk("src/minigames"):
+for root, dirs, files in os.walk(os.path.join("src", "minigames")):
     for file in files:
         if not file.endswith(".c"):
             continue
@@ -101,7 +101,7 @@ with open("asm/objects.asm", "w") as obj_asm:
                     first_line = fh.readlines()[0]
                     if "//avoid" in first_line:
                         continue
-                    if src_path in source_asm:
+                    if pth in source_asm:
                         continue
                     if "// minigame:" in first_line:
                         minigame = first_line.split("// minigame:")[1].strip()
@@ -172,7 +172,7 @@ for minigame in genned_minigames:
         asm.write(f".include \"asm/minigames/{minigame}/objects.asm\"\n")
         asm.write(".close // Close the ROM file\n")
     BASE_DIR = os.getcwd()
-    armips = os.path.join(BASE_DIR, "build", "armips", "build", "armips")
+    armips = os.path.join(BASE_DIR, "build", "armips.exe")
     asm = os.path.join(BASE_DIR, "asm", "minigames", minigame, "main.asm")
     sym = os.path.join(BASE_DIR, "minigame", f"{minigame}-symbols.sym")
 
