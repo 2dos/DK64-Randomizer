@@ -1737,7 +1737,7 @@ window.SELECTOR_INFO = {
       "is_check": false,
       "is_dummy": false,
       "item_count": 0,
-      "name": "WotH Location",
+      "name": "Way of the Hoard",
       "num_val": 0,
       "shift": 0,
       "tied": "",
@@ -1759,6 +1759,19 @@ window.SELECTOR_INFO = {
     },
     {
       "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Foreseen Pathless",
+      "num_val": 0,
+      "shift": 0,
+      "tied": "",
+      "tooltip": "Hints that tell you an item that is not on any Way of the Hoard paths",
+      "value": "ForeseenPathless"
+    },
+    {
+      "check_count": 0,
       "default": 1,
       "is_check": false,
       "is_dummy": false,
@@ -1767,8 +1780,21 @@ window.SELECTOR_INFO = {
       "num_val": 0,
       "shift": 0,
       "tied": "",
-      "tooltip": "Hints that tell you how many vials are in a specific region",
+      "tooltip": "Hints that tell you how many vials (or other items relevant to your settings) are in a specific region",
       "value": "RegionItemCount"
+    },
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Seeking",
+      "num_val": 0,
+      "shift": 0,
+      "tied": "",
+      "tooltip": "Hints that tell you the total number of vials in a given region and one of them is important.",
+      "value": "Seeking"
     }
   ],
   "glitches": [

@@ -173,6 +173,7 @@ class HintSet:
         self.unhintedScore = 0
         self.worstHintedLocations = {}
         self.globally_hinted_location_ids = []
+        self.hinted_region_names = []
 
     def getRandomHintLocation(self, random, location_list=None, kongs=None, levels=None, move_name=None) -> HintLocation:
         """Return an unoccupied hint location. The parameters can be used to specify location requirements."""
@@ -226,7 +227,7 @@ class HintSet:
                 del hint_tree[Locations.HelmKey]
         # Decorate the tree with information from our placed hints
         for hint in self.hints:
-            # Hints with direct locations are either Multipath hints, WotH hints, Entrance hints, or Kong hints
+            # Hints with direct locations are either Multipath hints, WotH hints, Entrance hints, Seeking hints, or Kong hints
             if hint.related_location is not None and hint.related_location in hint_tree.keys() and hint.hint_type != HintType.Joke:  # ...or it's the WotB hint, what a guy
                 if hint.hint_type == HintType.Multipath:
                     hint_tree[hint.related_location].path_hinted = True
@@ -239,8 +240,8 @@ class HintSet:
                 # Anything that isn't a multipath hint here is functionally a WotH hint
                 else:
                     hint_tree[hint.related_location].woth_hinted = True
-            elif hint.hint_type == HintType.RegionItemCount:
-                # Region item count (scouring) hints don't tell you how valuable any of the items are, but it gives you something to look into, so it's a weaker hint
+            if hint.hint_type == HintType.RegionItemCount or hint.hint_type == HintType.Seeking:
+                # Region item count (scouring/seeking) hints don't tell you how valuable any of the items are, but it gives you something to look into, so it's a weaker hint
                 location_ids_in_region = GetLocationIdsInHintRegion(spoiler, hint.related_hint_region_id)
                 for loc_id in location_ids_in_region:
                     if loc_id in hint_tree.keys():
@@ -733,6 +734,7 @@ class HintTypeInfo:
     """Class that represents additional information about a Hint Type."""
 
     def __init__(self, name: str, description: str, hint_type: HintType, default_weight: int, classification: str, hidden: bool = False, guaranteed_amount=0):
+        """Initialize hint type info."""
         self.name = name
         self.description = description
         self.hint_type = hint_type
@@ -753,7 +755,7 @@ HintTypeInfos = {
     ),
     # Joke = 1
     HintType.Joke: HintTypeInfo(
-        name="Joke", description="A joke hint that is not useful for progression, but is very funny", hint_type=HintType.Joke, default_weight=1, classification="guaranteed", guaranteed_amount=1
+        name="Joke", description="A joke hint that is not useful for progression, but is very funny", hint_type=HintType.Joke, default_weight=0.1, classification="guaranteed", guaranteed_amount=1
     ),
     # KRoolOrder = 2
     HintType.KRoolOrder: HintTypeInfo(
@@ -831,7 +833,7 @@ HintTypeInfos = {
         name="Entrance V2",
         description="Hints that tell you an entrance that has a required item behind it",
         hint_type=HintType.EntranceV2,
-        default_weight=1.1,
+        default_weight=1.4,
         classification="filler",
     ),
     # RequiredKongHint = 12
@@ -879,10 +881,10 @@ HintTypeInfos = {
     ),
     # WothLocation = 17
     HintType.WothLocation: HintTypeInfo(
-        name="WotH Location",
+        name="Way of the Hoard",
         description="Hints that tell you a location that contains a required item",
         hint_type=HintType.WothLocation,
-        default_weight=1.1,
+        default_weight=1.5,
         classification="filler",
     ),
     # FoolishMove = 18
@@ -903,9 +905,8 @@ HintTypeInfos = {
         name="Foreseen Pathless",
         description="Hints that tell you an item that is not on any Way of the Hoard paths",
         hint_type=HintType.ForeseenPathless,
-        default_weight=1,
+        default_weight=0.4,
         classification="filler",
-        hidden=True,  # Disabled due to very advanced logic knowledge requirements - could be enabled now that it's opt-in?
     ),
     # Multipath = 21
     HintType.Multipath: HintTypeInfo(
@@ -918,9 +919,9 @@ HintTypeInfos = {
     # RegionItemCount = 22
     HintType.RegionItemCount: HintTypeInfo(
         name="Scouring",
-        description="Hints that tell you how many vials are in a specific region",
+        description="Hints that tell you how many vials (or other items relevant to your settings) are in a specific region",
         hint_type=HintType.RegionItemCount,
-        default_weight=0.9,
+        default_weight=0.8,
         classification="filler",
     ),
     # ItemHinting = 23
@@ -947,6 +948,13 @@ HintTypeInfos = {
         hint_type=HintType.RequiredSlamHint,
         default_weight=1,
         classification="guaranteed",
+    ),
+    HintType.Seeking: HintTypeInfo(
+        name="Seeking",
+        description="Hints that tell you the total number of vials in a given region and one of them is important.",
+        hint_type=HintType.Seeking,
+        default_weight=1.1,
+        classification="filler",
     ),
 }
 

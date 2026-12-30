@@ -26,6 +26,7 @@
         "RegionItemCount": 22,
         "ItemHinting": 23,
         "Plando": 24,
-        "RequiredSlamHint": 25
+        "RequiredSlamHint": 25,
+        "Seeking": 26
     }
 }

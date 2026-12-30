@@ -1,3 +1,5 @@
+"""Reworked hint compilation based on the core idea of flexible hint type selection."""
+
 from math import ceil, floor
 
 from randomizer.Enums.Items import Items
@@ -79,6 +81,9 @@ def CompileHints2(spoiler: Spoiler) -> bool:
     useless_locations = CalculateUselessLocations(spoiler)
     multipath_dict_hints, multipath_dict_goals = GenerateMultipathDict(spoiler, useless_locations)
 
+    # Guarantee we have some filler to work with, even if it's joke hints.
+    if chosen_filler_hint_types is None or len(chosen_filler_hint_types) == 0:
+        chosen_filler_hint_types = [HintType.Joke]
     # Establish initial filler hint weights - these may change as HintSet generations are attempted
     filler_hint_weights = {}
     for hint_type in chosen_filler_hint_types:
@@ -127,6 +132,8 @@ def CompileHints2(spoiler: Spoiler) -> bool:
                 hintset.expectedDistribution[HintType.RequiredHelmDoorHint] += 1
             if spoiler.settings.coin_door_random:
                 hintset.expectedDistribution[HintType.RequiredHelmDoorHint] += 1
+        if HintType.Joke in chosen_guaranteed_hint_types:
+            hintset.expectedDistribution[HintType.Joke] = 1
 
         remaining_hint_space = hintset.hint_cap - sum(hintset.expectedDistribution.values())
 
@@ -260,6 +267,12 @@ def CompileHints2(spoiler: Spoiler) -> bool:
 
         remaining_hint_space = hintset.hint_cap - sum(hintset.expectedDistribution.values())
 
+        # We want to guarantee at least one of each chosen filler hint the user requested
+        if remaining_hint_space > len(chosen_filler_hint_types):
+            for hint_type in chosen_filler_hint_types:
+                hintset.expectedDistribution[hint_type] = 1
+                remaining_hint_space = hintset.hint_cap - sum(hintset.expectedDistribution.values())
+
         # If we're under the cap, fill with filler hints, proportional to their weights
         if remaining_hint_space > 0:
             expected_amounts = {}
@@ -267,7 +280,7 @@ def CompileHints2(spoiler: Spoiler) -> bool:
             for hint_type in chosen_filler_hint_types:
                 weight = filler_hint_weights[hint_type]
                 expected_amounts[hint_type] = (weight / total_filler_weight) * remaining_hint_space
-                hintset.expectedDistribution[hint_type] = floor(expected_amounts[hint_type])
+                hintset.expectedDistribution[hint_type] += floor(expected_amounts[hint_type])
                 expected_amounts[hint_type] -= hintset.expectedDistribution[hint_type]  # This cuts off the whole number, leaving only the decimal
             # Because of the flooring, we may have some remaining hint space to fill - fill it with the most "deserving" hint types, based on that trailing decimal
             remaining_hint_space = hintset.hint_cap - sum(hintset.expectedDistribution.values())
@@ -280,11 +293,7 @@ def CompileHints2(spoiler: Spoiler) -> bool:
                     hintset.expectedDistribution[hint_type] += 1
                     remaining_hint_space -= 1
 
-        # Assemble a set of hints for this distribution, placed by type from most-restrictive to least restrictive
-        # - Identical to before, I think
-        #  - Can we isolate hint generation by type? e.g. generate_hint(hint_type)?
-        #   - Probably a problem for the future - order of operations can come later (big problems with guaranteed path hints for all endpoints, for example)
-
+        # At last we can begin placing hints:
         # Plando hints must be placed first, as they have a designated location and message
         if spoiler.settings.enable_plandomizer:
             plando_hints_placed = 0
@@ -849,7 +858,7 @@ def CompileHints2(spoiler: Spoiler) -> bool:
                         sorted_unhinted_locs = sorted(hintset.wothLocationUnhintedScores.items(), key=lambda x: x[1], reverse=True)
                         while hinted_loc_id is None and any(sorted_unhinted_locs):
                             candidate_loc_id = sorted_unhinted_locs.pop(0)[0]
-                            # If the top candidate is hintable list, we're done here
+                            # If the top candidate is hintable, we're done here
                             if candidate_loc_id in hintable_location_ids:
                                 hinted_loc_id = candidate_loc_id
                 if hinted_loc_id is None:
@@ -859,7 +868,7 @@ def CompileHints2(spoiler: Spoiler) -> bool:
                 while rerolls < hint_reroll_cap and hinted_loc_id in hintset.globally_hinted_location_ids and spoiler.settings.random.random() <= hint_reroll_chance:
                     hinted_loc_id = spoiler.settings.random.choice(hintable_location_ids)
                     rerolls += 1
-                # After this point, the path_location_id is locked in and cannot be changed!
+                # After this point, the hinted_loc_id is locked in and cannot be changed!
 
                 hintset.globally_hinted_location_ids.append(hinted_loc_id)
                 hintable_location_ids.remove(hinted_loc_id)
@@ -872,6 +881,92 @@ def CompileHints2(spoiler: Spoiler) -> bool:
                     continue
                 hint_color = level_colors[spoiler.LocationList[hinted_loc_id].level]
                 message = f"{hint_color}{spoiler.LocationList[hinted_loc_id].name}{hint_color} is on the \x04Way of the Hoard\x04."
+                hint_location.related_location = hinted_loc_id
+                hint_location.hint_type = HintType.WothLocation
+                UpdateHint(hint_location, message)
+                placed_woth_hints += 1
+                if placed_woth_hints == hintset.expectedDistribution[HintType.WothLocation]:
+                    hint_location.is_last_woth_hint = True
+
+        # Seeking hints are upgraded Scouring hints that only tell you about regions containing a WotH vial.
+        # These are functionally the same as WotH hints under the hood, so nearly all the logic remains the same.
+        if HintType.Seeking in hintset.expectedDistribution and hintset.expectedDistribution[HintType.Seeking] > 0:
+            hintable_location_ids = []
+            hintable_regions_by_location = {}
+            for location_id in spoiler.woth_locations:
+                location = spoiler.LocationList[location_id]
+                # Only hint things that are in shuffled locations - don't hint starting moves because you can't know which move it refers to and don't hint the Helm Key if you know key 8 is there
+                if (
+                    location.type in spoiler.settings.shuffled_location_types
+                    and location.type not in (Types.TrainingBarrel, Types.PreGivenMove, Types.Climbing, Types.Cannons)
+                    and not (spoiler.settings.key_8_helm and location_id == Locations.HelmKey)
+                ):
+                    # Two key differences: no shop locations, we're only concerned with Vial items here
+                    location = spoiler.LocationList[location_id]
+                    if location.type == Types.Shop or ItemList[location.item].type not in (Types.Shop, Types.TrainingBarrel, Types.Shockwave, Types.Climbing, Types.Cannons):
+                        continue
+                    hintable_location_ids.append(location_id)
+                    hintable_regions_by_location[location_id] = GetRegionIdOfLocation(spoiler, location_id)
+            spoiler.settings.random.shuffle(hintable_location_ids)
+            placed_woth_hints = 0
+            while placed_woth_hints < hintset.expectedDistribution[HintType.Seeking]:
+                # If you run out of hintable woth locations, throw in a foolish for their troubles - this should only happen if there's very few late woth locations.
+                if len(hintable_location_ids) == 0:
+                    hintset.expectedDistribution[HintType.Seeking] -= 1
+                    if HintType.FoolishRegion in hintset.expectedDistribution:
+                        hintset.expectedDistribution[HintType.FoolishRegion] += 1
+                    elif HintType.RegionItemCount in hintset.expectedDistribution:
+                        hintset.expectedDistribution[HintType.RegionItemCount] += 1
+                    else:
+                        hintset.expectedDistribution[HintType.Joke] += 1
+                    continue
+                hinted_loc_id = None
+                # Use our last *seeking* hint to hint the currently most unhinted location
+                if hintset.expectedDistribution[HintType.WothLocation] - placed_woth_hints == 1:
+                    hintset.CalculateHintScores(spoiler, multipath_dict_goals)
+                    if any(hintset.wothLocationUnhintedScores.keys()):
+                        # Sort the locations by unhinted score from the scored hintset
+                        sorted_unhinted_locs = sorted(hintset.wothLocationUnhintedScores.items(), key=lambda x: x[1], reverse=True)
+                        while hinted_loc_id is None and any(sorted_unhinted_locs):
+                            candidate_loc_id = sorted_unhinted_locs.pop(0)[0]
+                            # If the top candidate is hintable, we're done here
+                            if candidate_loc_id in hintable_location_ids:
+                                hinted_loc_id = candidate_loc_id
+                if hinted_loc_id is None:
+                    hinted_loc_id = spoiler.settings.random.choice(hintable_location_ids)
+                # Soft reroll duplicate hints based on hint reroll parameters
+                rerolls = 0
+                while rerolls < hint_reroll_cap and hinted_loc_id in hintset.globally_hinted_location_ids and spoiler.settings.random.random() <= hint_reroll_chance:
+                    hinted_loc_id = spoiler.settings.random.choice(hintable_location_ids)
+                    rerolls += 1
+                # After this point, the hinted_loc_id is locked in and cannot be changed!
+
+                region = spoiler.RegionList[hintable_regions_by_location[hinted_loc_id]]
+                hintset.hinted_region_names.append(region.hint_name)
+                hintset.globally_hinted_location_ids.append(hinted_loc_id)
+                hintable_location_ids.remove(hinted_loc_id)
+                # Also remove any other location that shares this region so as to not scour hint the same region twice
+                for loc_id, region_id in hintable_regions_by_location.items():
+                    if region_id == hintable_regions_by_location[hinted_loc_id] and loc_id in hintable_location_ids:
+                        # This could lead to trouble if multiple items in the same region are WotH, but you know what they say: clear your hinted regions, eh?
+                        hintable_location_ids.remove(loc_id)
+
+                # Attempt to find a door that will be accessible before the location is
+                hint_options = hintset.getHintLocationsForAccessibleHintItems(spoiler.accessible_hints_for_location[hinted_loc_id])
+                if len(hint_options) > 0:
+                    hint_location = spoiler.settings.random.choice(hint_options)
+                # If there are no doors available, it's likely a very early woth location. Go find a better location to hint.
+                else:
+                    continue
+
+                # We guarantee there's a potion in this region by filtering down to Potion WotH locations earlier
+                region_potion_data = spoiler.region_hintable_count[region.hint_name]["Potion"]
+
+                hint_color = level_colors[spoiler.LocationList[hinted_loc_id].level]
+                plural = "s" if region_potion_data["count"] > 1 else ""
+                lies = "lie" if plural else "lies"
+                article = "a" if plural else "the"
+                message = f"There {lies} {region_potion_data["count"]} vial{plural} in the {hint_color}{HINT_REGION_PAIRING.get(region.hint_name, region.hint_name.name)}{hint_color}. Seeking out {article} vial there should prove useful."
                 hint_location.related_location = hinted_loc_id
                 hint_location.hint_type = HintType.WothLocation
                 UpdateHint(hint_location, message)
@@ -940,11 +1035,11 @@ def CompileHints2(spoiler: Spoiler) -> bool:
                 hint_location.hint_type = HintType.FoolishRegion
                 UpdateHint(hint_location, message)
 
-        # TEMPORARILY SHELVED - may revisit in the future with either more processing power or a more clever approach
         # Pathless hints are the evolution of foolish moves - it hints a move that is not on the path to anything else.
         # You may use a pathless move as a part of an either/or, but it will not be strictly required for anything.
         # Slams are banned from being hinted this way cause I do not want to deal with that *at all*
         # Hints are weighted towards more impactful things: guns, instruments, and good training moves.
+        # Experts only! This demands you understand what *precisely* pathless means to avoid pitfalls of conflicting hints.
         if HintType.ForeseenPathless in hintset.expectedDistribution and hintset.expectedDistribution[HintType.ForeseenPathless] > 0:
             pathless_move_score = {}
             for move in spoiler.pathless_moves:
@@ -997,6 +1092,7 @@ def CompileHints2(spoiler: Spoiler) -> bool:
         # Currently it randomly picks a region that has a non-zero amount of potions in it, but it cannot hint shop regions.
         if HintType.RegionItemCount in hintset.expectedDistribution and hintset.expectedDistribution[HintType.RegionItemCount] > 0:
             hintable_region_names = list(spoiler.region_hintable_count.keys())
+            hintable_region_names = [r for r in hintable_region_names if r not in hintset.hinted_region_names]
             spoiler.settings.random.shuffle(hintable_region_names)
             for i in range(hintset.expectedDistribution[HintType.RegionItemCount]):
                 # If somehow you end up with more hints than there are regions with moves in them...
@@ -1030,9 +1126,9 @@ def CompileHints2(spoiler: Spoiler) -> bool:
                                 valid_region_found = True
                 # If we're not leveraging the score, we need to at least ensure the region has useful info
                 while not valid_region_found:
-                    # If we somehow run out, kick back to the start of the loop - it handles that case there (RARE)
+                    # If we somehow run out, eject - we'll handle that case shortly (RARE)
                     if len(hintable_region_names) == 0:
-                        continue
+                        break
                     # Start with a random one
                     region_name_to_hint = hintable_region_names.pop()
                     # If the region's hintable items are only in unshuffled locations, it's not an interesting hint
@@ -1042,6 +1138,14 @@ def CompileHints2(spoiler: Spoiler) -> bool:
                         if any(region_item_data["shuffled_locations"]):
                             valid_region_found = True
                             break
+                if not valid_region_found:
+                    # If you managed to attempt to make a scouring hint with some bizarre setup such that the only regions
+                    # that contain interesting items are unshuffled, what the heck man.
+                    # You made some meme of a seed so have some meme hints. How dare you make me account for this, shame on you.
+                    hintset.expectedDistribution[HintType.RegionItemCount] -= 1
+                    hintset.expectedDistribution[HintType.Joke] += 1
+                    continue
+                hintset.hinted_region_names.append(region_name_to_hint)
                 hint_location = hintset.getRandomHintLocation(random=spoiler.settings.random)
                 level_color = "\x05"
                 for region_id in Regions:
@@ -1156,13 +1260,15 @@ def CompileHints2(spoiler: Spoiler) -> bool:
 
         # Evaluate the scoring
         # If it appears too hard, make better hints more prevalent by adjusting weights, weaker hints less prevalent and start over
-        # - How hard is too hard? Could this be a setting? *Should* this be a setting?
+        # - How hard is too hard? Could this be a setting? *Should* this be a setting? Certainly nothing more abstract than "easy/med/hard"
         hintset.CalculateHintScores(spoiler, multipath_dict_goals)
         if best_hintset is None or hintset.unhintedScore < best_hintset.unhintedScore:
             best_hintset = hintset
-        if hintset.unhintedScore < 1.5:
+        if hintset.unhintedScore < 2.0:
             hintset_success = True
-        print("Compiled a " + str(hintset.unhintedScore) + " score")
+        else:
+            filler_hint_weights = CalibrateHintWeights(filler_hint_weights)
+        # print("Compiled a " + str(hintset.unhintedScore) + " score")
 
     # After the loop, best_hintset is what we use as the hintset for the seed
     spoiler.unhinted_score = best_hintset.unhintedScore
@@ -1239,3 +1345,15 @@ def CalculateUselessLocations(spoiler: Spoiler):
                 loc for loc in spoiler.krool_paths[map_id] if (loc in TrainingBarrelLocations or loc in PreGivenLocations) and spoiler.LocationList[loc].item in required_moves[map_id]
             ]
     return useless_locations
+
+
+def CalibrateHintWeights(filler_hint_weights):
+    """Strengthen the hint weights by making the large numbers larger and small numbers smaller."""
+    # Filler hint default weights are based on how strong the hints are relative to other filler weights.
+    # To strengthen them, we simply need to make large ones relative to others a little bit larger (~10%) and lower the smaller ones (-10%)
+    for hint_type in filler_hint_weights:
+        if filler_hint_weights[hint_type] >= 1.0:
+            filler_hint_weights[hint_type] *= 1.1
+        else:
+            filler_hint_weights[hint_type] *= 0.9
+    return filler_hint_weights

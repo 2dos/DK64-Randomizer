@@ -7,6 +7,8 @@ from math import ceil
 from typing import TYPE_CHECKING, Any, List, Optional, Set, Tuple, Union
 from functools import lru_cache
 
+from randomizer.Enums.HintType import HintType
+
 import js
 from randomizer.CompileHintsRework import CompileHints2
 import randomizer.ItemPool as ItemPool
@@ -4064,8 +4066,8 @@ def Generate_Spoiler(spoiler: Spoiler) -> Tuple[bytes, Spoiler]:
     """Generate a complete spoiler based on input settings."""
     # Check for settings incompatibilities
     CheckForIncompatibleSettings(spoiler.settings)
-    if spoiler.settings.wrinkly_hints == WrinklyHints.fixed_racing:
-        ValidateFixedHints(spoiler.settings)
+    if spoiler.settings.wrinkly_hints != WrinklyHints.off:
+        ValidateChosenHintTypes(spoiler.settings)
     # Reset LocationList for a new fill
     if not spoiler.settings.archipelago:
         spoiler.ResetLocationList()
@@ -4548,3 +4550,20 @@ def DebugCheckAllReachable(spoiler: Spoiler, owned, what_just_got_placed):
     reached_all = GetAccessibleLocations(spoiler, owned, SearchMode.CheckAllReachable)
     if not reached_all:
         print("red alert - we have just lost 101% after placing " + what_just_got_placed + "!")
+
+
+def ValidateChosenHintTypes(settings):
+    """Confirm that all selected hint types are valid and compatible with the chosen settings."""
+    # If you don't have any hints enabled, clearly you didn't want any hints, yeah? What are we doing here?
+    if settings.primary_hint_type == HintType.NoPrimary and settings.filler_hint_types_selected == [] and settings.guaranteed_hint_types_selected == []:
+        settings.wrinkly_hints = WrinklyHints.off
+        return
+    # First of all, if you don't have shops shuffled the hints are gonna be basically useless, let's make that clear off the jump to avoid that pitfall.
+    if Types.Shop not in settings.shuffled_location_types:
+        raise Ex.SettingsIncompatibleException("Shop locations must be shuffled to enable the hint system.")
+    # Entrance hints don't make sense without LZR enabled
+    if settings.shuffle_loading_zones != ShuffleLoadingZones.all and HintType.EntranceV2 in settings.filler_hint_types_selected:
+        settings.filler_hint_types_selected.remove(HintType.EntranceV2)
+    # If your Kongs aren't shuffled, hinting them is profoundly useless
+    if not settings.kong_rando or not settings.shuffle_items or Types.Kong not in settings.shuffled_location_types:
+        settings.guaranteed_hint_types_selected.remove(HintType.RequiredKongHint)
