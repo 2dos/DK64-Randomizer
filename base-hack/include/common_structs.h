@@ -211,7 +211,9 @@ typedef struct playerData {
 	/* 0x07C */ float xPos;
 	/* 0x080 */ float yPos;
 	/* 0x084 */ float zPos;
-	/* 0x088 */ char unk_88[0xA4-0x88];
+	/* 0x088 */ char unk_88[0x9C-0x88];
+	/* 0x09C */ float fall_start_y;
+	/* 0x0A0 */ char unk_A0[0xA4-0xA0];
 	/* 0x0A4 */ float floor;
 	/* 0x0A8 */ char unk_A8[0xAC-0xA8];
 	/* 0x0AC */ float water_floor;
