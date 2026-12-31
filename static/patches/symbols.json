@@ -3077,15 +3077,15 @@
         "check_terminator": 19
     },
     "minigames": {
-        "minigame\\2048.loop": 2147638296,
-        "minigame\\arkanoid.loop": 2147637480,
-        "minigame\\connect4.loop": 2147636228,
-        "minigame\\flappy_bird.loop": 2147634456,
-        "minigame\\hexagon.loop": 2147639852,
-        "minigame\\minesweeper.loop": 2147637688,
-        "minigame\\picross.loop": 2147636600,
-        "minigame\\snake.loop": 2147633304,
-        "minigame\\wordle.loop": 2147635248,
-        "minigame\\wordle.word_to_guess": 2147635488
+        "2048.loop": 2147638296,
+        "arkanoid.loop": 2147637480,
+        "connect4.loop": 2147636228,
+        "flappy_bird.loop": 2147634456,
+        "hexagon.loop": 2147639852,
+        "minesweeper.loop": 2147637688,
+        "picross.loop": 2147636600,
+        "snake.loop": 2147633304,
+        "wordle.loop": 2147635248,
+        "wordle.word_to_guess": 2147635488
     }
 }

@@ -157,7 +157,7 @@ for asm in minigame_asms:
     with open(asm, "a") as fh:
         for lib in minigame_libs:
             fh.write(f'.importobj "{lib}"\n')
-print("✅ Compilation complete!")
+print("Compilation complete!")
 WRITE_ADDR = 0x80024390  # Arcade *can* be written earlier, but jetpac has some extra loader code that mandates a later write
 os.makedirs("minigame", exist_ok=True)
 open("minigame/dummy.bin", "wb").close()
