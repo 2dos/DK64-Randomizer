@@ -87,6 +87,8 @@ class Goal(Choice):
     option_giant_kosha = 29
     option_beanstalk = 30
     option_shut_down_blast_o_matic = 31
+    option_blockers = 32
+    option_pound_the_x = 33
     default = 7
 
 
@@ -205,12 +207,13 @@ class GoalTasks(OptionDict):
     Tasks that need an amount (maximum in parenthesis):
     - "keys" (8), "golden_bananas" (201), "blueprints" (40), "company_coins" (2), "medals" (40), "crowns" (10)
     - "fairies" (20), "rainbow_coins" (16), "pearls" (5), "bosses" (7), "bonuses" (53), "blast_courses" (7)
-    - "colored_bananas" (3500)
+    - "colored_bananas" (3500), "blockers" (8)
     - "kremling_kapture" (44): enemy types to photograph. Amounts above what your seed can photograph (Kasplats excluded) are lowered to that number.
 
     Tasks without an amount (use 1):
     - "acquire_key_8", "dk_rap", "kill_the_rabbit", "kill_the_rabbit_no_elmer", "spider_boss"
-    - "giant_kosha", "beanstalk", "shut_down_blast_o_matic", "beat_krool", "bean", "mechanical_fish", "dk_arcade", "jetpac", "toy_monster", "rareware_gb"
+    - "giant_kosha", "beanstalk", "shut_down_blast_o_matic", "pound_the_x", "beat_krool", "bean",
+    - "mechanical_fish", "dk_arcade", "jetpac", "toy_monster", "rareware_gb"
 
     Random tasks:
     - "random": how many random tasks to add. They count toward the 8 tasks, never repeat a listed task, and random_task_length sets how long they are.
@@ -238,6 +241,8 @@ class GoalTasks(OptionDict):
         "giant_kosha": 1,
         "beanstalk": 1,
         "shut_down_blast_o_matic": 1,
+        "pound_the_x": 1,
+        "blockers": 8,
         "beat_krool": 1,
         "golden_bananas": 201,
         "colored_bananas": 3500,

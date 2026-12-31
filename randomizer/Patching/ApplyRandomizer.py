@@ -140,6 +140,7 @@ class WinConROM(IntEnum):
     flag = 10
     reqitem_solo = 11
     reqitem_cb = 12
+    b_locker = 13
 
 
 def writeMultiselector(
@@ -650,12 +651,14 @@ def patching_response(fill_result_or_spoiler, settings=None, rom=None):
         WinConditionComplex.giant_kosha: {"index": WinConROM.flag, "flag": 0x12C},
         WinConditionComplex.beanstalk: {"index": WinConROM.flag, "flag": 0xFB},
         WinConditionComplex.shut_down_blast_o_matic: {"index": WinConROM.flag, "flag": 0x302},
+        WinConditionComplex.pound_the_x: {"index": WinConROM.flag, "flag": 430},
         WinConditionComplex.bad_hit_detection_man: {"index": WinConROM.flag, "flag": 127},
         WinConditionComplex.rareware_gb_check: {"index": WinConROM.flag, "flag": 301},
         WinConditionComplex.blast_courses: {
             "index": WinConROM.custom_item,
             "item": ReqItems.BlastCourses,
         },
+        WinConditionComplex.blockers: {"index": WinConROM.b_locker},
         WinConditionComplex.req_bean: {
             "index": WinConROM.custom_item,
             "item": ReqItems.Bean,
@@ -708,6 +711,7 @@ def patching_response(fill_result_or_spoiler, settings=None, rom=None):
     }
     win_con = spoiler.settings.win_condition_item
     win_con_data = win_con_table.get(win_con, None)
+    two_byte_counts = (WinConROM.krem_kapture, WinConROM.reqitem_cb, WinConROM.b_locker)
     if win_con_data is not None:
         win_con_index = win_con_data["index"]
         ROM_COPY.seek(sav + 0x11D)
@@ -730,12 +734,12 @@ def patching_response(fill_result_or_spoiler, settings=None, rom=None):
                 elif task_type == WinConROM.reqitem_solo:
                     ROM_COPY.write(task["item"])
                     ROM_COPY.write(task["level"])
-                elif task_type in (WinConROM.krem_kapture, WinConROM.reqitem_cb):
+                elif task_type in two_byte_counts:
                     ROM_COPY.writeMultipleBytes(task["count"], 2)
                 elif "item" in task:
                     ROM_COPY.write(task["item"])
                     ROM_COPY.write(task["count"])
-        elif win_con_index in (WinConROM.krem_kapture, WinConROM.reqitem_cb):
+        elif win_con_index in two_byte_counts:
             ROM_COPY.seek(sav + 0xC0)
             ROM_COPY.writeMultipleBytes(spoiler.settings.win_condition_count, 2)
         else:
@@ -772,7 +776,7 @@ def patching_response(fill_result_or_spoiler, settings=None, rom=None):
                 elif task_type == WinConROM.reqitem_solo:
                     ROM_COPY.write(win_con_data["item"])
                     ROM_COPY.write(win_con_data["level"])
-                elif task_type in (WinConROM.krem_kapture, WinConROM.reqitem_cb):
+                elif task_type in two_byte_counts:
                     ROM_COPY.writeMultipleBytes(task["count"], 2)
                 elif "item" in win_con_data:
                     ROM_COPY.write(win_con_data["item"])

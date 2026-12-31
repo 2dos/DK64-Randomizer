@@ -1248,6 +1248,8 @@ class Settings:
             WinConditionComplex.giant_kosha: JamboreeInstance(200),
             WinConditionComplex.beanstalk: JamboreeInstance(85),
             WinConditionComplex.shut_down_blast_o_matic: JamboreeInstance(500),
+            WinConditionComplex.blockers: JamboreeInstance(25, 8),
+            WinConditionComplex.pound_the_x: JamboreeInstance(200),
         }
         VARIANCE_THRESHOLD = 100
         while True:

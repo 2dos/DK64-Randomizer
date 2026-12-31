@@ -218,3 +218,4 @@ class Events(IntEnum):
     RarewareGBCheck = 215
     SpiderBossCheck = 216
     BeanstalkGrown = 217
+    PoundTheXCheck = 218

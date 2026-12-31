@@ -1354,6 +1354,7 @@ class LogicVarHolder:
             WinConditionComplex.giant_kosha: Events.GiantKoshaDefeated,
             WinConditionComplex.beanstalk: Events.BeanstalkGrown,
             WinConditionComplex.shut_down_blast_o_matic: Events.HelmFinished,
+            WinConditionComplex.pound_the_x: Events.PoundTheXCheck,
         }
         if condition in win_con_event_table:
             return win_con_event_table[condition] in self.Events
@@ -1375,6 +1376,22 @@ class LogicVarHolder:
             # Asking for more photos than there are enemy types to photograph means all of them
             result = self.camera and photos >= min(count, subjects)
             return result
+        elif condition == WinConditionComplex.blockers:
+            cleared_count = 0
+            evts = [
+                Events.JapesBlockerCleared,
+                Events.AztecBlockerCleared,
+                Events.FactoryBlockerCleared,
+                Events.GalleonBlockerCleared,
+                Events.ForestBlockerCleared,
+                Events.CavesBlockerCleared,
+                Events.CastleBlockerCleared,
+                Events.HelmBlockerCleared,
+            ]
+            for evt in evts:
+                if evt in self.Events:
+                    cleared_count += 1
+            return cleared_count >= count
         elif condition == WinConditionComplex.get_key8:
             result = self.HelmKey
             return result

@@ -646,6 +646,8 @@ class WinConditionComplex(IntEnum):
     beanstalk = 34
     shut_down_blast_o_matic = 35
     random = 36
+    blockers = 37
+    pound_the_x = 38
 
 class WrinklyHints(IntEnum):
     off = 0

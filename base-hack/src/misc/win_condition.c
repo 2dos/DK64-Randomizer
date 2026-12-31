@@ -173,6 +173,12 @@ int canAccessWinCondition(int master_win_con, RequirementArg *custom_win_con_dat
 
         case GOAL_CBTOTAL:
             return getItemCountReq(REQITEM_COLOREDBANANA) >= custom_win_con_data->count;
+
+        case GOAL_BLOCKER:
+            for (int i = 0; i < 8; i++) {
+                count += checkFlag(FLAG_BLOCKER_JAPES + i, FLAGTYPE_PERMANENT);
+            }
+            return count >= custom_win_con_data->count;
     }
     return 0;
 }

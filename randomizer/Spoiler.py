@@ -465,6 +465,8 @@ class Spoiler:
                 WinConditionComplex.req_rainbowcoin: f"{wc_count} Rainbow Coin{'s' if wc_count != 1 else ''}",
                 WinConditionComplex.req_bonuses: f"{wc_count} Bonus Barrel{'s' if wc_count != 1 else ''}",
                 WinConditionComplex.req_bosses: f"{wc_count} Boss{'es' if wc_count != 1 else ''}",
+                WinConditionComplex.blockers: f"Clear {wc_count} B. Locker{'s' if wc_count != 1 else ''}",
+                WinConditionComplex.pound_the_x: "Pound the X",
             }
             if self.settings.win_condition_item in win_con_name_table:
                 settings["Win Condition"] = win_con_name_table[self.settings.win_condition_item]

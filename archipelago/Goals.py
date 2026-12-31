@@ -40,6 +40,8 @@ GOAL_MAPPING = {
     Goal.option_beanstalk: WinConditionComplex.beanstalk,
     Goal.option_shut_down_blast_o_matic: WinConditionComplex.shut_down_blast_o_matic,
     Goal.option_tasks: WinConditionComplex.tasks,
+    Goal.option_blockers: WinConditionComplex.blockers,
+    Goal.option_pound_the_x: WinConditionComplex.pound_the_x,
 }
 # List of goals that care about the quantity field
 QUANTITY_GOALS = {
@@ -148,6 +150,8 @@ def pp_wincon(win_condition_item, wc_count=0):
         WinConditionComplex.rareware_gb_check: "Collect the Rareware GB",
         WinConditionComplex.blast_courses: f"{wc_count} Blast Course{'s' if wc_count != 1 else ''}",
         WinConditionComplex.tasks: "Tasks",
+        WinConditionComplex.blockers: f"Clear {wc_count} B. Locker{'s' if wc_count != 1 else ''}",
+        WinConditionComplex.pound_the_x: "Pound the X",
     }
     if win_condition_item in win_con_name_table:
         return win_con_name_table[win_condition_item]

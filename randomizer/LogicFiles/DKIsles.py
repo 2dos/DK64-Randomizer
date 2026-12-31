@@ -194,6 +194,7 @@ LogicRegions = {
         LocationLogic(Locations.IslesBananaFairyIsland, lambda l: l.camera),
     ], [
         Event(Events.IslesW5bTagged, lambda _: True),
+        Event(Events.PoundTheXCheck: lambda l: Events.IslesChunkyBarrelSpawn in l.Events and l.hunkyChunky and l.Slam and l.chunky),
     ], [
         TransitionFront(Regions.IslesMain, lambda _: True),
         TransitionFront(Regions.BananaFairyRoom, lambda l: (l.mini and l.istiny) or l.CanPhase() or l.CanSTS(), Transitions.IslesMainToFairy),
@@ -279,6 +280,7 @@ LogicRegions = {
         LocationLogic(Locations.HoldableBoulderJapesLobby, lambda l: l.barrels and l.ischunky),
     ], [
         Event(Events.JapesLobbyAccessed, lambda _: True),
+        Event(Events.JapesBlockerCleared, lambda l: l.IsLevelEnterable(Levels.JungleJapes)),
     ], [
         TransitionFront(Regions.IslesMain, lambda _: True, Transitions.IslesJapesLobbyToMain),
         TransitionFront(Regions.JungleJapesEntryHandler, lambda l: l.IsLevelEnterable(Levels.JungleJapes), Transitions.IslesToJapes),
@@ -293,6 +295,7 @@ LogicRegions = {
         LocationLogic(Locations.AztecChunkyDoor, lambda l: not l.settings.wrinkly_location_rando and (l.hasMoveSwitchsanity(Switches.IslesAztecLobbyFeather, False) or l.CanPhase()) and ((l.chunky and l.hunkyChunky) or l.settings.remove_wrinkly_puzzles) and l.canUnlockHintDoor(1)),
     ], [
         Event(Events.AztecLobbyAccessed, lambda _: True),
+        Event(Events.AztecBlockerCleared, lambda l: l.IsLevelEnterable(Levels.AngryAztec)),
     ], [
         TransitionFront(Regions.IslesMainUpper, lambda _: True, Transitions.IslesAztecLobbyToMain),
         TransitionFront(Regions.AngryAztecEntryHandler, lambda l: l.IsLevelEnterable(Levels.AngryAztec), Transitions.IslesToAztec),
@@ -371,6 +374,7 @@ LogicRegions = {
         LocationLogic(Locations.KremKap_FactoryLobbyEnemy_Enemy0, lambda l: l.camera),
     ], [
         Event(Events.FactoryLobbyAccessed, lambda _: True),
+        Event(Events.FactoryBlockerCleared, lambda l: l.IsLevelEnterable(Levels.FranticFactory)),
     ], [
         TransitionFront(Regions.KremIsleBeyondLift, lambda _: True, Transitions.IslesFactoryLobbyToMain),
         TransitionFront(Regions.FranticFactoryEntryHandler, lambda l: l.IsLevelEnterable(Levels.FranticFactory), Transitions.IslesToFactory),
@@ -391,6 +395,7 @@ LogicRegions = {
         LocationLogic(Locations.GalleonChunkyDoor, lambda l: not l.settings.wrinkly_location_rando and l.canUnlockHintDoor(3)),
     ], [
         Event(Events.GalleonLobbyAccessed, lambda _: True),
+        Event(Events.GalleonBlockerCleared, lambda l: l.IsLevelEnterable(Levels.GloomyGalleon)),
     ], [
         TransitionFront(Regions.GloomyGalleonLobbyEntrance, lambda l: l.swim),
         TransitionFront(Regions.GloomyGalleonEntryHandler, lambda l: l.IsLevelEnterable(Levels.GloomyGalleon), Transitions.IslesToGalleon),
@@ -450,6 +455,7 @@ LogicRegions = {
         LocationLogic(Locations.ForestChunkyDoor, lambda l: not l.settings.wrinkly_location_rando and l.canUnlockHintDoor(4)),
     ], [
         Event(Events.ForestLobbyAccessed, lambda _: True),
+        Event(Events.ForestBlockerCleared, lambda l: l.IsLevelEnterable(Levels.FungiForest)),
     ], [
         TransitionFront(Regions.CabinIsle, lambda _: True, Transitions.IslesForestLobbyToMain),
         TransitionFront(Regions.FungiForestEntryHandler, lambda l: l.IsLevelEnterable(Levels.FungiForest), Transitions.IslesToForest),
@@ -467,6 +473,7 @@ LogicRegions = {
         LocationLogic(Locations.HoldableBoulderCavesLobby, lambda l: l.barrels and l.chunky and (l.hasMoveSwitchsanity(Switches.CavesLobbyBP, False) or l.CanPhase())),
     ], [
         Event(Events.CavesLobbyAccessed, lambda _: True),
+        Event(Events.CavesBlockerCleared, lambda l: l.IsLevelEnterable(Levels.CrystalCaves)),
     ], [
         TransitionFront(Regions.IslesEar, lambda _: True, Transitions.IslesCavesLobbyToMain),
         TransitionFront(Regions.CrystalCavesEntryHandler, lambda l: l.IsLevelEnterable(Levels.CrystalCaves), Transitions.IslesToCaves),
@@ -490,6 +497,7 @@ LogicRegions = {
         LocationLogic(Locations.HoldableBoulderCastleLobby, lambda l: l.barrels and l.ischunky),
     ], [
         Event(Events.CastleLobbyAccessed, lambda _: True),
+        Event(Events.CastleBlockerCleared, lambda l: l.IsLevelEnterable(Levels.CreepyCastle)),
     ], [
         TransitionFront(Regions.IslesMain, lambda _: True, Transitions.IslesCastleLobbyToMain),
         TransitionFront(Regions.CreepyCastleEntryHandler, lambda l: l.IsLevelEnterable(Levels.CreepyCastle), Transitions.IslesToCastle),
@@ -502,6 +510,7 @@ LogicRegions = {
         Event(Events.HelmLobbyAccessed, lambda _: True),
         Event(Events.HelmLobbyW1aTagged, lambda _: True),
         Event(Events.HelmLobbyTraversable, lambda l: ((l.hasMoveSwitchsanity(Switches.IslesHelmLobbyGone) and l.can_use_vines) or (l.CanMoonkick() and l.donkey))),
+        Event(Events.HelmBlockerCleared, lambda l: l.IsLevelEnterable(Levels.HideoutHelm)),
     ], [
         TransitionFront(Regions.KremIsleMouth, lambda _: True, Transitions.IslesHelmLobbyToMain),
         TransitionFront(Regions.HideoutHelmLobbyPastVines, lambda l: Events.HelmLobbyTraversable in l.Events or Events.HelmLobbyW1bTagged in l.Events),

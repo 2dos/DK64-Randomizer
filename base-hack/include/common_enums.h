@@ -324,6 +324,7 @@ typedef enum win_conditions {
 	/* 0x00A */ GOAL_FLAG,
 	/* 0x00B */ GOAL_REQITEM,
 	/* 0x00C */ GOAL_CBTOTAL,
+	/* 0x00D */ GOAL_BLOCKER,
 } win_conditions;
 
 typedef enum master_types_list {

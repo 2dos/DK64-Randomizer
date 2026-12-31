@@ -715,6 +715,7 @@ def showWinConditionInternal(ROM_COPY: LocalROM, win_condition: WinConditionComp
         WinConditionComplex.giant_kosha: "base-hack/assets/displays/giant_kosha.png",
         WinConditionComplex.beanstalk: "base-hack/assets/displays/beanstalk.png",
         WinConditionComplex.shut_down_blast_o_matic: "base-hack/assets/displays/blast_o_matic.png",
+        WinConditionComplex.pound_the_x: "base-hack/assets/displays/pound_x.png",
     }
     output_image = None
     NUMBER_KERNING = -5
@@ -775,6 +776,12 @@ def showWinConditionInternal(ROM_COPY: LocalROM, win_condition: WinConditionComp
 
     elif win_condition == WinConditionComplex.blast_courses:
         img_bytes = js.getFile("base-hack/assets/file_screen/tracker_images/dkpad.png")
+        output_image = Image.open(BytesIO(bytes(img_bytes))).resize((32, 32))
+        num_im = numberToImage(count, (20, 20), ROM_COPY, NUMBER_KERNING)
+        output_image.paste(num_im, (6, 6), num_im)
+
+    elif win_condition == WinConditionComplex.blockers:
+        img_bytes = js.getFile("base-hack/assets/displays/blocker.png")
         output_image = Image.open(BytesIO(bytes(img_bytes))).resize((32, 32))
         num_im = numberToImage(count, (20, 20), ROM_COPY, NUMBER_KERNING)
         output_image.paste(num_im, (6, 6), num_im)
