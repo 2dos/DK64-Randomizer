@@ -1073,6 +1073,8 @@ class Settings:
         self.task_8_condition = WinConditionComplex.inactive
         self.task_8_count = 1
         self.task_8_starred = False
+        self.blast_course_rando = True
+        self.blast_course_rando_data = {}
         self.key_8_helm = False
         self.k_rool_vanilla_requirement = False
         self.random_starting_region = False

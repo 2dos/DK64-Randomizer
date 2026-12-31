@@ -1083,6 +1083,7 @@ export enum SettingsStringEnum {
     task_6_starred = 346,
     task_7_starred = 347,
     task_8_starred = 348,
+    blast_course_rando = 349,
 }
 
 export enum SettingsStringDataType {
@@ -1553,6 +1554,7 @@ export const SettingsStringTypeMap = {
     SettingsStringEnum.task_6_starred: SettingsStringDataType.bool,
     SettingsStringEnum.task_7_starred: SettingsStringDataType.bool,
     SettingsStringEnum.task_8_starred: SettingsStringDataType.bool,
+    SettingsStringEnum.blast_course_rando: SettingsStringDataType.bool,
     SettingsStringEnum.switchsanity_enabled: SettingsStringDataType.bool,
     SettingsStringEnum.switchsanity_switch_isles_to_kroc_top: SwitchsanityKong,
     SettingsStringEnum.switchsanity_switch_isles_helm_lobby: SwitchsanityGone,

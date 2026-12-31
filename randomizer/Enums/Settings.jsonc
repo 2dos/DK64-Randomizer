@@ -1589,7 +1589,8 @@
     "task_5_starred": 345,
     "task_6_starred": 346,
     "task_7_starred": 347,
-    "task_8_starred": 348
+    "task_8_starred": 348,
+    "blast_course_rando": 349
   },
   /*
     SettingsStringDataType:
@@ -2402,6 +2403,7 @@
     "SettingsStringEnum.task_6_starred": { "obj": "SettingsStringDataType.bool" },
     "SettingsStringEnum.task_7_starred": { "obj": "SettingsStringDataType.bool" },
     "SettingsStringEnum.task_8_starred": { "obj": "SettingsStringDataType.bool" },
+    "SettingsStringEnum.blast_course_rando": { "obj": "SettingsStringDataType.bool" },
     "SettingsStringEnum.switchsanity_enabled": { "obj": "SettingsStringDataType.bool" },
     "SettingsStringEnum.switchsanity_switch_isles_to_kroc_top": { "obj": "SwitchsanityKong" },
     "SettingsStringEnum.switchsanity_switch_isles_helm_lobby": { "obj": "SwitchsanityGone" },
