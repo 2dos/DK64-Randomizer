@@ -90,7 +90,7 @@ with open(f"{PATH_PRE}rom/dev-symbols.sym", "r") as fh:
         data["symbols"][line_split[1]] = addr_int
 
 for json_f in list(Path("minigame").rglob("*.json")):
-    minigame = str(json_f).split("/")[-1].split(".json")[0]
+    minigame = json_f.stem
     important_symbols = []
     with open(str(json_f), "r", encoding="utf-8") as fh:
         important_symbols = [x.lower() for x in json.load(fh)["important_syms"]]

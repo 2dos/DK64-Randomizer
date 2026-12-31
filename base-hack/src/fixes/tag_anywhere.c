@@ -583,8 +583,15 @@ void changeKong(int next_character) {
     // Perform the tag
     int old_control_state = Player->control_state;
     grab_lock_timer = 0; // Restart countdown
+    // Fix for the TA-after-cutscene crash: CurrentActorPointer_0 may have been freed,
+    // substitute the Player instead so that clearTagSlide doesn't write freed memory.
+    actorData *old_actor = CurrentActorPointer_0;
+    float fall_start_y = Player->fall_start_y; // clearTagSlide resets this value; persist it to avoid cheese.
+    CurrentActorPointer_0 = (actorData*)Player;
     tagKong(next_character + 2);
     clearTagSlide(Player);
+    Player->fall_start_y = fall_start_y;
+    CurrentActorPointer_0 = old_actor;
     if (Player->hSpeed > 140.0f) {
         Player->hSpeed = 140.0f; // Patch Jacob Rolling
     }
