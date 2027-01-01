@@ -530,6 +530,7 @@ class RemovedBarriersSelected(IntEnum):
 class SFXOptions(IntEnum):
     boot_sequence = 1
     voicelines = 2
+    minigame_sounds = 3
 
 class ShockwaveStatus(IntEnum):
     vanilla = 0

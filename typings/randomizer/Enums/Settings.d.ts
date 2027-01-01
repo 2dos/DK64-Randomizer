@@ -588,6 +588,7 @@ export enum RemovedBarriersSelected {
 export enum SFXOptions {
     boot_sequence = 1,
     voicelines = 2,
+    minigame_sounds = 3,
 }
 
 export enum ShockwaveStatus {

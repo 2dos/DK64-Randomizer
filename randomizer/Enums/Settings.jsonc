@@ -971,7 +971,8 @@
   */
   "SFXOptions": {
     "boot_sequence": 1,
-    "voicelines": 2
+    "voicelines": 2,
+    "minigame_sounds": 3
   },
 
   /*

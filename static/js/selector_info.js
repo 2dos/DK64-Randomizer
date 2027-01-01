@@ -33011,6 +33011,19 @@ window.SELECTOR_INFO = {
       "tied": "",
       "tooltip": "Some voice lines will be randomized",
       "value": "voicelines"
+    },
+    {
+      "check_count": 0,
+      "default": 0,
+      "is_check": false,
+      "is_dummy": false,
+      "item_count": 0,
+      "name": "Minigame Sounds",
+      "num_val": 0,
+      "shift": -1,
+      "tied": "",
+      "tooltip": "The sound effects in some minigames will be randomized",
+      "value": "minigame_sounds"
     }
   ],
   "remove_barriers": [

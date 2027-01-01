@@ -216,6 +216,7 @@ RandomColorItems = [
 RandomSFXItems = [
     MultiselectorItem("Boot Sequence", -1, "The sound effect upon launching the game will be randomized"),
     MultiselectorItem("Voicelines", -1, "Some voice lines will be randomized"),
+    MultiselectorItem("Minigame Sounds", -1, "The sound effects in some minigames will be randomized"),
 ]
 
 

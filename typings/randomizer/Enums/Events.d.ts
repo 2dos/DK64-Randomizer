@@ -217,4 +217,12 @@ export enum Events {
     SpiderBossCheck = 216,
     BeanstalkGrown = 217,
     PoundTheXCheck = 218,
+    JapesBlockerCleared = 219,
+    AztecBlockerCleared = 220,
+    FactoryBlockerCleared = 221,
+    GalleonBlockerCleared = 222,
+    ForestBlockerCleared = 223,
+    CavesBlockerCleared = 224,
+    CastleBlockerCleared = 225,
+    HelmBlockerCleared = 226,
 }
