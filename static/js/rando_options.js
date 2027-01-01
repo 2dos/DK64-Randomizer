@@ -1700,6 +1700,7 @@ function update_win_con_num_access() {
     "giant_kosha",
     "beanstalk",
     "shut_down_blast_o_matic",
+    "pound_the_x",
     "random",
     "beat_krool",
   ];

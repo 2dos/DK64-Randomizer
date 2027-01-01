@@ -194,7 +194,7 @@ LogicRegions = {
         LocationLogic(Locations.IslesBananaFairyIsland, lambda l: l.camera),
     ], [
         Event(Events.IslesW5bTagged, lambda _: True),
-        Event(Events.PoundTheXCheck: lambda l: Events.IslesChunkyBarrelSpawn in l.Events and l.hunkyChunky and l.Slam and l.chunky),
+        Event(Events.PoundTheXCheck, lambda l: Events.IslesChunkyBarrelSpawn in l.Events and l.hunkyChunky and l.Slam and l.chunky),
     ], [
         TransitionFront(Regions.IslesMain, lambda _: True),
         TransitionFront(Regions.BananaFairyRoom, lambda l: (l.mini and l.istiny) or l.CanPhase() or l.CanSTS(), Transitions.IslesMainToFairy),
