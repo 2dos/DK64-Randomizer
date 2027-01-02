@@ -2683,7 +2683,9 @@ def GenerateMultipathDict(
                     path_to_krool_phases.append(boss_colors[map_id] + boss_names[map_id] + boss_colors[map_id])
                     relevant_goal_locations.append(Maps(map_id))
         # If that wascally wabbit needs to be killed, determine if we're on the path to that.
-        if spoiler.settings.HasWinRequirement(WinConditionComplex.kill_the_rabbit) and location in spoiler.rabbit_path:
+        if (
+            spoiler.settings.HasWinRequirement(WinConditionComplex.kill_the_rabbit) or spoiler.settings.HasWinRequirement(WinConditionComplex.kill_the_rabbit_no_elmer)
+        ) and location in spoiler.rabbit_path:
             path_to_rabbit = True
             relevant_goal_locations.append(Locations(woth_loc))
         # Determine if this location is on the path to taking photos for certain win conditions

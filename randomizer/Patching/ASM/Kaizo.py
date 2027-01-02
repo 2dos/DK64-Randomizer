@@ -43,7 +43,7 @@ def angryCaves(ROM_COPY: LocalROM, settings, offset_dict: dict, file_init_flags:
         writeFunction(ROM_COPY, 0x806464C4, Overlay.Static, "spawnStalactite", offset_dict)
         writeValue(ROM_COPY, 0x806A04F6, Overlay.Static, 50, offset_dict)  # Reduce volume of stalactite crash
     elif IsDDMSSelected(settings.misc_changes_selected, MiscChangesSelected.calm_caves):
-        file_init_flags.append(0x12C)  # Giant Kosha Dead
+        writeValue(ROM_COPY, 0x80747F80, Overlay.Static, 0x8064F2F0, offset_dict, 4)  # Clear out the controller
     return file_init_flags
 
 

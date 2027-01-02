@@ -59,4 +59,6 @@ message SelectorInfo {
   repeated SelectorEntry faster_checks = 28;
   repeated SelectorEntry cb_rando_levels = 29;
   repeated SelectorEntry custom_minigames = 30;
+  repeated SelectorEntry random_sfx = 31;
+  repeated SelectorEntry dropsanity_levels = 32;
 }

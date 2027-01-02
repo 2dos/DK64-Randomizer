@@ -4,11 +4,11 @@ import math
 from enum import IntEnum, auto
 from randomizer.Enums.Maps import Maps
 from randomizer.Patching.Patcher import LocalROM
-from randomizer.Patching.Library.Generic import IsDDMSSelected, TERMINATING_SFXS
+from randomizer.Patching.Library.Generic import IsDDMSSelected, TERMINATING_SFXS, ISSFXOoptionSelected
 from randomizer.Patching.Library.DataTypes import float_to_hex
 from randomizer.Patching.Library.Assets import getPointerLocation, TableNames
 from randomizer.Patching.Library.ASM import getROMAddress, populateOverlayOffsets, getSym, Overlay
-from randomizer.Enums.Settings import FasterChecksSelected, PuzzleRando
+from randomizer.Enums.Settings import FasterChecksSelected, PuzzleRando, SFXOptions
 
 
 def shiftCastleMinecartRewardZones(ROM_COPY: LocalROM):
@@ -579,8 +579,9 @@ def randomize_puzzles(spoiler, ROM_COPY: LocalROM):
     patchRaceRequirements(spoiler, ROM_COPY)
     sav = spoiler.settings.rom_data
     if spoiler.settings.puzzle_rando_difficulty != PuzzleRando.off:
-        spoiler.settings.matching_game_sounds = chooseRandomSounds(spoiler.settings.random, 8)
-        spoiler.settings.piano_game_sounds = chooseRandomSounds(spoiler.settings.random, 6)
+        if ISSFXOoptionSelected(spoiler.settings, SFXOptions.minigame_sounds):
+            spoiler.settings.matching_game_sounds = chooseRandomSounds(spoiler.settings.random, 8)
+            spoiler.settings.piano_game_sounds = chooseRandomSounds(spoiler.settings.random, 6)
         for piano_item in range(7):
             spoiler.settings.piano_game_order[piano_item] = spoiler.settings.random.randint(0, 5)
         spoiler.dk_face_puzzle = [None] * 9

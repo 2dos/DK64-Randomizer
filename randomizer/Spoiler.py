@@ -53,7 +53,7 @@ from randomizer.Lists.Minigame import (
     TrainingMinigameLocations,
     MinigameSelector,
 )
-from randomizer.Lists.Multiselectors import FasterCheckSelector, RemovedBarrierSelector, QoLSelector, BossesSelector, CustomMinigameSelector, getCustomMinigameName
+from randomizer.Lists.Multiselectors import FasterCheckSelector, RemovedBarrierSelector, QoLSelector, BossesSelector, CustomMinigameSelector, dropsanity_levels, getCustomMinigameName
 from randomizer.Lists.EnemyTypes import EnemySelector, enemy_location_list
 from randomizer.Lists.WrinklyHints import HintSet
 from randomizer.Logic import CollectibleRegionsOriginal, LogicVarHolder, RegionsOriginal
@@ -441,6 +441,11 @@ class Spoiler:
                 WinConditionComplex.req_bean: "Acquire the Bean",
                 WinConditionComplex.krools_challenge: "Beat K. Rool's Challenge",
                 WinConditionComplex.kill_the_rabbit: "Kill the Rabbit",
+                WinConditionComplex.kill_the_rabbit_no_elmer: "Kill the Rabbit (No Elmer Fudd)",
+                WinConditionComplex.spider_boss: "Kill the Spider Boss",
+                WinConditionComplex.giant_kosha: "Kill the Giant Kosha",
+                WinConditionComplex.beanstalk: "Grow the Beanstalk",
+                WinConditionComplex.shut_down_blast_o_matic: "Shut down the Blast-o-Matic",
                 WinConditionComplex.mech_fish: "Mech Fish Check",
                 WinConditionComplex.arcade: "Arcade Round 2 Check",
                 WinConditionComplex.jetpac: "Jetpac Check",
@@ -453,12 +458,15 @@ class Spoiler:
                 WinConditionComplex.req_crown: f"{wc_count} Crown{'s' if wc_count != 1 else ''}",
                 WinConditionComplex.req_fairy: f"{wc_count} Fair{'ies' if wc_count != 1 else 'y'}",
                 WinConditionComplex.req_gb: f"{wc_count} Golden Banana{'s' if wc_count != 1 else ''}",
+                WinConditionComplex.req_cb: f"{wc_count} Colored Banana{'s' if wc_count != 1 else ''}",
                 WinConditionComplex.req_key: f"{wc_count} Key{'s' if wc_count != 1 else ''}",
                 WinConditionComplex.req_medal: f"{wc_count} Medal{'s' if wc_count != 1 else ''}",
                 WinConditionComplex.req_pearl: f"{wc_count} Pearl{'s' if wc_count != 1 else ''}",
                 WinConditionComplex.req_rainbowcoin: f"{wc_count} Rainbow Coin{'s' if wc_count != 1 else ''}",
                 WinConditionComplex.req_bonuses: f"{wc_count} Bonus Barrel{'s' if wc_count != 1 else ''}",
                 WinConditionComplex.req_bosses: f"{wc_count} Boss{'es' if wc_count != 1 else ''}",
+                WinConditionComplex.blockers: f"Clear {wc_count} B. Locker{'s' if wc_count != 1 else ''}",
+                WinConditionComplex.pound_the_x: "Pound the X",
             }
             if self.settings.win_condition_item in win_con_name_table:
                 settings["Win Condition"] = win_con_name_table[self.settings.win_condition_item]
@@ -488,6 +496,8 @@ class Spoiler:
         else:
             settings["Enemy Rando"] = []
         settings["Crown Enemy Rando"] = self.settings.crown_enemy_difficulty.name
+        if self.settings.enemy_drop_rando:
+            settings["Dropsanity Levels"] = [name for lvl, name in dropsanity_levels.items() if IsItemSelected(self.settings.enemy_drop_rando, self.settings.dropsanity_levels_selected, lvl)]
         if self.settings.helm_hurry:
             settings["Game Mode"] = "Helm Hurry"
         if self.settings.spoiler_hints != SpoilerHints.off:

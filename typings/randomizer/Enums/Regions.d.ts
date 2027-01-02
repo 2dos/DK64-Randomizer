@@ -294,4 +294,5 @@ export enum Regions {
     CabinDoor = 293,
     SnideArea = 294,
     DarkRoom = 295,
+    SnideHole = 296,
 }

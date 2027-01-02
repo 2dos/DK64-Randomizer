@@ -503,20 +503,14 @@ def getNumberImage(number: int, ROM_COPY: Union[LocalROM, ROM]):
     return getImageFile(ROM_COPY, 14, 16, True, 76, 24, TextureFormat.RGBA5551).crop((num_1_bounds[x], 0, num_1_bounds[x + 1], 24))
 
 
-def numberToImage(number: int, dim: Tuple[int, int], ROM_COPY: Union[LocalROM, ROM]):
+def numberToImage(number: int, dim: Tuple[int, int], ROM_COPY: Union[LocalROM, ROM], forced_sep: int = None):
     """Convert multi-digit number to image."""
-    digits = 1
-    if number < 10:
-        digits = 1
-    elif number < 100:
-        digits = 2
-    else:
-        digits = 3
-    current = number
+    digits = len(str(abs(int(number))))
+    current = int(number)
     nums = []
     total_width = 0
     max_height = 0
-    sep_dist = 1
+    sep_dist = 1 if forced_sep is None else forced_sep
     for _ in range(digits):
         base = getNumberImage(current % 10, ROM_COPY)
         bbox = base.getbbox()

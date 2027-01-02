@@ -189,7 +189,7 @@
 | Frantic Factory | Under Arcade Shelves | Boss, Dk_Portal, Wrinkly | `self.logic = lambda _: True` | 
 | Frantic Factory | Testing Area - Next to Mini Barrel | Boss, Wrinkly | `self.logic = lambda _: True` | 
 | Frantic Factory | Testing Area - Base of the Block Tower | Boss, Wrinkly | `self.logic = lambda _: True` | 
-| Frantic Factory | By Foyer Shop | Boss, Wrinkly | `self.logic = lambda _: True` | 
+| Frantic Factory | By Foyer Shop | Boss, Dk_Portal, Wrinkly | `self.logic = lambda _: True` | 
 | Frantic Factory | Foyer - Under Clock | Wrinkly, Dk_Portal | `self.logic = lambda _: True` | 
 | Frantic Factory | Foyer - front left | Wrinkly, Boss | `self.logic = lambda _: True` | 
 | Frantic Factory | Foyer - back left | Wrinkly, Boss | `self.logic = lambda _: True` | 

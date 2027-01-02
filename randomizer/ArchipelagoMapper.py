@@ -30,6 +30,7 @@ from typing import Any, Callable, Dict, List, Optional, Type, Union
 import yaml
 
 from randomizer.Enums.Items import Items
+from randomizer.Enums.Levels import Levels
 from randomizer.Enums.Maps import Maps
 from randomizer.Enums.Settings import (
     BananaportRando,
@@ -56,6 +57,7 @@ from randomizer.Enums.Settings import (
     SlamRequirement,
     SwitchsanityGone,
     SwitchsanityKong,
+    TaskJamboree,
     TricksSelected,
     TroffSetting,
     WinConditionComplex,
@@ -134,6 +136,7 @@ GOAL_NAMES = {
     "krem_kapture": "kremling_kapture",
     "dk_rap_items": "dk_rap",
     "req_gb": "golden_bananas",
+    "req_cb": "colored_bananas",
     "req_bp": "blueprints",
     "req_companycoins": "company_coins",
     "req_key": "keys",
@@ -154,6 +157,7 @@ GOAL_NAMES = {
 # Website win conditions whose count goes into goal_quantity
 GOAL_QUANTITY_KEYS = {
     "req_gb": "golden_bananas",
+    "req_cb": "colored_bananas",
     "req_bp": "blueprints",
     "req_companycoins": "company_coins",
     "req_key": "keys",
@@ -221,7 +225,12 @@ def goal_tasks(website: WebsiteSettings) -> Optional[Dict[str, int]]:
     tasks: Dict[str, int] = {}
     for task_index in range(1, 9):
         condition = website.name(f"task_{task_index}_condition", WinConditionComplex)
-        task = GOAL_NAMES.get(condition, condition)
+        if condition == "random":
+            # AP's amount for random is how many random tasks there are
+            tasks["random"] = tasks.get("random", 0) + 1
+            continue
+        # beat_krool is a task too, but GOAL_NAMES maps it to the treasure_hurry goal
+        task = condition if condition in maximums else GOAL_NAMES.get(condition, condition)
         if task not in maximums:
             # No task in this slot, or one AP doesn't have
             continue
@@ -232,6 +241,27 @@ def goal_tasks(website: WebsiteSettings) -> Optional[Dict[str, int]]:
         amount = max(1, min(amount, maximums[task]))
         tasks[task] = max(tasks.get(task, 0), amount)
     return tasks or None
+
+
+def starred_tasks(website: WebsiteSettings) -> Optional[List[str]]:
+    """Return the goal_tasks names of the website's starred tasks."""
+    tasks = goal_tasks(website)
+    if tasks is None:
+        return None
+    starred = []
+    for task_index in range(1, 9):
+        condition = website.name(f"task_{task_index}_condition", WinConditionComplex)
+        task = condition if condition in tasks else GOAL_NAMES.get(condition, condition)
+        if website.flag(f"task_{task_index}_starred") and task in tasks and task not in starred:
+            starred.append(task)
+    if "random" in starred and not all(website.flag(f"task_{task_index}_starred") for task_index in range(1, 9) if website.name(f"task_{task_index}_condition", WinConditionComplex) == "random"):
+        website.notes.append("Only some of the website's Random tasks are starred, so Archipelago stars all of them.")
+    return starred
+
+
+def random_task_length(website: WebsiteSettings) -> Optional[str]:
+    """Return how long the website's random tasks are."""
+    return {"easy": "short", "medium": "medium", "hard": "long"}.get(website.name("task_jamboree", TaskJamboree))
 
 
 def helm_door_item_count(website: WebsiteSettings) -> Dict[str, int]:
@@ -591,6 +621,9 @@ SETTINGS: Dict[str, Optional[Rule]] = {
     "require_beating_krool": "win_condition_spawns_ship",
     "goal_quantity": goal_quantity,
     "goal_tasks": goal_tasks,
+    "required_task_count": "required_task_count",
+    "starred_tasks": starred_tasks,
+    "random_task_length": random_task_length,
     "pregiven_keys": "krool_key_count",
     "helm_phase_count": "helm_phase_count",
     "crown_door_item": "crown_door_item",
@@ -624,6 +657,7 @@ SETTINGS: Dict[str, Optional[Rule]] = {
     "starting_move_pool_5_count": "starting_moves_list_count_5",
     "helm_key_lock": "key_8_helm",
     "item_pool": item_pool,
+    "dropsanity_levels": names("dropsanity_levels_selected", Levels),
     "half_medal_percentage": "half_medal_percentage",
     "maximum_snide": "most_snide_rewards",
     # Shops

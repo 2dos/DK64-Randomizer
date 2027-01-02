@@ -229,6 +229,8 @@ def create_region(
                 case Types.Enemies:
                     if Types.Enemies not in logic_holder.settings.shuffled_location_types:
                         should_skip = True
+                    elif not IsItemSelected(logic_holder.settings.enemy_drop_rando, logic_holder.settings.dropsanity_levels_selected, location_obj.level):
+                        should_skip = True
                 case Types.BoulderItem:
                     if Types.BoulderItem not in logic_holder.settings.shuffled_location_types:
                         should_skip = True

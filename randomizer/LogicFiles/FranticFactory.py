@@ -56,6 +56,9 @@ LogicRegions = {
         TransitionFront(Regions.Testing, lambda l: (Events.TestingGateOpened in l.Events or l.CanPhase()) and l.climbing),
         TransitionFront(Regions.LowerCore, lambda l: Events.HatchOpened in l.Events or l.CanPhase()),
         TransitionFront(Regions.AlcoveBeyondHatch, lambda l: Events.HatchOpened in l.Events),  # Not sure how easy it is to get there, especially without damage boosting
+        TransitionFront(Regions.SnideHole, lambda l: l.CanPhase() or l.generalclips or l.CanOStandTBSNoclip()),
+        TransitionFront(Regions.DarkRoom, lambda l: l.CanPhase() or l.generalclips),
+        TransitionFront(Regions.UpperCore, lambda l: l.CanPhase() or l.generalclips),
     ]),
 
     Regions.Testing: Region("Testing", HintRegion.Testing, Levels.FranticFactory, True, -1, [
@@ -79,19 +82,27 @@ LogicRegions = {
         LocationLogic(Locations.KremKap_FactoryMainEnemy_ToBlockTowerTunnel, lambda l: l.camera),
         LocationLogic(Locations.FactoryDonkeyDKArcade, lambda l: (not l.checkFastCheck(FasterChecksSelected.factory_arcade_round_1)) and (l.CanOStandTBSNoclip() and l.spawn_snags), isAuxiliary=True),
         LocationLogic(Locations.Balloon026, lambda l: l.chunky and l.pineapple),
-        LocationLogic(Locations.Balloon028, lambda l: l.tiny and l.feather),
         LocationLogic(Locations.Balloon033, lambda l: l.donkey and l.coconut),
         LocationLogic(Locations.Balloon036, lambda l: l.tiny and l.feather),
     ], [
         Event(Events.DartsPlayed, lambda l: l.CanSlamSwitch(Levels.FranticFactory, 1) and (l.mini or l.CanPhase()) and l.feather and l.istiny),
-        Event(Events.FactoryW3bTagged, lambda _: True),
         Event(Events.FactoryW5bTagged, lambda _: True),
     ], [
         TransitionFront(Regions.FranticFactoryStart, lambda l: Events.TestingGateOpened in l.Events or l.CanPhase()),
         TransitionFront(Regions.RandD, lambda l: l.climbing),
-        TransitionFront(Regions.Snide, lambda l: l.snideAccess),
         TransitionFront(Regions.FunkyFactory, lambda l: l.funkyAccess),
         TransitionFront(Regions.FactoryBossLobby, lambda l: not l.settings.tns_location_rando),
+        TransitionFront(Regions.SnideHole, lambda _: True),
+    ]),
+
+    Regions.SnideHole: Region("Snide Hole", HintRegion.Testing, Levels.FranticFactory, True, None, [
+        LocationLogic(Locations.Balloon028, lambda l: l.tiny and l.feather),
+    ], [
+        Event(Events.FactoryW3bTagged, lambda _: True),
+    ], [
+        TransitionFront(Regions.Testing, lambda l: l.climbing),
+        TransitionFront(Regions.Snide, lambda l: l.snideAccess),
+        TransitionFront(Regions.FranticFactoryStart, lambda l: l.CanPhase() or l.CanOStandTBSNoclip()),
     ]),
 
     Regions.RandDUpper: Region("R&D Upper", HintRegion.ResearchAndDevelopment, Levels.FranticFactory, False, None, [
@@ -198,6 +209,7 @@ LogicRegions = {
         Event(Events.ChunkyFreed, lambda l: l.CanFreeChunky())
     ], [
         TransitionFront(Regions.BeyondHatch, lambda _: True),
+        TransitionFront(Regions.FactoryArcadePole, lambda l: l.CanPhase(), Transitions.FactoryStorageToArcade, isGlitchTransition=True),
     ]),
 
     # Fake region because actually getting out of the loading zone requires Climbing

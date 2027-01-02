@@ -160,19 +160,7 @@ int change_object_scripts(behaviour_data* behaviour_pointer, int id, int index, 
 						unkObjFunction2(id,3,1);
 					}
 				} else if (param2 == K_ROOL_SHIP) {
-					// Check access requirements based on ship spawn method
-					if (Rando.win_condition_spawns_ship) {
-						// Win condition-based access
-						if (!canAccessWinCondition(Rando.win_condition, &Rando.win_condition_extra)) {
-							return 0;
-						}
-					} else {
-						// Key-based access
-						if (getItemCount_new(REQITEM_KEY, -1, 0) < 8) {
-							return 0;
-						}
-					}
-					return 1;
+					return isShipSpawned();
 				}
 				break;
 			case MAP_AZTECLLAMATEMPLE:
